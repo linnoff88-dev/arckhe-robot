@@ -1,0 +1,3894 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nível 1 - Fundamentos | Robótica do Zero ao Expert</title>
+    <meta name="description" content="Aprenda os fundamentos de robótica, eletrônica básica e programação Arduino">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'fundamentos': '#10b981',
+                        'autonomo': '#f59e0b',
+                        'expert': '#ef4444',
+                        'robo-primary': '#2196F3',
+                        'robo-secondary': '#FF9800'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <span class="text-3xl">🤖</span>
+                    <span class="text-xl font-bold text-robo-primary">Robótica do Zero ao Expert</span>
+                </a>
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-gray-700 hover:text-robo-primary transition-colors">Home</a>
+                    <a href="index.html#niveis" class="text-robo-primary font-medium">Níveis</a>
+                    <a href="materiais.html" class="text-gray-700 hover:text-robo-primary transition-colors">Materiais</a>
+                    <a href="recursos.html" class="text-gray-700 hover:text-robo-primary transition-colors">Recursos</a>
+                    <a href="instrutor.html" class="text-gray-700 hover:text-robo-primary transition-colors">Instrutor</a>
+                    <a href="https://github.com/inematds/robot" target="_blank" class="text-gray-700 hover:text-robo-primary transition-colors">GitHub</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-gradient-to-r from-fundamentos to-green-600 text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex items-center mb-6">
+                    <div class="text-6xl mr-4">🟢</div>
+                    <div>
+                        <h1 class="text-5xl font-bold mb-2">Nível 1: Fundamentos</h1>
+                        <p class="text-2xl text-green-100">Eletrônica Básica e Primeiros Robôs</p>
+                    </div>
+                </div>
+                <div class="bg-white bg-opacity-20 rounded-lg p-6 mt-6">
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div>
+                            <div class="text-3xl font-bold">60h</div>
+                            <div class="text-sm text-green-100">Duração</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold">8</div>
+                            <div class="text-sm text-green-100">Módulos</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold">12</div>
+                            <div class="text-sm text-green-100">Projetos</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h2 class="text-2xl font-bold mb-4 text-fundamentos">O que você vai aprender</h2>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <span class="text-fundamentos mr-2">✓</span>
+                            <span>Fundamentos de eletrônica (corrente, tensão, resistência)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-fundamentos mr-2">✓</span>
+                            <span>Leitura de esquemas elétricos e datasheets</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-fundamentos mr-2">✓</span>
+                            <span>Programação em C/C++ para Arduino</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-fundamentos mr-2">✓</span>
+                            <span>Controle de motores DC e servos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-fundamentos mr-2">✓</span>
+                            <span>Sensores básicos (ultrassom, IR, temperatura)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-fundamentos mr-2">✓</span>
+                            <span>Construção de robôs seguidor de linha e desviador de obstáculos</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold mb-4 text-fundamentos">Pré-requisitos</h2>
+                    <div class="bg-green-50 rounded-lg p-6">
+                        <p class="text-lg mb-4">
+                            <strong>Nenhum conhecimento prévio necessário!</strong>
+                        </p>
+                        <p class="text-gray-700">
+                            Este nível é projetado para iniciantes completos. Você vai aprender desde o básico
+                            absoluto de eletrônica até construir seus primeiros robôs funcionais.
+                        </p>
+                        <div class="mt-4 pt-4 border-t border-green-200">
+                            <p class="text-sm text-gray-600">
+                                💡 <strong>Dica:</strong> Tenha um caderno para anotações e esteja pronto para
+                                experimentar bastante!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <h2 class="text-3xl font-bold mb-8 text-center">Currículo Detalhado</h2>
+
+            <div class="space-y-6">
+                <!-- Módulo 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-fundamentos text-white p-4 flex items-center justify-between cursor-pointer" onclick="toggleModule(1)">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">1️⃣</span>
+                            <div>
+                                <h3 class="text-xl font-bold">Eletrônica Básica</h3>
+                                <p class="text-sm text-green-100">8 horas • 3 aulas</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 transform transition-transform" id="arrow-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 hidden" id="module-1">
+<div class="prose max-w-none">
+<h3 class="text-2xl font-bold mb-4 mt-6 text-gray-900">Módulo 1.1: Introdução à Robótica e Eletrônica Básica</h3>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">O Que é um Robô?</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Bem-vindo ao início da sua jornada no fascinante mundo da robótica! Um <strong>robô</strong> é, em sua essência, uma máquina programável capaz de realizar uma série de ações de forma autônoma ou semi-autônoma. A palavra "robô" foi popularizada pelo escritor tcheco Karel Čapek em sua peça de 1920, "R.U.R." (Rossum's Universal Robots), derivando da palavra tcheca <em>robota</em>, que significa "trabalho forçado".</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Os robôs modernos são compostos por três pilares fundamentais:</p>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Mecânica</strong>: O corpo físico do robô, incluindo seu chassi, rodas, braços e garras.</li>
+<li class="mb-2"><strong>Eletrônica</strong>: O sistema nervoso do robô, composto por sensores, atuadores e a unidade de controle (o "cérebro").</li>
+<li class="mb-2"><strong>Programação</strong>: A inteligência do robô, o conjunto de instruções que define seu comportamento.</li>
+</ol>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Neste curso, exploraremos todos os três pilares, começando com os blocos de construção da eletrônica.</p>
+
+<img src="imagens/componentes_eletronicos.png" alt="Componentes Eletrônicos" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 1: Diversos componentes eletrônicos que formam a base da robótica.</em>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Conceitos Fundamentais de Eletrônica</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Para construir robôs, é crucial entender três conceitos básicos da eletricidade: Tensão, Corrente e Resistência.</p>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Conceito</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Unidade</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Analogia com Água</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Tensão (V)</strong></td>
+<td class="border border-gray-300 px-4 py-2">Volt (V)</td>
+<td class="border border-gray-300 px-4 py-2">A <strong>pressão</strong> da água em uma mangueira. É a "força" que impulsiona os elétrons.</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Corrente (I)</strong></td>
+<td class="border border-gray-300 px-4 py-2">Ampere (A)</td>
+<td class="border border-gray-300 px-4 py-2">O <strong>fluxo</strong> de água que passa pela mangueira. É a quantidade de elétrons em movimento.</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Resistência (R)</strong></td>
+<td class="border border-gray-300 px-4 py-2">Ohm (Ω)</td>
+<td class="border border-gray-300 px-4 py-2">Um <strong>estreitamento</strong> na mangueira que limita o fluxo de água. Controla a quantidade de corrente.</td>
+</tr>
+</tbody>
+</table></div>
+<p class="mb-4 text-gray-700 leading-relaxed">A <strong>Lei de Ohm</strong> relaciona esses três conceitos: <strong>V = I * R</strong>. Esta é a lei mais fundamental da eletrônica e nos ajuda a calcular como os componentes se comportarão em um circuito.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Componentes Eletrônicos Essenciais</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos conhecer alguns dos componentes mais comuns que você usará.</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Protoboard (Matriz de Contatos)</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">A protoboard é uma ferramenta que permite montar e testar circuitos eletrônicos sem a necessidade de solda. Suas conexões internas facilitam a prototipagem rápida.</p>
+
+<img src="imagens/ilustracao_protoboard.png" alt="Protoboard" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 2: Diagrama de uma protoboard mostrando as conexões internas das fileiras e colunas.</em>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Linhas de Alimentação</strong>: As colunas nas laterais (geralmente marcadas com <code class="bg-gray-100 px-2 py-1 rounded text-sm">+</code> e <code class="bg-gray-100 px-2 py-1 rounded text-sm">-</code>) são conectadas verticalmente. São usadas para distribuir a tensão (VCC) e o terra (GND) por todo o circuito.</li>
+<li class="mb-2"><strong>Área de Componentes</strong>: As fileiras na área central são conectadas horizontalmente. Cada fileira é um nó elétrico, permitindo conectar os terminais dos componentes.</li>
+</ul>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">LED (Diodo Emissor de Luz)</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O LED é um componente que emite luz quando a corrente elétrica passa por ele. Ele é um <strong>diodo</strong>, o que significa que a corrente só pode fluir em uma direção. O terminal mais longo é o <strong>anodo (+)</strong> e o mais curto é o <strong>catodo (-)</strong>.</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Resistor</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O resistor é um componente que limita a passagem de corrente. Ele é crucial para proteger componentes sensíveis, como os LEDs, de receberem corrente excessiva e queimarem. O valor de um resistor é medido em Ohms (Ω).</p>
+
+<img src="imagens/led_circuit.png" alt="Circuito de LED" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 3: Esquema de um circuito simples para acender um LED, mostrando a necessidade de um resistor para limitar a corrente.</em>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Prático: Acendendo seu Primeiro LED</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos aplicar o que aprendemos montando um circuito físico simples. Este projeto não requer programação, apenas uma fonte de energia.</p>
+
+<strong>Materiais Necessários:</strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">1x Protoboard</li>
+<li class="mb-2">1x LED (qualquer cor)</li>
+<li class="mb-2">1x Resistor de 220Ω a 330Ω</li>
+<li class="mb-2">Fios Jumper</li>
+<li class="mb-2">1x Fonte de alimentação de 5V (pode ser um power bank ou a saída 5V de uma placa Arduino/ESP32)</li>
+</ul>
+
+<strong>Passos da Montagem:</strong>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Conecte a Alimentação</strong>: Use fios jumper para conectar a saída de 5V da sua fonte à linha de alimentação positiva (<code class="bg-gray-100 px-2 py-1 rounded text-sm">+</code>) da protoboard e o GND à linha negativa (<code class="bg-gray-100 px-2 py-1 rounded text-sm">-</code>).</li>
+<li class="mb-2"><strong>Posicione o LED</strong>: Espete o LED na área central da protoboard, com cada terminal em uma fileira diferente.</li>
+<li class="mb-2"><strong>Conecte o Resistor</strong>: Conecte uma perna do resistor na mesma fileira do terminal <strong>anodo (+)</strong> do LED.</li>
+<li class="mb-2"><strong>Feche o Circuito</strong>:</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Use um fio para conectar a outra perna do resistor à linha de alimentação positiva (<code class="bg-gray-100 px-2 py-1 rounded text-sm">+</code>).</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Use outro fio para conectar a fileira do terminal <strong>catodo (-)</strong> do LED à linha de alimentação negativa (<code class="bg-gray-100 px-2 py-1 rounded text-sm">-</code>).</p>
+
+<strong>Resultado Esperado:</strong>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Ao ligar a fonte de alimentação, o LED deve acender! Se não acender, verifique as conexões, a polaridade do LED (anodo/catodo) e se a fonte está funcionando.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Parabéns! Você montou seu primeiro circuito eletrônico. No próximo módulo, aprenderemos a controlar componentes como este usando programação.</p>
+
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Módulo 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-fundamentos text-white p-4 flex items-center justify-between cursor-pointer" onclick="toggleModule(2)">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">2️⃣</span>
+                            <div>
+                                <h3 class="text-xl font-bold">Introdução ao Arduino</h3>
+                                <p class="text-sm text-green-100">8 horas • 4 aulas</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 transform transition-transform" id="arrow-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 hidden" id="module-2">
+<div class="prose max-w-none">
+<p class="mb-4 text-gray-700 leading-relaxed">_# Módulo 1.2: Introdução ao Arduino e Programação</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">O Que é Arduino?</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">No módulo anterior, montamos um circuito estático. Agora, vamos dar vida aos nossos projetos com o <strong>Arduino</strong>. O Arduino não é um único componente, mas uma <strong>plataforma de prototipagem eletrônica de código aberto</strong> que combina hardware e software para criar projetos interativos.</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Hardware</strong>: Uma placa de microcontrolador que pode ser programada para ler entradas (como a luz em um sensor) e transformá-las em saídas (como acender um LED ou mover um motor).</li>
+<li class="mb-2"><strong>Software</strong>: O Arduino IDE (Ambiente de Desenvolvimento Integrado), um programa de computador onde você escreve e envia o código para a placa.</li>
+</ul>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Existem muitas placas na família Arduino, mas a mais icônica é o <strong>Arduino UNO</strong>. Para este curso, focaremos no <strong>ESP32</strong>, uma placa mais poderosa com Wi-Fi e Bluetooth integrados, mas que pode ser programada da mesma forma que um Arduino.</p>
+
+<img src="imagens/esp32_board.jpg" alt="Placa ESP32" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 1: Um ESP32 DevKit, uma placa poderosa e versátil que usaremos em nossos projetos.</em>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Instalação do Arduino IDE e ESP32</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Para programar o ESP32, usaremos o Arduino IDE. Siga estes passos para configurar seu ambiente:</p>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Baixe e Instale o Arduino IDE</strong>: Acesse o site oficial do [Arduino](https://www.arduino.cc/en/software) e baixe a versão mais recente para o seu sistema operacional.</li>
+</ol>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Adicione o Suporte ao ESP32</strong>:</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Abra o Arduino IDE, vá em <code class="bg-gray-100 px-2 py-1 rounded text-sm">Arquivo > Preferências</code>.</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   No campo "URLs de Gerenciadores de Placas Adicionais", cole o seguinte link:</p>
+        <pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-">        https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+        </code></pre>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Instale as Placas ESP32</strong>:</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Vá em <code class="bg-gray-100 px-2 py-1 rounded text-sm">Ferramentas > Placa > Gerenciador de Placas</code>.</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Pesquise por "esp32" e instale o pacote "esp32 by Espressif Systems".</p>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Selecione a Placa e a Porta</strong>:</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Conecte seu ESP32 ao computador via cabo USB.</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Em <code class="bg-gray-100 px-2 py-1 rounded text-sm">Ferramentas > Placa</code>, navegue até "ESP32 Arduino" e selecione "ESP32 Dev Module".</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Em <code class="bg-gray-100 px-2 py-1 rounded text-sm">Ferramentas > Porta</code>, selecione a porta serial correspondente ao seu ESP32 (ex: <code class="bg-gray-100 px-2 py-1 rounded text-sm">COM3</code> no Windows ou <code class="bg-gray-100 px-2 py-1 rounded text-sm">/dev/ttyUSB0</code> no Linux).</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Estrutura Básica de um Programa Arduino</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Todo programa (chamado de <em>sketch</em>) para Arduino possui duas funções principais:</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">void setup() {
+  // Código de configuração, executado uma vez quando a placa liga ou é resetada.
+}
+
+void loop() {
+  // Código principal, executado repetidamente em um loop infinito.
+}
+</code></pre>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">setup()</code>: Usada para inicializar configurações, como definir se um pino será de entrada ou saída.</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">loop()</code>: Onde a lógica principal do robô acontece. Ele lê sensores, toma decisões e controla atuadores, repetidamente.</li>
+</ul>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Variáveis e Tipos de Dados</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Variáveis são "caixas" na memória onde guardamos informações. Cada variável tem um tipo:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">int</code>: para números inteiros (ex: <code class="bg-gray-100 px-2 py-1 rounded text-sm">int idade = 30;</code>)</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">float</code>: para números com casas decimais (ex: <code class="bg-gray-100 px-2 py-1 rounded text-sm">float pi = 3.14;</code>)</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">bool</code>: para valores verdadeiro ou falso (ex: <code class="bg-gray-100 px-2 py-1 rounded text-sm">bool ledAceso = true;</code>)</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">String</code>: para texto (ex: <code class="bg-gray-100 px-2 py-1 rounded text-sm">String nome = "Robô";</code>)</li>
+</ul>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Entrada e Saída Digital</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Os pinos de um microcontrolador podem ser configurados como <strong>entrada</strong> (para ler dados, como um botão) ou <strong>saída</strong> (para enviar sinais, como acender um LED).</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">pinMode(pino, MODO)</code>: Configura um pino como <code class="bg-gray-100 px-2 py-1 rounded text-sm">INPUT</code> ou <code class="bg-gray-100 px-2 py-1 rounded text-sm">OUTPUT</code>.</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">digitalWrite(pino, VALOR)</code>: Escreve um valor <code class="bg-gray-100 px-2 py-1 rounded text-sm">HIGH</code> (ligado, 5V/3.3V) ou <code class="bg-gray-100 px-2 py-1 rounded text-sm">LOW</code> (desligado, 0V) em um pino de saída.</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">digitalRead(pino)</code>: Lê o valor de um pino de entrada, que será <code class="bg-gray-100 px-2 py-1 rounded text-sm">HIGH</code> ou <code class="bg-gray-100 px-2 py-1 rounded text-sm">LOW</code>.</li>
+</ul>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Prático: Semáforo com LEDs</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos criar um semáforo simples com três LEDs (vermelho, amarelo e verde) que acendem em sequência.</p>
+
+<strong>Materiais Necessários:</strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">1x ESP32 DevKit</li>
+<li class="mb-2">1x Protoboard</li>
+<li class="mb-2">3x LEDs (1 vermelho, 1 amarelo, 1 verde)</li>
+<li class="mb-2">3x Resistores de 220Ω</li>
+<li class="mb-2">Fios Jumper</li>
+</ul>
+
+<strong>Montagem do Circuito:</strong>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Conecte o pino <code class="bg-gray-100 px-2 py-1 rounded text-sm">GND</code> do ESP32 à linha de alimentação negativa (<code class="bg-gray-100 px-2 py-1 rounded text-sm">-</code>) da protoboard.</li>
+<li class="mb-2">Conecte os LEDs na protoboard, cada um com seu resistor em série no terminal anodo (+).</li>
+<li class="mb-2">Conecte o catodo (-) de todos os LEDs à linha negativa (<code class="bg-gray-100 px-2 py-1 rounded text-sm">-</code>) da protoboard.</li>
+<li class="mb-2">Conecte os resistores dos LEDs aos pinos do ESP32:</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   LED Verde: <strong>GPIO 25</strong></p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   LED Amarelo: <strong>GPIO 26</strong></p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   LED Vermelho: <strong>GPIO 27</strong></p>
+
+<strong>Código do Projeto:</strong>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Copie e cole este código no seu Arduino IDE, e clique no botão "Carregar" (seta para a direita).</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">// Define os pinos para cada LED
+const int pinoLedVerde = 25;
+const int pinoLedAmarelo = 26;
+const int pinoLedVermelho = 27;
+
+void setup() {
+  // Configura todos os pinos dos LEDs como saída
+  pinMode(pinoLedVerde, OUTPUT);
+  pinMode(pinoLedAmarelo, OUTPUT);
+  pinMode(pinoLedVermelho, OUTPUT);
+}
+
+void loop() {
+  // Sequência do semáforo
+
+  // 1. Verde aceso por 5 segundos
+  digitalWrite(pinoLedVerde, HIGH);
+  delay(5000); // Espera 5000 milissegundos (5 segundos)
+  digitalWrite(pinoLedVerde, LOW);
+
+  // 2. Amarelo aceso por 2 segundos
+  digitalWrite(pinoLedAmarelo, HIGH);
+  delay(2000);
+  digitalWrite(pinoLedAmarelo, LOW);
+
+  // 3. Vermelho aceso por 5 segundos
+  digitalWrite(pinoLedVermelho, HIGH);
+  delay(5000);
+  digitalWrite(pinoLedVermelho, LOW);
+}
+</code></pre>
+
+<strong>Resultado Esperado:</strong>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Após carregar o código, seu circuito se comportará como um semáforo, alternando entre os LEDs verde, amarelo e vermelho. A função <code class="bg-gray-100 px-2 py-1 rounded text-sm">delay()</code> pausa o programa, permitindo que cada luz fique acesa por um tempo.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Você acaba de dar o primeiro passo na programação de hardware! No próximo módulo, aprenderemos a interagir com o mundo exterior usando sensores.</p>
+
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Módulo 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-fundamentos text-white p-4 flex items-center justify-between cursor-pointer" onclick="toggleModule(3)">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">3️⃣</span>
+                            <div>
+                                <h3 class="text-xl font-bold">Sensores Básicos</h3>
+                                <p class="text-sm text-green-100">8 horas • 5 aulas</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 transform transition-transform" id="arrow-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 hidden" id="module-3">
+<div class="prose max-w-none">
+<p class="mb-4 text-gray-700 leading-relaxed">_# Módulo 1.3: Sensores Básicos</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">O Que São Sensores?</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Se os atuadores são as "mãos" de um robô, os <strong>sensores</strong> são seus "sentidos". Sensores são componentes eletrônicos que permitem a um robô perceber o ambiente ao seu redor. Eles convertem uma propriedade física (como luz, distância ou temperatura) em um sinal elétrico que o microcontrolador pode ler e interpretar.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Neste módulo, vamos explorar um dos sensores mais populares e úteis para robôs iniciantes: o sensor de distância ultrassônico.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Sensor de Distância Ultrassônico (HC-SR04)</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O HC-SR04 é um sensor que mede distâncias usando ondas sonoras de alta frequência (ultrassom), de forma semelhante a como um morcego ou um sonar de submarino funciona.</p>
+
+<img src="imagens/hcsr04_sensor.jpg" alt="Sensor Ultrassônico HC-SR04" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 1: O sensor ultrassônico HC-SR04, com seus dois transdutores (emissor e receptor).</em>
+
+<strong>Como Funciona:</strong>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">O pino <strong>Trig</strong> (Trigger/Gatilho) recebe um pulso do microcontrolador.</li>
+<li class="mb-2">Em resposta, o sensor emite um breve pulso de som ultrassônico.</li>
+<li class="mb-2">O som viaja, bate em um objeto e retorna como um eco.</li>
+<li class="mb-2">O pino <strong>Echo</strong> (Eco) detecta o eco e envia um sinal de volta ao microcontrolador. A duração desse sinal é proporcional ao tempo que o som levou para ir e voltar.</li>
+</ol>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Conhecendo a velocidade do som no ar (aproximadamente 343 metros por segundo), podemos calcular a distância até o objeto.</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Pinos do HC-SR04</h5>
+
+<img src="imagens/hcsr04_pinout.png" alt="Pinagem do HC-SR04" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 2: Diagrama de pinagem do sensor HC-SR04.</em>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>VCC</strong>: Alimentação de 5V.</li>
+<li class="mb-2"><strong>Trig</strong>: Pino de entrada do gatilho.</li>
+<li class="mb-2"><strong>Echo</strong>: Pino de saída do eco.</li>
+<li class="mb-2"><strong>GND</strong>: Terra (0V).</li>
+</ul>
+
+<strong>Atenção com o ESP32:</strong> O ESP32 opera com 3.3V em seus pinos de GPIO. O pino Echo do HC-SR04 envia um sinal de 5V. Para conectar o Echo a um pino do ESP32 de forma segura, precisamos de um <strong>divisor de tensão</strong> para reduzir o sinal de 5V para aproximadamente 3.3V. Um divisor de tensão simples pode ser feito com dois resistores (ex: 1kΩ e 2kΩ).
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Prático: Sistema de Alarme de Distância</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos construir um "alarme de ré" que acende um LED e emite um som (usando o LED da própria placa) quando um objeto se aproxima demais do sensor.</p>
+
+<strong>Materiais Necessários:</strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">1x ESP32 DevKit</li>
+<li class="mb-2">1x Sensor Ultrassônico HC-SR04</li>
+<li class="mb-2">1x Protoboard</li>
+<li class="mb-2">1x Resistor de 1kΩ</li>
+<li class="mb-2">1x Resistor de 2kΩ</li>
+<li class="mb-2">Fios Jumper</li>
+</ul>
+
+<strong>Montagem do Circuito:</strong>
+
+<img src="imagens/hcsr04_wiring.jpg" alt="Esquema de Ligação do HC-SR04" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 3: Exemplo de como conectar o sensor HC-SR04 a uma placa Arduino. A lógica para o ESP32 é similar, mas requer o divisor de tensão.</em>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Conecte os pinos <code class="bg-gray-100 px-2 py-1 rounded text-sm">VCC</code> e <code class="bg-gray-100 px-2 py-1 rounded text-sm">GND</code> do sensor às saídas <code class="bg-gray-100 px-2 py-1 rounded text-sm">5V</code> e <code class="bg-gray-100 px-2 py-1 rounded text-sm">GND</code> do ESP32, respectivamente.</li>
+<li class="mb-2">Conecte o pino <code class="bg-gray-100 px-2 py-1 rounded text-sm">Trig</code> do sensor ao <strong>GPIO 12</strong> do ESP32.</li>
+<li class="mb-2"><strong>Crie o Divisor de Tensão:</strong></li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Conecte o pino <code class="bg-gray-100 px-2 py-1 rounded text-sm">Echo</code> do sensor a um ponto na protoboard.</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Nesse mesmo ponto, conecte o resistor de 1kΩ.</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Conecte a outra ponta do resistor de 1kΩ ao <strong>GPIO 13</strong> do ESP32.</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   No pino GPIO 13, conecte também o resistor de 2kΩ. A outra ponta do resistor de 2kΩ deve ser conectada ao <code class="bg-gray-100 px-2 py-1 rounded text-sm">GND</code>.</p>
+
+<strong>Código do Projeto:</strong>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">// Define os pinos para o sensor ultrassônico
+const int pinoTrig = 12;
+const int pinoEcho = 13;
+
+// Define o pino do LED embutido na placa (geralmente é o 2)
+const int ledEmbutido = 2;
+
+// Variáveis para armazenar a duração do pulso e a distância
+long duracao;
+int distanciaCm;
+
+void setup() {
+  Serial.begin(115200); // Inicia a comunicação serial para vermos os resultados
+  pinMode(pinoTrig, OUTPUT);
+  pinMode(pinoEcho, INPUT);
+  pinMode(ledEmbutido, OUTPUT);
+}
+
+void loop() {
+  // Limpa o pino Trig
+  digitalWrite(pinoTrig, LOW);
+  delayMicroseconds(2);
+
+  // Envia um pulso de 10 microssegundos no pino Trig
+  digitalWrite(pinoTrig, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(pinoTrig, LOW);
+
+  // Lê o tempo de retorno do pulso no pino Echo
+  duracao = pulseIn(pinoEcho, HIGH);
+
+  // Calcula a distância em centímetros
+  // Velocidade do som (343 m/s) = 0.0343 cm/µs
+  // A distância é o tempo / 2 (ida e volta) * velocidade
+  distanciaCm = duracao * 0.0343 / 2;
+
+  // Imprime a distância no Monitor Serial
+  Serial.print("Distância: ");
+  Serial.print(distanciaCm);
+  Serial.println(" cm");
+
+  // Lógica do alarme
+  if (distanciaCm &lt; 10) {
+    // Se o objeto estiver a menos de 10 cm, acende o LED
+    digitalWrite(ledEmbutido, HIGH);
+  } else {
+    // Caso contrário, apaga o LED
+    digitalWrite(ledEmbutido, LOW);
+  }
+
+  delay(100); // Pequena pausa antes da próxima leitura
+}
+</code></pre>
+
+<strong>Resultado Esperado:</strong>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Abra o <strong>Monitor Serial</strong> (<code class="bg-gray-100 px-2 py-1 rounded text-sm">Ferramentas > Monitor Serial</code>) com a velocidade de <code class="bg-gray-100 px-2 py-1 rounded text-sm">115200</code>. Você verá as leituras de distância sendo impressas. Aproxime sua mão do sensor. Quando a distância for menor que 10 cm, o LED azul embutido na sua placa ESP32 deverá acender.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Você acabou de dar "olhos" ao seu projeto! No próximo módulo, vamos aprender a fazer nosso robô se mover usando servomotores.</p>
+
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Módulo 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-fundamentos text-white p-4 flex items-center justify-between cursor-pointer" onclick="toggleModule(4)">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">4️⃣</span>
+                            <div>
+                                <h3 class="text-xl font-bold">Motores e Atuadores</h3>
+                                <p class="text-sm text-green-100">8 horas • 4 aulas</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 transform transition-transform" id="arrow-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 hidden" id="module-4">
+<div class="prose max-w-none">
+<p class="mb-4 text-gray-700 leading-relaxed">_# Módulo 1.4: Atuadores - Servomotores</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">O Que São Atuadores?</h4>
+
+<strong>Atuadores</strong> são os componentes que permitem a um robô interagir fisicamente com o mundo. Eles convertem energia (geralmente elétrica) em movimento. Enquanto os sensores coletam informações, os atuadores executam as ações. Os motores são o tipo mais comum de atuador em robótica móvel.
+
+<p class="mb-4 text-gray-700 leading-relaxed">Neste módulo, focaremos nos <strong>servomotores</strong>, que são essenciais para a robótica de precisão.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Tipos de Servomotores</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Um servomotor (ou simplesmente "servo") é um motor especial que permite o controle preciso de sua posição angular ou velocidade. Existem dois tipos principais que usaremos:</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">1. Servo Padrão (ex: SG90)</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Este servo é projetado para girar para uma posição específica dentro de um alcance limitado, geralmente de 0 a 180 graus. Ele é ideal para aplicações que exigem controle de ângulo, como:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Braços robóticos</li>
+<li class="mb-2">Timões de direção</li>
+<li class="mb-2">Pernas de robôs</li>
+<li class="mb-2">Controle de câmeras (pan/tilt)</li>
+</ul>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">2. Servo de Rotação Contínua (ex: FS90R)</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Visualmente idêntico ao servo padrão, este tipo é modificado para girar continuamente em 360 graus, sem um limite de posição. Em vez de controlar o ângulo, controlamos a <strong>velocidade e a direção</strong> da rotação. É a escolha perfeita para as rodas de um robô móvel.</p>
+
+<img src="imagens/fs90r_servo.jpg" alt="Servo FS90R" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 1: O servo de rotação contínua FS90R, ideal para as rodas do nosso robô.</em>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Como Controlar um Servo: PWM</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Servos são controlados por um sinal de <strong>PWM (Pulse Width Modulation)</strong>, ou Modulação por Largura de Pulso. Em vez de um sinal digital simples (ligado/desligado), o PWM é um pulso que se repete em uma frequência constante (geralmente 50 Hz para servos), mas cuja <strong>largura</strong> (duração) pode ser variada.</p>
+
+<img src="imagens/ilustracao_pwm.png" alt="Diagrama de PWM" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 2: Um sinal PWM com diferentes larguras de pulso (duty cycles). É essa largura que o servo interpreta.</em>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Para Servos Padrão (SG90)</strong>:</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Um pulso de ~1000 µs (microssegundos) corresponde a 0 graus.</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Um pulso de ~1500 µs corresponde a 90 graus (centro).</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Um pulso de ~2000 µs corresponde a 180 graus.</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Para Servos de Rotação Contínua (FS90R)</strong>:</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Um pulso de ~1300 µs corresponde à velocidade máxima em um sentido (ex: anti-horário).</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Um pulso de ~1500 µs corresponde a <strong>parado</strong>.</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Um pulso de ~1700 µs corresponde à velocidade máxima no outro sentido (ex: horário).</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O ESP32 possui hardware dedicado (LEDC) para gerar sinais PWM precisos, o que o torna excelente para controlar múltiplos servos.</p>
+
+<img src="imagens/sg90_pinout.png" alt="Pinagem de um Servo" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 3: A pinagem típica de um servo, com fios para alimentação (VCC), terra (GND) e sinal (PWM).</em>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Prático: Controlando um Servo de Rotação Contínua</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos testar um servo FS90R, fazendo-o girar para frente, para trás e parar, usando a biblioteca <code class="bg-gray-100 px-2 py-1 rounded text-sm">ESP32Servo</code>.</p>
+
+<strong>Materiais Necessários:</strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">1x ESP32 DevKit</li>
+<li class="mb-2">1x Servo de Rotação Contínua FS90R</li>
+<li class="mb-2">1x Protoboard</li>
+<li class="mb-2">Fios Jumper</li>
+<li class="mb-2">Fonte de alimentação externa de 5V (um power bank é ideal, pois o USB do computador pode não fornecer corrente suficiente)</li>
+</ul>
+
+<strong>Montagem do Circuito:</strong>
+
+<strong>Importante:</strong> Nunca alimente servos diretamente dos pinos 5V/3.3V do microcontrolador enquanto ele estiver conectado ao USB do seu computador. Servos podem consumir muita corrente e danificar a porta USB ou o próprio computador. Use sempre uma fonte externa para os servos.
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>GND Comum</strong>: Conecte o <code class="bg-gray-100 px-2 py-1 rounded text-sm">GND</code> da sua fonte de 5V, o <code class="bg-gray-100 px-2 py-1 rounded text-sm">GND</code> do ESP32 e o fio <strong>marrom/preto</strong> do servo todos juntos na linha negativa (<code class="bg-gray-100 px-2 py-1 rounded text-sm">-</code>) da protoboard. Este é o passo mais importante.</li>
+<li class="mb-2"><strong>Alimentação do Servo</strong>: Conecte o fio <strong>vermelho</strong> do servo à saída de <code class="bg-gray-100 px-2 py-1 rounded text-sm">5V</code> da sua fonte externa.</li>
+<li class="mb-2"><strong>Alimentação do ESP32</strong>: Conecte o pino <code class="bg-gray-100 px-2 py-1 rounded text-sm">5V</code> do ESP32 à saída de <code class="bg-gray-100 px-2 py-1 rounded text-sm">5V</code> da fonte externa.</li>
+<li class="mb-2"><strong>Sinal de Controle</strong>: Conecte o fio de sinal <strong>amarelo/laranja</strong> do servo ao <strong>GPIO 18</strong> do ESP32.</li>
+</ol>
+
+<strong>Código do Projeto:</strong>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Primeiro, instale a biblioteca <code class="bg-gray-100 px-2 py-1 rounded text-sm">ESP32Servo</code>: vá em <code class="bg-gray-100 px-2 py-1 rounded text-sm">Ferramentas > Gerenciar Bibliotecas</code>, procure por "ESP32Servo" e instale-a.</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">#include &lt;ESP32Servo.h&gt;
+
+// Cria um objeto Servo
+Servo meuServo;
+
+// Define o pino onde o servo está conectado
+const int pinoServo = 18;
+
+void setup() {
+  // Associa o objeto Servo ao pino e define os parâmetros de PWM
+  // (500 µs = pulso mínimo, 2500 µs = pulso máximo)
+  meuServo.attach(pinoServo, 500, 2500);
+}
+
+void loop() {
+  Serial.println("Girando para frente (velocidade máxima)");
+  meuServo.writeMicroseconds(1300); // Valor para girar em um sentido
+  delay(3000); // Gira por 3 segundos
+
+  Serial.println("Parando");
+  meuServo.writeMicroseconds(1500); // Valor para parar
+  delay(3000); // Fica parado por 3 segundos
+
+  Serial.println("Girando para trás (velocidade máxima)");
+  meuServo.writeMicroseconds(1700); // Valor para girar no outro sentido
+  delay(3000); // Gira por 3 segundos
+
+  Serial.println("Parando");
+  meuServo.writeMicroseconds(1500); // Valor para parar
+  delay(3000); // Fica parado por 3 segundos
+}
+</code></pre>
+
+<strong>Calibração:</strong>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O valor exato para parar um servo de rotação contínua pode variar ligeiramente (ex: 1480, 1510). Se o seu servo não parar completamente com <code class="bg-gray-100 px-2 py-1 rounded text-sm">1500</code>, ajuste este valor no código até encontrar o ponto de repouso perfeito.</p>
+
+<strong>Resultado Esperado:</strong>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O servo irá girar em um sentido por 3 segundos, parar por 3 segundos, girar no sentido oposto por 3 segundos e parar novamente, repetindo o ciclo. Você agora tem o conhecimento para dar movimento ao seu robô!</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">No próximo módulo, vamos juntar tudo o que aprendemos para construir nosso primeiro robô completo: o Rover de Papel!</p>
+
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Módulo 5 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-fundamentos text-white p-4 flex items-center justify-between cursor-pointer" onclick="toggleModule(5)">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">5️⃣</span>
+                            <div>
+                                <h3 class="text-xl font-bold">Display e Interface</h3>
+                                <p class="text-sm text-green-100">6 horas • 3 aulas</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 transform transition-transform" id="arrow-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 hidden" id="module-5">
+<div class="prose max-w-none">
+<h3 class="text-2xl font-bold mb-4 mt-6 text-gray-900">Módulo 1.5: Projeto Final Nível 1 - Robô Rover de Papel</h3>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Chegou a Hora de Construir!</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Parabéns por chegar ao projeto final do Nível 1! Neste módulo, vamos integrar tudo o que aprendemos sobre eletrônica, programação e atuadores para construir nosso primeiro robô funcional: um <strong>Rover de Papel controlado por Wi-Fi</strong>.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Este projeto é fantástico para iniciantes porque utiliza materiais simples e acessíveis (como papelão) para o chassi, combinado com a potência do ESP32 para criar uma interface de controle web que funciona em qualquer smartphone. Vamos colocar a mão na massa!</p>
+
+<img src="imagens/robot_rover_1.jpg" alt="Robô Rover" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 1: Exemplo de um robô rover similar ao que vamos construir, controlado por um aplicativo web.</em>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">1. Materiais Necessários</h4>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Quantidade</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Componente</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Descrição</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Módulo Relacionado</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>ESP32 DevKit</strong></td>
+<td class="border border-gray-300 px-4 py-2">O cérebro do nosso robô.</td>
+<td class="border border-gray-300 px-4 py-2">1.2</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">2x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Servo de Rotação Contínua FS90R</strong></td>
+<td class="border border-gray-300 px-4 py-2">Os motores que moverão as rodas.</td>
+<td class="border border-gray-300 px-4 py-2">1.4</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">2x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Rodas para Servo</strong></td>
+<td class="border border-gray-300 px-4 py-2">Podem ser compradas ou feitas de papelão.</td>
+<td class="border border-gray-300 px-4 py-2">1.4</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Rodízio ou Roda Boba</strong></td>
+<td class="border border-gray-300 px-4 py-2">Para dar um terceiro ponto de apoio.</td>
+<td class="border border-gray-300 px-4 py-2">1.1</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Power Bank 5V (≥ 2A)</strong></td>
+<td class="border border-gray-300 px-4 py-2">Fonte de alimentação para o robô.</td>
+<td class="border border-gray-300 px-4 py-2">1.1</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Protoboard Mini</strong></td>
+<td class="border border-gray-300 px-4 py-2">Para organizar as conexões.</td>
+<td class="border border-gray-300 px-4 py-2">1.1</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">-</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Fios Jumper Macho-Fêmea</strong></td>
+<td class="border border-gray-300 px-4 py-2">Para conectar os componentes.</td>
+<td class="border border-gray-300 px-4 py-2">1.1</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">-</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Papelão ou Cartolina Rígida</strong></td>
+<td class="border border-gray-300 px-4 py-2">Para construir o chassi.</td>
+<td class="border border-gray-300 px-4 py-2">-</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">-</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Ferramentas</strong></td>
+<td class="border border-gray-300 px-4 py-2">Fita dupla-face, cola quente, tesoura, régua.</td>
+<td class="border border-gray-300 px-4 py-2">-</td>
+</tr>
+</tbody>
+</table></div>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">2. Montagem Mecânica: O Chassi</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos criar o corpo do nosso robô. A simplicidade é a chave aqui.</p>
+
+<img src="imagens/ilustracao_chassi_papel.png" alt="Diagrama do Chassi" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 2: Um gabarito técnico para o design do chassi, mostrando a posição dos servos e rodas.</em>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Corte o Chassi</strong>: Desenhe e corte um retângulo de papelão com aproximadamente <strong>15 cm de comprimento por 9 cm de largura</strong>.</li>
+<li class="mb-2"><strong>Fixe os Servos</strong>: Prenda os dois servos FS90R nas laterais do chassi, um de cada lado. Os eixos dos servos devem ficar para fora. Você pode usar fita dupla-face forte ou cola quente.</li>
+<li class="mb-2"><strong>Prepare as Rodas</strong>: Se você não tiver rodas prontas, corte dois discos de papelão com cerca de 6-7 cm de diâmetro. Cole duas camadas de papelão para maior rigidez. Em seguida, parafuse o <em>horn</em> (acessório plástico) do servo no centro da roda.</li>
+<li class="mb-2"><strong>Encaixe as Rodas</strong>: Encaixe as rodas nos eixos dos servos.</li>
+<li class="mb-2"><strong>Adicione o Rodízio</strong>: Cole o rodízio na parte traseira e central do chassi. Isso servirá como o terceiro ponto de apoio, permitindo que o robô gire facilmente.</li>
+</ol>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">3. Ligações Elétricas: O Sistema Nervoso</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Agora, vamos conectar os componentes eletrônicos. Preste muita atenção ao <strong>GND comum</strong>, que é essencial para o funcionamento do circuito.</p>
+
+<img src="imagens/diagrama_arquitetura_rover.png" alt="Diagrama de Arquitetura" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 3: A arquitetura do nosso robô, mostrando como a energia e os sinais fluem entre os componentes.</em>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Distribua a Alimentação</strong>: Conecte a saída do Power Bank a uma protoboard mini. Isso facilitará a distribuição de 5V e GND.</li>
+<li class="mb-2"><strong>Alimente o ESP32</strong>: Conecte o pino <strong>5V</strong> do ESP32 na linha positiva da protoboard e o pino <strong>GND</strong> na linha negativa.</li>
+<li class="mb-2"><strong>Alimente os Servos</strong>: Conecte os fios <strong>vermelhos</strong> de AMBOS os servos na linha positiva (5V) e os fios <strong>marrons/pretos</strong> na linha negativa (GND).</li>
+<li class="mb-2"><strong>Conecte os Sinais dos Servos</strong>:</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Conecte o fio de sinal (amarelo/laranja) do <strong>servo esquerdo</strong> ao <strong>GPIO 18</strong> do ESP32.</p>
+<p class="mb-4 text-gray-700 leading-relaxed">    -   Conecte o fio de sinal do <strong>servo direito</strong> ao <strong>GPIO 19</strong> do ESP32.</p>
+
+<img src="imagens/servo_wiring.jpg" alt="Esquema de Ligação" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<em>Figura 4: Exemplo de ligação de um servo. Lembre-se de que o GND deve ser comum a todos os componentes.</em>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">4. Programação: A Inteligência do Robô</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Este código transformará seu ESP32 em um ponto de acesso Wi-Fi (Access Point). Ao se conectar a ele com seu celular, você poderá acessar uma página web com botões para controlar o robô.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Copie o código abaixo, cole no seu Arduino IDE e carregue-o para o ESP32.</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">#include &lt;WiFi.h&gt;
+#include &lt;ESP32Servo.h&gt;
+
+// ===== Configuração do Wi-Fi AP =====
+const char* ssid = "ROBO_PAPEL";
+const char* password = "12345678";
+WiFiServer server(80);
+
+// ===== Configuração dos Servos =====
+Servo servoEsquerdo;
+Servo servoDireito;
+
+const int pinoServoEsquerdo = 18;
+const int pinoServoDireito = 19;
+
+// ===== Calibração e Velocidade =====
+// Ajuste estes valores se os servos não pararem completamente
+int paradoEsquerdo = 1500;
+int paradoDireito = 1500;
+int velocidade = 200; // Quão rápido o robô se move (100-400)
+
+// ===== Funções de Movimento =====
+void parar() {
+  servoEsquerdo.writeMicroseconds(paradoEsquerdo);
+  servoDireito.writeMicroseconds(paradoDireito);
+}
+
+void frente() {
+  servoEsquerdo.writeMicroseconds(paradoEsquerdo + velocidade);
+  servoDireito.writeMicroseconds(paradoDireito - velocidade);
+}
+
+void tras() {
+  servoEsquerdo.writeMicroseconds(paradoEsquerdo - velocidade);
+  servoDireito.writeMicroseconds(paradoDireito + velocidade);
+}
+
+void esquerda() {
+  servoEsquerdo.writeMicroseconds(paradoEsquerdo - velocidade);
+  servoDireito.writeMicroseconds(paradoDireito - velocidade);
+}
+
+void direita() {
+  servoEsquerdo.writeMicroseconds(paradoEsquerdo + velocidade);
+  servoDireito.writeMicroseconds(paradoDireito + velocidade);
+}
+
+// ===== Página HTML de Controle =====
+String html = "&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"&gt;&lt;style&gt;" \
+             "body{text-align:center; font-family:sans-serif;} button{font-size:24px; padding:20px; margin:10px;}" \
+             ".dir{display:flex; justify-content:center;} #stop{background-color:red; color:white;}" \
+             "&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;Controle do Robô&lt;/h1&gt;" \
+             "&lt;div class=\"dir\"&gt;&lt;button onmousedown=\"fetch(\"/frente\")\" ontouchstart=\"fetch(\"/frente\")\"&gt;▲&lt;/button&gt;&lt;/div&gt;" \
+             "&lt;div class=\"dir\"&gt;&lt;button onmousedown=\"fetch(\"/esquerda\")\" ontouchstart=\"fetch(\"/esquerda\")\"&gt;◄&lt;/button&gt;" \
+             "&lt;button id=\"stop\" onmousedown=\"fetch(\"/parar\")\" ontouchstart=\"fetch(\"/parar\")\"&gt;■&lt;/button&gt;" \
+             "&lt;button onmousedown=\"fetch(\"/direita\")\" ontouchstart=\"fetch(\"/direita\")\"&gt;►&lt;/button&gt;&lt;/div&gt;" \
+             "&lt;div class=\"dir\"&gt;&lt;button onmousedown=\"fetch(\"/tras\")\" ontouchstart=\"fetch(\"/tras\")\"&gt;▼&lt;/button&gt;&lt;/div&gt;" \
+             "&lt;/body&gt;&lt;/html&gt;";
+
+void setup() {
+  servoEsquerdo.attach(pinoServoEsquerdo);
+  servoDireito.attach(pinoServoDireito);
+  parar();
+
+  WiFi.softAP(ssid, password);
+  server.begin();
+}
+
+void loop() {
+  WiFiClient client = server.available();
+  if (client) {
+    String req = client.readStringUntil(\'\r\');
+    if (req.indexOf("/frente") != -1) frente();
+    else if (req.indexOf("/tras") != -1) tras();
+    else if (req.indexOf("/esquerda") != -1) esquerda();
+    else if (req.indexOf("/direita") != -1) direita();
+    else if (req.indexOf("/parar") != -1) parar();
+
+    client.print(html);
+    delay(1);
+  }
+}
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">5. Teste e Calibração</h4>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Ligue o Robô</strong>: Conecte o Power Bank.</li>
+<li class="mb-2"><strong>Conecte-se ao Wi-Fi</strong>: No seu celular, procure a rede Wi-Fi chamada <code class="bg-gray-100 px-2 py-1 rounded text-sm">ROBO_PAPEL</code> e conecte-se a ela usando a senha <code class="bg-gray-100 px-2 py-1 rounded text-sm">12345678</code>.</li>
+<li class="mb-2"><strong>Acesse a Página de Controle</strong>: Abra o navegador do seu celular e digite o endereço <code class="bg-gray-100 px-2 py-1 rounded text-sm">192.168.4.1</code>.</li>
+<li class="mb-2"><strong>Controle o Robô</strong>: A página com os botões de controle deve aparecer. Teste cada um dos botões.</li>
+</ol>
+
+<strong>Calibração Fina</strong>: Se o robô se mover lentamente quando deveria estar parado, ajuste os valores das variáveis <code class="bg-gray-100 px-2 py-1 rounded text-sm">paradoEsquerdo</code> e <code class="bg-gray-100 px-2 py-1 rounded text-sm">paradoDireito</code> no código. Aumente ou diminua os valores em pequenos incrementos (ex: de 1500 para 1505, ou 1495) até que as rodas fiquem perfeitamente imóveis ao pressionar o botão de parar.
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Próximos Passos e Upgrades</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Você construiu seu primeiro robô! Agora, as possibilidades são infinitas. Aqui estão algumas ideias para evoluir seu projeto, que serão a base para o Nível 2 do nosso curso:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Adicione Sensores</strong>: Integre o sensor ultrassônico (HC-SR04) do Módulo 1.3 para criar um modo autônomo que evita obstáculos.</li>
+<li class="mb-2"><strong>Melhore o Chassi</strong>: Projete e imprima em 3D um chassi mais robusto e personalizado.</li>
+<li class="mb-2"><strong>Gestão de Energia</strong>: Troque o power bank por uma bateria de Li-Ion com um circuito de gerenciamento para um robô mais compacto.</li>
+<li class="mb-2"><strong>Sensores de Linha</strong>: Adicione sensores de infravermelho para que o robô possa seguir uma linha preta no chão.</li>
+</ul>
+
+<strong>Parabéns por concluir o Nível 1! Você agora tem uma base sólida em robótica e está pronto para explorar os desafios mais avançados do Nível 2.</strong>
+
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Módulo 6 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-fundamentos text-white p-4 flex items-center justify-between cursor-pointer" onclick="toggleModule(6)">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">6️⃣</span>
+                            <div>
+                                <h3 class="text-xl font-bold">Comunicação Serial</h3>
+                                <p class="text-sm text-green-100">6 horas • 3 aulas</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 transform transition-transform" id="arrow-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 hidden" id="module-6">
+<div class="prose max-w-none">
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">O Que é Comunicação Serial?</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Até agora, nossos robôs funcionavam de forma independente, sem nos informar o que estava acontecendo "dentro" deles. A <strong>comunicação serial</strong> é a ponte que permite que microcontroladores como o ESP32 conversem com computadores, outros dispositivos eletrônicos e até mesmo entre si.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">A palavra "serial" significa que os dados são enviados <strong>um bit por vez</strong>, em sequência, através de um ou mais fios. Isso contrasta com a comunicação "paralela", onde múltiplos bits são enviados simultaneamente através de múltiplos fios.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Imagine a comunicação serial como um túnel estreito onde os carros (bits de dados) passam um de cada vez, enquanto a comunicação paralela seria como uma rodovia de várias pistas onde os carros podem passar lado a lado.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Por Que a Comunicação Serial é Importante em Robótica?</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">A comunicação serial é fundamental para:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Depuração</strong>: Ver o que o robô está "pensando" através do Serial Monitor</li>
+<li class="mb-2"><strong>Telemetria</strong>: Enviar dados de sensores para um computador para análise</li>
+<li class="mb-2"><strong>Controle Remoto</strong>: Receber comandos de um computador ou smartphone</li>
+<li class="mb-2"><strong>Data Logging</strong>: Armazenar dados de sensores em um cartão SD</li>
+<li class="mb-2"><strong>Comunicação entre Dispositivos</strong>: Conectar múltiplos microcontroladores ou sensores inteligentes</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 6.1: UART e o Serial Monitor</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">O Que é UART?</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed"><strong>UART</strong> (Universal Asynchronous Receiver-Transmitter) é o protocolo de comunicação serial mais básico e amplamente usado. "Asynchronous" significa que não há um sinal de clock compartilhado entre os dispositivos - eles devem concordar previamente sobre a velocidade de transmissão.</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Componentes da Comunicação UART</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Uma comunicação UART usa, no mínimo, três fios:</p>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Fio</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Nome</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>TX</strong></td>
+<td class="border border-gray-300 px-4 py-2">Transmit (Transmitir)</td>
+<td class="border border-gray-300 px-4 py-2">Envia dados do dispositivo</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>RX</strong></td>
+<td class="border border-gray-300 px-4 py-2">Receive (Receber)</td>
+<td class="border border-gray-300 px-4 py-2">Recebe dados para o dispositivo</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>GND</strong></td>
+<td class="border border-gray-300 px-4 py-2">Ground (Terra)</td>
+<td class="border border-gray-300 px-4 py-2">Referência comum de tensão</td>
+</tr>
+</tbody>
+</table>
+</div><p class="mb-4 text-gray-700 leading-relaxed"><strong>Regra de Ouro</strong>: O TX de um dispositivo deve ser conectado ao RX do outro, e vice-versa. Pense nisso como uma conversa: quando você fala (TX), a outra pessoa escuta (RX).</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Baud Rate (Taxa de Transmissão)</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O <strong>Baud Rate</strong> é a velocidade de comunicação, medida em bits por segundo (bps). Ambos os dispositivos devem usar o mesmo Baud Rate. Os valores mais comuns são:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">9600 bps (padrão, confiável)</li>
+<li class="mb-2">115200 bps (mais rápido, usado em projetos avançados)</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Usando o Serial Monitor</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O Arduino IDE possui uma ferramenta chamada <strong>Serial Monitor</strong> que permite visualizar e enviar dados pela porta serial USB. Ela é acessada através do ícone de lupa no canto superior direito ou pelo atalho <code class="bg-gray-100 px-2 py-1 rounded text-sm">Ctrl+Shift+M</code>.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Prático 1: Hello World Serial</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos começar com o exemplo mais básico: fazer o ESP32 enviar uma mensagem para o computador.</p>
+
+<strong><strong>Código:</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">void setup() {
+  // Inicializa a comunicação serial a 115200 bps
+  Serial.begin(115200);
+
+  // Aguarda a conexão serial (útil para algumas placas)
+  delay(1000);
+
+  Serial.println("=================================");
+  Serial.println("   Bem-vindo ao ESP32!          ");
+  Serial.println("   Sistema Iniciado com Sucesso ");
+  Serial.println("=================================");
+}
+
+void loop() {
+  Serial.print("Tempo desde o início (ms): ");
+  Serial.println(millis()); // millis() retorna o tempo desde que a placa ligou
+
+  delay(1000); // Aguarda 1 segundo entre as mensagens
+}
+</code></pre>
+
+<strong><strong>Como Testar:</strong></strong>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Carregue o código no ESP32</li>
+<li class="mb-2">Abra o Serial Monitor (<code class="bg-gray-100 px-2 py-1 rounded text-sm">Ferramentas > Monitor Serial</code>)</li>
+<li class="mb-2">Certifique-se de que o Baud Rate no canto inferior direito está configurado para <strong>115200</strong></li>
+<li class="mb-2">Você verá a mensagem de boas-vindas seguida de atualizações a cada segundo</li>
+</ol>
+<strong><strong>Diferença entre <code class="bg-gray-100 px-2 py-1 rounded text-sm">print()</code> e <code class="bg-gray-100 px-2 py-1 rounded text-sm">println()</code>:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">Serial.print()</code>: Imprime o texto na mesma linha</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">Serial.println()</code>: Imprime o texto e pula para a próxima linha (adiciona <code class="bg-gray-100 px-2 py-1 rounded text-sm">\n</code>)</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Prático 2: Controle por Comandos Seriais</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Agora vamos fazer o inverso: enviar comandos do computador para o ESP32 controlar um LED.</p>
+
+<strong><strong>Materiais:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">1x ESP32</li>
+<li class="mb-2">1x LED</li>
+<li class="mb-2">1x Resistor 220Ω</li>
+<li class="mb-2">Protoboard e jumpers</li>
+</ul>
+<strong><strong>Montagem:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Conecte o LED ao GPIO 25 através do resistor</li>
+<li class="mb-2">Catodo do LED ao GND</li>
+</ul>
+<strong><strong>Código:</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">const int pinoLED = 25;
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(pinoLED, OUTPUT);
+
+  Serial.println("\n=== Sistema de Controle por Serial ===");
+  Serial.println("Comandos disponíveis:");
+  Serial.println("  ON  - Liga o LED");
+  Serial.println("  OFF - Desliga o LED");
+  Serial.println("  STATUS - Mostra o estado atual");
+  Serial.println("=====================================\n");
+}
+
+void loop() {
+  // Verifica se há dados disponíveis para leitura
+  if (Serial.available() &gt; 0) {
+    // Lê a string enviada até encontrar '\n'
+    String comando = Serial.readStringUntil('\n');
+
+    // Remove espaços em branco no início e fim
+    comando.trim();
+
+    // Converte para maiúsculas para facilitar a comparação
+    comando.toUpperCase();
+
+    // Processa o comando
+    if (comando == "ON") {
+      digitalWrite(pinoLED, HIGH);
+      Serial.println("✓ LED ligado!");
+    }
+    else if (comando == "OFF") {
+      digitalWrite(pinoLED, LOW);
+      Serial.println("✓ LED desligado!");
+    }
+    else if (comando == "STATUS") {
+      if (digitalRead(pinoLED) == HIGH) {
+        Serial.println("Estado: LED está LIGADO");
+      } else {
+        Serial.println("Estado: LED está DESLIGADO");
+      }
+    }
+    else {
+      Serial.println("✗ Comando não reconhecido: " + comando);
+      Serial.println("Use: ON, OFF ou STATUS");
+    }
+  }
+}
+</code></pre>
+
+<strong><strong>Como Usar:</strong></strong>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Carregue o código e abra o Serial Monitor</li>
+<li class="mb-2">No campo de entrada do Serial Monitor, digite <code class="bg-gray-100 px-2 py-1 rounded text-sm">ON</code> e pressione Enter</li>
+<li class="mb-2">O LED deve acender e você verá a confirmação</li>
+<li class="mb-2">Experimente os comandos <code class="bg-gray-100 px-2 py-1 rounded text-sm">OFF</code> e <code class="bg-gray-100 px-2 py-1 rounded text-sm">STATUS</code></li>
+</ol>
+<strong><strong>Conceitos Importantes:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">Serial.available()</code>: Retorna o número de bytes disponíveis para leitura</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">Serial.readStringUntil('\n')</code>: Lê caracteres até encontrar uma nova linha</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">String.trim()</code>: Remove espaços em branco</li>
+<li class="mb-2"><code class="bg-gray-100 px-2 py-1 rounded text-sm">String.toUpperCase()</code>: Converte para maiúsculas</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 6.2: Protocolo I2C</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">O Que é I2C?</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed"><strong>I2C</strong> (Inter-Integrated Circuit), pronunciado "I-squared-C" ou "I-two-C", é um protocolo de comunicação que permite conectar <strong>múltiplos dispositivos</strong> usando apenas <strong>dois fios</strong> para dados.</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Como o I2C Funciona?</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O I2C usa um sistema de <strong>mestre-escravo</strong> (master-slave):</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Mestre</strong> (Master): Geralmente o microcontrolador (ESP32), que inicia e controla a comunicação</li>
+<li class="mb-2"><strong>Escravo</strong> (Slave): Sensores, displays ou outros dispositivos que respondem às solicitações do mestre</li>
+</ul>
+<strong><strong>Fios do I2C:</strong></strong>
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Fio</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Nome Completo</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>SDA</strong></td>
+<td class="border border-gray-300 px-4 py-2">Serial Data</td>
+<td class="border border-gray-300 px-4 py-2">Linha de dados bidirecional</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>SCL</strong></td>
+<td class="border border-gray-300 px-4 py-2">Serial Clock</td>
+<td class="border border-gray-300 px-4 py-2">Linha de clock gerada pelo mestre</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>GND</strong></td>
+<td class="border border-gray-300 px-4 py-2">Ground</td>
+<td class="border border-gray-300 px-4 py-2">Terra comum</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>VCC</strong></td>
+<td class="border border-gray-300 px-4 py-2">Power</td>
+<td class="border border-gray-300 px-4 py-2">Alimentação (3.3V ou 5V)</td>
+</tr>
+</tbody>
+</table>
+</div><h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Endereçamento I2C</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Cada dispositivo I2C tem um <strong>endereço único</strong> (geralmente de 7 bits), permitindo que o mestre especifique com qual dispositivo deseja falar. É como um sistema de apartamentos: você precisa saber o número do apartamento para tocar a campainha certa.</p>
+
+<strong><strong>Pinos I2C no ESP32:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">SDA: GPIO 21</li>
+<li class="mb-2">SCL: GPIO 22</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Prático 3: Scanner I2C</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Antes de usar um dispositivo I2C, é útil descobrir seu endereço. Vamos criar um scanner que detecta todos os dispositivos I2C conectados.</p>
+
+<strong><strong>Código:</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">#include &lt;Wire.h&gt;
+
+void setup() {
+  Serial.begin(115200);
+  Wire.begin(21, 22); // SDA = GPIO 21, SCL = GPIO 22
+
+  Serial.println("\n=== Scanner I2C ===");
+  Serial.println("Procurando dispositivos I2C...\n");
+}
+
+void loop() {
+  byte erro, endereco;
+  int dispositivosEncontrados = 0;
+
+  Serial.println("Escaneando...");
+
+  // Testa endereços de 1 a 127
+  for(endereco = 1; endereco &lt; 127; endereco++) {
+    Wire.beginTransmission(endereco);
+    erro = Wire.endTransmission();
+
+    if (erro == 0) {
+      Serial.print("Dispositivo I2C encontrado no endereço 0x");
+      if (endereco &lt; 16) Serial.print("0");
+      Serial.print(endereco, HEX);
+      Serial.println("!");
+
+      dispositivosEncontrados++;
+    }
+    else if (erro == 4) {
+      Serial.print("Erro desconhecido no endereço 0x");
+      if (endereco &lt; 16) Serial.print("0");
+      Serial.println(endereco, HEX);
+    }
+  }
+
+  if (dispositivosEncontrados == 0) {
+    Serial.println("Nenhum dispositivo I2C encontrado.");
+    Serial.println("Verifique as conexões!");
+  }
+  else {
+    Serial.print("\nTotal: ");
+    Serial.print(dispositivosEncontrados);
+    Serial.println(" dispositivo(s) encontrado(s).\n");
+  }
+
+  delay(5000); // Aguarda 5 segundos antes de escanear novamente
+}
+</code></pre>
+
+<strong><strong>Como Usar:</strong></strong>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Conecte um dispositivo I2C ao ESP32 (como um display OLED ou sensor)</li>
+<li class="mb-2">Carregue o código</li>
+<li class="mb-2">Abra o Serial Monitor</li>
+<li class="mb-2">O scanner mostrará os endereços encontrados em formato hexadecimal (ex: 0x3C)</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Prático 4: Display OLED I2C</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos usar o que aprendemos para controlar um display OLED usando I2C.</p>
+
+<strong><strong>Materiais:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">1x ESP32</li>
+<li class="mb-2">1x Display OLED 0.96" I2C (128x64 pixels, geralmente endereço 0x3C)</li>
+<li class="mb-2">Fios jumper</li>
+</ul>
+<strong><strong>Montagem:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">OLED VCC → ESP32 3.3V</li>
+<li class="mb-2">OLED GND → ESP32 GND</li>
+<li class="mb-2">OLED SDA → GPIO 21</li>
+<li class="mb-2">OLED SCL → GPIO 22</li>
+</ul>
+<strong><strong>Instalação da Biblioteca:</strong></strong>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Vá em <code class="bg-gray-100 px-2 py-1 rounded text-sm">Ferramentas > Gerenciar Bibliotecas</code></li>
+<li class="mb-2">Procure por "Adafruit SSD1306"</li>
+<li class="mb-2">Instale a biblioteca "Adafruit SSD1306 by Adafruit"</li>
+<li class="mb-2">Instale também a dependência "Adafruit GFX Library"</li>
+</ol>
+<strong><strong>Código:</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+// Configuração do display
+#define SCREEN_WIDTH 128
+#define SCREEN_HEIGHT 64
+#define OLED_RESET -1  // Reset pin (ou -1 se compartilhado com ESP32)
+#define SCREEN_ADDRESS 0x3C
+
+Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
+
+void setup() {
+  Serial.begin(115200);
+
+  // Inicializa o display
+  if(!display.begin(SSD1306_SWITCHCAPVCC, SCREEN_ADDRESS)) {
+    Serial.println("Falha ao inicializar o display OLED!");
+    while(1); // Para o programa
+  }
+
+  // Limpa o buffer
+  display.clearDisplay();
+
+  // Configurações de texto
+  display.setTextSize(2);
+  display.setTextColor(SSD1306_WHITE);
+  display.setCursor(0, 0);
+
+  // Escreve no display
+  display.println("Robo");
+  display.println("Expert");
+  display.setTextSize(1);
+  display.println("");
+  display.println("I2C Funcionando!");
+
+  // Envia o buffer para o display
+  display.display();
+}
+
+void loop() {
+  // Exibe um contador
+  static int contador = 0;
+
+  display.clearDisplay();
+  display.setTextSize(1);
+  display.setCursor(0, 0);
+  display.println("Sistema Ativo");
+  display.println("");
+
+  display.setTextSize(2);
+  display.print("Count: ");
+  display.println(contador);
+
+  display.display();
+
+  contador++;
+  delay(1000);
+}
+</code></pre>
+
+<strong><strong>Resultado Esperado:</strong></strong>
+<p class="mb-4 text-gray-700 leading-relaxed">O display OLED mostrará o texto "Robo Expert" e um contador que aumenta a cada segundo. Você acabou de dominar a comunicação I2C!</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 6.3: Protocolo SPI</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">O Que é SPI?</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed"><strong>SPI</strong> (Serial Peripheral Interface) é um protocolo de comunicação serial <strong>síncrono</strong> de alta velocidade. Ele é mais rápido que o I2C, mas requer mais fios.</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Como o SPI Funciona?</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O SPI também usa um sistema mestre-escravo, mas com mais linhas de comunicação:</p>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Fio</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Nome Completo</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>MOSI</strong></td>
+<td class="border border-gray-300 px-4 py-2">Master Out Slave In</td>
+<td class="border border-gray-300 px-4 py-2">Dados do mestre para o escravo</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>MISO</strong></td>
+<td class="border border-gray-300 px-4 py-2">Master In Slave Out</td>
+<td class="border border-gray-300 px-4 py-2">Dados do escravo para o mestre</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>SCK</strong></td>
+<td class="border border-gray-300 px-4 py-2">Serial Clock</td>
+<td class="border border-gray-300 px-4 py-2">Clock gerado pelo mestre</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>CS/SS</strong></td>
+<td class="border border-gray-300 px-4 py-2">Chip Select / Slave Select</td>
+<td class="border border-gray-300 px-4 py-2">Seleciona qual escravo está ativo</td>
+</tr>
+</tbody>
+</table>
+</div><strong><strong>Pinos SPI no ESP32:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">MOSI: GPIO 23</li>
+<li class="mb-2">MISO: GPIO 19</li>
+<li class="mb-2">SCK: GPIO 18</li>
+<li class="mb-2">CS: Qualquer GPIO digital (você escolhe)</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">SPI vs I2C: Quando Usar Cada Um?</h5>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Característica</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">I2C</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">SPI</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Velocidade</strong></td>
+<td class="border border-gray-300 px-4 py-2">Até 400 kHz (padrão)</td>
+<td class="border border-gray-300 px-4 py-2">Até 80 MHz no ESP32</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Fios Necessários</strong></td>
+<td class="border border-gray-300 px-4 py-2">2 (SDA, SCL)</td>
+<td class="border border-gray-300 px-4 py-2">4+ (MOSI, MISO, SCK, CS)</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Dispositivos</strong></td>
+<td class="border border-gray-300 px-4 py-2">Muitos no mesmo barramento</td>
+<td class="border border-gray-300 px-4 py-2">1 CS por dispositivo</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Melhor Para</strong></td>
+<td class="border border-gray-300 px-4 py-2">Sensores, displays simples</td>
+<td class="border border-gray-300 px-4 py-2">Cartões SD, displays TFT, módulos RF</td>
+</tr>
+</tbody>
+</table>
+</div><p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Prático 5: Data Logger com Cartão SD (SPI)</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos criar um sistema que grava dados de sensores em um arquivo de texto no cartão SD.</p>
+
+<strong><strong>Materiais:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">1x ESP32</li>
+<li class="mb-2">1x Módulo Leitor de Cartão SD</li>
+<li class="mb-2">1x Cartão microSD (formatado em FAT32)</li>
+<li class="mb-2">1x Sensor de temperatura DHT22 (opcional, usaremos dados simulados)</li>
+</ul>
+<strong><strong>Montagem:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">SD VCC → ESP32 5V</li>
+<li class="mb-2">SD GND → ESP32 GND</li>
+<li class="mb-2">SD MISO → GPIO 19</li>
+<li class="mb-2">SD MOSI → GPIO 23</li>
+<li class="mb-2">SD SCK → GPIO 18</li>
+<li class="mb-2">SD CS → GPIO 5</li>
+</ul>
+<strong><strong>Código:</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">#include &lt;SPI.h&gt;
+#include &lt;SD.h&gt;
+
+// Pino CS do módulo SD
+const int CS_PIN = 5;
+
+File arquivoDados;
+
+void setup() {
+  Serial.begin(115200);
+
+  Serial.println("=== Sistema de Data Logger ===");
+
+  // Inicializa o cartão SD
+  if (!SD.begin(CS_PIN)) {
+    Serial.println("ERRO: Falha ao inicializar o cartão SD!");
+    Serial.println("Verifique se o cartão está inserido.");
+    while (1);
+  }
+
+  Serial.println("✓ Cartão SD inicializado com sucesso!");
+
+  // Verifica o tipo do cartão
+  uint8_t tipoCartao = SD.cardType();
+  if (tipoCartao == CARD_NONE) {
+    Serial.println("Nenhum cartão SD detectado!");
+    return;
+  }
+
+  Serial.print("Tipo do Cartão: ");
+  if (tipoCartao == CARD_MMC) Serial.println("MMC");
+  else if (tipoCartao == CARD_SD) Serial.println("SD");
+  else if (tipoCartao == CARD_SDHC) Serial.println("SDHC");
+
+  // Mostra o tamanho do cartão
+  uint64_t tamanhoCartao = SD.cardSize() / (1024 * 1024);
+  Serial.print("Tamanho do Cartão: ");
+  Serial.print(tamanhoCartao);
+  Serial.println(" MB");
+
+  Serial.println("\nIniciando gravação de dados...\n");
+}
+
+void loop() {
+  // Simula leituras de sensores
+  float temperatura = 20.0 + random(-50, 50) / 10.0; // Temperatura entre 15°C e 25°C
+  float umidade = 60.0 + random(-100, 100) / 10.0;   // Umidade entre 50% e 70%
+
+  // Obtém o timestamp
+  unsigned long timestamp = millis();
+
+  // Cria string com os dados
+  String linha = String(timestamp) + "," +
+                 String(temperatura, 2) + "," +
+                 String(umidade, 2);
+
+  // Abre o arquivo para adicionar dados (append)
+  arquivoDados = SD.open("/dados.txt", FILE_APPEND);
+
+  if (arquivoDados) {
+    arquivoDados.println(linha);
+    arquivoDados.close();
+
+    Serial.println("✓ Dados gravados: " + linha);
+  } else {
+    Serial.println("✗ Erro ao abrir o arquivo!");
+  }
+
+  delay(5000); // Grava a cada 5 segundos
+}
+</code></pre>
+
+<strong><strong>Como Usar:</strong></strong>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Insira um cartão microSD formatado (FAT32) no módulo</li>
+<li class="mb-2">Carregue o código</li>
+<li class="mb-2">Abra o Serial Monitor</li>
+<li class="mb-2">O sistema gravará dados simulados de temperatura e umidade a cada 5 segundos</li>
+<li class="mb-2">Após alguns minutos, desligue o ESP32 e insira o cartão SD no computador</li>
+<li class="mb-2">Abra o arquivo <code class="bg-gray-100 px-2 py-1 rounded text-sm">dados.txt</code> - você verá um log CSV dos dados!</li>
+</ol>
+<strong><strong>Formato dos Dados (CSV):</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">1234,22.34,65.12
+6234,21.98,64.87
+11234,22.15,65.34
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Você pode abrir este arquivo no Excel ou Google Sheets para análise!</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 6.4: Comparação de Protocolos</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Tabela Resumo</h5>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Protocolo</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">UART</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">I2C</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">SPI</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Fios</strong></td>
+<td class="border border-gray-300 px-4 py-2">2 (TX, RX)</td>
+<td class="border border-gray-300 px-4 py-2">2 (SDA, SCL)</td>
+<td class="border border-gray-300 px-4 py-2">4+ (MOSI, MISO, SCK, CS)</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Velocidade</strong></td>
+<td class="border border-gray-300 px-4 py-2">9600 - 115200 bps</td>
+<td class="border border-gray-300 px-4 py-2">100 - 400 kHz</td>
+<td class="border border-gray-300 px-4 py-2">Até 80 MHz</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Distância</strong></td>
+<td class="border border-gray-300 px-4 py-2">Longa (até 15m)</td>
+<td class="border border-gray-300 px-4 py-2">Curta (< 1m)</td>
+<td class="border border-gray-300 px-4 py-2">Muito curta (< 50cm)</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Dispositivos</strong></td>
+<td class="border border-gray-300 px-4 py-2">1-para-1</td>
+<td class="border border-gray-300 px-4 py-2">Múltiplos (127 max)</td>
+<td class="border border-gray-300 px-4 py-2">Múltiplos (1 CS cada)</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Uso Típico</strong></td>
+<td class="border border-gray-300 px-4 py-2">Debug, GPS, Bluetooth</td>
+<td class="border border-gray-300 px-4 py-2">Sensores, OLED, RTC</td>
+<td class="border border-gray-300 px-4 py-2">SD, TFT, RF, ADC rápidos</td>
+</tr>
+</tbody>
+</table>
+</div><p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Projeto Final: Sistema de Telemetria Completo</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos integrar tudo em um projeto final que combina UART, I2C e conceitos de data logging.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed"><strong>Objetivo:</strong> Criar um sistema que lê dados de sensores, exibe em um display OLED (I2C) e envia telemetria para o Serial Monitor (UART).</p>
+
+<strong><strong>Materiais:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">1x ESP32</li>
+<li class="mb-2">1x Display OLED I2C</li>
+<li class="mb-2">1x Sensor ultrassônico HC-SR04</li>
+<li class="mb-2">1x LED</li>
+<li class="mb-2">1x Resistor 220Ω</li>
+</ul>
+<strong><strong>Código:</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">#include &lt;Wire.h&gt;
+#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+// Configuração do OLED
+#define SCREEN_WIDTH 128
+#define SCREEN_HEIGHT 64
+#define OLED_RESET -1
+#define SCREEN_ADDRESS 0x3C
+Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
+
+// Configuração do sensor ultrassônico
+const int trigPin = 26;
+const int echoPin = 25;
+
+// LED de alerta
+const int ledPin = 27;
+
+// Variáveis
+float distancia = 0;
+unsigned long ultimaLeitura = 0;
+const int intervaloLeitura = 500; // 500ms entre leituras
+
+void setup() {
+  // Inicializa Serial
+  Serial.begin(115200);
+  Serial.println("\n=== Sistema de Telemetria ===");
+  Serial.println("Timestamp(ms), Distancia(cm), Status");
+
+  // Inicializa pinos
+  pinMode(trigPin, OUTPUT);
+  pinMode(echoPin, INPUT);
+  pinMode(ledPin, OUTPUT);
+
+  // Inicializa OLED
+  if(!display.begin(SSD1306_SWITCHCAPVCC, SCREEN_ADDRESS)) {
+    Serial.println("ERRO: Display OLED não encontrado!");
+    while(1);
+  }
+
+  display.clearDisplay();
+  display.setTextSize(1);
+  display.setTextColor(SSD1306_WHITE);
+  display.setCursor(0, 0);
+  display.println("Sistema Ativo");
+  display.display();
+}
+
+void loop() {
+  unsigned long tempoAtual = millis();
+
+  // Realiza leitura periódica
+  if (tempoAtual - ultimaLeitura &gt;= intervaloLeitura) {
+    ultimaLeitura = tempoAtual;
+
+    // Lê o sensor ultrassônico
+    distancia = lerDistancia();
+
+    // Determina o status
+    String status;
+    if (distancia &lt; 10) {
+      status = "CRITICO";
+      digitalWrite(ledPin, HIGH);
+    } else if (distancia &lt; 30) {
+      status = "ALERTA";
+      digitalWrite(ledPin, HIGH);
+      delay(100);
+      digitalWrite(ledPin, LOW);
+    } else {
+      status = "NORMAL";
+      digitalWrite(ledPin, LOW);
+    }
+
+    // Envia telemetria via Serial (UART)
+    Serial.print(tempoAtual);
+    Serial.print(", ");
+    Serial.print(distancia, 2);
+    Serial.print(", ");
+    Serial.println(status);
+
+    // Atualiza o display (I2C)
+    atualizarDisplay(distancia, status);
+  }
+}
+
+float lerDistancia() {
+  // Envia pulso
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+
+  // Lê o eco
+  long duracao = pulseIn(echoPin, HIGH, 30000); // Timeout de 30ms
+
+  // Calcula a distância em cm
+  float dist = duracao * 0.034 / 2;
+
+  // Se o timeout foi atingido
+  if (duracao == 0) {
+    return 999; // Indica erro ou distância muito grande
+  }
+
+  return dist;
+}
+
+void atualizarDisplay(float dist, String status) {
+  display.clearDisplay();
+
+  // Título
+  display.setTextSize(1);
+  display.setCursor(0, 0);
+  display.println("Telemetria v1.0");
+  display.drawLine(0, 10, 127, 10, SSD1306_WHITE);
+
+  // Distância
+  display.setCursor(0, 16);
+  display.print("Distancia:");
+  display.setTextSize(2);
+  display.setCursor(0, 28);
+  if (dist &lt; 999) {
+    display.print(dist, 1);
+    display.println(" cm");
+  } else {
+    display.println("---");
+  }
+
+  // Status
+  display.setTextSize(1);
+  display.setCursor(0, 50);
+  display.print("Status: ");
+  display.println(status);
+
+  display.display();
+}
+</code></pre>
+
+<strong><strong>Resultado Esperado:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">O display OLED mostra a distância medida e o status</li>
+<li class="mb-2">O Serial Monitor exibe os dados em formato CSV para análise</li>
+<li class="mb-2">O LED acende quando objetos estão próximos</li>
+<li class="mb-2">Você tem um sistema completo de telemetria!</li>
+</ul>
+<strong><strong>Desafios de Extensão:</strong></strong>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Adicione um botão para pausar/retomar as leituras</li>
+<li class="mb-2">Calcule a média das últimas 10 leituras para suavizar os dados</li>
+<li class="mb-2">Implemente logging em cartão SD</li>
+<li class="mb-2">Crie gráficos em tempo real usando Processing ou Python</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Conclusão do Módulo 6</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Parabéns! Você dominou os três principais protocolos de comunicação serial:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>UART</strong>: Para comunicação simples ponto-a-ponto (debug, GPS, Bluetooth)</li>
+<li class="mb-2"><strong>I2C</strong>: Para conectar múltiplos sensores e displays com apenas 2 fios</li>
+<li class="mb-2"><strong>SPI</strong>: Para comunicação de alta velocidade (SD, displays TFT)</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">Estes protocolos são a base de praticamente todos os projetos de robótica e IoT. No próximo módulo, usaremos todas essas habilidades para construir nosso primeiro robô autônomo completo: o Robô Seguidor de Linha!</p>
+
+
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Módulo 7 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-fundamentos text-white p-4 flex items-center justify-between cursor-pointer" onclick="toggleModule(7)">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">7️⃣</span>
+                            <div>
+                                <h3 class="text-xl font-bold">Projeto: Robô Seguidor de Linha</h3>
+                                <p class="text-sm text-green-100">8 horas • Projeto Final Parte 1</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 transform transition-transform" id="arrow-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 hidden" id="module-7">
+<div class="prose max-w-none">
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Bem-vindo ao Seu Primeiro Robô Autônomo!</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Este é um dos momentos mais emocionantes do curso! Você irá construir um <strong>robô seguidor de linha</strong>, um dos projetos mais clássicos e educacionais da robótica. Este robô consegue seguir de forma autônoma uma linha preta (ou branca) desenhada no chão, usando sensores infravermelhos para "ver" o caminho.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Os robôs seguidores de linha são usados em:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Indústria</strong>: Veículos guiados automaticamente (AGVs) em fábricas</li>
+<li class="mb-2"><strong>Competições</strong>: Eventos de robótica como a RoboCore e OBR (Olimpíada Brasileira de Robótica)</li>
+<li class="mb-2"><strong>Educação</strong>: Ensino de conceitos de sensores, controle e lógica</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">O Que Você Vai Aprender</h4>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Design Mecânico</strong>: Como projetar um chassi eficiente para um robô móvel</li>
+<li class="mb-2"><strong>Sensores Infravermelhos</strong>: Como funcionam e como usá-los para detectar linhas</li>
+<li class="mb-2"><strong>Controle Diferencial</strong>: Como fazer o robô se mover e girar usando dois motores</li>
+<li class="mb-2"><strong>Algoritmos de Controle</strong>: Lógica de decisão baseada em sensores</li>
+<li class="mb-2"><strong>Calibração</strong>: Como ajustar o robô para diferentes superfícies e iluminações</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 7.1: Design Mecânico e Lista de Materiais</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Conceito do Robô Seguidor de Linha</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O robô seguidor de linha usa um array de sensores infravermelhos posicionados na parte frontal inferior do chassi. Esses sensores detectam o contraste entre a linha e o fundo, permitindo que o robô determine sua posição relativa à linha.</p>
+
+<strong><strong>Princípio de Funcionamento:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Sensores sobre a superfície clara (fundo) → Detectam reflexão alta</li>
+<li class="mb-2">Sensores sobre a linha preta → Detectam reflexão baixa</li>
+<li class="mb-2">O robô ajusta continuamente sua direção para manter os sensores centrais sobre a linha</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Materiais Necessários</h5>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Quantidade</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Componente</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Especificações</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Custo Aprox.</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>ESP32 DevKit</strong></td>
+<td class="border border-gray-300 px-4 py-2">Microcontrolador principal</td>
+<td class="border border-gray-300 px-4 py-2">R$ 35</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Módulo Sensor IR 5 canais</strong></td>
+<td class="border border-gray-300 px-4 py-2">TCRT5000 ou similar</td>
+<td class="border border-gray-300 px-4 py-2">R$ 15</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Ponte H L298N</strong></td>
+<td class="border border-gray-300 px-4 py-2">Driver de motor duplo</td>
+<td class="border border-gray-300 px-4 py-2">R$ 12</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">2x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Motor DC com Caixa de Redução</strong></td>
+<td class="border border-gray-300 px-4 py-2">3-6V, 100-200 RPM</td>
+<td class="border border-gray-300 px-4 py-2">R$ 20</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">2x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Rodas</strong></td>
+<td class="border border-gray-300 px-4 py-2">65-70mm de diâmetro</td>
+<td class="border border-gray-300 px-4 py-2">R$ 10</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Rodízio ou Roda Boba</strong></td>
+<td class="border border-gray-300 px-4 py-2">Para suporte dianteiro/traseiro</td>
+<td class="border border-gray-300 px-4 py-2">R$ 8</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Suporte de Baterias</strong></td>
+<td class="border border-gray-300 px-4 py-2">4x pilhas AA (6V)</td>
+<td class="border border-gray-300 px-4 py-2">R$ 5</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">1x</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Chassi Acrílico ou MDF</strong></td>
+<td class="border border-gray-300 px-4 py-2">15x12cm, 3mm espessura</td>
+<td class="border border-gray-300 px-4 py-2">R$ 8</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">-</td>
+<td class="border border-gray-300 px-4 py-2"><strong>Fios Jumper e Parafusos</strong></td>
+<td class="border border-gray-300 px-4 py-2">Para montagem</td>
+<td class="border border-gray-300 px-4 py-2">R$ 15</td>
+</tr>
+</tbody>
+</table>
+</div><p class="mb-4 text-gray-700 leading-relaxed"><strong>Custo Total Aproximado:</strong> R$ 128</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Design do Chassi</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O chassi é a base estrutural do robô. Para um seguidor de linha eficiente, considere:</p>
+
+<strong><strong>Dimensões Recomendadas:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Comprimento: 15-18 cm</li>
+<li class="mb-2">Largura: 12-15 cm</li>
+<li class="mb-2">Altura: 5-8 cm (com componentes)</li>
+</ul>
+<strong><strong>Distribuição de Peso:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Parte Traseira</strong>: Baterias (mais pesadas) sobre as rodas motoras para melhor tração</li>
+<li class="mb-2"><strong>Parte Frontal</strong>: Sensores próximos ao chão (2-5mm de altura)</li>
+<li class="mb-2"><strong>Centro</strong>: ESP32 e ponte H em posição acessível</li>
+</ul>
+<strong><strong>Pontos de Montagem:</strong></strong>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Suportes para motores (fixos nas laterais)</li>
+<li class="mb-2">Área para sensores (parte frontal inferior)</li>
+<li class="mb-2">Plataforma elevada para eletrônica</li>
+<li class="mb-2">Suporte para baterias (traseiro)</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 7.2: Entendendo os Sensores Infravermelhos</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Como Funcionam os Sensores TCRT5000</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O TCRT5000 é um sensor óptico reflexivo que consiste em:</p>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>LED Infravermelho Emissor</strong>: Emite luz infravermelha (invisível aos olhos humanos)</li>
+<li class="mb-2"><strong>Fototransistor Receptor</strong>: Detecta a luz infravermelha refletida</li>
+</ol>
+<strong><strong>Princípio de Operação:</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">Superfície Clara (Branco):        Superfície Escura (Preto):
+LED IR → Alta Reflexão → Sensor   LED IR → Baixa Reflexão → Sensor
+Saída: HIGH (1)                   Saída: LOW (0)
+</code></pre>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Módulo Sensor de 5 Canais</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Um módulo típico possui 5 sensores TCRT5000 em linha:</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">[S1] [S2] [S3] [S4] [S5]
+ ←        ↑        →
+Esq     Centro    Dir
+</code></pre>
+
+<strong><strong>Saídas Digitais:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Cada sensor tem um comparador que gera saída digital (HIGH/LOW)</li>
+<li class="mb-2">Potenciômetros de ajuste permitem calibrar a sensibilidade</li>
+</ul>
+<strong><strong>Distância Ideal:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">2-5mm entre o sensor e o chão</li>
+<li class="mb-2">Distância maior: perde sensibilidade</li>
+<li class="mb-2">Distância menor: campo de visão muito estreito</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Pinagem do Módulo</h5>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Pino</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Conexão ESP32</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>VCC</strong></td>
+<td class="border border-gray-300 px-4 py-2">Alimentação (+5V)</td>
+<td class="border border-gray-300 px-4 py-2">5V ou 3.3V</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>GND</strong></td>
+<td class="border border-gray-300 px-4 py-2">Terra</td>
+<td class="border border-gray-300 px-4 py-2">GND</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>OUT1</strong></td>
+<td class="border border-gray-300 px-4 py-2">Sensor 1 (Esquerda)</td>
+<td class="border border-gray-300 px-4 py-2">GPIO 32</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>OUT2</strong></td>
+<td class="border border-gray-300 px-4 py-2">Sensor 2</td>
+<td class="border border-gray-300 px-4 py-2">GPIO 33</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>OUT3</strong></td>
+<td class="border border-gray-300 px-4 py-2">Sensor 3 (Centro)</td>
+<td class="border border-gray-300 px-4 py-2">GPIO 25</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>OUT4</strong></td>
+<td class="border border-gray-300 px-4 py-2">Sensor 4</td>
+<td class="border border-gray-300 px-4 py-2">GPIO 26</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>OUT5</strong></td>
+<td class="border border-gray-300 px-4 py-2">Sensor 5 (Direita)</td>
+<td class="border border-gray-300 px-4 py-2">GPIO 27</td>
+</tr>
+</tbody>
+</table>
+</div><p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 7.3: Ponte H e Controle de Motores</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">O Que é uma Ponte H?</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Uma <strong>Ponte H</strong> (H-Bridge) é um circuito eletrônico que permite controlar a direção e velocidade de motores DC. O nome vem da configuração em forma de "H" dos transistores internos.</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Módulo L298N</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O L298N é um driver de motor duplo muito popular que pode controlar:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">2 motores DC simultaneamente</li>
+<li class="mb-2">Corrente: até 2A por canal</li>
+<li class="mb-2">Tensão: 5-35V</li>
+</ul>
+<strong><strong>Pinagem do L298N:</strong></strong>
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Pino</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Conexão</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>IN1, IN2</strong></td>
+<td class="border border-gray-300 px-4 py-2">Controle do Motor A</td>
+<td class="border border-gray-300 px-4 py-2">GPIOs do ESP32</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>IN3, IN4</strong></td>
+<td class="border border-gray-300 px-4 py-2">Controle do Motor B</td>
+<td class="border border-gray-300 px-4 py-2">GPIOs do ESP32</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>ENA, ENB</strong></td>
+<td class="border border-gray-300 px-4 py-2">Enable (PWM para velocidade)</td>
+<td class="border border-gray-300 px-4 py-2">GPIOs do ESP32 ou jumper</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>OUT1, OUT2</strong></td>
+<td class="border border-gray-300 px-4 py-2">Saída para Motor A</td>
+<td class="border border-gray-300 px-4 py-2">Motor Esquerdo</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>OUT3, OUT4</strong></td>
+<td class="border border-gray-300 px-4 py-2">Saída para Motor B</td>
+<td class="border border-gray-300 px-4 py-2">Motor Direito</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>+12V</strong></td>
+<td class="border border-gray-300 px-4 py-2">Alimentação dos motores</td>
+<td class="border border-gray-300 px-4 py-2">Bateria 6V (4xAA)</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>GND</strong></td>
+<td class="border border-gray-300 px-4 py-2">Terra</td>
+<td class="border border-gray-300 px-4 py-2">GND comum</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>+5V</strong></td>
+<td class="border border-gray-300 px-4 py-2">Saída regulada 5V</td>
+<td class="border border-gray-300 px-4 py-2">Pode alimentar ESP32</td>
+</tr>
+</tbody>
+</table>
+</div><h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Controle de Direção</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">A direção do motor é controlada pelos pinos IN1 e IN2:</p>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">IN1</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">IN2</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Resultado</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2">LOW</td>
+<td class="border border-gray-300 px-4 py-2">LOW</td>
+<td class="border border-gray-300 px-4 py-2">Motor PARADO</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">HIGH</td>
+<td class="border border-gray-300 px-4 py-2">LOW</td>
+<td class="border border-gray-300 px-4 py-2">Motor FRENTE</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">LOW</td>
+<td class="border border-gray-300 px-4 py-2">HIGH</td>
+<td class="border border-gray-300 px-4 py-2">Motor TRÁS</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2">HIGH</td>
+<td class="border border-gray-300 px-4 py-2">HIGH</td>
+<td class="border border-gray-300 px-4 py-2">Motor FREIO</td>
+</tr>
+</tbody>
+</table>
+</div><p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 7.4: Montagem Eletrônica Completa</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Diagrama de Conexões</h5>
+
+<strong><strong>ESP32 → L298N:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">GPIO 18 → IN1 (Motor Esquerdo)</li>
+<li class="mb-2">GPIO 19 → IN2 (Motor Esquerdo)</li>
+<li class="mb-2">GPIO 22 → IN3 (Motor Direito)</li>
+<li class="mb-2">GPIO 23 → IN4 (Motor Direito)</li>
+<li class="mb-2">GPIO 21 → ENA (PWM Motor Esquerdo)</li>
+<li class="mb-2">GPIO 12 → ENB (PWM Motor Direito)</li>
+</ul>
+<strong><strong>L298N → Motores:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">OUT1, OUT2 → Motor Esquerdo</li>
+<li class="mb-2">OUT3, OUT4 → Motor Direito</li>
+</ul>
+<strong><strong>L298N → Bateria:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">+12V → Positivo da bateria (6V)</li>
+<li class="mb-2">GND → Negativo da bateria</li>
+</ul>
+<strong><strong>Sensores → ESP32:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">VCC → 3.3V</li>
+<li class="mb-2">GND → GND</li>
+<li class="mb-2">OUT1-5 → GPIOs 32, 33, 25, 26, 27</li>
+</ul>
+<strong><strong>Importante - GND Comum:</strong></strong>
+<p class="mb-4 text-gray-700 leading-relaxed">Conecte o GND do ESP32, L298N e sensores juntos. Isto é crítico!</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 7.5: Código Base - Teste dos Motores</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Antes de implementar o seguidor de linha, vamos testar os motores.</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">// ===== Definição dos Pinos =====
+// Motor Esquerdo
+const int MOTOR_ESQ_IN1 = 18;
+const int MOTOR_ESQ_IN2 = 19;
+const int MOTOR_ESQ_EN = 21;
+
+// Motor Direito
+const int MOTOR_DIR_IN3 = 22;
+const int MOTOR_DIR_IN4 = 23;
+const int MOTOR_DIR_EN = 12;
+
+// Configuração PWM
+const int PWM_FREQ = 1000;  // 1 kHz
+const int PWM_RESOLUTION = 8; // 8 bits (0-255)
+const int PWM_CHANNEL_ESQ = 0;
+const int PWM_CHANNEL_DIR = 1;
+
+void setup() {
+  Serial.begin(115200);
+  Serial.println("=== Teste de Motores ===");
+
+  // Configura pinos como saída
+  pinMode(MOTOR_ESQ_IN1, OUTPUT);
+  pinMode(MOTOR_ESQ_IN2, OUTPUT);
+  pinMode(MOTOR_DIR_IN3, OUTPUT);
+  pinMode(MOTOR_DIR_IN4, OUTPUT);
+
+  // Configura PWM
+  ledcSetup(PWM_CHANNEL_ESQ, PWM_FREQ, PWM_RESOLUTION);
+  ledcSetup(PWM_CHANNEL_DIR, PWM_FREQ, PWM_RESOLUTION);
+  ledcAttachPin(MOTOR_ESQ_EN, PWM_CHANNEL_ESQ);
+  ledcAttachPin(MOTOR_DIR_EN, PWM_CHANNEL_DIR);
+}
+
+void loop() {
+  Serial.println("Teste: FRENTE");
+  frente(200);
+  delay(2000);
+
+  Serial.println("Teste: PARAR");
+  parar();
+  delay(1000);
+
+  Serial.println("Teste: TRÁS");
+  tras(200);
+  delay(2000);
+
+  Serial.println("Teste: PARAR");
+  parar();
+  delay(1000);
+
+  Serial.println("Teste: GIRAR DIREITA");
+  girarDireita(180);
+  delay(2000);
+
+  Serial.println("Teste: PARAR");
+  parar();
+  delay(1000);
+
+  Serial.println("Teste: GIRAR ESQUERDA");
+  girarEsquerda(180);
+  delay(2000);
+
+  Serial.println("Teste: PARAR");
+  parar();
+  delay(2000);
+}
+
+// ===== Funções de Movimento =====
+
+void frente(int velocidade) {
+  // Motor Esquerdo: Frente
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  // Motor Direito: Frente
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void tras(int velocidade) {
+  // Motor Esquerdo: Trás
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, HIGH);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  // Motor Direito: Trás
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, HIGH);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void girarDireita(int velocidade) {
+  // Motor Esquerdo: Frente
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  // Motor Direito: Trás
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, HIGH);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void girarEsquerda(int velocidade) {
+  // Motor Esquerdo: Trás
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, HIGH);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  // Motor Direito: Frente
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void parar() {
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, 0);
+
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, 0);
+}
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed"><strong>Teste este código antes de prosseguir!</strong> Certifique-se de que o robô se move corretamente em todas as direções.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 7.6: Código do Seguidor de Linha</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Agora vamos implementar o algoritmo de seguimento de linha!</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">// ===== Pinos dos Motores =====
+const int MOTOR_ESQ_IN1 = 18;
+const int MOTOR_ESQ_IN2 = 19;
+const int MOTOR_ESQ_EN = 21;
+
+const int MOTOR_DIR_IN3 = 22;
+const int MOTOR_DIR_IN4 = 23;
+const int MOTOR_DIR_EN = 12;
+
+// ===== Pinos dos Sensores IR =====
+const int SENSOR_1 = 32; // Esquerda extrema
+const int SENSOR_2 = 33; // Esquerda
+const int SENSOR_3 = 25; // Centro
+const int SENSOR_4 = 26; // Direita
+const int SENSOR_5 = 27; // Direita extrema
+
+// ===== Configurações PWM =====
+const int PWM_FREQ = 1000;
+const int PWM_RESOLUTION = 8;
+const int PWM_CHANNEL_ESQ = 0;
+const int PWM_CHANNEL_DIR = 1;
+
+// ===== Parâmetros de Velocidade =====
+const int VELOCIDADE_BASE = 150;    // Velocidade quando na linha reta
+const int VELOCIDADE_CURVA = 100;   // Velocidade ao fazer curvas
+const int VELOCIDADE_CORRECAO = 180; // Velocidade para correções rápidas
+
+// ===== Variáveis dos Sensores =====
+int s1, s2, s3, s4, s5;
+
+void setup() {
+  Serial.begin(115200);
+  Serial.println("=== Robô Seguidor de Linha ===");
+
+  // Configura pinos dos motores
+  pinMode(MOTOR_ESQ_IN1, OUTPUT);
+  pinMode(MOTOR_ESQ_IN2, OUTPUT);
+  pinMode(MOTOR_DIR_IN3, OUTPUT);
+  pinMode(MOTOR_DIR_IN4, OUTPUT);
+
+  // Configura PWM
+  ledcSetup(PWM_CHANNEL_ESQ, PWM_FREQ, PWM_RESOLUTION);
+  ledcSetup(PWM_CHANNEL_DIR, PWM_FREQ, PWM_RESOLUTION);
+  ledcAttachPin(MOTOR_ESQ_EN, PWM_CHANNEL_ESQ);
+  ledcAttachPin(MOTOR_DIR_EN, PWM_CHANNEL_DIR);
+
+  // Configura pinos dos sensores
+  pinMode(SENSOR_1, INPUT);
+  pinMode(SENSOR_2, INPUT);
+  pinMode(SENSOR_3, INPUT);
+  pinMode(SENSOR_4, INPUT);
+  pinMode(SENSOR_5, INPUT);
+
+  Serial.println("Aguardando 3 segundos...");
+  delay(3000);
+  Serial.println("INICIANDO!");
+}
+
+void loop() {
+  // Lê os sensores (0 = preto/linha, 1 = branco/fundo)
+  s1 = digitalRead(SENSOR_1);
+  s2 = digitalRead(SENSOR_2);
+  s3 = digitalRead(SENSOR_3);
+  s4 = digitalRead(SENSOR_4);
+  s5 = digitalRead(SENSOR_5);
+
+  // Debug (envie para Serial Monitor)
+  Serial.print(s1); Serial.print(" ");
+  Serial.print(s2); Serial.print(" ");
+  Serial.print(s3); Serial.print(" ");
+  Serial.print(s4); Serial.print(" ");
+  Serial.println(s5);
+
+  // ===== LÓGICA DE DECISÃO =====
+
+  // Caso 1: Sensor central na linha - SEGUIR RETO
+  if (s3 == 0) {
+    frente(VELOCIDADE_BASE);
+    Serial.println("Ação: RETO");
+  }
+
+  // Caso 2: Sensores centrais e à direita na linha - LEVE CURVA À DIREITA
+  else if (s3 == 0 && s4 == 0) {
+    curvaLeveDireita();
+    Serial.println("Ação: CURVA LEVE DIREITA");
+  }
+
+  // Caso 3: Sensores centrais e à esquerda na linha - LEVE CURVA À ESQUERDA
+  else if (s2 == 0 && s3 == 0) {
+    curvaLeveEsquerda();
+    Serial.println("Ação: CURVA LEVE ESQUERDA");
+  }
+
+  // Caso 4: Apenas sensor direito na linha - CURVA FORTE DIREITA
+  else if (s4 == 0 || s5 == 0) {
+    curvaForteDireita();
+    Serial.println("Ação: CURVA FORTE DIREITA");
+  }
+
+  // Caso 5: Apenas sensor esquerdo na linha - CURVA FORTE ESQUERDA
+  else if (s1 == 0 || s2 == 0) {
+    curvaForteEsquerda();
+    Serial.println("Ação: CURVA FORTE ESQUERDA");
+  }
+
+  // Caso 6: Todos os sensores no branco - PERDEU A LINHA
+  else if (s1 == 1 && s2 == 1 && s3 == 1 && s4 == 1 && s5 == 1) {
+    frente(VELOCIDADE_CURVA);
+    Serial.println("Ação: PROCURANDO LINHA...");
+  }
+
+  // Caso 7: Todos os sensores no preto - CRUZAMENTO OU LINHA GROSSA
+  else if (s1 == 0 && s2 == 0 && s3 == 0 && s4 == 0 && s5 == 0) {
+    frente(VELOCIDADE_BASE);
+    Serial.println("Ação: CRUZAMENTO - SEGUIR RETO");
+  }
+
+  // Pequeno delay para estabilidade
+  delay(10);
+}
+
+// ===== FUNÇÕES DE MOVIMENTO =====
+
+void frente(int velocidade) {
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void curvaLeveDireita() {
+  // Reduz velocidade do motor direito
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, VELOCIDADE_BASE);
+
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, VELOCIDADE_CURVA);
+}
+
+void curvaLeveEsquerda() {
+  // Reduz velocidade do motor esquerdo
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, VELOCIDADE_CURVA);
+
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, VELOCIDADE_BASE);
+}
+
+void curvaForteDireita() {
+  // Motor esquerdo frente, direito parado ou trás
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, VELOCIDADE_CORRECAO);
+
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, HIGH);
+  ledcWrite(PWM_CHANNEL_DIR, VELOCIDADE_CURVA);
+}
+
+void curvaForteEsquerda() {
+  // Motor direito frente, esquerdo parado ou trás
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, HIGH);
+  ledcWrite(PWM_CHANNEL_ESQ, VELOCIDADE_CURVA);
+
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, VELOCIDADE_CORRECAO);
+}
+
+void parar() {
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, 0);
+
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, 0);
+}
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 7.7: Calibração e Ajustes</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Calibração dos Sensores</h5>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Ajuste de Altura</strong>: Mantenha os sensores entre 2-5mm do chão</li>
+<li class="mb-2"><strong>Potenciômetros</strong>: Gire os potenciômetros no módulo até que:</li>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">LED acenda quando sobre a linha preta</li>
+<li class="mb-2">LED apague quando sobre o fundo branco</li>
+3. <strong>Teste Manual</strong>: Use o Serial Monitor para ver os valores dos sensores
+</ul>
+</ol>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Ajuste de Velocidades</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Se o robô estiver:</p>
+
+<strong><strong>Muito Lento:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Aumente <code class="bg-gray-100 px-2 py-1 rounded text-sm">VELOCIDADE_BASE</code> (máximo 255)</li>
+</ul>
+<strong><strong>Oscilando Muito:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Diminua <code class="bg-gray-100 px-2 py-1 rounded text-sm">VELOCIDADE_CORRECAO</code></li>
+<li class="mb-2">Aumente <code class="bg-gray-100 px-2 py-1 rounded text-sm">VELOCIDADE_CURVA</code></li>
+</ul>
+<strong><strong>Saindo da Linha em Curvas:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Diminua <code class="bg-gray-100 px-2 py-1 rounded text-sm">VELOCIDADE_BASE</code></li>
+<li class="mb-2">Aumente <code class="bg-gray-100 px-2 py-1 rounded text-sm">VELOCIDADE_CORRECAO</code></li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Pista de Teste</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Crie uma pista simples usando:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Fita isolante preta</strong> (18-25mm de largura) sobre fundo branco</li>
+<li class="mb-2"><strong>Cartolina branca</strong> com linha desenhada com marcador preto</li>
+<li class="mb-2"><strong>Impressão</strong> de uma pista em papel</li>
+</ul>
+<strong><strong>Dicas de Design da Pista:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Comece com linhas retas e curvas suaves</li>
+<li class="mb-2">Largura da linha: 18-25mm (ideal para 5 sensores)</li>
+<li class="mb-2">Evite curvas de 90° no início</li>
+<li class="mb-2">Adicione curvas fechadas depois que o robô estiver funcionando bem</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 7.8: Desafios e Melhorias</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Desafio 1: Detecção de Marcações Especiais</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Adicione detecção de quando todos os sensores detectam preto (cruzamento) e faça o robô:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Piscar um LED</li>
+<li class="mb-2">Enviar telemetria via Serial</li>
+<li class="mb-2">Contar quantos cruzamentos passou</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Desafio 2: Controle PID</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Implemente um controlador PID (Proporcional-Integral-Derivativo) para um seguimento mais suave:</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">float kP = 25;  // Ganho proporcional
+float kD = 15;  // Ganho derivativo
+
+int erroAnterior = 0;
+
+void seguirLinhaPID() {
+  // Calcula o erro de posição
+  int erro = calcularErro();
+
+  // Termo Proporcional
+  float P = erro * kP;
+
+  // Termo Derivativo
+  float D = (erro - erroAnterior) * kD;
+  erroAnterior = erro;
+
+  // Ajuste de velocidade
+  int ajuste = P + D;
+
+  int velEsq = constrain(VELOCIDADE_BASE + ajuste, 0, 255);
+  int velDir = constrain(VELOCIDADE_BASE - ajuste, 0, 255);
+
+  moverMotores(velEsq, velDir);
+}
+
+int calcularErro() {
+  // -2: muito à esquerda, 0: centralizado, +2: muito à direita
+  if (s1 == 0) return -2;
+  if (s2 == 0) return -1;
+  if (s3 == 0) return 0;
+  if (s4 == 0) return 1;
+  if (s5 == 0) return 2;
+  return 0;
+}
+</code></pre>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Desafio 3: Interface de Calibração</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Adicione um botão que permite alternar entre:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Modo de calibração (mostra valores dos sensores)</li>
+<li class="mb-2">Modo de operação (segue a linha)</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Desafio 4: Display de Status</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Adicione um display OLED que mostra:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Estado atual (qual sensor está na linha)</li>
+<li class="mb-2">Velocidade</li>
+<li class="mb-2">Número de curvas feitas</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Conclusão do Módulo 7</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Parabéns! Você construiu um robô autônomo completo que:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Navega de forma independente seguindo uma linha</li>
+<li class="mb-2">Usa sensores para perceber o ambiente</li>
+<li class="mb-2">Toma decisões em tempo real</li>
+<li class="mb-2">Ajusta seu comportamento com base no feedback dos sensores</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">Este projeto ensinou conceitos fundamentais de:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Controle diferencial de motores</li>
+<li class="mb-2">Lógica de decisão baseada em sensores</li>
+<li class="mb-2">Calibração de hardware</li>
+<li class="mb-2">Debugging de sistemas robóticos</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">No próximo módulo, vamos elevar o nível construindo um <strong>Robô Desviador de Obstáculos</strong> que navega livremente evitando colisões!</p>
+
+
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Módulo 8 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-fundamentos text-white p-4 flex items-center justify-between cursor-pointer" onclick="toggleModule(8)">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">8️⃣</span>
+                            <div>
+                                <h3 class="text-xl font-bold">Projeto: Robô Desviador de Obstáculos</h3>
+                                <p class="text-sm text-green-100">8 horas • Projeto Final Parte 2</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 transform transition-transform" id="arrow-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 hidden" id="module-8">
+<div class="prose max-w-none">
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Bem-vindo ao Projeto Final do Nível 1!</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Neste módulo culminante, você construirá um <strong>robô desviador de obstáculos</strong> - um robô móvel autônomo capaz de navegar em ambientes desconhecidos, detectando e evitando obstáculos em tempo real. Este é um dos projetos mais empolgantes da robótica, pois o robô precisa "pensar" e tomar decisões sozinho!</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Robôs desviadores de obstáculos são usados em:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Aspiradores Robóticos</strong>: Como o Roomba, que limpa casas autonomamente</li>
+<li class="mb-2"><strong>Robôs de Exploração</strong>: Rovers em Marte, robôs de resgate em áreas perigosas</li>
+<li class="mb-2"><strong>Veículos Autônomos</strong>: Carros que evitam colisões</li>
+<li class="mb-2"><strong>Drones</strong>: Para navegação em ambientes fechados</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">O Que Você Vai Aprender</h4>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Sensor Ultrassônico HC-SR04</strong>: Medição precisa de distâncias</li>
+<li class="mb-2"><strong>Algoritmos de Navegação</strong>: Como fazer o robô decidir para onde ir</li>
+<li class="mb-2"><strong>Servo Pan-Tilt</strong>: Varredura do ambiente para melhor percepção</li>
+<li class="mb-2"><strong>Máquinas de Estado</strong>: Organização de comportamentos complexos</li>
+<li class="mb-2"><strong>Navegação Autônoma em Labirintos</strong>: Desafio final!</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 8.1: O Sensor Ultrassônico HC-SR04</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Revisão e Aprofundamento</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Você já foi apresentado ao HC-SR04 no Módulo 3. Agora vamos dominar completamente este sensor e usá-lo para navegação real.</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Especificações Técnicas</h5>
+
+<div class="overflow-x-auto mb-6"><table class="w-full border-collapse border border-gray-300">
+<thead class="bg-gray-100"><tr>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Parâmetro</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Valor</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Tensão de Operação</strong></td>
+<td class="border border-gray-300 px-4 py-2">5V</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Corrente</strong></td>
+<td class="border border-gray-300 px-4 py-2">15 mA</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Alcance</strong></td>
+<td class="border border-gray-300 px-4 py-2">2 cm a 400 cm</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Precisão</strong></td>
+<td class="border border-gray-300 px-4 py-2">±3 mm</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Ângulo de Medição</strong></td>
+<td class="border border-gray-300 px-4 py-2">15° (cone)</td>
+</tr>
+<tr>
+<td class="border border-gray-300 px-4 py-2"><strong>Frequência do Ultrassom</strong></td>
+<td class="border border-gray-300 px-4 py-2">40 kHz</td>
+</tr>
+</tbody>
+</table>
+</div><h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Código de Leitura Otimizado</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos criar uma função robusta para ler distâncias:</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">const int TRIG_PIN = 26;
+const int ECHO_PIN = 25;
+
+// Constantes físicas
+const float VELOCIDADE_SOM = 0.0343; // cm/µs (343 m/s = 0.0343 cm/µs)
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(TRIG_PIN, OUTPUT);
+  pinMode(ECHO_PIN, INPUT);
+}
+
+float lerDistanciaUltrassonico() {
+  // Garante que o pino TRIG está LOW
+  digitalWrite(TRIG_PIN, LOW);
+  delayMicroseconds(2);
+
+  // Envia pulso de 10µs
+  digitalWrite(TRIG_PIN, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG_PIN, LOW);
+
+  // Lê o tempo do pulso de eco
+  // Timeout de 30ms (equivale a aproximadamente 5m)
+  long duracao = pulseIn(ECHO_PIN, HIGH, 30000);
+
+  // Se timeout, retorna valor indicando erro
+  if (duracao == 0) {
+    return -1; // Nada detectado ou fora de alcance
+  }
+
+  // Calcula distância em cm
+  // Distância = (Tempo * Velocidade do Som) / 2
+  // Dividimos por 2 porque o som vai e volta
+  float distancia = (duracao * VELOCIDADE_SOM) / 2.0;
+
+  return distancia;
+}
+
+void loop() {
+  float dist = lerDistanciaUltrassonico();
+
+  if (dist &gt; 0) {
+    Serial.print("Distância: ");
+    Serial.print(dist);
+    Serial.println(" cm");
+  } else {
+    Serial.println("Erro na leitura ou sem obstáculo detectável");
+  }
+
+  delay(100); // Aguarda 100ms entre leituras
+}
+</code></pre>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Lidando com Leituras Ruidosas</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Sensores ultrassônicos podem ter leituras instáveis. Vamos implementar um filtro de média móvel:</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">const int NUM_LEITURAS = 5;
+float leituras[NUM_LEITURAS];
+int indiceLeitura = 0;
+
+float lerDistanciaFiltrada() {
+  // Faz uma nova leitura
+  float novaLeitura = lerDistanciaUltrassonico();
+
+  // Armazena no array circular
+  leituras[indiceLeitura] = novaLeitura;
+  indiceLeitura = (indiceLeitura + 1) % NUM_LEITURAS;
+
+  // Calcula a média (ignorando valores inválidos)
+  float soma = 0;
+  int contadorValidos = 0;
+
+  for (int i = 0; i &lt; NUM_LEITURAS; i++) {
+    if (leituras[i] &gt; 0) { // Ignora leituras com erro
+      soma += leituras[i];
+      contadorValidos++;
+    }
+  }
+
+  if (contadorValidos &gt; 0) {
+    return soma / contadorValidos;
+  } else {
+    return -1; // Todas as leituras inválidas
+  }
+}
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 8.2: Algoritmo de Navegação Básico</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Máquina de Estados Finitos</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Vamos organizar o comportamento do robô usando uma <strong>Máquina de Estados Finitos (FSM - Finite State Machine)</strong>. Este é um padrão de design fundamental em robótica.</p>
+
+<strong><strong>Estados do Robô:</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">┌─────────────┐
+│   AVANÇAR   │ ← Estado inicial
+└──────┬──────┘
+       │ Obstáculo detectado
+       ↓
+┌─────────────┐
+│    PARAR    │
+└──────┬──────┘
+       │ Avalia situação
+       ↓
+┌─────────────┐
+│   DECIDIR   │ ← Verifica direita/esquerda
+└──────┬──────┘
+       │ Escolhe direção
+       ↓
+┌─────────────┐
+│    GIRAR    │
+└──────┬──────┘
+       │ Giro completo
+       ↓
+   (volta para AVANÇAR)
+</code></pre>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Lista de Materiais</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Use os mesmos componentes do Módulo 7 (seguidor de linha), mas:</p>
+
+<strong><strong>Substitua:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Módulo de 5 sensores IR → 1x Sensor Ultrassônico HC-SR04</li>
+</ul>
+<strong><strong>Adicione (Opcional):</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">1x Servo Motor SG90 (para pan-tilt do sensor)</li>
+<li class="mb-2">1x Suporte para servo (pode ser feito com papelão)</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 8.3: Montagem do Robô</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Configuração 1: Sensor Fixo (Simples)</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O sensor ultrassônico fica fixo apontando para frente.</p>
+
+<strong><strong>Posicionamento:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Altura: 5-10 cm do chão</li>
+<li class="mb-2">Ângulo: Ligeiramente inclinado para baixo (10-15°)</li>
+<li class="mb-2">Posição: Centro da frente do chassi</li>
+</ul>
+<strong><strong>Conexões:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">HC-SR04 VCC → ESP32 5V</li>
+<li class="mb-2">HC-SR04 GND → ESP32 GND</li>
+<li class="mb-2">HC-SR04 TRIG → GPIO 26</li>
+<li class="mb-2">HC-SR04 ECHO → GPIO 25</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Configuração 2: Sensor com Pan-Tilt (Avançado)</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">O sensor pode girar para "olhar" para os lados.</p>
+
+<strong><strong>Montagem:</strong></strong>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Fixe o servo SG90 na parte frontal do chassi</li>
+<li class="mb-2">Crie um suporte pequeno para o HC-SR04</li>
+<li class="mb-2">Cole o HC-SR04 no "horn" do servo</li>
+<li class="mb-2">Ajuste para que o servo possa girar de 0° a 180°</li>
+</ol>
+<strong><strong>Conexões Adicionais:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Servo Sinal → GPIO 13</li>
+<li class="mb-2">Servo VCC → 5V</li>
+<li class="mb-2">Servo GND → GND</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 8.4: Código - Versão Básica (Sensor Fixo)</h4>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">// ===== Pinos dos Motores =====
+const int MOTOR_ESQ_IN1 = 18;
+const int MOTOR_ESQ_IN2 = 19;
+const int MOTOR_ESQ_EN = 21;
+
+const int MOTOR_DIR_IN3 = 22;
+const int MOTOR_DIR_IN4 = 23;
+const int MOTOR_DIR_EN = 12;
+
+// ===== Pinos do Sensor Ultrassônico =====
+const int TRIG_PIN = 26;
+const int ECHO_PIN = 25;
+
+// ===== Configurações PWM =====
+const int PWM_FREQ = 1000;
+const int PWM_RESOLUTION = 8;
+const int PWM_CHANNEL_ESQ = 0;
+const int PWM_CHANNEL_DIR = 1;
+
+// ===== Parâmetros de Navegação =====
+const int DISTANCIA_SEGURA = 30;        // cm - distância mínima antes de desviar
+const int VELOCIDADE_NORMAL = 180;      // Velocidade de cruzeiro
+const int VELOCIDADE_LENTA = 120;       // Velocidade ao se aproximar de obstáculos
+const int TEMPO_GIRO_90_GRAUS = 500;    // ms - ajuste conforme seu robô
+
+// ===== Estados da Máquina de Estados =====
+enum Estado {
+  AVANCAR,
+  PARAR,
+  GIRAR_DIREITA,
+  GIRAR_ESQUERDA,
+  RE
+};
+
+Estado estadoAtual = AVANCAR;
+
+void setup() {
+  Serial.begin(115200);
+  Serial.println("=== Robô Desviador de Obstáculos ===");
+
+  // Configura motores
+  pinMode(MOTOR_ESQ_IN1, OUTPUT);
+  pinMode(MOTOR_ESQ_IN2, OUTPUT);
+  pinMode(MOTOR_DIR_IN3, OUTPUT);
+  pinMode(MOTOR_DIR_IN4, OUTPUT);
+
+  ledcSetup(PWM_CHANNEL_ESQ, PWM_FREQ, PWM_RESOLUTION);
+  ledcSetup(PWM_CHANNEL_DIR, PWM_FREQ, PWM_RESOLUTION);
+  ledcAttachPin(MOTOR_ESQ_EN, PWM_CHANNEL_ESQ);
+  ledcAttachPin(MOTOR_DIR_EN, PWM_CHANNEL_DIR);
+
+  // Configura sensor
+  pinMode(TRIG_PIN, OUTPUT);
+  pinMode(ECHO_PIN, INPUT);
+
+  Serial.println("Robô pronto!");
+  delay(2000);
+}
+
+void loop() {
+  // Lê a distância
+  float distancia = lerDistancia();
+
+  // Exibe no Serial Monitor
+  Serial.print("Distância: ");
+  Serial.print(distancia);
+  Serial.print(" cm | Estado: ");
+
+  // ===== MÁQUINA DE ESTADOS =====
+  switch(estadoAtual) {
+
+    case AVANCAR:
+      Serial.println("AVANÇAR");
+
+      if (distancia &gt; 0 && distancia &lt; DISTANCIA_SEGURA) {
+        // Obstáculo próximo - parar e decidir
+        estadoAtual = PARAR;
+      } else if (distancia &gt; DISTANCIA_SEGURA && distancia &lt; DISTANCIA_SEGURA * 2) {
+        // Obstáculo à distância média - reduzir velocidade
+        frente(VELOCIDADE_LENTA);
+      } else {
+        // Caminho livre - velocidade normal
+        frente(VELOCIDADE_NORMAL);
+      }
+      break;
+
+    case PARAR:
+      Serial.println("PARAR");
+      parar();
+      delay(300);
+
+      // Decide para qual lado girar (aleatório nesta versão simples)
+      if (random(0, 2) == 0) {
+        estadoAtual = GIRAR_DIREITA;
+      } else {
+        estadoAtual = GIRAR_ESQUERDA;
+      }
+      break;
+
+    case GIRAR_DIREITA:
+      Serial.println("GIRAR DIREITA");
+      girarDireita(200);
+      delay(TEMPO_GIRO_90_GRAUS);
+      estadoAtual = AVANCAR;
+      break;
+
+    case GIRAR_ESQUERDA:
+      Serial.println("GIRAR ESQUERDA");
+      girarEsquerda(200);
+      delay(TEMPO_GIRO_90_GRAUS);
+      estadoAtual = AVANCAR;
+      break;
+
+    case RE:
+      Serial.println("RÉ");
+      tras(180);
+      delay(500);
+      estadoAtual = GIRAR_DIREITA; // Depois de dar ré, gira
+      break;
+  }
+
+  delay(50); // Pequeno delay para estabilidade
+}
+
+// ===== FUNÇÃO DE LEITURA DO SENSOR =====
+float lerDistancia() {
+  digitalWrite(TRIG_PIN, LOW);
+  delayMicroseconds(2);
+  digitalWrite(TRIG_PIN, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG_PIN, LOW);
+
+  long duracao = pulseIn(ECHO_PIN, HIGH, 30000);
+
+  if (duracao == 0) {
+    return 400; // Retorna valor alto se não detectar nada
+  }
+
+  float distancia = (duracao * 0.0343) / 2.0;
+  return distancia;
+}
+
+// ===== FUNÇÕES DE MOVIMENTO =====
+void frente(int velocidade) {
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void tras(int velocidade) {
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, HIGH);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, HIGH);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void girarDireita(int velocidade) {
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, HIGH);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void girarEsquerda(int velocidade) {
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, HIGH);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void parar() {
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, 0);
+
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, 0);
+}
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 8.5: Código - Versão Avançada (com Pan-Tilt)</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Agora vamos fazer o robô "olhar" para os lados antes de decidir para onde girar!</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">#include &lt;ESP32Servo.h&gt;
+
+// ===== Pinos dos Motores =====
+const int MOTOR_ESQ_IN1 = 18;
+const int MOTOR_ESQ_IN2 = 19;
+const int MOTOR_ESQ_EN = 21;
+
+const int MOTOR_DIR_IN3 = 22;
+const int MOTOR_DIR_IN4 = 23;
+const int MOTOR_DIR_EN = 12;
+
+// ===== Pinos do Sensor Ultrassônico =====
+const int TRIG_PIN = 26;
+const int ECHO_PIN = 25;
+
+// ===== Pino do Servo =====
+const int SERVO_PIN = 13;
+Servo servoSensor;
+
+// ===== Ângulos do Servo =====
+const int ANGULO_CENTRO = 90;
+const int ANGULO_DIREITA = 30;
+const int ANGULO_ESQUERDA = 150;
+
+// ===== Configurações PWM =====
+const int PWM_FREQ = 1000;
+const int PWM_RESOLUTION = 8;
+const int PWM_CHANNEL_ESQ = 0;
+const int PWM_CHANNEL_DIR = 1;
+
+// ===== Parâmetros de Navegação =====
+const int DISTANCIA_SEGURA = 35;
+const int VELOCIDADE_NORMAL = 180;
+const int TEMPO_GIRO_90_GRAUS = 500;
+
+// ===== Estados =====
+enum Estado {
+  AVANCAR,
+  ESCANEAR,
+  GIRAR_DIREITA,
+  GIRAR_ESQUERDA,
+  RE
+};
+
+Estado estadoAtual = AVANCAR;
+
+void setup() {
+  Serial.begin(115200);
+  Serial.println("=== Robô Inteligente com Pan-Tilt ===");
+
+  // Motores
+  pinMode(MOTOR_ESQ_IN1, OUTPUT);
+  pinMode(MOTOR_ESQ_IN2, OUTPUT);
+  pinMode(MOTOR_DIR_IN3, OUTPUT);
+  pinMode(MOTOR_DIR_IN4, OUTPUT);
+
+  ledcSetup(PWM_CHANNEL_ESQ, PWM_FREQ, PWM_RESOLUTION);
+  ledcSetup(PWM_CHANNEL_DIR, PWM_FREQ, PWM_RESOLUTION);
+  ledcAttachPin(MOTOR_ESQ_EN, PWM_CHANNEL_ESQ);
+  ledcAttachPin(MOTOR_DIR_EN, PWM_CHANNEL_DIR);
+
+  // Sensor
+  pinMode(TRIG_PIN, OUTPUT);
+  pinMode(ECHO_PIN, INPUT);
+
+  // Servo
+  servoSensor.attach(SERVO_PIN);
+  servoSensor.write(ANGULO_CENTRO);
+
+  Serial.println("Sistema pronto!");
+  delay(2000);
+}
+
+void loop() {
+  // Sensor olha para frente
+  servoSensor.write(ANGULO_CENTRO);
+  delay(100);
+
+  float distanciaFrente = lerDistancia();
+
+  Serial.print("Frente: ");
+  Serial.print(distanciaFrente);
+  Serial.print(" cm | Estado: ");
+
+  // ===== MÁQUINA DE ESTADOS =====
+  switch(estadoAtual) {
+
+    case AVANCAR:
+      Serial.println("AVANÇAR");
+
+      if (distanciaFrente &gt; 0 && distanciaFrente &lt; DISTANCIA_SEGURA) {
+        estadoAtual = ESCANEAR;
+      } else {
+        frente(VELOCIDADE_NORMAL);
+      }
+      break;
+
+    case ESCANEAR:
+      Serial.println("ESCANEAR");
+      parar();
+      delay(200);
+
+      // Olha para a direita
+      servoSensor.write(ANGULO_DIREITA);
+      delay(500); // Aguarda o servo se posicionar
+      float distanciaDireita = lerDistancia();
+      Serial.print("  → Direita: ");
+      Serial.print(distanciaDireita);
+      Serial.println(" cm");
+
+      // Olha para a esquerda
+      servoSensor.write(ANGULO_ESQUERDA);
+      delay(500);
+      float distanciaEsquerda = lerDistancia();
+      Serial.print("  → Esquerda: ");
+      Serial.print(distanciaEsquerda);
+      Serial.println(" cm");
+
+      // Volta para o centro
+      servoSensor.write(ANGULO_CENTRO);
+      delay(300);
+
+      // DECISÃO INTELIGENTE
+      if (distanciaDireita &lt; 15 && distanciaEsquerda &lt; 15) {
+        // Ambos os lados bloqueados - dar ré
+        Serial.println("  → Decisão: DAR RÉ");
+        estadoAtual = RE;
+      }
+      else if (distanciaDireita &gt; distanciaEsquerda) {
+        // Direita está mais livre
+        Serial.println("  → Decisão: GIRAR DIREITA");
+        estadoAtual = GIRAR_DIREITA;
+      }
+      else {
+        // Esquerda está mais livre
+        Serial.println("  → Decisão: GIRAR ESQUERDA");
+        estadoAtual = GIRAR_ESQUERDA;
+      }
+      break;
+
+    case GIRAR_DIREITA:
+      Serial.println("GIRAR DIREITA");
+      girarDireita(200);
+      delay(TEMPO_GIRO_90_GRAUS);
+      parar();
+      estadoAtual = AVANCAR;
+      break;
+
+    case GIRAR_ESQUERDA:
+      Serial.println("GIRAR ESQUERDA");
+      girarEsquerda(200);
+      delay(TEMPO_GIRO_90_GRAUS);
+      parar();
+      estadoAtual = AVANCAR;
+      break;
+
+    case RE:
+      Serial.println("RÉ");
+      tras(180);
+      delay(800);
+      parar();
+      // Após dar ré, gira 180 graus
+      girarDireita(200);
+      delay(TEMPO_GIRO_90_GRAUS * 2);
+      parar();
+      estadoAtual = AVANCAR;
+      break;
+  }
+
+  delay(50);
+}
+
+// ===== FUNÇÃO DE LEITURA =====
+float lerDistancia() {
+  digitalWrite(TRIG_PIN, LOW);
+  delayMicroseconds(2);
+  digitalWrite(TRIG_PIN, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG_PIN, LOW);
+
+  long duracao = pulseIn(ECHO_PIN, HIGH, 30000);
+
+  if (duracao == 0) {
+    return 400;
+  }
+
+  return (duracao * 0.0343) / 2.0;
+}
+
+// ===== FUNÇÕES DE MOVIMENTO =====
+void frente(int velocidade) {
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void tras(int velocidade) {
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, HIGH);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, HIGH);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void girarDireita(int velocidade) {
+  digitalWrite(MOTOR_ESQ_IN1, HIGH);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, HIGH);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void girarEsquerda(int velocidade) {
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, HIGH);
+  ledcWrite(PWM_CHANNEL_ESQ, velocidade);
+
+  digitalWrite(MOTOR_DIR_IN3, HIGH);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, velocidade);
+}
+
+void parar() {
+  digitalWrite(MOTOR_ESQ_IN1, LOW);
+  digitalWrite(MOTOR_ESQ_IN2, LOW);
+  ledcWrite(PWM_CHANNEL_ESQ, 0);
+
+  digitalWrite(MOTOR_DIR_IN3, LOW);
+  digitalWrite(MOTOR_DIR_IN4, LOW);
+  ledcWrite(PWM_CHANNEL_DIR, 0);
+}
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 8.6: Calibração e Otimizações</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Calibração do Tempo de Giro</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Para que o robô gire exatamente 90°:</p>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Execute este código de teste:</li>
+</ol>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">void setup() {
+  // Configurações de motor aqui
+}
+
+void loop() {
+  Serial.println("Girando 90° para direita...");
+  girarDireita(200);
+  delay(500); // Ajuste este valor
+  parar();
+  delay(5000); // Espera 5 segundos
+
+  Serial.println("Girando 90° para esquerda...");
+  girarEsquerda(200);
+  delay(500); // Ajuste este valor
+  parar();
+  delay(5000);
+}
+</code></pre>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Use uma fita no chão como referência</li>
+<li class="mb-2">Ajuste o valor do <code class="bg-gray-100 px-2 py-1 rounded text-sm">delay()</code> até o giro ser preciso</li>
+</ol>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Ajuste de Distância Segura</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Se o robô estiver:</p>
+
+<strong><strong>Batendo em obstáculos:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Aumente <code class="bg-gray-100 px-2 py-1 rounded text-sm">DISTANCIA_SEGURA</code> (ex: de 30 para 40 cm)</li>
+</ul>
+<strong><strong>Parando longe demais:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Diminua <code class="bg-gray-100 px-2 py-1 rounded text-sm">DISTANCIA_SEGURA</code> (ex: de 30 para 20 cm)</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Otimização: Evitando Loops Infinitos</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Adicione um contador para detectar quando o robô está preso:</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">int tentativasGiro = 0;
+const int MAX_TENTATIVAS = 3;
+
+// No estado ESCANEAR, adicione:
+if (estadoAtual == ESCANEAR) {
+  tentativasGiro++;
+
+  if (tentativasGiro &gt;= MAX_TENTATIVAS) {
+    // Está preso - estratégia de escape!
+    Serial.println("ROBÔ PRESO - MODO ESCAPE");
+    tras(200);
+    delay(1000);
+    girarDireita(200);
+    delay(TEMPO_GIRO_90_GRAUS * 3); // Gira 270°
+    tentativasGiro = 0;
+    estadoAtual = AVANCAR;
+  }
+}
+
+// No estado AVANCAR, resete o contador:
+if (estadoAtual == AVANCAR && distanciaFrente &gt; DISTANCIA_SEGURA) {
+  tentativasGiro = 0;
+}
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 8.7: Desafio Final - Navegação em Labirinto</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Algoritmo de Seguir Parede (Wall Following)</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Este é um algoritmo clássico que sempre mantém uma parede à direita (ou esquerda) do robô:</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed"><strong>Regra de Ouro:</strong> "Sempre mantém a mão direita na parede"</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">void navegarLabirinto() {
+  servoSensor.write(ANGULO_DIREITA);
+  delay(200);
+  float distDireita = lerDistancia();
+
+  servoSensor.write(ANGULO_CENTRO);
+  delay(200);
+  float distFrente = lerDistancia();
+
+  const int DIST_PAREDE = 25; // Distância ideal da parede
+
+  // Lógica de seguir parede direita
+  if (distFrente &lt; 30) {
+    // Obstáculo à frente - girar esquerda
+    parar();
+    girarEsquerda(180);
+    delay(TEMPO_GIRO_90_GRAUS);
+  }
+  else if (distDireita &gt; DIST_PAREDE + 10) {
+    // Muito longe da parede - corrigir para direita
+    digitalWrite(MOTOR_ESQ_IN1, HIGH);
+    digitalWrite(MOTOR_ESQ_IN2, LOW);
+    ledcWrite(PWM_CHANNEL_ESQ, 200);
+
+    digitalWrite(MOTOR_DIR_IN3, HIGH);
+    digitalWrite(MOTOR_DIR_IN4, LOW);
+    ledcWrite(PWM_CHANNEL_DIR, 150); // Motor direito mais lento
+  }
+  else if (distDireita &lt; DIST_PAREDE - 10) {
+    // Muito perto da parede - corrigir para esquerda
+    digitalWrite(MOTOR_ESQ_IN1, HIGH);
+    digitalWrite(MOTOR_ESQ_IN2, LOW);
+    ledcWrite(PWM_CHANNEL_ESQ, 150); // Motor esquerdo mais lento
+
+    digitalWrite(MOTOR_DIR_IN3, HIGH);
+    digitalWrite(MOTOR_DIR_IN4, LOW);
+    ledcWrite(PWM_CHANNEL_DIR, 200);
+  }
+  else {
+    // Distância ideal - seguir reto
+    frente(180);
+  }
+}
+</code></pre>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Construindo um Labirinto de Teste</h5>
+
+<strong><strong>Materiais:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Caixas de papelão</li>
+<li class="mb-2">Livros</li>
+<li class="mb-2">Garrafas PET</li>
+<li class="mb-2">Blocos de madeira</li>
+</ul>
+<strong><strong>Dicas de Design:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Corredores de pelo menos 30cm de largura</li>
+<li class="mb-2">Paredes de pelo menos 15cm de altura</li>
+<li class="mb-2">Evite superfícies muito reflexivas (espelhos, metal brilhante)</li>
+<li class="mb-2">Use paredes opacas para melhor detecção</li>
+</ul>
+<strong><strong>Exemplo de Labirinto Simples:</strong></strong>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">┌─────────────────┐
+│  START          │
+│    │            │
+│    │    ┌───────┤
+│    │    │       │
+│    └────┤       │
+│         │   ┌───┤
+│         │   │   │
+│         └───┤ E │
+│             │ N │
+│             │ D │
+└─────────────┴───┘
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 8.8: Funcionalidades Avançadas</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">1. Modo de Operação Selecionável</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Adicione um botão para alternar entre modos:</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">const int BOTAO_PIN = 14;
+
+enum Modo {
+  EXPLORADOR,      // Navegação livre
+  SEGUIR_PAREDE,   // Algoritmo de parede
+  RETORNAR_BASE    // Volta para o ponto inicial
+};
+
+Modo modoAtual = EXPLORADOR;
+
+void setup() {
+  pinMode(BOTAO_PIN, INPUT_PULLUP);
+  // ... resto do setup
+}
+
+void loop() {
+  // Verifica se o botão foi pressionado
+  if (digitalRead(BOTAO_PIN) == LOW) {
+    modoAtual = (Modo)((modoAtual + 1) % 3);
+    Serial.print("Modo alterado para: ");
+    Serial.println(modoAtual);
+    delay(500); // Debounce
+  }
+
+  switch(modoAtual) {
+    case EXPLORADOR:
+      navegarLivremente();
+      break;
+    case SEGUIR_PAREDE:
+      navegarLabirinto();
+      break;
+    case RETORNAR_BASE:
+      retornarBase();
+      break;
+  }
+}
+</code></pre>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">2. Mapeamento Simples</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Mantenha registro dos movimentos para criar um "mapa mental":</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">const int MAX_MOVIMENTOS = 100;
+char historico[MAX_MOVIMENTOS];
+int indiceHistorico = 0;
+
+void registrarMovimento(char movimento) {
+  // 'F' = Frente, 'D' = Direita, 'E' = Esquerda, 'R' = Ré
+  if (indiceHistorico &lt; MAX_MOVIMENTOS) {
+    historico[indiceHistorico] = movimento;
+    indiceHistorico++;
+  }
+}
+
+void imprimirMapa() {
+  Serial.println("=== Mapa de Movimentos ===");
+  for (int i = 0; i &lt; indiceHistorico; i++) {
+    Serial.print(historico[i]);
+    if ((i + 1) % 20 == 0) Serial.println(); // Quebra de linha a cada 20
+  }
+  Serial.println();
+}
+</code></pre>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">3. Telemetria via Wi-Fi</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Envie dados do robô para um dashboard web:</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">#include &lt;WiFi.h&gt;
+
+const char* ssid = "ROBO_EXPLORER";
+WiFiServer server(80);
+
+void enviarTelemetria() {
+  WiFiClient client = server.available();
+  if (client) {
+    String dados = "Distancia:" + String(lerDistancia()) +
+                   ",Estado:" + String(estadoAtual) +
+                   ",Velocidade:" + String(VELOCIDADE_NORMAL);
+
+    client.println("HTTP/1.1 200 OK");
+    client.println("Content-Type: application/json");
+    client.println("Connection: close");
+    client.println();
+    client.println("{\"" + dados + "\"}");
+    client.stop();
+  }
+}
+</code></pre>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">4. Detecção de Bordas (para mesas)</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Adicione sensores IR apontando para baixo para detectar quedas:</p>
+
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">const int SENSOR_BORDA_ESQ = 34;
+const int SENSOR_BORDA_DIR = 35;
+
+void verificarBordas() {
+  if (digitalRead(SENSOR_BORDA_ESQ) == HIGH ||
+      digitalRead(SENSOR_BORDA_DIR) == HIGH) {
+    // Borda detectada!
+    Serial.println("ALERTA: BORDA DETECTADA!");
+    parar();
+    tras(200);
+    delay(500);
+    girarDireita(200);
+    delay(TEMPO_GIRO_90_GRAUS * 2); // 180°
+  }
+}
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Módulo 8.9: Troubleshooting (Resolução de Problemas)</h4>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Problema 1: Sensor não detecta obstáculos próximos</h5>
+
+<strong><strong>Causas possíveis:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Objeto muito pequeno ou fino</li>
+<li class="mb-2">Superfície absorve ultrassom (tecido, espuma)</li>
+<li class="mb-2">Ângulo de incidência muito oblíquo</li>
+</ul>
+<strong><strong>Solução:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Use múltiplos sensores</li>
+<li class="mb-2">Adicione sensores IR para objetos próximos</li>
+<li class="mb-2">Teste com diferentes materiais</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Problema 2: Robô oscila muito</h5>
+
+<strong><strong>Causas possíveis:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Leituras do sensor muito ruidosas</li>
+<li class="mb-2">Reações muito bruscas</li>
+</ul>
+<strong><strong>Solução:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Implemente filtro de média móvel</li>
+<li class="mb-2">Adicione "zona morta" (hysteresis)</li>
+<li class="mb-2">Reduza velocidades</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Problema 3: Baterias descarregam rápido</h5>
+
+<strong><strong>Causas possíveis:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Motores consumindo muita corrente</li>
+<li class="mb-2">Curto-circuito</li>
+<li class="mb-2">Baterias fracas</li>
+</ul>
+<strong><strong>Solução:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Use baterias de maior capacidade (2500mAh+)</li>
+<li class="mb-2">Adicione um display de nível de bateria</li>
+<li class="mb-2">Implemente modo de economia de energia</li>
+</ul>
+<pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4"><code class="language-cpp">float lerTensaoBateria() {
+  // ESP32 ADC no pino 36 (VP)
+  int leitura = analogRead(36);
+  float tensao = (leitura / 4095.0) * 3.3 * 2; // Divisor de tensão 1:1
+  return tensao;
+}
+
+void verificarBateria() {
+  float tensao = lerTensaoBateria();
+  if (tensao &lt; 5.5) { // Bateria fraca (&lt; 5.5V)
+    Serial.println("BATERIA FRACA!");
+    VELOCIDADE_NORMAL = 120; // Reduz velocidade
+  }
+}
+</code></pre>
+
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Conclusão do Nível 1</h4>
+
+<p class="mb-4 text-gray-700 leading-relaxed"><strong>PARABÉNS!</strong> Você completou o Nível 1 do curso de Robótica!</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">O Que Você Conquistou:</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">✓ Domínio de eletrônica básica (lei de Ohm, componentes)</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">✓ Programação em C/C++ para microcontroladores</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">✓ Uso de sensores (ultrassônico, IR, temperatura)</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">✓ Controle de atuadores (LEDs, motores DC, servos)</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">✓ Comunicação serial (UART, I2C, SPI)</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">✓ Construção de dois robôs autônomos completos</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">✓ Algoritmos de navegação e controle</p>
+
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Projetos Construídos:</h5>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Circuitos eletrônicos básicos</li>
+<li class="mb-2">Semáforo inteligente</li>
+<li class="mb-2">Sistema de telemetria</li>
+<li class="mb-2">Robô rover controlado por Wi-Fi</li>
+<li class="mb-2"><strong>Robô seguidor de linha</strong></li>
+<li class="mb-2"><strong>Robô desviador de obstáculos</strong></li>
+</ol>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Próximos Passos - Nível 2: Robótica Autônoma</h5>
+
+<p class="mb-4 text-gray-700 leading-relaxed">No Nível 2, você aprenderá:</p>
+
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Visão computacional com câmeras</li>
+<li class="mb-2">Sensores IMU e odometria</li>
+<li class="mb-2">SLAM (Localização e Mapeamento Simultâneos)</li>
+<li class="mb-2">ROS (Robot Operating System)</li>
+<li class="mb-2">Inteligência artificial para robôs</li>
+<li class="mb-2">Robôs com braços manipuladores</li>
+</ul>
+<h5 class="text-lg font-bold mb-2 mt-4 text-gray-700">Desafios Finais para Consolidar o Conhecimento:</h5>
+
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Combine os dois robôs</strong>: Crie um robô que segue linha MAS desvia se houver obstáculo na frente</li>
+</ol>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Competição</strong>: Faça uma corrida de robôs seguidores de linha com amigos</li>
+</ol>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Labirinto Complexo</strong>: Construa um labirinto com múltiplos caminhos e faça o robô encontrar a saída</li>
+</ol>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Controle por Voz</strong>: Adicione um módulo de reconhecimento de voz</li>
+</ol>
+<ol class="list-decimal list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2"><strong>Robô Social</strong>: Faça o robô seguir pessoas usando o sensor ultrassônico</li>
+</ol>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<h4 class="text-xl font-bold mb-3 mt-5 text-gray-800">Recursos Adicionais</h4>
+
+<strong><strong>Fóruns e Comunidades:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Arduino Forum</li>
+<li class="mb-2">ESP32.com</li>
+<li class="mb-2">Reddit: r/robotics, r/arduino</li>
+</ul>
+<strong><strong>Competições:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">OBR - Olimpíada Brasileira de Robótica</li>
+<li class="mb-2">RoboCore Competition</li>
+<li class="mb-2">FIRST Robotics</li>
+</ul>
+<strong><strong>Livros Recomendados:</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">"Programming Robots with ROS" - Morgan Quigley</li>
+<li class="mb-2">"Make: Electronics" - Charles Platt</li>
+<li class="mb-2">"Robot Builder's Bonanza" - Gordon McComb</li>
+</ul>
+<strong><strong>Canais do YouTube (em português):</strong></strong>
+<ul class="list-disc list-inside space-y-2 mb-4 ml-4">
+<li class="mb-2">Brincando com Ideias</li>
+<li class="mb-2">Manual do Mundo</li>
+<li class="mb-2">Laboratório de Garagem</li>
+</ul>
+<p class="mb-4 text-gray-700 leading-relaxed">---</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed">Você agora tem as fundações sólidas para construir praticamente qualquer projeto de robótica! Continue experimentando, quebrando coisas (literalmente, às vezes), aprendendo e, acima de tudo, se divertindo.</p>
+
+<p class="mb-4 text-gray-700 leading-relaxed"><strong>Bem-vindo à comunidade de criadores de robôs!</strong> 🤖</p>
+
+
+                    </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-fundamentos text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">Pronto para começar sua jornada?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Ao finalizar o Nível 1, você terá construído robôs funcionais e estará pronto para desafios mais avançados!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="materiais.html" class="bg-white text-fundamentos px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors inline-block">
+                    Ver Lista de Materiais →
+                </a>
+                <a href="nivel2.html" class="bg-autonomo text-white px-8 py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors inline-block border-2 border-white">
+                    Avançar para Nível 2 →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="mb-2">🤖 Robótica do Zero ao Expert</p>
+            <p class="text-gray-400 text-sm">Projeto educacional open-source | 2024</p>
+            <div class="mt-4">
+                <a href="https://github.com/inematds/robot" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                    GitHub
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleModule(num) {
+            const module = document.getElementById(`module-${num}`);
+            const arrow = document.getElementById(`arrow-${num}`);
+
+            if (module.classList.contains('hidden')) {
+                module.classList.remove('hidden');
+                arrow.classList.add('rotate-180');
+            } else {
+                module.classList.add('hidden');
+                arrow.classList.remove('rotate-180');
+            }
+        }
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>

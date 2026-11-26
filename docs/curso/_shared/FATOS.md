@@ -38,7 +38,7 @@ Regra: se um fato NêO está aqui, escreva sem número de versêo e mande o alun
 - **VLA** = modelo Visêo-Linguagem-Açêo: recebe imagem + instruçêo em texto, devolve movimento.
 - **VLM/LLM** como planejador de alto nível: o modelo escolhe entre AÇÕES PERMITIDAS (lista fechada, JSON); o microcontrolador mantém limites e parada de emergência. Nunca dar controle direto de motor ao LLM. Rodar local: Ollama no Pi 5/Jetson (modelos pequenos) ou AI HAT+ 2.
 - Voz local: **Whisper** (whisper.cpp / faster-whisper) p/ ouvir; **Piper** p/ falar (TTS offline).
-- Simulaçêo: **MuJoCo** (leve, aberto), **NVIDIA Isaac Sim/Isaac Lab** (pesado, GPU NVIDIA). Projetos INEMA relacionados (citar como "veja também"): robotica-so101 (gêmeo do SO-101 na simulaçêo) https://inematds.github.io/robotica-so101/guia/ e robotica-real2sim (foto da mesa vira simulaçêo que treina o robô) https://inematds.github.io/robotica-real2sim/guia/
+- Simulaçêo: **MuJoCo** (leve, aberto), **NVIDIA Isaac Sim/Isaac Lab** (pesado, GPU NVIDIA). Projetos ARCKHÉ relacionados (citar como "veja também"): robotica-so101 (gêmeo do SO-101 na simulaçêo) https://linnoff88-dev.github.io/arckhe-/guia/ e robotica-real2sim (foto da mesa vira simulaçêo que treina o robô) https://linnoff88-dev.github.io/arckhe-/guia/
 
 ## Educaçêo (módulo do professor)
 - Competições no Brasil: **OBR** (Olimpíada Brasileira de Robótica), **FIRST LEGO League**, Torneio Juvenil de Robótica, RoboCup Brasil/LARC. Nêo citar datas de ediçêo.

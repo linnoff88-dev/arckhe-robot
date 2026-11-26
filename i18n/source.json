@@ -1,6 +1,6 @@
 {
   "ea50541efd8417c0": {
-    "source": "Robótica do Zero ao Expert · curso gratuito 2026 | INEMA.CLUB",
+    "source": "Robótica do Zero ao Expert · curso gratuito 2026 | ARCKHÉ AI",
     "kind": "text"
   },
   "79b81dfc024738f4": {
@@ -552,7 +552,7 @@
     "kind": "text"
   },
   "38dd37a42221deb4": {
-    "source": "Ficha completa deste curso no INEMA.CLUB",
+    "source": "Ficha completa deste curso no ARCKHÉ AI",
     "kind": "text"
   },
   "4c77ddc5bf055290": {
@@ -2860,7 +2860,7 @@
     "kind": "pre"
   },
   "0608e8bcc8551078": {
-    "source": "\"Robotica INEMA: pisca LED pronto\"",
+    "source": "\"Robotica ARCKHÉ: pisca LED pronto\"",
     "kind": "pre"
   },
   "a7b356599d6f4835": {
@@ -2884,7 +2884,7 @@
     "kind": "text"
   },
   "14462b75b264d823": {
-    "source": "O Serial Monitor mostra \"Robotica INEMA: pisca LED pronto\" e depois \"Piscadas: 1\", \"Piscadas: 2\"...",
+    "source": "O Serial Monitor mostra \"Robotica ARCKHÉ: pisca LED pronto\" e depois \"Piscadas: 1\", \"Piscadas: 2\"...",
     "kind": "text"
   },
   "cf3bf9b9fe20c7e0": {
@@ -10984,7 +10984,7 @@
     "kind": "pre"
   },
   "f851e57e8a389673": {
-    "source": "\"Modo PONTO DE ACESSO. Conecte em RoverINEMA e abra http://\"",
+    "source": "\"Modo PONTO DE ACESSO. Conecte em RoverARCKHÉ e abra http://\"",
     "kind": "pre"
   },
   "67f29571f17f928f": {
@@ -11000,7 +11000,7 @@
     "kind": "text"
   },
   "8f8329d719099240": {
-    "source": "Com a senha errada de propósito: depois de 10 s, a rede \"RoverINEMA\" aparece no celular e o contador de clientes sobe para 1 quando você entra.",
+    "source": "Com a senha errada de propósito: depois de 10 s, a rede \"RoverARCKHÉ\" aparece no celular e o contador de clientes sobe para 1 quando você entra.",
     "kind": "text"
   },
   "38d75edf878dbd86": {
@@ -11104,7 +11104,7 @@
     "kind": "pre"
   },
   "01c71c661e107d33": {
-    "source": "\"html(\n<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<style>body{font-family:sans-serif;text-align:center;background:#111;color:#eee}\nbutton{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}</style></head><body><h2>Rover INEMA</h2>\n<button onclick=\"c('F')\">Frente</button><br><button onclick=\"c('L')\">Esq.</button><button onclick=\"c('S')\">Parar</button>\n<button onclick=\"c('R')\">Dir.</button><br><button onclick=\"c('B')\">Ré</button><p id=\"st\">pronto</p>\n<script>function c(d){fetch('/cmd?d='+d).then(r=>r.text()).then(t=>document.getElementById('st').textContent=t)}</script>\n</body></html>)html\"",
+    "source": "\"html(\n<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<style>body{font-family:sans-serif;text-align:center;background:#111;color:#eee}\nbutton{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}</style></head><body><h2>Rover ARCKHÉ</h2>\n<button onclick=\"c('F')\">Frente</button><br><button onclick=\"c('L')\">Esq.</button><button onclick=\"c('S')\">Parar</button>\n<button onclick=\"c('R')\">Dir.</button><br><button onclick=\"c('B')\">Ré</button><p id=\"st\">pronto</p>\n<script>function c(d){fetch('/cmd?d='+d).then(r=>r.text()).then(t=>document.getElementById('st').textContent=t)}</script>\n</body></html>)html\"",
     "kind": "pre"
   },
   "6cf4219a29f35558": {
@@ -11116,7 +11116,7 @@
     "kind": "pre"
   },
   "e362ca0ad8d0220a": {
-    "source": "\"Conecte em RoverINEMA e abra http://\"",
+    "source": "\"Conecte em RoverARCKHÉ e abra http://\"",
     "kind": "pre"
   },
   "41e05fbe8264d66c": {
@@ -11124,7 +11124,7 @@
     "kind": "pre"
   },
   "9f9aeab3901bf6fe": {
-    "source": "No celular, entre na rede RoverINEMA e abra http://192.168.4.1: aparecem os cinco botões.",
+    "source": "No celular, entre na rede RoverARCKHÉ e abra http://192.168.4.1: aparecem os cinco botões.",
     "kind": "text"
   },
   "d8c826baad26c1b9": {
@@ -11416,7 +11416,7 @@
     "kind": "text"
   },
   "cf2a7d6e96a07471": {
-    "source": "ESP32 \"RoverINEMA\"",
+    "source": "ESP32 \"RoverARCKHÉ\"",
     "kind": "text"
   },
   "41820168b352cbf0": {
@@ -11468,7 +11468,7 @@
     "kind": "pre"
   },
   "c8e30d47a4452ddd": {
-    "source": "\"BLE pronto: procure RoverINEMA no app\"",
+    "source": "\"BLE pronto: procure RoverARCKHÉ no app\"",
     "kind": "pre"
   },
   "33ba991f28f4b1c6": {
@@ -11476,7 +11476,7 @@
     "kind": "pre"
   },
   "96291de0211d532e": {
-    "source": "No app, \"RoverINEMA\" aparece na busca. Conecte: o Serial Monitor mostra \"Celular conectado\".",
+    "source": "No app, \"RoverARCKHÉ\" aparece na busca. Conecte: o Serial Monitor mostra \"Celular conectado\".",
     "kind": "text"
   },
   "ba6fd76909274a03": {
@@ -11752,7 +11752,7 @@
     "kind": "pre"
   },
   "34dc2766a84bda55": {
-    "source": "\"html(\n<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<style>body{font-family:sans-serif;text-align:center;background:#111;color:#eee}\n#pad{width:260px;height:260px;margin:20px auto;border-radius:50%;background:#222;position:relative;touch-action:none}#dot{width:70px;height:70px;border-radius:50%;background:#3b82f6;position:absolute;left:95px;top:95px}</style>\n</head><body><h2>Rover INEMA</h2><div id=\"pad\"><div id=\"dot\"></div></div><p id=\"st\">conectando...</p>\n<script>\nvar pad=document.getElementById('pad'),dot=document.getElementById('dot'),st=document.getElementById('st');\nvar ws=new WebSocket('ws://'+location.hostname+':81/'),x=0,y=0,ativo=false;\nws.onopen=function(){st.textContent='conectado'};ws.onclose=function(){st.textContent='desconectado'};function mover(e){var r=pad.getBoundingClientRect(),dx=e.clientX-r.left-130,dy=e.clientY-r.top-130,d=Math.hypot(dx,dy);\nif(d>95){dx=dx*95/d;dy=dy*95/d}dot.style.left=(95+dx)+'px';dot.style.top=(95+dy)+'px';\nx=Math.round(dx/95*100);y=Math.round(-dy/95*100)}\nfunction soltar(){ativo=false;x=0;y=0;dot.style.left='95px';dot.style.top='95px'}\npad.onpointerdown=function(e){ativo=true;pad.setPointerCapture(e.pointerId);mover(e)};\npad.onpointermove=function(e){if(ativo)mover(e)};pad.onpointerup=soltar;pad.onpointercancel=soltar;\nsetInterval(function(){if(ws.readyState===1)ws.send(x+','+y)},100);\n</script></body></html>)html\"",
+    "source": "\"html(\n<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<style>body{font-family:sans-serif;text-align:center;background:#111;color:#eee}\n#pad{width:260px;height:260px;margin:20px auto;border-radius:50%;background:#222;position:relative;touch-action:none}#dot{width:70px;height:70px;border-radius:50%;background:#3b82f6;position:absolute;left:95px;top:95px}</style>\n</head><body><h2>Rover ARCKHÉ</h2><div id=\"pad\"><div id=\"dot\"></div></div><p id=\"st\">conectando...</p>\n<script>\nvar pad=document.getElementById('pad'),dot=document.getElementById('dot'),st=document.getElementById('st');\nvar ws=new WebSocket('ws://'+location.hostname+':81/'),x=0,y=0,ativo=false;\nws.onopen=function(){st.textContent='conectado'};ws.onclose=function(){st.textContent='desconectado'};function mover(e){var r=pad.getBoundingClientRect(),dx=e.clientX-r.left-130,dy=e.clientY-r.top-130,d=Math.hypot(dx,dy);\nif(d>95){dx=dx*95/d;dy=dy*95/d}dot.style.left=(95+dx)+'px';dot.style.top=(95+dy)+'px';\nx=Math.round(dx/95*100);y=Math.round(-dy/95*100)}\nfunction soltar(){ativo=false;x=0;y=0;dot.style.left='95px';dot.style.top='95px'}\npad.onpointerdown=function(e){ativo=true;pad.setPointerCapture(e.pointerId);mover(e)};\npad.onpointermove=function(e){if(ativo)mover(e)};pad.onpointerup=soltar;pad.onpointercancel=soltar;\nsetInterval(function(){if(ws.readyState===1)ws.send(x+','+y)},100);\n</script></body></html>)html\"",
     "kind": "pre"
   },
   "aec6a8e6c6eb68b2": {
@@ -16324,7 +16324,7 @@
     "kind": "text"
   },
   "0f0529f8a3c1c8a0": {
-    "source": "inema/seunome/telemetria",
+    "source": "ARCKHÉ/seunome/telemetria",
     "kind": "text"
   },
   "51d015f81d5b8c9d": {
@@ -38624,7 +38624,7 @@
     "kind": "text"
   },
   "cd852e88e52dbfbe": {
-    "source": "os comandos dos passos 1, 2 e 4, na sintaxe que rodou no guia INEMA robotica-real2sim com o LeRobot 0.6.1 (out/2026). As flags mudam entre versões: confira com",
+    "source": "os comandos dos passos 1, 2 e 4, na sintaxe que rodou no guia ARCKHÉ robotica-real2sim com o LeRobot 0.6.1 (out/2026). As flags mudam entre versões: confira com",
     "kind": "text"
   },
   "0bdbc8fb00a40fb6": {
@@ -38844,7 +38844,7 @@
     "kind": "text"
   },
   "316d824d5efb4a53": {
-    "source": "💡 Veja também (projetos INEMA)",
+    "source": "💡 Veja também (projetos ARCKHÉ)",
     "kind": "text"
   },
   "08b83614a3b39b0b": {
@@ -39336,7 +39336,7 @@
     "kind": "text"
   },
   "ed2c80782923ca9b": {
-    "source": "Veja também: robotica-so101 (INEMA)",
+    "source": "Veja também: robotica-so101 (ARCKHÉ)",
     "kind": "text"
   },
   "d5373195b645be7b": {
@@ -39344,7 +39344,7 @@
     "kind": "text"
   },
   "906a4781172aed22": {
-    "source": "Veja também: robotica-real2sim (INEMA)",
+    "source": "Veja também: robotica-real2sim (ARCKHÉ)",
     "kind": "text"
   },
   "ffe03a9072bad9cc": {
@@ -40480,7 +40480,7 @@
     "kind": "text"
   },
   "8fb883d31ce11516": {
-    "source": "O projeto INEMA",
+    "source": "O projeto ARCKHÉ",
     "kind": "text"
   },
   "84d41ac0fa759c68": {
@@ -40556,7 +40556,7 @@
     "kind": "text"
   },
   "408f2fc2eb12f4e3": {
-    "source": "robotica-real2sim (INEMA)",
+    "source": "robotica-real2sim (ARCKHÉ)",
     "kind": "text"
   },
   "556d3ec23797f603": {
@@ -41252,7 +41252,7 @@
     "kind": "text"
   },
   "7042e3a6e5b7ad6b": {
-    "source": "git clone https://github.com/inematds/robotica-real2sim\ncd robotica-real2sim\n./instalar.sh                     ",
+    "source": "git clone https://github.com/linnoff88-dev/robotica-real2sim\ncd robotica-real2sim\n./instalar.sh                     ",
     "kind": "pre"
   },
   "81f57f333c15c85d": {
@@ -41676,7 +41676,7 @@
     "kind": "text"
   },
   "1b9d4cab7a513e3d": {
-    "source": "robotica-so101 (INEMA)",
+    "source": "robotica-so101 (ARCKHÉ)",
     "kind": "text"
   },
   "a5626ac626c126ce": {
@@ -44884,7 +44884,7 @@
     "kind": "text"
   },
   "bec52807ace506f9": {
-    "source": "inema-robot-2026-10-17.json",
+    "source": "ARCKHÉ-robot-2026-10-17.json",
     "kind": "text"
   },
   "76ed769af4c9368e": {

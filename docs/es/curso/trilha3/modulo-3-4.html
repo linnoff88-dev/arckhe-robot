@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 3.4 · IA dentro del microcontrolador | Robótica desde cero hasta nivel experto</title>
 <meta content="TinyML en el ESP32-S3: por qué ejecutar IA en el microcontrolador, cuantización int8, Edge Impulse desde los datos hasta el sketch Arduino, TensorFlow Lite Micro (LiteRT) con esp-tflite-micro, gestos con IMU, palabra clave y personas en la cámara." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha3/modulo-3-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha3/modulo-3-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha3/modulo-3-4.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha3/modulo-3-4.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha3/modulo-3-4.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha3/modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha3/modulo-3-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha3/modulo-3-4.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-4.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha3/modulo-3-4.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha3/modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T3 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="3-4" data-inema-track="3" id="conteudo">
+<main data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">ESP32-S3</div><div class="text-xs text-neutral-400">Placa sugerida</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 3.4" class="inema-ring" data-inema-meter="modulo:3-4"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:3-4"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 3.4" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:3-4"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:3-4"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-1">1. Por qué IA en el microcontrolador</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-2">2. TinyML e int8</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-3">3. Edge Impulse</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-4">4. TFLite Micro / LiteRT</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-5">5. Gestos con la IMU</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-6">6. Voz y personas en la cámara</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-1">1. Por qué IA en el microcontrolador</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-2">2. TinyML e int8</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-3">3. Edge Impulse</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-4">4. TFLite Micro / LiteRT</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-5">5. Gestos con la IMU</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-6">6. Voz y personas en la cámara</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">📍 Por qué IA dentro del microcontrolador</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t1-p1">Un modelo de IA puede ejecutarse en tres lugares: en un servidor en internet, en una computadora dentro del robot (el Pi 5 del módulo 3.3) o <strong class="text-neutral-100">en el propio microcontrolador</strong> que ya lee los sensores. Cuanto más cerca del sensor, menor es el retraso y el consumo, y ningún dato sale del robot. El costo es el tamaño: en el ESP32-S3 caben modelos de decenas a cientos de kilobytes, que responden preguntas sencillas, como «¿este movimiento es un saludo?» o «¿hay una persona enfrente?».</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t1-p1">Un modelo de IA puede ejecutarse en tres lugares: en un servidor en internet, en una computadora dentro del robot (el Pi 5 del módulo 3.3) o <strong class="text-neutral-100">en el propio microcontrolador</strong> que ya lee los sensores. Cuanto más cerca del sensor, menor es el retraso y el consumo, y ningún dato sale del robot. El costo es el tamaño: en el ESP32-S3 caben modelos de decenas a cientos de kilobytes, que responden preguntas sencillas, como «¿este movimiento es un saludo?» o «¿hay una persona enfrente?».</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t1-p2"><strong>Modelo</strong> es el archivo con el «conocimiento» aprendido durante el entrenamiento: una red de números llamados <strong>pesos</strong>. <strong>Entrenar</strong> es ajustar esos pesos con muchos ejemplos, y eso ocurre en la PC o en la nube. <strong>Inferencia</strong> es usar el modelo listo para responder sobre un dato nuevo, y eso es todo lo que hace el microcontrolador.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t1-p2"><strong>Modelo</strong> es el archivo con el «conocimiento» aprendido durante el entrenamiento: una red de números llamados <strong>pesos</strong>. <strong>Entrenar</strong> es ajustar esos pesos con muchos ejemplos, y eso ocurre en la PC o en la nube. <strong>Inferencia</strong> es usar el modelo listo para responder sobre un dato nuevo, y eso es todo lo que hace el microcontrolador.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Tres lugares donde ejecutar IA: la nube, con cientos de milisegundos de retraso y dependencia de internet; Raspberry Pi 5, con decenas o cientos de milisegundos y algunos watts; ESP32-S3, con pocos milisegundos, una fracción de watt y un modelo pequeño." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -462,7 +462,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t1-p3">Saber dónde debe ejecutarse cada modelo evita dos errores costosos: poner un Pi 5 en un proyecto que un ESP32-S3 resolvería con batería, o intentar meter en el microcontrolador una tarea que solo cabe en la computadora. En el robot completo (módulos 3.5 y 3.6), ambos conviven: el Pi ve el mundo y el ESP32 reacciona.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t1-p3">Saber dónde debe ejecutarse cada modelo evita dos errores costosos: poner un Pi 5 en un proyecto que un ESP32-S3 resolvería con batería, o intentar meter en el microcontrolador una tarea que solo cabe en la computadora. En el robot completo (módulos 3.5 y 3.6), ambos conviven: el Pi ve el mundo y el ESP32 reacciona.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Inferencia</div><div class="text-xs text-neutral-400">usar el modelo listo</div></div>
@@ -470,19 +470,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Latencia</div><div class="text-xs text-neutral-400">tiempo hasta la respuesta</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Edge AI</div><div class="text-xs text-neutral-400">IA junto al sensor</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🗜️ TinyML: modelo pequeño, cuantizado en int8</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t2-p1"><strong class="text-purple-400">TinyML</strong> es el nombre que se da al aprendizaje automático que se ejecuta en microcontroladores. El ESP32-S3 tiene cerca de 512 KB de RAM interna y algunos megabytes de flash; muchas placas suman una PSRAM externa de 2 a 8 MB. Un modelo entrenado en la PC guarda cada peso como <strong class="text-neutral-100">float32</strong> (4 bytes). La <strong class="text-neutral-100">cuantización</strong> convierte cada peso a <strong class="text-neutral-100">int8</strong> (1 byte, de −128 a 127): el modelo queda 4 veces más pequeño y los cálculos con enteros son mucho más rápidos, con una pequeña pérdida de precisión cuando se hace bien.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t2-p1"><strong class="text-purple-400">TinyML</strong> es el nombre que se da al aprendizaje automático que se ejecuta en microcontroladores. El ESP32-S3 tiene cerca de 512 KB de RAM interna y algunos megabytes de flash; muchas placas suman una PSRAM externa de 2 a 8 MB. Un modelo entrenado en la PC guarda cada peso como <strong class="text-neutral-100">float32</strong> (4 bytes). La <strong class="text-neutral-100">cuantización</strong> convierte cada peso a <strong class="text-neutral-100">int8</strong> (1 byte, de −128 a 127): el modelo queda 4 veces más pequeño y los cálculos con enteros son mucho más rápidos, con una pequeña pérdida de precisión cuando se hace bien.</p>
 <figure class="fig mb-3">
 <svg aria-label="Cuantización: un peso float32 de 4 bytes, por ejemplo 0,4172, se convierte en un entero int8 de 1 byte, 53, usando una escala y un punto cero; el modelo queda cuatro veces más pequeño." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs>
@@ -508,7 +508,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Cómo leer:</strong> cada peso deja de ocupar cuatro cajitas (bytes) y pasa a ocupar una. La escala y el punto cero quedan guardados en el modelo para convertirlo de vuelta cuando haga falta. Los números del ejemplo son ilustrativos.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t2-p2"><strong>Flash</strong> es la memoria que guarda el programa y el modelo incluso sin energía. <strong>RAM</strong> es la memoria de trabajo, que se borra al apagar; allí quedan los cálculos intermedios de la inferencia (la «arena»). <strong>PSRAM</strong> es una RAM extra, más lenta, soldada junto al chip en algunas placas, como la XIAO ESP32-S3 Sense.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t2-p2"><strong>Flash</strong> es la memoria que guarda el programa y el modelo incluso sin energía. <strong>RAM</strong> es la memoria de trabajo, que se borra al apagar; allí quedan los cálculos intermedios de la inferencia (la «arena»). <strong>PSRAM</strong> es una RAM extra, más lenta, soldada junto al chip en algunas placas, como la XIAO ESP32-S3 Sense.</p>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm">
@@ -522,7 +522,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </table>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t2-p3">Cuando falla un proyecto de TinyML, casi siempre es por la memoria: el modelo no cabe en la flash o la arena no cabe en la RAM. Entender que int8 es el formato estándar y conocer el orden de magnitud de cada tarea te permite elegir la placa y el modelo antes de pasar una tarde compilando.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t2-p3">Cuando falla un proyecto de TinyML, casi siempre es por la memoria: el modelo no cabe en la flash o la arena no cabe en la RAM. Entender que int8 es el formato estándar y conocer el orden de magnitud de cada tarea te permite elegir la placa y el modelo antes de pasar una tarde compilando.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">TinyML</div><div class="text-xs text-neutral-400">IA en microcontrolador</div></div>
@@ -530,19 +530,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Arena</div><div class="text-xs text-neutral-400">RAM para los cálculos</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">PSRAM</div><div class="text-xs text-neutral-400">RAM extra de la placa</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🧪 Edge Impulse: del dato al sketch Arduino</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t3-p1">O <strong class="text-purple-400">Edge Impulse</strong> es una plataforma web con un plan gratuito para proyectos personales. Envías los datos del sensor, los etiquetas, eliges los bloques de procesamiento y de red neuronal con unos clics, entrenas en la nube y descargas el resultado como una <strong class="text-neutral-100">biblioteca Arduino en .zip</strong>, ya cuantizada. No escribes la red; solo escribes el sketch que lee el sensor y llama al clasificador.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t3-p1">O <strong class="text-purple-400">Edge Impulse</strong> es una plataforma web con un plan gratuito para proyectos personales. Envías los datos del sensor, los etiquetas, eliges los bloques de procesamiento y de red neuronal con unos clics, entrenas en la nube y descargas el resultado como una <strong class="text-neutral-100">biblioteca Arduino en .zip</strong>, ya cuantizada. No escribes la red; solo escribes el sketch que lee el sensor y llama al clasificador.</p>
 <figure class="fig mb-3">
 <svg aria-label="Flujo de Edge Impulse en cinco etapas: recopilar datos del sensor, etiquetarlos, diseñar el impulso con una ventana, procesamiento y clasificador, entrenar y probar, y exportar como biblioteca Arduino que se ejecuta en el ESP32-S3." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs>
@@ -576,7 +576,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">La biblioteca de Edge Impulse incluye el motor de inferencia completo en código fuente, así que la primera compilación en el ESP32 tarda varios minutos. Es normal. Las siguientes aprovechan la caché del IDE y son mucho más rápidas.</p>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t3-p2">Es el camino más corto entre «tengo un sensor» y «tengo un clasificador ejecutándose en la placa». En el aula, los alumnos recopilan sus propios datos y ven de inmediato el efecto de los datos deficientes o de una clase desequilibrada, que es la lección más importante de cualquier proyecto de IA.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t3-p2">Es el camino más corto entre «tengo un sensor» y «tengo un clasificador ejecutándose en la placa». En el aula, los alumnos recopilan sus propios datos y ven de inmediato el efecto de los datos deficientes o de una clase desequilibrada, que es la lección más importante de cualquier proyecto de IA.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Impulso</div><div class="text-xs text-neutral-400">ventana + bloques</div></div>
@@ -584,19 +584,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Data forwarder</div><div class="text-xs text-neutral-400">serial → Edge Impulse</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Matriz de confusión</div><div class="text-xs text-neutral-400">quién se confunde con quién</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">⚙️ TensorFlow Lite Micro / LiteRT en el ESP32-S3</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t4-p1">Detrás de muchos proyectos de TinyML está <strong class="text-purple-400">TensorFlow Lite Micro</strong> (TFLM), el motor de inferencia de Google para microcontroladores. En 2024, TensorFlow Lite pasó a llamarse <strong class="text-neutral-100">LiteRT</strong>; vas a ver ambos nombres. Espressif mantiene el componente <strong class="text-neutral-100">esp-tflite-micro</strong> para ESP-IDF, con ejemplos listos (<span class="font-mono text-xs">hello_world</span>, <span class="font-mono text-xs">micro_speech</span>, <span class="font-mono text-xs">person_detection</span>) y las optimizaciones <strong class="text-neutral-100">ESP-NN</strong>, que usan las instrucciones vectoriales del S3 para acelerar las capas de la red.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t4-p1">Detrás de muchos proyectos de TinyML está <strong class="text-purple-400">TensorFlow Lite Micro</strong> (TFLM), el motor de inferencia de Google para microcontroladores. En 2024, TensorFlow Lite pasó a llamarse <strong class="text-neutral-100">LiteRT</strong>; vas a ver ambos nombres. Espressif mantiene el componente <strong class="text-neutral-100">esp-tflite-micro</strong> para ESP-IDF, con ejemplos listos (<span class="font-mono text-xs">hello_world</span>, <span class="font-mono text-xs">micro_speech</span>, <span class="font-mono text-xs">person_detection</span>) y las optimizaciones <strong class="text-neutral-100">ESP-NN</strong>, que usan las instrucciones vectoriales del S3 para acelerar las capas de la red.</p>
 <figure class="fig mb-3">
 <svg aria-label="Cómo funciona TensorFlow Lite Micro: el modelo .tflite se convierte en un vector C dentro de la flash; el resolvedor de operaciones enumera las capas que se usan; el intérprete reserva la arena en la RAM, recibe la entrada, ejecuta Invoke y devuelve la salida; ESP-NN acelera las capas en el ESP32-S3." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs>
@@ -629,7 +629,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-9 h-9 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div><p class="text-neutral-300 text-sm pt-1.5">Llenas <span class="font-mono text-xs text-purple-400">interpreter.input(0)</span> con los datos ya convertidos a int8 y llamas a <span class="font-mono text-xs">Invoke()</span>.</p></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-9 h-9 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">5</span></div><p class="text-neutral-300 text-sm pt-1.5">Lee <span class="font-mono text-xs text-purple-400">interpreter.output(0)</span>: una puntuación por clase. La más alta es la respuesta.</p></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> compilar y cargar el ejemplo oficial <span class="font-mono text-xs">hello_world</span> (una red que aprende la curva seno) en el ESP32-S3. Requiere tener ESP-IDF 5.x instalado y abrir la terminal de ESP-IDF.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-4-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> compilar y cargar el ejemplo oficial <span class="font-mono text-xs">hello_world</span> (una red que aprende la curva seno) en el ESP32-S3. Requiere tener ESP-IDF 5.x instalado y abrir la terminal de ESP-IDF.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal (ESP-IDF)</span></div>
 <pre><code><span class="c"># 1. descargar el componente con los ejemplos</span>
@@ -653,7 +653,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t4-p3">Edge Impulse resuelve la mayoría de los casos, pero cuando entrenas tu propia red en TensorFlow o quieres controlar cada byte de memoria, TFLM es la herramienta indicada. Y saber cómo funciona el intérprete te ayuda a entender los mensajes de error de cualquier biblioteca de TinyML, incluida la de Edge Impulse.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t4-p3">Edge Impulse resuelve la mayoría de los casos, pero cuando entrenas tu propia red en TensorFlow o quieres controlar cada byte de memoria, TFLM es la herramienta indicada. Y saber cómo funciona el intérprete te ayuda a entender los mensajes de error de cualquier biblioteca de TinyML, incluida la de Edge Impulse.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">LiteRT</div><div class="text-xs text-neutral-400">nuevo nombre de TF Lite</div></div>
@@ -661,19 +661,19 @@ idf.py -p /dev/ttyACM0 flash monitor
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Invoke()</div><div class="text-xs text-neutral-400">ejecuta una inferencia</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">ESP-NN</div><div class="text-xs text-neutral-400">aceleración en el S3</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">👋 Ejemplo: reconocer un gesto con la IMU</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t5-p1">Usa la MPU-6050 del módulo 2.2 conectada al ESP32-S3 y enséñale tres clases: <strong class="text-neutral-100">detenido</strong>, <strong class="text-neutral-100">sacudir</strong> e <strong class="text-neutral-100">círculo</strong>. El modelo no observa una lectura aislada, sino una <strong class="text-purple-400">ventana</strong>: por ejemplo, 2 segundos de aceleración en los tres ejes, leídos 100 veces por segundo. Son dos sketches: uno para recopilar datos y otro para clasificar.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t5-p1">Usa la MPU-6050 del módulo 2.2 conectada al ESP32-S3 y enséñale tres clases: <strong class="text-neutral-100">detenido</strong>, <strong class="text-neutral-100">sacudir</strong> e <strong class="text-neutral-100">círculo</strong>. El modelo no observa una lectura aislada, sino una <strong class="text-purple-400">ventana</strong>: por ejemplo, 2 segundos de aceleración en los tres ejes, leídos 100 veces por segundo. Son dos sketches: uno para recopilar datos y otro para clasificar.</p>
 <figure class="fig mb-3">
 <svg aria-label="Ventana deslizante: tres curvas de aceleración x, y y z a lo largo del tiempo; se recorta una ventana de 2 segundos con 200 lecturas por eje y se entrega al clasificador, que devuelve las puntuaciones quieto 0,03, sacudir 0,91 y círculo 0,06." class="w-full h-auto" role="img" viewbox="0 0 640 270">
 <defs>
@@ -701,7 +701,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Cómo leer:</strong> las tres líneas son los ejes del acelerómetro. El rectángulo es la ventana que el modelo observa de una vez. A la derecha está la salida: una puntuación de 0 a 1 por clase, cuya suma es 1. Acepta la respuesta solo si la puntuación más alta supera un límite (0,8 en el sketch).</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t5-p2"><strong class="text-neutral-100">Objetivo (recopilación de datos):</strong> imprimir la aceleración en m/s², 100 veces por segundo, en el formato que entiende <span class="font-mono text-xs">edge-impulse-data-forwarder</span> (valores separados por comas, una línea por lectura).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-4-t5-p2"><strong class="text-neutral-100">Objetivo (recopilación de datos):</strong> imprimir la aceleración en m/s², 100 veces por segundo, en el formato que entiende <span class="font-mono text-xs">edge-impulse-data-forwarder</span> (valores separados por comas, una línea por lectura).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">coleta-imu.ino</span></div>
 <pre><code><span class="c">// Recopilación de datos de la MPU-6050 para Edge Impulse (ESP32-S3, paquete esp32 3.x)</span>
@@ -747,7 +747,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>¿Todo en cero? Revisa SDA/SCL y comprueba si el sensor responde en la dirección 0x68.</span></li>
 </ul>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t5-p3"><strong class="text-neutral-100">Objetivo (clasificación):</strong> con la biblioteca exportada instalada, llenar la ventana con lecturas al mismo ritmo que durante el entrenamiento, llamar al clasificador y encender el LED cuando el gesto "sacudir" supere 0,8. Cambia el nombre de <span class="font-mono text-xs">#include</span> por el header de tu proyecto y las etiquetas por las que creaste.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-4-t5-p3"><strong class="text-neutral-100">Objetivo (clasificación):</strong> con la biblioteca exportada instalada, llenar la ventana con lecturas al mismo ritmo que durante el entrenamiento, llamar al clasificador y encender el LED cuando el gesto "sacudir" supere 0,8. Cambia el nombre de <span class="font-mono text-xs">#include</span> por el header de tu proyecto y las etiquetas por las que creaste.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">gesto-imu.ino</span></div>
 <pre><code><span class="c">// Clasifica gestos con la biblioteca exportada por Edge Impulse (ESP32-S3)</span>
@@ -809,7 +809,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t5-p4">El mismo esquema sirve para detectar si el robot se volcó, si una rueda está golpeando o si alguien levantó el robot. Son reacciones que deben ser locales y rápidas, sin esperar al Pi.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t5-p4">El mismo esquema sirve para detectar si el robot se volcó, si una rueda está golpeando o si alguien levantó el robot. Son reacciones que deben ser locales y rápidas, sin esperar al Pi.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Ventana</div><div class="text-xs text-neutral-400">fragmento de tiempo analizado</div></div>
@@ -817,19 +817,19 @@ idf.py -p /dev/ttyACM0 flash monitor
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">run_classifier</div><div class="text-xs text-neutral-400">llama al modelo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Límite</div><div class="text-xs text-neutral-400">solo acepta una puntuación alta</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🎙️ Ejemplo: palabra clave por voz o persona en la cámara</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t6-p1">Placas como la <strong class="text-neutral-100">XIAO ESP32-S3 Sense</strong> incluyen micrófono y cámara. Con ellas puedes ejecutar los dos ejemplos clásicos de esp-tflite-micro: el <span class="font-mono text-xs">micro_speech</span>, que reconoce las palabras en inglés "yes" y "no", y el <span class="font-mono text-xs">person_detection</span>que asigna una puntuación de «hay una persona» a una imagen de 96×96 píxeles en escala de grises. Para palabras en portugués, entrena tu modelo de palabra clave en Edge Impulse con grabaciones de tu grupo.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t6-p1">Placas como la <strong class="text-neutral-100">XIAO ESP32-S3 Sense</strong> incluyen micrófono y cámara. Con ellas puedes ejecutar los dos ejemplos clásicos de esp-tflite-micro: el <span class="font-mono text-xs">micro_speech</span>, que reconoce las palabras en inglés "yes" y "no", y el <span class="font-mono text-xs">person_detection</span>que asigna una puntuación de «hay una persona» a una imagen de 96×96 píxeles en escala de grises. Para palabras en portugués, entrena tu modelo de palabra clave en Edge Impulse con grabaciones de tu grupo.</p>
 <figure class="fig mb-3">
 <svg aria-label="Dos flujos: el audio de 1 segundo se convierte en un espectrograma y el modelo responde sí, no, silencio o desconocido; la imagen de la cámara, reducida a 96 por 96 en gris, se convierte en una puntuación de persona y otra de sin persona." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs>
@@ -873,7 +873,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 </ul>
 </div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> graba el detector de personas oficial en una placa ESP32-S3 con cámara y PSRAM. Los pines de la cámara de cada placa están en el archivo de configuración del ejemplo; revisa su README para comprobar si tu placa ya aparece en la lista.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-4-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> graba el detector de personas oficial en una placa ESP32-S3 con cámara y PSRAM. Los pines de la cámara de cada placa están en el archivo de configuración del ejemplo; revisa su README para comprobar si tu placa ya aparece en la lista.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal (ESP-IDF)</span></div>
 <pre><code>cd esp-tflite-micro/examples/person_detection
@@ -891,10 +891,10 @@ idf.py -p /dev/ttyACM0 flash monitor</code></pre>
 </div>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t6-p3">Un <strong>espectrograma</strong> es una «foto» del sonido: el eje horizontal representa el tiempo, el vertical, la frecuencia, y el color indica la intensidad. Los modelos de palabra clave tratan este mapa como si fuera una imagen pequeña. <strong>Palabra clave</strong> (keyword spotting) consiste en reconocer una palabra de una lista corta, no en entender el habla.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-4-t6-p3">Un <strong>espectrograma</strong> es una «foto» del sonido: el eje horizontal representa el tiempo, el vertical, la frecuencia, y el color indica la intensidad. Los modelos de palabra clave tratan este mapa como si fuera una imagen pequeña. <strong>Palabra clave</strong> (keyword spotting) consiste en reconocer una palabra de una lista corta, no en entender el habla.</p>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t6-p4">Un «para» que el ESP32 entiende por sí solo es un bloqueo de seguridad que no depende del Wi-Fi ni de la Pi. Y un detector de personas económico puede activar la Pi solo cuando hay alguien enfrente, para ahorrar batería. En el módulo 3.5 conectarás ambos mundos con un cable serial.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-4-t6-p4">Un «para» que el ESP32 entiende por sí solo es un bloqueo de seguridad que no depende del Wi-Fi ni de la Pi. Y un detector de personas económico puede activar la Pi solo cuando hay alguien enfrente, para ahorrar batería. En el módulo 3.5 conectarás ambos mundos con un cable serial.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Palabra clave</div><div class="text-xs text-neutral-400">lista corta de palabras</div></div>
@@ -902,8 +902,8 @@ idf.py -p /dev/ttyACM0 flash monitor</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">person_detection</div><div class="text-xs text-neutral-400">persona sí o no</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Preprocesamiento</div><div class="text-xs text-neutral-400">igual al del entrenamiento</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -941,7 +941,7 @@ idf.py -p /dev/ttyACM0 flash monitor</code></pre>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -962,15 +962,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

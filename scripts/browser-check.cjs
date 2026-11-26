@@ -19,7 +19,7 @@ const slug = p => p.replace(/\.html$/, '').replace(/[\/]/g, '_');
   for (const theme of ['escuro', 'claro']) {
     for (const width of [390, 1280]) {
       const ctx = await browser.newContext({ viewport: { width, height: width === 390 ? 844 : 800 } });
-      if (theme === 'claro') await ctx.addInitScript(() => { try { localStorage.setItem('inema.prefs', JSON.stringify({ theme: 'claro' })); } catch (e) {} });
+      if (theme === 'claro') await ctx.addInitScript(() => { try { localStorage.setItem('ARCKHÉ.prefs', JSON.stringify({ theme: 'claro' })); } catch (e) {} });
       for (const p of pages) {
         const page = await ctx.newPage();
         const errs = [];
@@ -35,8 +35,8 @@ const slug = p => p.replace(/\.html$/, '').replace(/[\/]/g, '_');
         if (ov.sw > ov.iw) fails.push(`${p} [${theme} ${width}]: overflow ${ov.sw}>${ov.iw} ${JSON.stringify(ov.off)}`);
         const m = modById[p];
         if (m) {
-          const n = await page.locator('[data-inema-topic]').count(); if (n !== m.topics) fails.push(`${p}: ${n} tópicos != ${m.topics}`);
-          const toc = await page.locator('[data-inema-toc] a').count(); if (toc !== m.topics) fails.push(`${p}: TOC ${toc} != ${m.topics}`);
+          const n = await page.locator('[data-ARCKHÉ-topic]').count(); if (n !== m.topics) fails.push(`${p}: ${n} tópicos != ${m.topics}`);
+          const toc = await page.locator('[data-ARCKHÉ-toc] a').count(); if (toc !== m.topics) fails.push(`${p}: TOC ${toc} != ${m.topics}`);
         }
         if (width === 390 && process.env.FIGS) {
           const figs = page.locator('figure.fig, .code-box, table');
@@ -59,13 +59,13 @@ const slug = p => p.replace(/\.html$/, '').replace(/[\/]/g, '_');
   if (mod) {
     const mid = modById[mod].id, k = modById[mod].topics;
     await page.goto(base + mod, { waitUntil: 'networkidle' });
-    const t = await page.evaluate(() => window.INEMA && INEMA.progress('curso').total);
+    const t = await page.evaluate(() => window.ARCKHÉ && ARCKHÉ.progress('curso').total);
     if (t !== total) fails.push(`manifesto: total ${t} != ${total}`);
-    const btn = page.locator('[data-inema-read-toggle]').first();
+    const btn = page.locator('[data-ARCKHÉ-read-toggle]').first();
     await btn.click(); await page.waitForTimeout(200);
     if (await btn.getAttribute('aria-pressed') !== 'true') fails.push('marcar-lido: aria-pressed não virou true');
     const want = Math.round(100 / k) + '%';
-    const pct = async () => (await page.locator(`[data-inema-meter="modulo:${mid}"] [data-inema-meter-pct]`).first().textContent()).trim();
+    const pct = async () => (await page.locator(`[data-ARCKHÉ-meter="modulo:${mid}"] [data-ARCKHÉ-meter-pct]`).first().textContent()).trim();
     if (await pct() !== want) fails.push(`marcar-lido: % = ${await pct()} (esperado ${want})`);
     await page.reload({ waitUntil: 'networkidle' });
     if (await pct() !== want) fails.push(`persistência: % após reload = ${await pct()}`);

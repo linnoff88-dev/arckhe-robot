@@ -1,6 +1,6 @@
 # Goal — robot v2 (17/10/2026)
 
-Refazer o curso "Robótica do Zero ao Expert" (inematds.github.io/robot) no formato-curso-v2, sem carga horária, conteúdo 2026, + módulo do professor (6-1), depois EN/ES. Publicar via git (master, Pages publica docs/), portal id 29.
+Refazer o curso "Robótica do Zero ao Expert" (linnoff88-dev.github.io/arckhe-robot) no formato-curso-v2, sem carga horária, conteúdo 2026, + módulo do professor (6-1), depois EN/ES. Publicar via git (master, Pages publica docs/), portal id 29.
 
 ## Pronto quando (comando → saída esperada)
 1. `python3 scripts/validate.py pt` → `== 0 problema(s) [pt]` (38 páginas: landing + 6 índices + 31 módulos; tópicos = manifesto; ≥3 SVG/módulo; sem termos proibidos/horas)

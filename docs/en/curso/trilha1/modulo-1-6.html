@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Module 1.6 · Project: obstacle-avoiding rover | Robotics from Zero to Expert</title>
 <meta content="Project that wraps up Track 1: a rover with an ESP32, HC-SR04, and two DC motors (TB6612FNG or DRV8833). Pin map, wiring diagram, individual tests, state machine using the 3.x API, fine-tuning, and next steps." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha1/modulo-1-6.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha1/modulo-1-6.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-6.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha1/modulo-1-6.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-1-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">EN</a><a href="../../../es/curso/trilha1/modulo-1-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-6.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-6.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-6.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-6.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-1-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">EN</a><a href="../../../es/curso/trilha1/modulo-1-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
 <nav aria-label="Main navigation" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robotics</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a aria-current="page" class="nav-trail text-emerald-400 bg-emerald-500/10" href="index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Getting started</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">Modern AI</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Teacher</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="My learning journey" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="My learning journey" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">My learning journey</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Appearance" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Appearance" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Appearance</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Theme</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Dark</button><button data-inema-set-theme="claro" type="button">Light</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Focus</button><button data-inema-set-theme="contraste" type="button">High contrast</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Font</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">System</button><button data-inema-set-font="leitura" type="button">Reading</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Size</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Width</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Narrow</button><button data-inema-set-linewidth="68" type="button">Medium</button><button data-inema-set-linewidth="75" type="button">Wide</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Line spacing</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compact</button><button data-inema-set-leading="1.7" type="button">Comfortable</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Accent</span><div class="inema-accent-grid"><button aria-label="Emerald accent" data-inema-set-accent="emerald" type="button"></button><button aria-label="Blue accent" data-inema-set-accent="blue" type="button"></button><button aria-label="Purple accent" data-inema-set-accent="purple" type="button"></button><button aria-label="Amber accent" data-inema-set-accent="amber" type="button"></button><button aria-label="Teal accent" data-inema-set-accent="teal" type="button"></button><button aria-label="Pink accent" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Theme</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Dark</button><button data-ARCKHÉ-set-theme="claro" type="button">Light</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Focus</button><button data-ARCKHÉ-set-theme="contraste" type="button">High contrast</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Font</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">System</button><button data-ARCKHÉ-set-font="leitura" type="button">Reading</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Size</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Width</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Narrow</button><button data-ARCKHÉ-set-linewidth="68" type="button">Medium</button><button data-ARCKHÉ-set-linewidth="75" type="button">Wide</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Line spacing</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compact</button><button data-ARCKHÉ-set-leading="1.7" type="button">Comfortable</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Accent</span><div class="ARCKHÉ-accent-grid"><button aria-label="Emerald accent" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Blue accent" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Purple accent" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Amber accent" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Teal accent" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Pink accent" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="1-6" data-inema-track="1" id="conteudo">
+<main data-ARCKHÉ-module="1-6" data-ARCKHÉ-track="1" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Trail navigation" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Complete kit</div><div class="text-xs text-neutral-400">Hardware required</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Module 1.6 progress" class="inema-ring" data-inema-meter="modulo:1-6"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:1-6"><strong data-inema-meter-frac="">0 of 0</strong> topics read · <span data-inema-section-counter="">Section 1 of 6</span></div>
+<div aria-label="Module 1.6 progress" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:1-6"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:1-6"><strong data-ARCKHÉ-meter-frac="">0 of 0</strong> topics read · <span data-ARCKHÉ-section-counter="">Section 1 of 6</span></div>
 </div>
 </div>
 </header>
@@ -392,29 +392,29 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Page index" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Page index" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">In this module</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Plan on paper</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Chassis and wiring</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Test each part</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. State machine</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Fine-tuning</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Next steps</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Plan on paper</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Chassis and wiring</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Test each part</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. State machine</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Fine-tuning</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Next steps</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Detailed content</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold pt-1">📝 Plan the rover on paper</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t1-p1">Before cutting the chassis, answer three questions on paper: <strong class="text-neutral-100">what components the robot has</strong>, <strong class="text-neutral-100">which pin each wire connects to</strong> e <strong class="text-neutral-100">how much current everything draws</strong>. The answers become the block diagram, pin map, and power budget below. Module 1.5 already used these same pins for the motors and servo, so you can use the sketches from there to test them here.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t1-p1">Before cutting the chassis, answer three questions on paper: <strong class="text-neutral-100">what components the robot has</strong>, <strong class="text-neutral-100">which pin each wire connects to</strong> e <strong class="text-neutral-100">how much current everything draws</strong>. The answers become the block diagram, pin map, and power budget below. Module 1.5 already used these same pins for the motors and servo, so you can use the sketches from there to test them here.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-6-t1-p2">A <strong>block diagram</strong> shows the system components as boxes and what passes between them as arrows, without worrying about wires. The <strong>pin map</strong> shows which ESP32 GPIO connects to each component's terminal. The <strong>power budget</strong> adds up each component's current draw so you can choose a battery and regulator with enough headroom.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-6-t1-p2">A <strong>block diagram</strong> shows the system components as boxes and what passes between them as arrows, without worrying about wires. The <strong>pin map</strong> shows which ESP32 GPIO connects to each component's terminal. The <strong>power budget</strong> adds up each component's current draw so you can choose a battery and regulator with enough headroom.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Rover block diagram: the HC-SR04 sends the distance to the ESP32; the ESP32 sends the angle to the servo that turns the sensor, and sends direction and speed to the driver, which moves both motors. The battery, through the switch, powers the driver directly and the electronics through the 5-volt regulator." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -478,20 +478,20 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </table>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t1-p3">Planning prevents you from having to redo the wiring or replace parts halfway through. Engineers who build commercial robots create exactly these three documents before the first prototype; with them in hand, you can also ask for help on a forum in a way that helps someone understand your robot.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t1-p3">Planning prevents you from having to redo the wiring or replace parts halfway through. Engineers who build commercial robots create exactly these three documents before the first prototype; with them in hand, you can also ask for help on a forum in a way that helps someone understand your robot.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Block diagram</div><div class="text-xs text-neutral-400">what passes between the parts</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Pin map</div><div class="text-xs text-neutral-400">one wire, one destination</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Power consumption</div><div class="text-xs text-neutral-400">average and peak</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Headroom</div><div class="text-xs text-neutral-400">regulator rated above the peak</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold pt-1">🔧 Assemble the chassis and wiring</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t2-p1">The chassis can be made of thick cardboard, MDF, or acrylic: what matters is that it is rigid and has room for everything to be secured. Motors at the back, a caster wheel at the front (or the other way around, if your kit comes that way), battery low and near the wheel axle, ESP32 and breadboard on top, sensor at the front with a clear field of view.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t2-p1">The chassis can be made of thick cardboard, MDF, or acrylic: what matters is that it is rigid and has room for everything to be secured. Motors at the back, a caster wheel at the front (or the other way around, if your kit comes that way), battery low and near the wheel axle, ESP32 and breadboard on top, sensor at the front with a clear field of view.</p>
 <figure class="fig mb-3">
 <svg aria-label="Wiring diagram: ESP32 pins 25, 26, 27, 33, 32, 4, and 13 connect to PWMA, AIN1, AIN2, PWMB, BIN1, BIN2, and STBY on the TB6612FNG, whose outputs connect to the left and right motors. Pin 23 connects to the servo. Pin 18 connects to TRIG on the HC-SR04, and ECHO connects back to pin 19 through a 1 kilo-ohm resistor, with another 2 kilo-ohm resistor from the pin to GND." class="w-full h-auto" role="img" viewbox="0 0 640 480">
 <defs><pattern height="32" id="m16-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern></defs>
@@ -541,20 +541,20 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t2-p2">Loose wiring is the biggest source of intermittent failures in mobile robots: the problem appears only when the robot vibrates, disappears on the workbench, and takes an entire afternoon to track down. Assembling everything neatly (GND first, wires secured, weight low) prevents this from the start.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t2-p2">Loose wiring is the biggest source of intermittent failures in mobile robots: the problem appears only when the robot vibrates, disappears on the workbench, and takes an entire afternoon to track down. Assembling everything neatly (GND first, wires secured, weight low) prevents this from the start.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Center of mass</div><div class="text-xs text-neutral-400">weight low, between the wheels</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Strain relief</div><div class="text-xs text-neutral-400">the tug does not reach the solder joint</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Main switch</div><div class="text-xs text-neutral-400">turns everything off at once</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Divider on ECHO</div><div class="text-xs text-neutral-400">5 V becomes 3.3 V</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold pt-1">🧪 Test each part separately</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t3-p1">If you upload the final code and the robot does not move, the problem could be in any of ten places. By testing one part at a time, in the right order, each test depends only on the ones that have already passed. It is the hardware equivalent of a <strong class="text-emerald-400">unit test</strong> in programming.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t3-p1">If you upload the final code and the robot does not move, the problem could be in any of ten places. By testing one part at a time, in the right order, each test depends only on the ones that have already passed. It is the hardware equivalent of a <strong class="text-emerald-400">unit test</strong> in programming.</p>
 <figure class="fig mb-3">
 <svg aria-label="Six-step test sequence: power with a multimeter, sensor, left motor, right motor, servo, and finally everything together. Move up a step only after the previous one passes." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs><pattern height="32" id="m16-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern></defs>
@@ -577,7 +577,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Battery: between 7 and 8.4 V with two 18650 cells (or close to 5 V with four fully charged NiMH cells).</span></li><li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Buck output: 5.0 V. ESP32 3V3 pin: about 3.3 V.</span></li><li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Continuity (beep) between the GND on the ESP32, driver, and sensor, and the battery negative terminal.</span></li>
 </ul>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-6-t3-p2"><strong class="text-neutral-100">Goal (step 2):</strong> see the distance in Serial Monitor and confirm that the ECHO voltage divider works. This also runs in Wokwi, which has the HC-SR04.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-6-t3-p2"><strong class="text-neutral-100">Goal (step 2):</strong> see the distance in Serial Monitor and confirm that the ECHO voltage divider works. This also runs in Wokwi, which has the HC-SR04.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">teste-sensor.ino</span></div>
 <pre><code><span class="c">// Isolated HC-SR04 test (ESP32, esp32 package 3.x)</span>
@@ -602,23 +602,23 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t3-p3">When you test everything at once, you don’t know which part failed. With the ladder, each problem shows up on its own, at its own step, and the fix takes minutes. This habit applies to any robot, from a rover to an AI-powered arm.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t3-p3">When you test everything at once, you don’t know which part failed. With the ladder, each problem shows up on its own, at its own step, and the fix takes minutes. This habit applies to any robot, from a rover to an AI-powered arm.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Unit test</div><div class="text-xs text-neutral-400">one part at a time</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Order</div><div class="text-xs text-neutral-400">power first</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Wheels off the ground</div><div class="text-xs text-neutral-400">a test with no runaway</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Checklist</div><div class="text-xs text-neutral-400">the same for every build</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold pt-1">🧠 Obstacle avoidance logic with a state machine</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t4-p1">A “if the wall is close, turn” inside the <span class="font-mono text-xs">loop()</span> works until the robot needs to do two things in sequence (stop, reverse, look, turn). Then the code becomes a tangle of <span class="font-mono text-xs">if</span> e <span class="font-mono text-xs">delay</span>. The solution is a <strong class="text-emerald-400">state machine</strong>: the robot is always in a named state, does only what that state tells it to, and changes state when a condition occurs.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t4-p1">A “if the wall is close, turn” inside the <span class="font-mono text-xs">loop()</span> works until the robot needs to do two things in sequence (stop, reverse, look, turn). Then the code becomes a tangle of <span class="font-mono text-xs">if</span> e <span class="font-mono text-xs">delay</span>. The solution is a <strong class="text-emerald-400">state machine</strong>: the robot is always in a named state, does only what that state tells it to, and changes state when a condition occurs.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-6-t4-p2">A <strong>state</strong> is a behavior mode (MOVE, STOP...). A <strong>transition</strong> is the rule that takes it from one state to another (“distance less than 25 cm”). In C++, <span class="font-mono text-xs">enum</span> creates the list of state names, and <span class="font-mono text-xs">switch</span> selects the code block for the current state. <span class="font-mono text-xs">millis()</span> tells you how long the board has been powered on; with it, the robot measures how long it has been in a state without blocking with <span class="font-mono text-xs">delay()</span>.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-6-t4-p2">A <strong>state</strong> is a behavior mode (MOVE, STOP...). A <strong>transition</strong> is the rule that takes it from one state to another (“distance less than 25 cm”). In C++, <span class="font-mono text-xs">enum</span> creates the list of state names, and <span class="font-mono text-xs">switch</span> selects the code block for the current state. <span class="font-mono text-xs">millis()</span> tells you how long the board has been powered on; with it, the robot measures how long it has been in a state without blocking with <span class="font-mono text-xs">delay()</span>.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Rover state machine: DRIVE goes to STOP when the distance falls below 25 centimeters; STOP goes to REVERSE after 200 milliseconds; REVERSE goes to SCAN after 350 milliseconds; SCAN measures both sides and goes to TURN; TURN returns to DRIVE when the turn is complete." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -645,7 +645,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">How to read this map:</strong> each capsule is a state and each arrow is a transition, with its condition written beside it. Notice that only one condition depends on the sensor (dist &lt; 25 cm); the others depend on time. The cyan arrow closes the loop. In the code below, each capsule is a <span class="font-mono text-xs">case</span> of the <span class="font-mono text-xs">switch</span>.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-6-t4-p3"><strong class="text-neutral-100">Goal:</strong> full rover. It starts <strong>paused</strong>: the board’s BOOT button toggles between paused and moving, and while paused, you can run tests through the Serial Monitor (s, e, d, c). Two lines at the top select the driver (TB6612FNG or DRV8833) and whether a servo is present. First install the ESP32Servo library (module 1.5).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-6-t4-p3"><strong class="text-neutral-100">Goal:</strong> full rover. It starts <strong>paused</strong>: the board’s BOOT button toggles between paused and moving, and while paused, you can run tests through the Serial Monitor (s, e, d, c). Two lines at the top select the driver (TB6612FNG or DRV8833) and whether a servo is present. First install the ESP32Servo library (module 1.5).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">rover-desvia.ino</span></div>
 <pre><code><span class="c">// Obstacle-avoiding rover - Robotics from Zero to Expert, project 1.6</span>
@@ -818,20 +818,20 @@ Estado estado = PARAR;
 <p class="text-neutral-300 text-sm">Wokwi simulates the ESP32, HC-SR04, servo, and button, but not the H-bridge. To test the logic without the robot, connect LEDs (with resistors) to pins 25 and 33 in place of the motors, drag the virtual sensor’s distance control, and watch the states in Serial.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t4-p4">State machines are how real robots organize behavior, from vacuum cleaners to self-driving cars. To add a new behavior (for example, “honk while reversing”), you change just one state without breaking the others. In Track 2, the same idea expands to parallel tasks with FreeRTOS.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t4-p4">State machines are how real robots organize behavior, from vacuum cleaners to self-driving cars. To add a new behavior (for example, “honk while reversing”), you change just one state without breaking the others. In Track 2, the same idea expands to parallel tasks with FreeRTOS.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">State</div><div class="text-xs text-neutral-400">named mode</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Transition</div><div class="text-xs text-neutral-400">condition that changes the mode</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">enum</div><div class="text-xs text-neutral-400">list of names</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">switch + millis</div><div class="text-xs text-neutral-400">one block per state, without blocking</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold pt-1">🩺 Fine-tuning and common problems</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t5-p1">Every first rover needs adjustments: the motors are never identical, the floor changes the friction, and the battery voltage drops with use. That’s what the numbers in the “adjustments” block at the top of the sketch are for. Use the Serial Monitor as a dashboard: it tells you what state the robot was in when the problem occurred.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t5-p1">Every first rover needs adjustments: the motors are never identical, the floor changes the friction, and the battery voltage drops with use. That’s what the numbers in the “adjustments” block at the top of the sketch are for. Use the Serial Monitor as a dashboard: it tells you what state the robot was in when the problem occurred.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
 <thead class="bg-dark-700 text-neutral-200"><tr><th class="p-3 font-semibold">Symptom</th><th class="p-3 font-semibold">Likely cause</th><th class="p-3 font-semibold">Fix</th></tr></thead>
@@ -860,20 +860,20 @@ Estado estado = PARAR;
 </div>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t5-p2">Knowing how to diagnose is the skill that stays with you after the rover goes on the shelf. The sequence “symptom, state in Serial, likely cause, one change, new test” is the same one you’ll use to tune the PID in Track 2 and navigation in Track 4.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t5-p2">Knowing how to diagnose is the skill that stays with you after the rover goes on the shelf. The sequence “symptom, state in Serial, likely cause, one change, new test” is the same one you’ll use to tune the PID in Track 2 and navigation in Track 4.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Compensation</div><div class="text-xs text-neutral-400">balances the motors</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Threshold</div><div class="text-xs text-neutral-400">distance that triggers the stop</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Median</div><div class="text-xs text-neutral-400">ignores erratic readings</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Serial as a dashboard</div><div class="text-xs text-neutral-400">status + numbers</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold pt-1">🚀 Next steps: line, buzzer, and Wi-Fi</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t6-p1">The rover is ready, but the chassis can do much more. Three small upgrades, each adding a new state or sensor, show how the same robot can grow with code and parts, without starting over. Each one also opens a module in Track 2.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t6-p1">The rover is ready, but the chassis can do much more. Three small upgrades, each adding a new state or sensor, show how the same robot can grow with code and parts, without starting over. Each one also opens a module in Track 2.</p>
 <figure class="fig mb-3">
 <svg aria-label="The rover in the center with three branches: infrared sensors lead to line following and the PID in Track 2; a buzzer leads to audible alerts with PWM; the ESP32’s Wi-Fi leads to control from your phone in module 2.1." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs>
@@ -902,12 +902,12 @@ Estado estado = PARAR;
 <p class="text-neutral-300 text-sm">Record a short video of the robot avoiding obstacles, take a photo of the wiring, and save the sketch with your tuning values. Use “My Journey” to mark what you’ve completed and export your progress. This record is the start of your robotics portfolio, and it’s what a teacher asks for in a project-based assessment.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-6-t6-p2">Watching the robot grow in small steps teaches you the way all robotics work: start with a working, tested base, then add things you can verify one at a time. That’s exactly how Track 2 turns this rover into a truly autonomous robot.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-6-t6-p2">Watching the robot grow in small steps teaches you the way all robotics work: start with a working, tested base, then add things you can verify one at a time. That’s exactly how Track 2 turns this rover into a truly autonomous robot.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Expansion</div><div class="text-xs text-neutral-400">one more sensor or state</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Reuse</div><div class="text-xs text-neutral-400">same chassis, new code</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Available pins</div><div class="text-xs text-neutral-400">plan where the next one will fit</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Next level</div><div class="text-xs text-neutral-400">Track 2: autonomous robot</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -945,7 +945,7 @@ Estado estado = PARAR;
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -966,15 +966,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

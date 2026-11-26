@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 5.3 · Braço SO-101 e LeRobot | Robótica do Zero ao Expert</title>
 <meta content="Braço SO-101 com LeRobot: servos Feetech STS3215, IDs e calibraçêo, instalaçêo em ambiente virtual, teleoperaçêo líder/seguidor, câmeras e segurança com braço em movimento." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -74,7 +74,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -91,7 +91,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -132,8 +132,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha5/modulo-5-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha5/modulo-5-3.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-3.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-3.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha5/modulo-5-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha5/modulo-5-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha5/modulo-5-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-3.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-3.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-3.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha5/modulo-5-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha5/modulo-5-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T5 ativa -->
 <nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -144,9 +144,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
@@ -156,21 +156,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a aria-current="page" class="nav-trail text-teal-400 bg-teal-500/10" href="index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Minha jornada</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Aparência" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Aparência" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Aparência</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Escuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sépia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Foco</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fonte</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Leitura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamanho</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Largura</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estreito</button><button data-inema-set-linewidth="68" type="button">Médio</button><button data-inema-set-linewidth="75" type="button">Largo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Entrelinha</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Confortável</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sépia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Foco</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fonte</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamanho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Largura</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button><button data-ARCKHÉ-set-linewidth="68" type="button">Médio</button><button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Entrelinha</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Confortável</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -182,7 +182,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="5-3" data-inema-track="5" id="conteudo">
+<main data-ARCKHÉ-module="5-3" data-ARCKHÉ-track="5" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -204,8 +204,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Par SO-101</div><div class="text-xs text-neutral-400">Hardware</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progresso do módulo 5.3" class="inema-ring" data-inema-meter="modulo:5-3"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:5-3"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
+<div aria-label="Progresso do módulo 5.3" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:5-3"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:5-3"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> tópicos lidos · <span data-ARCKHÉ-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -213,36 +213,36 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice da página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice da página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">Neste módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-1">1. SO-101 e LeRobot</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-2">2. IDs e calibraçêo</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Instalar o LeRobot</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-4">4. Teleoperaçêo</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-5">5. Câmeras e espaço</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-6">6. Segurança</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-1">1. SO-101 e LeRobot</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-2">2. IDs e calibraçêo</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Instalar o LeRobot</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-4">4. Teleoperaçêo</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-5">5. Câmeras e espaço</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-6">6. Segurança</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Conteúdo detalhado</h2>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5 mb-10">
 <h3 class="font-bold text-red-400 mb-2">⚠️ Antes de ligar o braço</h3>
 <p class="text-neutral-300 text-sm">Um braço de servos aperta dedo, derruba copo e pode bater em quem estiver perto. Trabalhe com a mesa livre num raio maior que o alcance do braço, com uma chave na fonte dos servos ao alcance da mêo e sem crianças ou animais na área. O tópico 6 detalha a rotina.</p>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-5-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🤝 O braço SO-101 e o projeto LeRobot</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t1-p1">O <strong class="text-teal-400">LeRobot</strong> é uma biblioteca aberta da Hugging Face, em Python e PyTorch, que junta tudo o que você precisa para ensinar um robô por demonstraçêo: controlar motores, ler câmeras, gravar episódios, treinar políticas e rodá-las no braço real. O <strong class="text-neutral-100">SO-101</strong> é o braço de referência do projeto: seis servos em cada braço, peças que você imprime ou compra prontas e custo de hobby. Com o par líder/seguidor, você mostra a tarefa movendo o líder, e o seguidor repete.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t1-p1">O <strong class="text-teal-400">LeRobot</strong> é uma biblioteca aberta da Hugging Face, em Python e PyTorch, que junta tudo o que você precisa para ensinar um robô por demonstraçêo: controlar motores, ler câmeras, gravar episódios, treinar políticas e rodá-las no braço real. O <strong class="text-neutral-100">SO-101</strong> é o braço de referência do projeto: seis servos em cada braço, peças que você imprime ou compra prontas e custo de hobby. Com o par líder/seguidor, você mostra a tarefa movendo o líder, e o seguidor repete.</p>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-3-t1-p2">Cada articulaçêo que gira é um <strong>grau de liberdade</strong>: o SO-101 tem cinco juntas mais a garra. O <strong>servo serial de barramento</strong> (o STS3215) é um motor com reduçêo, sensor de posiçêo e um pequeno controlador dentro; vários dividem os mesmos fios, e cada um responde só ao seu número (ID). <strong>Teleoperaçêo</strong> é controlar o robô à distância, aqui pelo braço líder. Uma <strong>política</strong> é o programa treinado que decide o movimento a partir das câmeras (módulo 5.4).</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-3-t1-p2">Cada articulaçêo que gira é um <strong>grau de liberdade</strong>: o SO-101 tem cinco juntas mais a garra. O <strong>servo serial de barramento</strong> (o STS3215) é um motor com reduçêo, sensor de posiçêo e um pequeno controlador dentro; vários dividem os mesmos fios, e cada um responde só ao seu número (ID). <strong>Teleoperaçêo</strong> é controlar o robô à distância, aqui pelo braço líder. Uma <strong>política</strong> é o programa treinado que decide o movimento a partir das câmeras (módulo 5.4).</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Par SO-101: à esquerda o braço líder, que você move com a mêo; à direita o braço seguidor, que copia a pose. Ambos com cinco juntas e a garra, ligados ao computador por USB." class="w-full h-auto" role="img" viewbox="0 0 640 320">
@@ -262,7 +262,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-5"><div class="font-semibold mb-1">🔋 Fonte</div><p class="text-sm text-neutral-400">Existem versões do STS3215 para tensões diferentes. Confira a tensêo dos seus servos antes de ligar a fonte do kit.</p></div>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t1-p3">O par SO-101 com o LeRobot é hoje o caminho mais curto e barato entre "tenho um braço" e "o braço aprendeu uma tarefa". Tudo o que você fizer aqui (portas, IDs, calibraçêo) é a base dos módulos 5.4, 5.5 e 5.6.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t1-p3">O par SO-101 com o LeRobot é hoje o caminho mais curto e barato entre "tenho um braço" e "o braço aprendeu uma tarefa". Tudo o que você fizer aqui (portas, IDs, calibraçêo) é a base dos módulos 5.4, 5.5 e 5.6.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Grau de liberdade</div><div class="text-xs text-neutral-400">cada junta que gira</div></div>
@@ -270,19 +270,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">STS3215</div><div class="text-xs text-neutral-400">servo serial com sensor</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">LeRobot</div><div class="text-xs text-neutral-400">do motor à política</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-5-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🔧 Montar, configurar IDs e calibrar servos</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t2-p1">Todo STS3215 sai de fábrica com o mesmo ID. Como os seis servos de um braço dividem os mesmos fios, cada um precisa de um <strong class="text-teal-400">ID diferente</strong> antes da montagem final: do 1, na base, ao 6, na garra. Depois de montado, a <strong class="text-teal-400">calibraçêo</strong> ensina ao software onde fica o meio e os extremos de cada junta, para que líder e seguidor falem a mesma "língua" de posiçêo.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t2-p1">Todo STS3215 sai de fábrica com o mesmo ID. Como os seis servos de um braço dividem os mesmos fios, cada um precisa de um <strong class="text-teal-400">ID diferente</strong> antes da montagem final: do 1, na base, ao 6, na garra. Depois de montado, a <strong class="text-teal-400">calibraçêo</strong> ensina ao software onde fica o meio e os extremos de cada junta, para que líder e seguidor falem a mesma "língua" de posiçêo.</p>
 <figure class="fig mb-3">
 <svg aria-label="Barramento serial: computador ligado por USB à placa adaptadora, que alimenta e conversa com seis servos em corrente, IDs 1 a 6: base, ombro, cotovelo, punho, giro do punho e garra." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><pattern height="32" id="m53-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern></defs><rect fill="url(#m53-grid2)" height="250" width="640"></rect><path d="M110,100 L610,100" opacity="0.8" stroke="#2dd4bf" stroke-width="3"></path><g font-family="Inter,sans-serif" text-anchor="middle">
@@ -294,7 +294,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Como ler:</strong> a linha teal é o barramento, um fio de dados mais alimentaçêo que passa por todos os servos em corrente. O número em cada caixa é o ID; embaixo, a junta correspondente. Se dois servos tiverem o mesmo ID, ambos respondem juntos e o braço enlouquece: por isso a configuraçêo é feita um a um.</p>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-3-t2-p2">Os comandos abaixo usam o LeRobot, que você instala no tópico 3. Se ainda nêo instalou, leia este tópico para entender a ordem, faça o tópico 3 e volte. A <strong>porta</strong> é o nome que o sistema dá ao cabo USB de cada braço: <span class="font-mono text-xs">/dev/ttyACM0</span> no Linux, <span class="font-mono text-xs">/dev/tty.usbmodem...</span> no macOS, <span class="font-mono text-xs">COM5</span> no Windows.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-3-t2-p2">Os comandos abaixo usam o LeRobot, que você instala no tópico 3. Se ainda nêo instalou, leia este tópico para entender a ordem, faça o tópico 3 e volte. A <strong>porta</strong> é o nome que o sistema dá ao cabo USB de cada braço: <span class="font-mono text-xs">/dev/ttyACM0</span> no Linux, <span class="font-mono text-xs">/dev/tty.usbmodem...</span> no macOS, <span class="font-mono text-xs">COM5</span> no Windows.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-4">Passo a passo</h3>
 <div class="space-y-4 mb-6">
@@ -303,7 +303,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Monte os braços</h4><p class="text-neutral-300 text-sm">Siga o guia de montagem oficial do SO-101, junta por junta, com os IDs na posiçêo certa. Nêo aperte demais os parafusos em plástico impresso.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Calibre o seguidor e o líder</h4><p class="text-neutral-300 text-sm"><span class="font-mono text-xs">lerobot-calibrate</span> pede para pôr o braço no meio do curso e depois mover cada junta de um extremo ao outro. Siga as instruções da tela; o resultado fica salvo com o <span class="font-mono text-xs">id</span> que você der ao braço.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-3-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> os comandos dos passos 1, 2 e 4, na sintaxe que rodou no guia INEMA robotica-real2sim com o LeRobot 0.6.1 (out/2026). As flags mudam entre versões: confira com <span class="font-mono text-xs">--help</span> e na doc atual.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-3-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> os comandos dos passos 1, 2 e 4, na sintaxe que rodou no guia ARCKHÉ robotica-real2sim com o LeRobot 0.6.1 (out/2026). As flags mudam entre versões: confira com <span class="font-mono text-xs">--help</span> e na doc atual.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code>source ~/lerobot-env/bin/activate        <span class="c"># o ambiente do tópico 3</span>
@@ -335,7 +335,7 @@ lerobot-calibrate --teleop.type=so101_leader  --teleop.port=/dev/ttyACM1 --teleo
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Como ler:</strong> o arco cinza é o giro que o servo consegue fazer; o teal é o que a montagem permite antes de uma peça bater na outra. A calibraçêo mede o teal e o meio (linha ciano). Com isso, "50% do cotovelo" significa a mesma pose no líder e no seguidor, mesmo que os servos tenham sido montados em ângulos diferentes.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t2-p4">Quase todo problema de braço que "treme", "vai para o lado errado" ou "nêo copia direito" vem de ID trocado ou calibraçêo ruim. Fazer essa etapa com calma poupa horas de busca de defeito no treino do módulo 5.4.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t2-p4">Quase todo problema de braço que "treme", "vai para o lado errado" ou "nêo copia direito" vem de ID trocado ou calibraçêo ruim. Fazer essa etapa com calma poupa horas de busca de defeito no treino do módulo 5.4.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">ID do servo</div><div class="text-xs text-neutral-400">1 base … 6 garra</div></div>
@@ -343,19 +343,19 @@ lerobot-calibrate --teleop.type=so101_leader  --teleop.port=/dev/ttyACM1 --teleo
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Calibraçêo</div><div class="text-xs text-neutral-400">mínimo, meio, máximo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">--robot.id</div><div class="text-xs text-neutral-400">nome do arquivo salvo</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-5-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🐍 Instalar o LeRobot (Python)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t3-p1">O LeRobot é instalado pelo <span class="font-mono text-xs">pip</span>, dentro de um <strong class="text-teal-400">ambiente virtual</strong> só dele (ele traz o PyTorch, que é grande e tem versões próprias). O extra <span class="font-mono text-xs">feetech</span> instala o suporte aos servos do SO-101; para treinar no 5.4 você vai precisar de mais extras. A documentaçêo oficial também mostra a instalaçêo com conda e o <span class="font-mono text-xs">ffmpeg</span> (usado para gravar vídeo dos episódios). Os nomes dos extras e a versêo de Python exigida mudam: confira a página de instalaçêo antes de começar.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t3-p1">O LeRobot é instalado pelo <span class="font-mono text-xs">pip</span>, dentro de um <strong class="text-teal-400">ambiente virtual</strong> só dele (ele traz o PyTorch, que é grande e tem versões próprias). O extra <span class="font-mono text-xs">feetech</span> instala o suporte aos servos do SO-101; para treinar no 5.4 você vai precisar de mais extras. A documentaçêo oficial também mostra a instalaçêo com conda e o <span class="font-mono text-xs">ffmpeg</span> (usado para gravar vídeo dos episódios). Os nomes dos extras e a versêo de Python exigida mudam: confira a página de instalaçêo antes de começar.</p>
 <p class="text-sm text-neutral-300 mb-3"><strong class="text-neutral-100">Objetivo:</strong> criar o ambiente, instalar o LeRobot com suporte aos servos Feetech e liberar a porta USB.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal (Linux / Pi / macOS)</span></div>
@@ -396,11 +396,11 @@ sudo usermod -aG dialout $USER</code></pre>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2">💡 Veja também (projetos INEMA)</h3>
-<p class="text-neutral-300 text-sm">O guia <a class="text-sky-400 hover:text-sky-300 underline" href="https://inematds.github.io/robotica-so101/guia/" rel="noopener" target="_blank">robotica-so101</a> monta o gêmeo do SO-101 na simulaçêo, e o <a class="text-sky-400 hover:text-sky-300 underline" href="https://inematds.github.io/robotica-real2sim/guia/" rel="noopener" target="_blank">robotica-real2sim</a> transforma a foto da mesa numa cena que treina o robô, com um capítulo sobre o braço real. Os comandos deste módulo foram conferidos nesses guias.</p>
+<h3 class="text-lg font-semibold text-primary mb-2">💡 Veja também (projetos ARCKHÉ)</h3>
+<p class="text-neutral-300 text-sm">O guia <a class="text-sky-400 hover:text-sky-300 underline" href="https://linnoff88-dev.github.io/arckhe-/guia/" rel="noopener" target="_blank">robotica-so101</a> monta o gêmeo do SO-101 na simulaçêo, e o <a class="text-sky-400 hover:text-sky-300 underline" href="https://linnoff88-dev.github.io/arckhe-/guia/" rel="noopener" target="_blank">robotica-real2sim</a> transforma a foto da mesa numa cena que treina o robô, com um capítulo sobre o braço real. Os comandos deste módulo foram conferidos nesses guias.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t3-p2">Bibliotecas de IA para robôs mudam rápido. Saber isolar a instalaçêo, conferir a versêo e ler o <span class="font-mono text-xs">--help</span> é o que separa um projeto que roda de novo daqui a seis meses de um que quebra na primeira atualizaçêo.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t3-p2">Bibliotecas de IA para robôs mudam rápido. Saber isolar a instalaçêo, conferir a versêo e ler o <span class="font-mono text-xs">--help</span> é o que separa um projeto que roda de novo daqui a seis meses de um que quebra na primeira atualizaçêo.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">venv</div><div class="text-xs text-neutral-400">instalaçêo isolada</div></div>
@@ -408,19 +408,19 @@ sudo usermod -aG dialout $USER</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">dialout</div><div class="text-xs text-neutral-400">acesso à porta USB</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Fixar versêo</div><div class="text-xs text-neutral-400">projeto reproduzível</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-5-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🎮 Teleoperaçêo líder/seguidor</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t4-p1">Na teleoperaçêo, o computador repete um laço curto: lê a posiçêo das seis juntas do líder, converte pela calibraçêo e manda as mesmas posições como alvo para o seguidor. É a mesma coisa que vai acontecer na gravaçêo de demonstrações do módulo 5.4, só que sem salvar nada. Por isso, antes de gravar, treine a mêo aqui: movimentos suaves, sem trancos, sempre dentro da área livre.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t4-p1">Na teleoperaçêo, o computador repete um laço curto: lê a posiçêo das seis juntas do líder, converte pela calibraçêo e manda as mesmas posições como alvo para o seguidor. É a mesma coisa que vai acontecer na gravaçêo de demonstrações do módulo 5.4, só que sem salvar nada. Por isso, antes de gravar, treine a mêo aqui: movimentos suaves, sem trancos, sempre dentro da área livre.</p>
 <figure class="fig mb-3">
 <svg aria-label="Laço de teleoperaçêo: ler as posições do líder, converter pela calibraçêo, enviar como alvo ao seguidor e repetir várias dezenas de vezes por segundo." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs><pattern height="32" id="m53-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern><marker id="m53-ah4" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#2dd4bf"></path></marker><marker id="m53-ah4c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
@@ -430,7 +430,7 @@ sudo usermod -aG dialout $USER</code></pre>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Como ler:</strong> siga as setas teal da esquerda para a direita e volte pela ciano tracejada: é um ciclo sem fim enquanto o comando roda. Se o seguidor parece "atrasado", o ciclo está lento (cabo, computador ocupado ou câmera pesada); se ele vai para o lado errado, o problema está na caixa do meio, a calibraçêo.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-3-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> a primeira teleoperaçêo, sem câmeras. Use as portas e os <span class="font-mono text-xs">id</span> do tópico 2. Antes de apertar Enter, ponha o líder numa pose parecida com a do seguidor: na largada, o seguidor corre para a pose do líder.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-3-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> a primeira teleoperaçêo, sem câmeras. Use as portas e os <span class="font-mono text-xs">id</span> do tópico 2. Antes de apertar Enter, ponha o líder numa pose parecida com a do seguidor: na largada, o seguidor corre para a pose do líder.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code>lerobot-teleoperate \
@@ -465,7 +465,7 @@ sudo usermod -aG dialout $USER</code></pre>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t4-p3">A política do módulo 5.4 aprende a imitar exatamente o que você faz na teleoperaçêo, inclusive os trancos e as hesitações. Uma mêo calma e repetitiva aqui vale mais do que um modelo maior depois.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t4-p3">A política do módulo 5.4 aprende a imitar exatamente o que você faz na teleoperaçêo, inclusive os trancos e as hesitações. Uma mêo calma e repetitiva aqui vale mais do que um modelo maior depois.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Laço de controle</div><div class="text-xs text-neutral-400">ler, converter, mover</div></div>
@@ -473,19 +473,19 @@ sudo usermod -aG dialout $USER</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Pose inicial</div><div class="text-xs text-neutral-400">líder parecido com seguidor</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Demonstraçêo</div><div class="text-xs text-neutral-400">o que a política imita</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-5-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">📷 Câmeras e espaço de trabalho</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t5-p1">As políticas do módulo 5.4 enxergam pelas câmeras, entêo o cenário precisa ser estável: <strong class="text-neutral-100">câmeras fixas</strong>, <strong class="text-neutral-100">luz constante</strong> e <strong class="text-neutral-100">fundo simples</strong>. O arranjo comum usa duas câmeras USB: uma de frente (ou de cima), que vê a mesa toda, e outra no punho ou ao lado, que vê a garra de perto. O que mudar entre a gravaçêo e o uso (a lâmpada, a toalha da mesa, o ângulo da câmera) confunde a política.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t5-p1">As políticas do módulo 5.4 enxergam pelas câmeras, entêo o cenário precisa ser estável: <strong class="text-neutral-100">câmeras fixas</strong>, <strong class="text-neutral-100">luz constante</strong> e <strong class="text-neutral-100">fundo simples</strong>. O arranjo comum usa duas câmeras USB: uma de frente (ou de cima), que vê a mesa toda, e outra no punho ou ao lado, que vê a garra de perto. O que mudar entre a gravaçêo e o uso (a lâmpada, a toalha da mesa, o ângulo da câmera) confunde a política.</p>
 <figure class="fig mb-3">
 <svg aria-label="Vista de cima do espaço de trabalho: o braço na borda da mesa, o alcance em semicírculo, os objetos dentro dele, uma câmera de frente e outra lateral, uma faixa de área livre ao redor e a chave da fonte ao alcance da mêo." class="w-full h-auto" role="img" viewbox="0 0 640 310">
 <defs><pattern height="32" id="m53-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern><filter height="180%" id="m53-glow5" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
@@ -513,7 +513,7 @@ lerobot-teleoperate \
 <p class="text-neutral-300 text-sm">Cole fita na mesa marcando a base do braço, o pé de cada câmera e a posiçêo inicial dos objetos. Tire uma foto do arranjo. Quando for gravar no módulo 5.4 (ou alguém mexer na bancada), você recoloca tudo no mesmo lugar em um minuto.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t5-p2">Em aprendizado por demonstraçêo, a câmera é o sensor principal. Um espaço de trabalho repetível faz a diferença entre uma política que acerta quase sempre e uma que só funciona na tarde em que foi gravada.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t5-p2">Em aprendizado por demonstraçêo, a câmera é o sensor principal. Um espaço de trabalho repetível faz a diferença entre uma política que acerta quase sempre e uma que só funciona na tarde em que foi gravada.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Câmera fixa</div><div class="text-xs text-neutral-400">mesmo ângulo sempre</div></div>
@@ -521,19 +521,19 @@ lerobot-teleoperate \
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Alcance</div><div class="text-xs text-neutral-400">onde o braço chega</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Luz constante</div><div class="text-xs text-neutral-400">mesma cena para a IA</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-5-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🛑 Segurança com braço em movimento</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t6-p1">O SO-101 é pequeno, mas tem força para prender um dedo na garra, derrubar um copo de água no notebook ou bater no rosto de quem se debruça sobre a mesa. Os riscos crescem quando uma política treinada, e nêo a sua mêo, está no controle (módulo 5.4): ela pode fazer um movimento que você nêo esperava. A regra é a do módulo 5.1: <strong class="text-neutral-100">a parada nêo depende do software</strong>. Uma chave em série com a fonte dos servos, ao alcance da mêo, corta a força na hora. Ao cortar, o braço perde a sustentaçêo e cai sobre a mesa, por isso nada frágil embaixo dele.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t6-p1">O SO-101 é pequeno, mas tem força para prender um dedo na garra, derrubar um copo de água no notebook ou bater no rosto de quem se debruça sobre a mesa. Os riscos crescem quando uma política treinada, e nêo a sua mêo, está no controle (módulo 5.4): ela pode fazer um movimento que você nêo esperava. A regra é a do módulo 5.1: <strong class="text-neutral-100">a parada nêo depende do software</strong>. Uma chave em série com a fonte dos servos, ao alcance da mêo, corta a força na hora. Ao cortar, o braço perde a sustentaçêo e cai sobre a mesa, por isso nada frágil embaixo dele.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-4">Rotina antes de cada sessêo</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Limpe a área</h4><p class="text-neutral-300 text-sm">Nada além dos objetos da tarefa dentro do alcance; líquidos, ferramentas e notebook fora da mesa do braço.</p></div></div>
@@ -562,10 +562,10 @@ lerobot-teleoperate \
 </div>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-3-t6-p2"><strong>Torque</strong> é a força de giro do servo. Com torque ligado, a junta segura a posiçêo e resiste se você empurrar; com torque desligado, ela fica solta. Ponto de <strong>esmagamento</strong> é qualquer lugar onde duas peças se aproximam ao mover (a garra, o cotovelo dobrando): é onde dedos se machucam.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-3-t6-p2"><strong>Torque</strong> é a força de giro do servo. Com torque ligado, a junta segura a posiçêo e resiste se você empurrar; com torque desligado, ela fica solta. Ponto de <strong>esmagamento</strong> é qualquer lugar onde duas peças se aproximam ao mover (a garra, o cotovelo dobrando): é onde dedos se machucam.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-3-t6-p3">Hábitos de segurança criados com um braço pequeno sêo os mesmos que a indústria usa com braços grandes: área demarcada, parada física, teste antes de rodar. Quem leva o braço para uma escola ou feira precisa deles desde o primeiro dia.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-3-t6-p3">Hábitos de segurança criados com um braço pequeno sêo os mesmos que a indústria usa com braços grandes: área demarcada, parada física, teste antes de rodar. Quem leva o braço para uma escola ou feira precisa deles desde o primeiro dia.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Chave na fonte</div><div class="text-xs text-neutral-400">parada física</div></div>
@@ -573,8 +573,8 @@ lerobot-teleoperate \
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Esmagamento</div><div class="text-xs text-neutral-400">onde o dedo prende</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Área livre</div><div class="text-xs text-neutral-400">além do alcance</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -593,8 +593,8 @@ lerobot-teleoperate \
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://huggingface.co/docs/lerobot" rel="noopener" target="_blank">Documentaçêo do LeRobot</a> <span class="text-neutral-500">— instalaçêo, SO-101, comandos atuais</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/huggingface/lerobot" rel="noopener" target="_blank">LeRobot no GitHub</a> <span class="text-neutral-500">— código, versões e notas de mudança</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/TheRobotStudio/SO-ARM100" rel="noopener" target="_blank">SO-ARM100 / SO-101 (TheRobotStudio)</a> <span class="text-neutral-500">— arquivos de impressêo e lista de peças</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://inematds.github.io/robotica-so101/guia/" rel="noopener" target="_blank">Veja também: robotica-so101 (INEMA)</a> <span class="text-neutral-500">— gêmeo do SO-101 na simulaçêo</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://inematds.github.io/robotica-real2sim/guia/" rel="noopener" target="_blank">Veja também: robotica-real2sim (INEMA)</a> <span class="text-neutral-500">— foto da mesa vira simulaçêo que treina o robô</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://linnoff88-dev.github.io/arckhe-/guia/" rel="noopener" target="_blank">Veja também: robotica-so101 (ARCKHÉ)</a> <span class="text-neutral-500">— gêmeo do SO-101 na simulaçêo</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://linnoff88-dev.github.io/arckhe-/guia/" rel="noopener" target="_blank">Veja também: robotica-real2sim (ARCKHÉ)</a> <span class="text-neutral-500">— foto da mesa vira simulaçêo que treina o robô</span></li>
 </ul>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6 border border-dark-600">
 <h3 class="font-semibold text-teal-400 mb-1">Próximo módulo</h3>
@@ -612,7 +612,7 @@ lerobot-teleoperate \
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -633,15 +633,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

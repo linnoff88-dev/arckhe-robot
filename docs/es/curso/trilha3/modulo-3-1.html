@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 3.1 · Raspberry Pi 5 y Linux | Robótica desde cero hasta nivel experto</title>
 <meta content="Raspberry Pi 5 en el robot: Raspberry Pi OS 64-bit (Trixie) sin monitor, SSH, terminal de Linux, Python con venv, GPIO con gpiozero y cuidados con 3,3 V, la energía y el calor." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha3/modulo-3-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha3/modulo-3-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha3/modulo-3-1.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha3/modulo-3-1.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha3/modulo-3-1.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha3/modulo-3-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha3/modulo-3-1.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-1.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha3/modulo-3-1.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T3 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="3-1" data-inema-track="3" id="conteudo">
+<main data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Pi 5</div><div class="text-xs text-neutral-400">Hardware</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 3.1" class="inema-ring" data-inema-meter="modulo:3-1"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:3-1"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 3.1" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:3-1"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:3-1"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-1">1. Por qué una computadora</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-2">2. Preparar el Pi 5</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-3">3. Terminal esencial</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-4">4. Python con venv</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-5">5. GPIO y 3,3 V</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-6">6. Alimentación y calor</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-1">1. Por qué una computadora</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-2">2. Preparar el Pi 5</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-3">3. Terminal esencial</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-4">4. Python con venv</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-5">5. GPIO y 3,3 V</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-6">6. Alimentación y calor</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🧠 Por qué poner una computadora en el robot</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t1-p1">Una imagen de cámara de 640 × 480 tiene más de <strong class="text-neutral-100">900 mil números</strong> (tres colores por píxel), y llegan decenas por segundo. El ESP32 tiene memoria para guardar solo algunas de esas imágenes y no puede ejecutar las bibliotecas de visión que vas a usar. El <strong class="text-purple-400">Raspberry Pi 5</strong> es una computadora completa del tamaño de una tarjeta de crédito: procesador de cuatro núcleos, gigabytes de memoria, sistema Linux, Python y OpenCV. Se encarga de ver y decidir; el ESP32 sigue controlando los motores.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t1-p1">Una imagen de cámara de 640 × 480 tiene más de <strong class="text-neutral-100">900 mil números</strong> (tres colores por píxel), y llegan decenas por segundo. El ESP32 tiene memoria para guardar solo algunas de esas imágenes y no puede ejecutar las bibliotecas de visión que vas a usar. El <strong class="text-purple-400">Raspberry Pi 5</strong> es una computadora completa del tamaño de una tarjeta de crédito: procesador de cuatro núcleos, gigabytes de memoria, sistema Linux, Python y OpenCV. Se encarga de ver y decidir; el ESP32 sigue controlando los motores.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-1-t1-p2">Un <strong>sistema operativo</strong> es el programa que administra la computadora y ejecuta los demás programas (Windows, macOS y Linux son ejemplos). <strong>Linux</strong> es un sistema abierto y gratuito; <strong>Raspberry Pi OS</strong> es la versión de Linux hecha para el Pi. <strong>Tiempo real</strong> significa responder siempre dentro de un plazo fijo, como «corregir el motor cada 10 ms»: el microcontrolador lo garantiza; Linux no, porque reparte el procesador entre muchos programas.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-1-t1-p2">Un <strong>sistema operativo</strong> es el programa que administra la computadora y ejecuta los demás programas (Windows, macOS y Linux son ejemplos). <strong>Linux</strong> es un sistema abierto y gratuito; <strong>Raspberry Pi OS</strong> es la versión de Linux hecha para el Pi. <strong>Tiempo real</strong> significa responder siempre dentro de un plazo fijo, como «corregir el motor cada 10 ms»: el microcontrolador lo garantiza; Linux no, porque reparte el procesador entre muchos programas.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="División del trabajo en el robot: la cámara envía imágenes al Raspberry Pi 5, que ejecuta Linux, Python y OpenCV y toma decisiones; el Pi envía comandos breves al ESP32, que controla los motores y sensores en tiempo real." class="w-full h-auto" role="img" viewbox="0 0 640 290">
@@ -466,25 +466,25 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t1-p3">Saber qué hace bien cada placa evita los dos errores clásicos de esta etapa: intentar hacer visión en el microcontrolador (no tiene capacidad suficiente) y conectar un motor directamente al Pi (vibra, se retrasa y a veces quema un pin). El Pi 4 todavía sirve para lo básico de este módulo; para usar una cámara con un detector de objetos, el Pi 5 es la opción adecuada.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t1-p3">Saber qué hace bien cada placa evita los dos errores clásicos de esta etapa: intentar hacer visión en el microcontrolador (no tiene capacidad suficiente) y conectar un motor directamente al Pi (vibra, se retrasa y a veces quema un pin). El Pi 4 todavía sirve para lo básico de este módulo; para usar una cámara con un detector de objetos, el Pi 5 es la opción adecuada.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Computadora de placa única</div><div class="text-xs text-neutral-400">PC completa en una placa</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Linux</div><div class="text-xs text-neutral-400">sistema abierto del Pi</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Tiempo real</div><div class="text-xs text-neutral-400">plazo garantizado: ESP32</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">División del trabajo</div><div class="text-xs text-neutral-400">El Pi piensa, el ESP32 actúa</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">💾 Preparar el Pi 5 sin monitor</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t2-p1">Dentro del robot, el Pi no tendrá pantalla ni teclado. Por eso lo preparas en modo <strong class="text-neutral-100">«headless»</strong> (sin cabeza): grabas el sistema en la tarjeta con <strong class="text-purple-400">Raspberry Pi Imager</strong>, y dejas configurados el nombre, el usuario, el Wi-Fi y SSH; después accedes a todo por la red desde tu computadora. El sistema es <strong class="text-neutral-100">Raspberry Pi OS 64-bit</strong>, actualmente basado en Debian «Trixie». Para un robot, la versión <strong class="text-neutral-100">Lite</strong> (sin entorno de escritorio) es más liviana; si prefieres ver un entorno de escritorio al principio, usa la versión completa.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t2-p1">Dentro del robot, el Pi no tendrá pantalla ni teclado. Por eso lo preparas en modo <strong class="text-neutral-100">«headless»</strong> (sin cabeza): grabas el sistema en la tarjeta con <strong class="text-purple-400">Raspberry Pi Imager</strong>, y dejas configurados el nombre, el usuario, el Wi-Fi y SSH; después accedes a todo por la red desde tu computadora. El sistema es <strong class="text-neutral-100">Raspberry Pi OS 64-bit</strong>, actualmente basado en Debian «Trixie». Para un robot, la versión <strong class="text-neutral-100">Lite</strong> (sin entorno de escritorio) es más liviana; si prefieres ver un entorno de escritorio al principio, usa la versión completa.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-1-t2-p2"><strong>SSH</strong> es una forma segura de abrir la terminal desde otra computadora a través de la red: escribes en tu laptop y los comandos se ejecutan en el Pi. El <strong>hostname</strong> es el nombre del Pi en la red (por ejemplo, <span class="font-mono text-xs">robo</span>); con él puedes encontrarlo como <span class="font-mono text-xs">robo.local</span> sin necesidad de conocer la dirección IP.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-1-t2-p2"><strong>SSH</strong> es una forma segura de abrir la terminal desde otra computadora a través de la red: escribes en tu laptop y los comandos se ejecutan en el Pi. El <strong>hostname</strong> es el nombre del Pi en la red (por ejemplo, <span class="font-mono text-xs">robo</span>); con él puedes encontrarlo como <span class="font-mono text-xs">robo.local</span> sin necesidad de conocer la dirección IP.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Flujo de preparación: en la computadora, Raspberry Pi Imager graba el sistema en la tarjeta con Wi-Fi y SSH; la tarjeta va al Pi 5, que se enciende y se conecta a la red; la computadora accede al Pi por SSH." class="w-full h-auto" role="img" viewbox="0 0 640 250">
@@ -509,7 +509,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Personaliza antes de grabar</h4><p class="text-neutral-300 text-sm">En la pantalla de personalización, define el hostname <span class="font-mono text-xs">robo</span>, un usuario y una contraseña tuyos, el Wi-Fi (nombre y contraseña, país BR) y activa SSH. Graba y espera a que termine la verificación.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Enciende y conecta</h4><p class="text-neutral-300 text-sm">Coloca la tarjeta en el Pi, conecta la fuente oficial de 27 W y espera a que el LED verde deje de parpadear intensamente. En la terminal de tu computadora (en Windows, PowerShell ya incluye SSH), ejecuta el bloque de abajo.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-1-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> entrar al Pi por la red y dejar el sistema actualizado. Cambia <span class="font-mono text-xs">&lt;tu_usuario&gt;</span> por el usuario que creaste en Imager.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-1-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> entrar al Pi por la red y dejar el sistema actualizado. Cambia <span class="font-mono text-xs">&lt;tu_usuario&gt;</span> por el usuario que creaste en Imager.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">en tu computadora → después en el Pi</span></div>
 <pre><code><span class="c"># 1) En TU computadora: entrar al Pi (la primera vez, responde "yes")</span>
@@ -536,25 +536,25 @@ sudo reboot</code></pre>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t2-p4">Un Pi preparado correctamente se conecta al robot y aparece en la red por sí solo. Configurar todo en Imager te ahorra el monitor, el teclado y los intentos de editar archivos de configuración a mano, donde muchas personas se traban al principio.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t2-p4">Un Pi preparado correctamente se conecta al robot y aparece en la red por sí solo. Configurar todo en Imager te ahorra el monitor, el teclado y los intentos de editar archivos de configuración a mano, donde muchas personas se traban al principio.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Headless</div><div class="text-xs text-neutral-400">sin pantalla, a través de la red</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Pi Imager</div><div class="text-xs text-neutral-400">graba y personaliza</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">SSH</div><div class="text-xs text-neutral-400">terminal remoto seguro</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">apt</div><div class="text-xs text-neutral-400">instala y actualiza</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">⌨️ Terminal Linux esencial</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t3-p1">En el robot, casi siempre te comunicarás con el Pi por medio de la <strong class="text-purple-400">terminal</strong>: una línea de texto donde cada comando es una palabra corta seguida de opciones. No necesitas memorizar decenas de comandos. Con unos quince puedes recorrer las carpetas, editar el código, instalar paquetes y descubrir por qué algo dejó de funcionar.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t3-p1">En el robot, casi siempre te comunicarás con el Pi por medio de la <strong class="text-purple-400">terminal</strong>: una línea de texto donde cada comando es una palabra corta seguida de opciones. No necesitas memorizar decenas de comandos. Con unos quince puedes recorrer las carpetas, editar el código, instalar paquetes y descubrir por qué algo dejó de funcionar.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-1-t3-p2">En Linux, todo está en un árbol de <strong>carpetas</strong> que empieza en <span class="font-mono text-xs">/</span> (la raíz). Tu carpeta personal es <span class="font-mono text-xs">/home/&lt;tu_usuario&gt;</span>, abreviada como <span class="font-mono text-xs">~</span>. <strong>sudo</strong> ("hazlo como administrador") es necesario para modificar el sistema, por ejemplo, para instalar programas. Úsalo solo cuando el comando lo pida.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-1-t3-p2">En Linux, todo está en un árbol de <strong>carpetas</strong> que empieza en <span class="font-mono text-xs">/</span> (la raíz). Tu carpeta personal es <span class="font-mono text-xs">/home/&lt;tu_usuario&gt;</span>, abreviada como <span class="font-mono text-xs">~</span>. <strong>sudo</strong> ("hazlo como administrador") es necesario para modificar el sistema, por ejemplo, para instalar programas. Úsalo solo cuando el comando lo pida.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Árbol de carpetas de Linux: la raíz contiene home, etc y dev; dentro de home está tu carpeta personal, con la carpeta robo, que guarda el entorno venv y los scripts del curso." class="w-full h-auto" role="img" viewbox="0 0 640 250">
@@ -591,7 +591,7 @@ sudo reboot</code></pre>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-1-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> crear la carpeta del curso, escribir un archivo, comprobar el espacio libre y apagar el Pi de forma segura.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-1-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> crear la carpeta del curso, escribir un archivo, comprobar el espacio libre y apagar el Pi de forma segura.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal del Pi</span></div>
 <pre><code>mkdir -p ~/robo &amp;&amp; cd ~/robo        <span class="c"># crea la carpeta (si no existe) y entra en ella</span>
@@ -618,25 +618,25 @@ sudo shutdown -h now</code></pre>
 <p class="text-neutral-300 text-sm">Si <span class="font-mono">nano</span> te resulta incómodo, abre la carpeta del Pi directamente en tu editor: VS Code con la extensión "Remote - SSH" edita los archivos del Pi como si fueran locales. La terminal sigue siendo el lugar para iniciar y detener el robot.</p>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t3-p4">Todo lo demás de la ruta (cámara, YOLO26, comunicación con el ESP32) y la Ruta 4 completa (ROS 2) se hacen en la terminal. Quienes dominan estos comandos resuelven por su cuenta situaciones como "se llenó la tarjeta", "el programa se trabó" y "dónde guardé ese archivo".</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t3-p4">Todo lo demás de la ruta (cámara, YOLO26, comunicación con el ESP32) y la Ruta 4 completa (ROS 2) se hacen en la terminal. Quienes dominan estos comandos resuelven por su cuenta situaciones como "se llenó la tarjeta", "el programa se trabó" y "dónde guardé ese archivo".</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Carpeta personal ~</div><div class="text-xs text-neutral-400">donde están tus archivos</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">sudo</div><div class="text-xs text-neutral-400">solo para modificar el sistema</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Ctrl+C</div><div class="text-xs text-neutral-400">para el programa</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">shutdown</div><div class="text-xs text-neutral-400">apagar sin corromper</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🐍 Python con entorno virtual</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t4-p1">Si intentas <span class="font-mono text-xs">pip install</span> directamente en Raspberry Pi OS, verás el error <span class="font-mono text-xs">externally-managed-environment</span>. No es un defecto: el sistema protege el Python que usa. La solución correcta es crear un <strong class="text-purple-400">entorno virtual</strong> (venv) para el robot. Un detalle importante en el Pi: crea el venv con <span class="font-mono text-xs">--system-site-packages</span>, para que pueda ver las bibliotecas instaladas por el sistema, como <span class="font-mono text-xs">picamera2</span> (cámara) y <span class="font-mono text-xs">gpiozero</span> (pines).</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t4-p1">Si intentas <span class="font-mono text-xs">pip install</span> directamente en Raspberry Pi OS, verás el error <span class="font-mono text-xs">externally-managed-environment</span>. No es un defecto: el sistema protege el Python que usa. La solución correcta es crear un <strong class="text-purple-400">entorno virtual</strong> (venv) para el robot. Un detalle importante en el Pi: crea el venv con <span class="font-mono text-xs">--system-site-packages</span>, para que pueda ver las bibliotecas instaladas por el sistema, como <span class="font-mono text-xs">picamera2</span> (cámara) y <span class="font-mono text-xs">gpiozero</span> (pines).</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-1-t4-p2">Un <strong>paquete</strong> es una biblioteca de Python lista para usar (OpenCV, Ultralytics). <strong>pip</strong> es el instalador de paquetes de Python; <strong>apt</strong> es el instalador del sistema. Un <strong>entorno virtual</strong> es una carpeta con un Python solo para ti: lo que instales allí no desordena el sistema y, si algo sale mal, borras la carpeta y la creas de nuevo.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-1-t4-p2">Un <strong>paquete</strong> es una biblioteca de Python lista para usar (OpenCV, Ultralytics). <strong>pip</strong> es el instalador de paquetes de Python; <strong>apt</strong> es el instalador del sistema. Un <strong>entorno virtual</strong> es una carpeta con un Python solo para ti: lo que instales allí no desordena el sistema y, si algo sale mal, borras la carpeta y la creas de nuevo.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Capas de Python en el Pi: abajo está el Python del sistema con picamera2 y gpiozero instalados mediante apt; arriba, el venv del robot, que puede ver estas bibliotecas gracias a la opción system-site-packages y recibe opencv y ultralytics mediante pip." class="w-full h-auto" role="img" viewbox="0 0 640 260">
@@ -656,7 +656,7 @@ sudo shutdown -h now</code></pre>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Cómo leer:</strong> el venv (morado) se superpone al Python del sistema (cian). La flecha muestra que, con la opción <span class="font-mono">--system-site-packages</span>, el venv "mira hacia abajo" y encuentra la cámara y los pines; sin ella, <span class="font-mono">import picamera2</span> falla dentro del venv.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-1-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> crear el venv del curso, activarlo, instalar un paquete y comprobar que puede ver las bibliotecas del sistema.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-1-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> crear el venv del curso, activarlo, instalar un paquete y comprobar que puede ver las bibliotecas del sistema.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal del Pi</span></div>
 <pre><code><span class="c"># Crear el entorno (solo una vez)</span>
@@ -703,25 +703,25 @@ deactivate</code></pre>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t4-p4">OpenCV, Ultralytics y pyserial, que usarás en los próximos módulos, se instalan todos en este venv. Hacerlo bien ahora evita el problema más común de visión en el Pi: «la cámara funciona en la terminal, pero mi script no encuentra la biblioteca».</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t4-p4">OpenCV, Ultralytics y pyserial, que usarás en los próximos módulos, se instalan todos en este venv. Hacerlo bien ahora evita el problema más común de visión en el Pi: «la cámara funciona en la terminal, pero mi script no encuentra la biblioteca».</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">venv</div><div class="text-xs text-neutral-400">Python aislado en una carpeta</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">pip x apt</div><div class="text-xs text-neutral-400">Python x sistema</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">system-site-packages</div><div class="text-xs text-neutral-400">ve picamera2</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">requirements.txt</div><div class="text-xs text-neutral-400">lista para recrear</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">📍 GPIO en el Pi (gpiozero) y precauciones con 3,3 V</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t5-p1">El Pi 5 tiene una doble fila de <strong class="text-neutral-100">40 pines</strong>, como el ESP32 tiene los suyos. Algunos suministran energía (3,3 V, 5 V y GND); la mayoría son <strong class="text-purple-400">GPIO</strong>, pines que tu programa activa, desactiva o lee. En Python, la biblioteca <strong class="text-neutral-100">gpiozero</strong> los convierte en objetos sencillos: <span class="font-mono text-xs">LED(17)</span>, <span class="font-mono text-xs">Button(27)</span>. En el robot, el GPIO del Pi sirve para los LED de estado, un botón de parada y la conexión serial con el ESP32; los motores quedan a cargo del ESP32.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t5-p1">El Pi 5 tiene una doble fila de <strong class="text-neutral-100">40 pines</strong>, como el ESP32 tiene los suyos. Algunos suministran energía (3,3 V, 5 V y GND); la mayoría son <strong class="text-purple-400">GPIO</strong>, pines que tu programa activa, desactiva o lee. En Python, la biblioteca <strong class="text-neutral-100">gpiozero</strong> los convierte en objetos sencillos: <span class="font-mono text-xs">LED(17)</span>, <span class="font-mono text-xs">Button(27)</span>. En el robot, el GPIO del Pi sirve para los LED de estado, un botón de parada y la conexión serial con el ESP32; los motores quedan a cargo del ESP32.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-1-t5-p2">Los pines tienen <strong>dos números</strong>. O <strong>físico</strong> indica la posición en la fila (del 1 al 40). El <strong>BCM</strong> (o «GPIO») es el nombre lógico que usa el chip, y es el que espera gpiozero: el pin físico 11 es el <span class="font-mono text-xs">GPIO17</span>. Si tienes dudas, ejecuta <span class="font-mono text-xs">pinout</span> en la terminal del Pi: muestra el mapa completo.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-1-t5-p2">Los pines tienen <strong>dos números</strong>. O <strong>físico</strong> indica la posición en la fila (del 1 al 40). El <strong>BCM</strong> (o «GPIO») es el nombre lógico que usa el chip, y es el que espera gpiozero: el pin físico 11 es el <span class="font-mono text-xs">GPIO17</span>. Si tienes dudas, ejecuta <span class="font-mono text-xs">pinout</span> en la terminal del Pi: muestra el mapa completo.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Fragmento del conector de 40 pines del Pi 5: el pin 1 es 3,3 V, el pin 2 es 5 V, el pin 6 es GND, el pin 11 es GPIO17 conectado al LED con una resistencia, el pin 13 es GPIO27 conectado al botón, el pin 9 es GND. Aviso: los GPIO aceptan como máximo 3,3 V." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -748,7 +748,7 @@ deactivate</code></pre>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Cómo leer:</strong> el rectángulo marca el inicio del conector, visto desde arriba, con el pin 1 en la esquina (cuadrado en la placa). El rojo es alimentación, el gris es GND y el morado es el GPIO que vas a usar. El botón va en el pin 13, justo debajo del 11, y en el GND del pin 14, al lado.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-1-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> hacer parpadear un LED de estado y mantener encendido el LED fijo mientras el botón esté presionado. Conecta: GPIO17 (pin 11) → resistencia de 330 Ω → pata larga del LED; pata corta → GND (pin 9). Botón entre GPIO27 (pin 13) y GND (pin 14). Con el venv activado, guarda como <span class="font-mono text-xs">~/robo/led.py</span>.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-1-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> hacer parpadear un LED de estado y mantener encendido el LED fijo mientras el botón esté presionado. Conecta: GPIO17 (pin 11) → resistencia de 330 Ω → pata larga del LED; pata corta → GND (pin 9). Botón entre GPIO27 (pin 13) y GND (pin 14). Con el venv activado, guarda como <span class="font-mono text-xs">~/robo/led.py</span>.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">~/robo/led.py</span></div>
 <pre><code><span class="c"># LED de estado y botón en Raspberry Pi 5 con gpiozero</span>
@@ -800,25 +800,25 @@ pause()                             <span class="c"># mantiene el programa en ej
 </div>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t5-p4">El pin de 3,3 V requiere las mismas precauciones que en el ESP32, pero el error sale más caro: un Pi 5 quemado cuesta mucho más que un ESP32. Y gpiozero, con eventos como <span class="font-mono text-xs">when_pressed</span>, es la forma más sencilla de poner un botón físico de parada en el robot; lo usarás en el proyecto 3.6.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t5-p4">El pin de 3,3 V requiere las mismas precauciones que en el ESP32, pero el error sale más caro: un Pi 5 quemado cuesta mucho más que un ESP32. Y gpiozero, con eventos como <span class="font-mono text-xs">when_pressed</span>, es la forma más sencilla de poner un botón físico de parada en el robot; lo usarás en el proyecto 3.6.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">BCM x físico</div><div class="text-xs text-neutral-400">GPIO17 = pin 11</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">gpiozero</div><div class="text-xs text-neutral-400">LED, Button, eventos</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">pinout</div><div class="text-xs text-neutral-400">mapa en la terminal</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">máximo 3,3 V</div><div class="text-xs text-neutral-400">5 V quema el pin</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🔋 Energía y calor en el Pi 5 dentro del robot</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t6-p1">En la mesa de trabajo, el Pi 5 usa la <strong class="text-neutral-100">fuente oficial de 27 W</strong> (5 V, 5 A, USB-C). Con una fuente más débil funciona, pero limita la corriente de los puertos USB y puede reiniciarse cuando la cámara y la IA consumen energía al mismo tiempo. En el robot no hay toma de corriente: la batería pasa por un <strong class="text-purple-400">regulador buck</strong> que entrega 5 V estables con suficiente corriente. Y al ejecutar visión, el procesador se calienta: sin el <strong class="text-neutral-100">ventilador activo</strong>, reduce su velocidad automáticamente para protegerse, y tu detector se vuelve más lento sin avisar.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t6-p1">En la mesa de trabajo, el Pi 5 usa la <strong class="text-neutral-100">fuente oficial de 27 W</strong> (5 V, 5 A, USB-C). Con una fuente más débil funciona, pero limita la corriente de los puertos USB y puede reiniciarse cuando la cámara y la IA consumen energía al mismo tiempo. En el robot no hay toma de corriente: la batería pasa por un <strong class="text-purple-400">regulador buck</strong> que entrega 5 V estables con suficiente corriente. Y al ejecutar visión, el procesador se calienta: sin el <strong class="text-neutral-100">ventilador activo</strong>, reduce su velocidad automáticamente para protegerse, y tu detector se vuelve más lento sin avisar.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-1-t6-p2"><strong>Subtensión</strong> es cuando la tensión cae por debajo de lo necesario por un instante (por ejemplo, cuando arranca el motor); el Pi lo registra y puede reiniciarse. <strong>Throttling</strong> es cuando el propio Pi reduce la velocidad del procesador por calor o por falta de energía. Un <strong>regulador buck</strong> convierte una tensión más alta (la batería) en una más baja (5 V) con poca pérdida en forma de calor.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m3-1-t6-p2"><strong>Subtensión</strong> es cuando la tensión cae por debajo de lo necesario por un instante (por ejemplo, cuando arranca el motor); el Pi lo registra y puede reiniciarse. <strong>Throttling</strong> es cuando el propio Pi reduce la velocidad del procesador por calor o por falta de energía. Un <strong>regulador buck</strong> convierte una tensión más alta (la batería) en una más baja (5 V) con poca pérdida en forma de calor.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Recorrido de la energía en el robot: la batería alimenta dos ramas separadas; un regulador buck de 5 V y al menos 5 A alimenta el Raspberry Pi 5; el driver de los motores recibe la energía directamente de la batería; todos los GND están conectados entre sí." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -842,7 +842,7 @@ pause()                             <span class="c"># mantiene el programa en ej
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Cómo leer:</strong> la energía (ámbar) sale de la batería y se divide antes de llegar a cualquier placa. La rama superior, con el buck destacado, es la que mantiene estable el Pi. La línea gris discontinua recuerda que los GND de todas las placas deben estar conectados entre sí.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-1-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> monitorear la temperatura y las alertas de energía mientras el robot trabaja. Guarda como <span class="font-mono text-xs">~/robo/saude.py</span> y déjalo ejecutándose en una segunda terminal durante las pruebas de visión.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m3-1-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> monitorear la temperatura y las alertas de energía mientras el robot trabaja. Guarda como <span class="font-mono text-xs">~/robo/saude.py</span> y déjalo ejecutándose en una segunda terminal durante las pruebas de visión.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">~/robo/saude.py</span></div>
 <pre><code><span class="c"># Monitor de salud del Pi 5: temperatura y alertas de energía/calor</span>
@@ -900,11 +900,11 @@ pause()                             <span class="c"># mantiene el programa en ej
 <p class="text-neutral-300 text-sm">Si usas LiPo o 18650, usa un pack con BMS (placa de protección), cárgalo siempre bajo supervisión y en una bolsa ignífuga, y nunca perfores ni aplastes la celda. Las reglas del módulo 1.5 se aplican el doble aquí, porque el Pi consume mucha más corriente que el ESP32.</p>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-1-t6-p4">La mayoría de los "bugs" de visión en un robot empieza aquí: el Pi se reinicia cuando el robot acelera, o el detector pierde la mitad de su velocidad después de unos minutos. Medir la temperatura y la subtensión permite distinguir un problema de energía de uno de código y evita que busques el error en el lugar equivocado.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-1-t6-p4">La mayoría de los "bugs" de visión en un robot empieza aquí: el Pi se reinicia cuando el robot acelera, o el detector pierde la mitad de su velocidad después de unos minutos. Medir la temperatura y la subtensión permite distinguir un problema de energía de uno de código y evita que busques el error en el lugar equivocado.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Fuente de 27 W</div><div class="text-xs text-neutral-400">5 V y 5 A en la mesa de trabajo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Buck de 5 V</div><div class="text-xs text-neutral-400">batería → Pi</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">get_throttled</div><div class="text-xs text-neutral-400">0x0 = todo correcto</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Cooler activo</div><div class="text-xs text-neutral-400">evita perder velocidad</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -942,7 +942,7 @@ pause()                             <span class="c"># mantiene el programa en ej
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -963,15 +963,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

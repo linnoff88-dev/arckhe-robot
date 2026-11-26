@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 2.2 · IMU y encoders: saber dónde está | Robótica desde cero hasta experto</title>
 <meta content="IMU MPU-6050 por I2C, ángulo con filtro complementario, encoders en cuadratura con interrupción y odometría (x, y, θ) en el ESP32 (paquete 3.x), con calibración y los errores que se acumulan." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-2.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha2/modulo-2-2.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-2.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-2.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T2 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="2-2" data-inema-track="2" id="conteudo">
+<main data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">IMU + encoders</div><div class="text-xs text-neutral-400">Hardware</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 2.2" class="inema-ring" data-inema-meter="modulo:2-2"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:2-2"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 2.2" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:2-2"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:2-2"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Qué mide la IMU</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. MPU-6050 por I2C</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. Filtro complementario</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. Encoders</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Odometría (x, y, θ)</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Errores que se acumulan</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Qué mide la IMU</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. MPU-6050 por I2C</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. Filtro complementario</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. Encoders</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Odometría (x, y, θ)</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Errores que se acumulan</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🧭 Qué mide una IMU (acelerómetro y giroscopio)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t1-p1">A <strong class="text-blue-400">IMU</strong> (unidad de medición inercial) es un chip que detecta el movimiento sin mirar hacia afuera. La MPU-6050 tiene dos sensores de tres ejes cada uno. El <strong class="text-neutral-100">acelerómetro</strong> mide la aceleración, incluida la gravedad: cuando está quieto y nivelado, muestra 1 g apuntando hacia abajo, por eso sirve para conocer la inclinación. El <strong class="text-neutral-100">giroscopio</strong> mide la velocidad de giro en cada eje, en grados por segundo; al sumar esa velocidad a lo largo del tiempo, sabes cuánto giró el robot.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t1-p1">A <strong class="text-blue-400">IMU</strong> (unidad de medición inercial) es un chip que detecta el movimiento sin mirar hacia afuera. La MPU-6050 tiene dos sensores de tres ejes cada uno. El <strong class="text-neutral-100">acelerómetro</strong> mide la aceleración, incluida la gravedad: cuando está quieto y nivelado, muestra 1 g apuntando hacia abajo, por eso sirve para conocer la inclinación. El <strong class="text-neutral-100">giroscopio</strong> mide la velocidad de giro en cada eje, en grados por segundo; al sumar esa velocidad a lo largo del tiempo, sabes cuánto giró el robot.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-2-t1-p2"><strong>g</strong> es la aceleración de la gravedad (cerca de 9,8 m/s²); 1 g es lo que sientes cuando estás quieto. <strong>°/s</strong> (grados por segundo) es la velocidad de giro: 90 °/s es un cuarto de vuelta por segundo. <strong>Integrar</strong> es sumar una velocidad, poco a poco a lo largo del tiempo, para obtener el total (ángulo o distancia). <strong>Deriva</strong> (drift) es un pequeño error que, al sumarse muchas veces, crece sin parar.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-2-t1-p2"><strong>g</strong> es la aceleración de la gravedad (cerca de 9,8 m/s²); 1 g es lo que sientes cuando estás quieto. <strong>°/s</strong> (grados por segundo) es la velocidad de giro: 90 °/s es un cuarto de vuelta por segundo. <strong>Integrar</strong> es sumar una velocidad, poco a poco a lo largo del tiempo, para obtener el total (ángulo o distancia). <strong>Deriva</strong> (drift) es un pequeño error que, al sumarse muchas veces, crece sin parar.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Los tres ejes de la IMU sobre el robot: X apunta hacia delante, Y hacia la izquierda, Z hacia arriba. El acelerómetro detecta la gravedad en el eje Z cuando el robot está nivelado; el giroscopio mide la rotación alrededor de Z cuando el robot gira." class="w-full h-auto" role="img" viewbox="0 0 640 290">
@@ -438,28 +438,28 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </table>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t1-p3">Girar exactamente 90°, detectar que subiste por una rampa o detectar que el robot se volcó son tareas de la IMU. Sin ella, el robot solo sabe cuánto giraron las ruedas, y las ruedas patinan.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t1-p3">Girar exactamente 90°, detectar que subiste por una rampa o detectar que el robot se volcó son tareas de la IMU. Sin ella, el robot solo sabe cuánto giraron las ruedas, y las ruedas patinan.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Acelerómetro</div><div class="text-xs text-neutral-400">aceleración + gravedad</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Giroscopio</div><div class="text-xs text-neutral-400">velocidad de giro</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">6 / 9 ejes</div><div class="text-xs text-neutral-400">con o sin brújula</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Deriva</div><div class="text-xs text-neutral-400">error que se acumula</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🔌 Leer la MPU-6050 por I2C</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t2-p1">La MPU-6050 se comunica por I2C, el bus de dos cables que conociste en el 1.4. Son cuatro conexiones: VCC a 3V3, GND a GND, SDA a GPIO 21 y SCL a GPIO 22. En lugar de una biblioteca lista para usar, te comunicarás directamente con el chip: escribirás en un <strong class="text-neutral-100">registro</strong> para despertarlo y leerás 14 bytes de una vez, con aceleración, temperatura y giro.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t2-p1">La MPU-6050 se comunica por I2C, el bus de dos cables que conociste en el 1.4. Son cuatro conexiones: VCC a 3V3, GND a GND, SDA a GPIO 21 y SCL a GPIO 22. En lugar de una biblioteca lista para usar, te comunicarás directamente con el chip: escribirás en un <strong class="text-neutral-100">registro</strong> para despertarlo y leerás 14 bytes de una vez, con aceleración, temperatura y giro.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-2-t2-p2">Un <strong>registro</strong> es una posición de memoria dentro del sensor, con un número (ej.: 0x6B). Escribir en él cambia la configuración; leerlo devuelve la medición. El <strong>0x</strong> indica un número en hexadecimal. Cada medición viene en 2 bytes, un número entero de −32768 a 32767; al dividirlo entre <strong>16384</strong> obtienes la aceleración en g, y entre <strong>131</strong>, el giro en °/s (rangos predeterminados de ±2 g y ±250 °/s).</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-2-t2-p2">Un <strong>registro</strong> es una posición de memoria dentro del sensor, con un número (ej.: 0x6B). Escribir en él cambia la configuración; leerlo devuelve la medición. El <strong>0x</strong> indica un número en hexadecimal. Cada medición viene en 2 bytes, un número entero de −32768 a 32767; al dividirlo entre <strong>16384</strong> obtienes la aceleración en g, y entre <strong>131</strong>, el giro en °/s (rangos predeterminados de ±2 g y ±250 °/s).</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Conexión de la MPU-6050 al ESP32: VCC a 3V3, GND a GND, SDA al GPIO 21 y SCL al GPIO 22. Los datos salen de los registros a partir de 0x3B: aceleración X, Y, Z, temperatura y giro X, Y, Z." class="w-full h-auto" role="img" viewbox="0 0 640 260">
@@ -474,7 +474,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Cómo leer:</strong> a la izquierda, los cuatro cables; rojo es alimentación, gris es tierra, azul y cian son los datos de I2C. A la derecha, el orden en que llegan los 14 bytes cuando solicitas la lectura a partir del registro 0x3B. El código lee en ese mismo orden.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> despertar la MPU-6050 y mostrar aceleración (g) y giro (°/s) diez veces por segundo. Funciona en Wokwi, que incluye la MPU-6050 en la lista de componentes.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-2-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> despertar la MPU-6050 y mostrar aceleración (g) y giro (°/s) diez veces por segundo. Funciona en Wokwi, que incluye la MPU-6050 en la lista de componentes.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">mpu6050-leitura.ino</span></div>
 <pre><code><span class="c">// MPU-6050 por I2C, sin biblioteca adicional (paquete esp32 3.x)</span>
@@ -539,25 +539,25 @@ int16_t ler16() {                          <span class="c">// une dos bytes: pri
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t2-p4">Leer los registros directamente muestra lo que las bibliotecas ocultan y funciona igual para casi cualquier sensor I2C: dirección, registro, cantidad de bytes, conversión de unidades. Cuando cambies de IMU, sabrás dónde buscar en la hoja de datos.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t2-p4">Leer los registros directamente muestra lo que las bibliotecas ocultan y funciona igual para casi cualquier sensor I2C: dirección, registro, cantidad de bytes, conversión de unidades. Cuando cambies de IMU, sabrás dónde buscar en la hoja de datos.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Registro</div><div class="text-xs text-neutral-400">dirección interna</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">0x68</div><div class="text-xs text-neutral-400">dirección I2C</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">16384 / 131</div><div class="text-xs text-neutral-400">bruto → g y °/s</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Lectura en ráfaga</div><div class="text-xs text-neutral-400">14 bytes de una vez</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">📐 Ángulo con filtro complementario</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t3-p1">Puedes calcular la inclinación de dos maneras. Con el acelerómetro, usando trigonometría sobre la gravedad: es correcto en promedio, pero da saltos con cada sacudida. Con el giroscopio, sumando el giro: es fluido y rápido, pero la deriva aleja el resultado. El <strong class="text-blue-400">filtro complementario</strong> combina ambos: confía un 98% en el giroscopio en cada paso y usa un 2% del acelerómetro para devolver el ángulo a su valor real.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t3-p1">Puedes calcular la inclinación de dos maneras. Con el acelerómetro, usando trigonometría sobre la gravedad: es correcto en promedio, pero da saltos con cada sacudida. Con el giroscopio, sumando el giro: es fluido y rápido, pero la deriva aleja el resultado. El <strong class="text-blue-400">filtro complementario</strong> combina ambos: confía un 98% en el giroscopio en cada paso y usa un 2% del acelerómetro para devolver el ángulo a su valor real.</p>
 <figure class="fig mb-3">
 <svg aria-label="Diagrama del filtro complementario: el giroscopio se integra y aporta con un peso de 0,98; el ángulo del acelerómetro aporta con un peso de 0,02; la suma es el ángulo filtrado, que vuelve a la siguiente integración." class="w-full h-auto" role="img" viewbox="0 0 640 240">
 <defs><pattern height="32" id="m22-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern><marker id="m22-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker><filter height="180%" id="m22-glow3" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
@@ -571,7 +571,7 @@ int16_t ler16() {                          <span class="c">// une dos bytes: pri
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Cómo leer:</strong> el camino de arriba (cian) sigue el movimiento rápido; el de abajo (azul) corrige la deriva lentamente. Los pesos suman 1. La flecha punteada muestra que el filtro tiene memoria: cada nuevo ángulo parte del anterior. Más peso en el giroscopio hace que el ángulo sea más fluido; más peso en el acelerómetro corrige más rápido, con más ruido.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> calcular la inclinación hacia adelante (cabeceo) de tres maneras y ver las tres en el Serial Plotter: solo acelerómetro, solo giroscopio y filtrado. El bucle se ejecuta cada 10 ms.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-2-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> calcular la inclinación hacia adelante (cabeceo) de tres maneras y ver las tres en el Serial Plotter: solo acelerómetro, solo giroscopio y filtrado. El bucle se ejecuta cada 10 ms.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">filtro-complementar.ino</span></div>
 <pre><code><span class="c">// Inclinación con filtro complementario (MPU-6050, paquete esp32 3.x)</span>
@@ -624,28 +624,28 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t3-p3">Cinco líneas de cálculo resuelven el problema que hace caer a los robots equilibristas y a los drones caseros. El filtro de Kalman, que encontrarás en proyectos más grandes, sigue la misma idea de combinar un sensor rápido con uno que no deriva, con pesos que se ajustan solos.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t3-p3">Cinco líneas de cálculo resuelven el problema que hace caer a los robots equilibristas y a los drones caseros. El filtro de Kalman, que encontrarás en proyectos más grandes, sigue la misma idea de combinar un sensor rápido con uno que no deriva, con pesos que se ajustan solos.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">atan2</div><div class="text-xs text-neutral-400">ángulo según la gravedad</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Offset</div><div class="text-xs text-neutral-400">cero del giroscopio</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">α = 0,98</div><div class="text-xs text-neutral-400">peso del giroscopio</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">dt fijo</div><div class="text-xs text-neutral-400">bucle de 10 ms</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">⚙️ Encoders: contar giros de la rueda</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t4-p1">Un <strong class="text-blue-400">encoder</strong> convierte el giro en pulsos. En el motor TT, un disco con 20 orificios pasa entre un LED y un sensor de luz: cada orificio es un pulso. En el motor N20 con encoder, un imán en el eje pasa por dos sensores Hall. Los dos sensores, llamados <strong class="text-neutral-100">canales A y B</strong>, están desfasados: el que pulsa primero indica el sentido del giro. Esto se llama <strong class="text-neutral-100">cuadratura</strong>.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t4-p1">Un <strong class="text-blue-400">encoder</strong> convierte el giro en pulsos. En el motor TT, un disco con 20 orificios pasa entre un LED y un sensor de luz: cada orificio es un pulso. En el motor N20 con encoder, un imán en el eje pasa por dos sensores Hall. Los dos sensores, llamados <strong class="text-neutral-100">canales A y B</strong>, están desfasados: el que pulsa primero indica el sentido del giro. Esto se llama <strong class="text-neutral-100">cuadratura</strong>.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-2-t4-p2">Una <strong>interrupción</strong> es una señal del hardware que pausa el programa un instante para ejecutar una función corta, la <strong>ISR</strong>, y luego continúa desde donde se había detenido. Así no se pierde ningún pulso, aunque el loop esté ocupado. Las variables que se modifican dentro de la ISR llevan <span class="font-mono text-xs">volatile</span>, y la ISR lleva <span class="font-mono text-xs">IRAM_ATTR</span> para ejecutarse desde la memoria rápida del ESP32.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-2-t4-p2">Una <strong>interrupción</strong> es una señal del hardware que pausa el programa un instante para ejecutar una función corta, la <strong>ISR</strong>, y luego continúa desde donde se había detenido. Así no se pierde ningún pulso, aunque el loop esté ocupado. Las variables que se modifican dentro de la ISR llevan <span class="font-mono text-xs">volatile</span>, y la ISR lleva <span class="font-mono text-xs">IRAM_ATTR</span> para ejecutarse desde la memoria rápida del ESP32.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Señales de un encoder en cuadratura: el canal A y el canal B son ondas cuadradas desfasadas un cuarto de período. Al girar hacia adelante, A cambia antes que B; al girar hacia atrás, B cambia antes que A. Cada flanco cuenta un pulso." class="w-full h-auto" role="img" viewbox="0 0 640 230">
@@ -655,7 +655,7 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Cómo leer:</strong> las dos ondas tienen el mismo ritmo, pero B se retrasa un cuarto de ciclo. En las líneas ámbar, A subió primero: la rueda gira hacia adelante. Si la rueda invierte el sentido, B empieza a cambiar primero. Contar cada flanco de A (subida y bajada) duplica la resolución sin costo.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> contar los pulsos de las dos ruedas con una interrupción y mostrar la rotación en RPM cada 200 ms. Encoders: izquierdo A 18 / B 19, derecho A 34 / B 35 (34 y 35 no tienen pull-up interno; los módulos Hall del N20 suelen tenerlo).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-2-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> contar los pulsos de las dos ruedas con una interrupción y mostrar la rotación en RPM cada 200 ms. Encoders: izquierdo A 18 / B 19, derecho A 34 / B 35 (34 y 35 no tienen pull-up interno; los módulos Hall del N20 suelen tenerlo).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">encoders-rpm.ino</span></div>
 <pre><code><span class="c">// Dos encoders en cuadratura con interrupción (paquete esp32 3.x)</span>
@@ -694,25 +694,25 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t4-p4">Sin encoder, "avanzar 1 metro" se convierte en "encender el motor por 2 segundos y cruzar los dedos". Con él, mides la velocidad real (la entrada del PID de 2.3) y la distancia recorrida (la base de la odometría del siguiente tema).</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t4-p4">Sin encoder, "avanzar 1 metro" se convierte en "encender el motor por 2 segundos y cruzar los dedos". Con él, mides la velocidad real (la entrada del PID de 2.3) y la distancia recorrida (la base de la odometría del siguiente tema).</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Pulsos por vuelta</div><div class="text-xs text-neutral-400">resolución de la rueda</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Cuadratura</div><div class="text-xs text-neutral-400">A y B indican el sentido</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">ISR</div><div class="text-xs text-neutral-400">corta, IRAM_ATTR</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">volatile</div><div class="text-xs text-neutral-400">cambia mediante interrupción</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🗺️ Odometría: de pulsos a posición (x, y, θ)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t5-p1"><strong class="text-blue-400">Odometría</strong> es estimar la posición sumando pequeños desplazamientos. Cada 50 ms calculas cuánto avanzó cada rueda (pulsos ÷ pulsos por vuelta × perímetro de la rueda). El promedio de las dos indica cuánto avanzó el centro del robot; la diferencia entre ellas, dividida por la distancia entre las ruedas, indica cuánto giró. Con eso actualizas x, y y θ (la dirección, en radianes).</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t5-p1"><strong class="text-blue-400">Odometría</strong> es estimar la posición sumando pequeños desplazamientos. Cada 50 ms calculas cuánto avanzó cada rueda (pulsos ÷ pulsos por vuelta × perímetro de la rueda). El promedio de las dos indica cuánto avanzó el centro del robot; la diferencia entre ellas, dividida por la distancia entre las ruedas, indica cuánto giró. Con eso actualizas x, y y θ (la dirección, en radianes).</p>
 <figure class="fig mb-3">
 <svg aria-label="Robot de dos ruedas visto desde arriba, sobre una cuadrícula con ejes x e y: la rueda izquierda recorrió dE y la derecha dD; la distancia entre las ruedas es L. El centro avanza una distancia d igual al promedio de dE y dD y gira un ángulo delta theta igual a dD menos dE dividido entre L." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs><pattern height="32" id="m22-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern><marker id="m22-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker><filter height="180%" id="m22-glow5" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
@@ -724,7 +724,7 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Cómo leer:</strong> La flecha azul es la parte delantera del robot y apunta en la dirección θ, medida desde el eje x. La regla ámbar L es la distancia entre las ruedas. Las cinco líneas del cuadro son todo el algoritmo: si la rueda derecha avanzó más que la izquierda, Δθ es positivo y el robot giró a la izquierda.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> estimar x, y (en centímetros) y θ (en grados) empujando el robot con la mano. Los mismos pines del tema 4. Ajusta el radio de la rueda y la distancia entre ruedas de tu chasis.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-2-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> estimar x, y (en centímetros) y θ (en grados) empujando el robot con la mano. Los mismos pines del tema 4. Ajusta el radio de la rueda y la distancia entre ruedas de tu chasis.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">odometria.ino</span></div>
 <pre><code><span class="c">// Odometry of a differential-drive robot with two encoders (esp32 package 3.x)</span>
@@ -778,25 +778,25 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 <p class="text-neutral-300 text-sm">Las ruedas patinan más en las curvas que en línea recta. Una mejora sencilla: usa el encoder para la distancia y el giro Z de la IMU (integrado, con el offset descontado) para θ. Es el comienzo de la fusión de sensores que ROS 2 realiza en la Ruta 4.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t5-p3">Volver a la base, avanzar hasta un punto, dibujar un cuadrado en el suelo: todo eso necesita x, y y θ. Eso es exactamente lo que micro-ROS de 4.3 publica como odometría para que ROS 2 construya mapas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t5-p3">Volver a la base, avanzar hasta un punto, dibujar un cuadrado en el suelo: todo eso necesita x, y y θ. Eso es exactamente lo que micro-ROS de 4.3 publica como odometría para que ROS 2 construya mapas.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Pose</div><div class="text-xs text-neutral-400">x, y y θ juntos</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Metros por pulso</div><div class="text-xs text-neutral-400">2πr ÷ pulsos/vuelta</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Base (L)</div><div class="text-xs text-neutral-400">distancia entre ruedas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Radián</div><div class="text-xs text-neutral-400">π rad = 180°</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">📉 Errores que se acumulan y cómo convivir con ellos</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t6-p1">La odometría nunca es exacta, solo «casi exacta». Cada paso arrastra un pequeño error: la rueda patinó, el diámetro real es 1 mm mayor, se perdió un pulso. Como la posición es la suma de todos los pasos, estos errores <strong class="text-neutral-100">se acumulan</strong>, y el error de dirección es el peor: 2° de error al principio se convierten en 3,5 cm de desviación por cada metro recorrido. La forma de convivir con esto es calibrar bien y corregir de vez en cuando con algo que no derive.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t6-p1">La odometría nunca es exacta, solo «casi exacta». Cada paso arrastra un pequeño error: la rueda patinó, el diámetro real es 1 mm mayor, se perdió un pulso. Como la posición es la suma de todos los pasos, estos errores <strong class="text-neutral-100">se acumulan</strong>, y el error de dirección es el peor: 2° de error al principio se convierten en 3,5 cm de desviación por cada metro recorrido. La forma de convivir con esto es calibrar bien y corregir de vez en cuando con algo que no derive.</p>
 <figure class="fig mb-3">
 <svg aria-label="Trayectoria real y trayectoria estimada de un robot que intenta recorrer un cuadrado: la real cierra el cuadrado; la estimada por la odometría comienza junto a ella y se va separando en cada esquina, hasta terminar lejos del punto de partida." class="w-full h-auto" role="img" viewbox="0 0 640 270">
 <defs><pattern height="32" id="m22-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m22-grid6)" height="270" width="640"></rect><rect fill="none" height="190" stroke="#60a5fa" stroke-width="3" width="190" x="60" y="40"></rect>
@@ -829,14 +829,14 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t6-p2">Saber que la posición «se desliza» cambia la forma de diseñar: las tareas cortas pueden confiar en la odometría; las tareas largas necesitan una referencia externa, como la línea en el suelo de 2.6, la cámara de la Ruta 3 o el LiDAR con SLAM de la Ruta 4, que existe precisamente para corregir este error.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-2-t6-p2">Saber que la posición «se desliza» cambia la forma de diseñar: las tareas cortas pueden confiar en la odometría; las tareas largas necesitan una referencia externa, como la línea en el suelo de 2.6, la cámara de la Ruta 3 o el LiDAR con SLAM de la Ruta 4, que existe precisamente para corregir este error.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Error acumulado</div><div class="text-xs text-neutral-400">crece con la distancia</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Error sistemático</div><div class="text-xs text-neutral-400">la calibración lo resuelve</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Deslizamiento</div><div class="text-xs text-neutral-400">aleatorio, solo se reduce</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Referencia externa</div><div class="text-xs text-neutral-400">elimina la deriva</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -873,7 +873,7 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -894,15 +894,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 4.4 · LiDAR y mapas (SLAM) | Robótica desde cero hasta experto</title>
 <meta content="LiDAR 2D en ROS 2: qué contiene el mensaje LaserScan, cómo conectar RPLIDAR C1/A1 o LD19, explicación del SLAM, slam_toolbox en la simulación, cómo mapear la casa y guardar el mapa para Nav2." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha4/modulo-4-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha4/modulo-4-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha4/modulo-4-4.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha4/modulo-4-4.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha4/modulo-4-4.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha4/modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha4/modulo-4-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-4.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-4.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-4.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha4/modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T4 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="4-4" data-inema-track="4" id="conteudo">
+<main data-ARCKHÉ-module="4-4" data-ARCKHÉ-track="4" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">LiDAR 2D</div><div class="text-xs text-neutral-400">Opcional (hay simulación)</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 4.4" class="inema-ring" data-inema-meter="modulo:4-4"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:4-4"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 4.4" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:4-4"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:4-4"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. Qué ve el LiDAR</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. LiDAR en ROS 2</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. SLAM explicado</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. slam_toolbox simulado</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Mapear la casa o la sala</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Guardar y cargar mapas</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. Qué ve el LiDAR</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. LiDAR en ROS 2</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. SLAM explicado</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. slam_toolbox simulado</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Mapear la casa o la sala</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Guardar y cargar mapas</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🔦 Qué ve un LiDAR (LaserScan)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t1-p1">Un <strong class="text-amber-400">LiDAR 2D</strong> es un sensor de distancia que gira. Emite un haz de luz infrarroja, mide cuánto tarda la luz en volver (o el ángulo en que regresa) y registra la distancia. Como el cabezal gira varias veces por segundo, cada vuelta se convierte en un «anillo» de cientos de mediciones alrededor del robot, todas a la misma altura. Es como un sensor ultrasónico del módulo 1.4, pero apuntando a todos lados al mismo tiempo y con precisión de centímetros.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t1-p1">Un <strong class="text-amber-400">LiDAR 2D</strong> es un sensor de distancia que gira. Emite un haz de luz infrarroja, mide cuánto tarda la luz en volver (o el ángulo en que regresa) y registra la distancia. Como el cabezal gira varias veces por segundo, cada vuelta se convierte en un «anillo» de cientos de mediciones alrededor del robot, todas a la misma altura. Es como un sensor ultrasónico del módulo 1.4, pero apuntando a todos lados al mismo tiempo y con precisión de centímetros.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-4-t1-p2"><strong>LiDAR</strong> viene de «Light Detection and Ranging»: medir distancias con luz. En ROS 2, cada vuelta del LiDAR llega como un <strong>mensaje</strong> del tipo <span class="font-mono text-xs">sensor_msgs/msg/LaserScan</span>, publicada en un <strong>tópico</strong> que por convención se llama <span class="font-mono text-xs">/scan</span>. El mensaje y el tópico son los mismos del módulo 4.1: un nodo publica y otros escuchan.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-4-t1-p2"><strong>LiDAR</strong> viene de «Light Detection and Ranging»: medir distancias con luz. En ROS 2, cada vuelta del LiDAR llega como un <strong>mensaje</strong> del tipo <span class="font-mono text-xs">sensor_msgs/msg/LaserScan</span>, publicada en un <strong>tópico</strong> que por convención se llama <span class="font-mono text-xs">/scan</span>. El mensaje y el tópico son los mismos del módulo 4.1: un nodo publica y otros escuchan.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Vista desde arriba de un robot con LiDAR en el centro de una sala: salen rayos en todas las direcciones y terminan en puntos de las paredes y de una caja; detrás de la caja queda una sombra que el LiDAR no ve." class="w-full h-auto" role="img" viewbox="0 0 640 330">
@@ -447,7 +447,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> cada línea ámbar es un haz y cada punto brillante es una medición que regresó. Observa la sombra cian detrás de la caja: el LiDAR solo ve la primera superficie que toca el haz. Para «ver» detrás, el robot tiene que moverse.</p>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t1-p3">El mensaje LaserScan no guarda puntos (x, y). Guarda una <strong class="text-neutral-100">lista de distancias</strong> y las reglas para saber el ángulo de cada una: dónde empieza la vuelta, dónde termina y cuántos grados separan una medición de la siguiente. Las mediciones que no regresaron aparecen como <span class="font-mono text-xs">inf</span> (nada al alcance) o quedan fuera de los límites <span class="font-mono text-xs">range_min</span>/<span class="font-mono text-xs">range_max</span>.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t1-p3">El mensaje LaserScan no guarda puntos (x, y). Guarda una <strong class="text-neutral-100">lista de distancias</strong> y las reglas para saber el ángulo de cada una: dónde empieza la vuelta, dónde termina y cuántos grados separan una medición de la siguiente. Las mediciones que no regresaron aparecen como <span class="font-mono text-xs">inf</span> (nada al alcance) o quedan fuera de los límites <span class="font-mono text-xs">range_min</span>/<span class="font-mono text-xs">range_max</span>.</p>
 <figure class="fig mb-3">
 <svg aria-label="Estructura del mensaje LaserScan: angle_min, angle_increment y la lista ranges; el ángulo de cada medición es angle_min más el índice multiplicado por angle_increment." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><pattern height="32" id="m44-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs>
@@ -489,7 +489,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t1-p4">El LiDAR es el sensor más usado en robots móviles que navegan dentro de casa, desde aspiradoras hasta robots de almacén. Entender qué mide y qué no mide determina si tu robot esquivará la silla o chocará contra el vidrio de la puerta.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t1-p4">El LiDAR es el sensor más usado en robots móviles que navegan dentro de casa, desde aspiradoras hasta robots de almacén. Entender qué mide y qué no mide determina si tu robot esquivará la silla o chocará contra el vidrio de la puerta.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">LiDAR 2D</div><div class="text-xs text-neutral-400">distancia en 360°</div></div>
@@ -497,19 +497,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">/scan</div><div class="text-xs text-neutral-400">tópico predeterminado</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Sombra</div><div class="text-xs text-neutral-400">solo la 1.ª superficie</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🔌 Conectar el LiDAR a ROS 2</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t2-p1">Los LiDAR económicos más comunes para makers son el <strong class="text-neutral-100">RPLIDAR C1 o A1</strong> (Slamtec) y el <strong class="text-neutral-100">LD19</strong> (LDRobot). Todos se conectan a la PC o a la Raspberry Pi 5 mediante un adaptador USB-serial. Quien transforma los bytes del puerto serial en mensajes <span class="font-mono text-xs">/scan</span> es un <strong class="text-neutral-100">controlador</strong>: un paquete ROS 2 del fabricante que compilas en tu workspace, como hiciste con colcon en el módulo 4.2.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t2-p1">Los LiDAR económicos más comunes para makers son el <strong class="text-neutral-100">RPLIDAR C1 o A1</strong> (Slamtec) y el <strong class="text-neutral-100">LD19</strong> (LDRobot). Todos se conectan a la PC o a la Raspberry Pi 5 mediante un adaptador USB-serial. Quien transforma los bytes del puerto serial en mensajes <span class="font-mono text-xs">/scan</span> es un <strong class="text-neutral-100">controlador</strong>: un paquete ROS 2 del fabricante que compilas en tu workspace, como hiciste con colcon en el módulo 4.2.</p>
 <figure class="fig mb-3">
 <svg aria-label="Recorrido de los datos: el LiDAR envía bytes por USB al nodo driver, que publica /scan; RViz2 y slam_toolbox se suscriben a /scan; la transformación de base_link a laser indica dónde está montado el sensor." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs>
@@ -542,7 +542,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Inicia el launch de tu modelo</h4><p class="text-neutral-300 text-sm">Cada driver incluye un launch por modelo. El nombre cambia entre versiones: lista la carpeta <span class="font-mono text-xs">launch/</span> del paquete y usa el de tu sensor.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Comprueba en RViz2</h4><p class="text-neutral-300 text-sm">En RViz2, configura Fixed Frame = <span class="font-mono text-xs">laser</span> (o el frame que use el driver), haz clic en Add → LaserScan y elige el tópico <span class="font-mono text-xs">/scan</span>.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-4-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> ver el LiDAR publicando en <span class="font-mono text-xs">/scan</span>. El ejemplo usa el RPLIDAR; para el LD19, cambia el repositorio y el launch. Ejecútalo en una terminal con ROS 2 cargado (<span class="font-mono text-xs">&lt;distro&gt;</span> = jazzy o lyrical).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-4-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> ver el LiDAR publicando en <span class="font-mono text-xs">/scan</span>. El ejemplo usa el RPLIDAR; para el LD19, cambia el repositorio y el launch. Ejecútalo en una terminal con ROS 2 cargado (<span class="font-mono text-xs">&lt;distro&gt;</span> = jazzy o lyrical).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code><span class="c"># 1) permiso para usar el puerto serial (cierra la sesión y vuelve a iniciarla después)</span>
@@ -573,10 +573,10 @@ ros2 topic echo /scan --once --field ranges</code></pre>
 </div>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-4-t2-p3">Un <strong>frame</strong> (marco de coordenadas) es un «punto de vista» con origen y ejes propios: el centro del robot (<span class="font-mono text-xs">base_link</span>), el propio LiDAR (<span class="font-mono text-xs">laser</span>). TF2, que viste en el módulo 4.2, guarda cómo está posicionado un frame con respecto al otro. Si tu URDF ya tiene el link del LiDAR, robot_state_publisher publica esa relación automáticamente.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-4-t2-p3">Un <strong>frame</strong> (marco de coordenadas) es un «punto de vista» con origen y ejes propios: el centro del robot (<span class="font-mono text-xs">base_link</span>), el propio LiDAR (<span class="font-mono text-xs">laser</span>). TF2, que viste en el módulo 4.2, guarda cómo está posicionado un frame con respecto al otro. Si tu URDF ya tiene el link del LiDAR, robot_state_publisher publica esa relación automáticamente.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t2-p4">Un sensor nuevo en ROS 2 siempre sigue los mismos pasos: puerto, permiso, driver, launch, tópico, frame. Después de hacerlo con el LiDAR, puedes conectar una cámara de profundidad o una IMU siguiendo el mismo camino.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t2-p4">Un sensor nuevo en ROS 2 siempre sigue los mismos pasos: puerto, permiso, driver, launch, tópico, frame. Después de hacerlo con el LiDAR, puedes conectar una cámara de profundidad o una IMU siguiendo el mismo camino.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Driver</div><div class="text-xs text-neutral-400">serial → /scan</div></div>
@@ -584,22 +584,22 @@ ros2 topic echo /scan --once --field ranges</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Frame láser</div><div class="text-xs text-neutral-400">dónde está el sensor</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">ros2 topic hz</div><div class="text-xs text-neutral-400">tasa de publicación</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🗺️ SLAM explicado: mapa y posición al mismo tiempo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t3-p1">Para dibujar el mapa, el robot necesita saber dónde estaba cuando hizo cada medición. Para saber dónde está, necesita un mapa. Este problema del «huevo y la gallina» se llama: <strong class="text-amber-400">SLAM</strong>, localización y mapeo simultáneos. El resultado es estimar ambas cosas juntas y corregir una con la otra con cada nueva vuelta del LiDAR.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t3-p1">Para dibujar el mapa, el robot necesita saber dónde estaba cuando hizo cada medición. Para saber dónde está, necesita un mapa. Este problema del «huevo y la gallina» se llama: <strong class="text-amber-400">SLAM</strong>, localización y mapeo simultáneos. El resultado es estimar ambas cosas juntas y corregir una con la otra con cada nueva vuelta del LiDAR.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-4-t3-p2"><strong>Odometría</strong> es la posición calculada a partir de los giros de las ruedas (módulo 2.2). Tiene <strong>deriva</strong>: los pequeños errores se acumulan y, después de unos metros, el robot «cree» que está lejos de donde realmente está. <strong>Emparejamiento de escaneos</strong> (scan matching) consiste en encajar la nueva vuelta del LiDAR sobre las anteriores, como piezas de un rompecabezas, para corregir esa deriva. <strong>Cierre de lazo</strong> (loop closure) consiste en reconocer «ya pasé por aquí» y distribuir el error acumulado a lo largo de todo el recorrido.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-4-t3-p2"><strong>Odometría</strong> es la posición calculada a partir de los giros de las ruedas (módulo 2.2). Tiene <strong>deriva</strong>: los pequeños errores se acumulan y, después de unos metros, el robot «cree» que está lejos de donde realmente está. <strong>Emparejamiento de escaneos</strong> (scan matching) consiste en encajar la nueva vuelta del LiDAR sobre las anteriores, como piezas de un rompecabezas, para corregir esa deriva. <strong>Cierre de lazo</strong> (loop closure) consiste en reconocer «ya pasé por aquí» y distribuir el error acumulado a lo largo de todo el recorrido.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Ciclo del SLAM: la odometría predice cuánto avanzó el robot, el nuevo escaneo se ajusta al mapa, se corrige la posición y se actualiza el mapa; cuando el robot reconoce un lugar que ya visitó, el cierre de bucle corrige todo el recorrido." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -625,7 +625,7 @@ ros2 topic echo /scan --once --field ranges</code></pre>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> el ciclo ámbar (predecir, encajar, corregir) se ejecuta todo el tiempo. El cuadro cian con línea discontinua ocurre solo de vez en cuando, cuando el robot vuelve a un lugar conocido; es lo que evita que el pasillo se «tuerza» en el mapa final.</p>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t3-p3">En ROS 2, el paquete estándar para SLAM con LiDAR 2D es <strong class="text-neutral-100">slam_toolbox</strong>. Guarda las posiciones del robot como nodos de un grafo y los escaneos asociados a ellos; cuando cierra un lazo, reajusta todo el grafo. El resultado aparece en el tópico <span class="font-mono text-xs">/map</span> y en la transformación <span class="font-mono text-xs">map → odom</span>, que es precisamente la corrección de la deriva. Los tutoriales antiguos mencionan paquetes de ROS 1; en ROS 2 usa slam_toolbox. Cartographer también existe, pero recibe menos mantenimiento.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t3-p3">En ROS 2, el paquete estándar para SLAM con LiDAR 2D es <strong class="text-neutral-100">slam_toolbox</strong>. Guarda las posiciones del robot como nodos de un grafo y los escaneos asociados a ellos; cuando cierra un lazo, reajusta todo el grafo. El resultado aparece en el tópico <span class="font-mono text-xs">/map</span> y en la transformación <span class="font-mono text-xs">map → odom</span>, que es precisamente la corrección de la deriva. Los tutoriales antiguos mencionan paquetes de ROS 1; en ROS 2 usa slam_toolbox. Cartographer también existe, pero recibe menos mantenimiento.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm">
 <thead class="bg-dark-700"><tr><th class="text-left p-3 text-amber-400">Fuente</th><th class="text-left p-3 text-amber-400">Bueno para</th><th class="text-left p-3 text-amber-400">Débil para</th></tr></thead>
@@ -637,7 +637,7 @@ ros2 topic echo /scan --once --field ranges</code></pre>
 </table>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t3-p4">Cuando el mapa salga torcido o «duplicado», sabrás dónde buscar: odometría deficiente, escaneo pobre o un lazo que no se cerró. Sin este modelo mental, la única opción es cambiar parámetros a ciegas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t3-p4">Cuando el mapa salga torcido o «duplicado», sabrás dónde buscar: odometría deficiente, escaneo pobre o un lazo que no se cerró. Sin este modelo mental, la única opción es cambiar parámetros a ciegas.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">SLAM</div><div class="text-xs text-neutral-400">mapa + posición juntos</div></div>
@@ -645,20 +645,20 @@ ros2 topic echo /scan --once --field ranges</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Loop closure</div><div class="text-xs text-neutral-400">«ya estuve aquí»</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">map → odom</div><div class="text-xs text-neutral-400">la corrección publicada</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🖥️ slam_toolbox en la simulación</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t4-p1">Antes de llevar el robot al salón, mapea un mundo simulado. Tienes dos opciones: <strong class="text-neutral-100">tu robot del módulo 4.2</strong> en Gazebo (Harmonic con Jazzy, Jetty con Lyrical), siempre que tenga un LiDAR simulado que publique <span class="font-mono text-xs">/scan</span>; o el <strong class="text-neutral-100">TurtleBot simulado</strong> que viene con los ejemplos de Nav2, sin tener que armar nada. slam_toolbox no nota la diferencia: solo necesita <span class="font-mono text-xs">/scan</span>, la odometría y el TF.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-4-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> instalar los paquetes, abrir el TurtleBot en un mundo simulado con SLAM activado y manejarlo con el teclado hasta que aparezca el mapa. Los nombres de los launch files de simulación cambian entre distribuciones: consulta la página «Getting Started» de docs.nav2.org.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t4-p1">Antes de llevar el robot al salón, mapea un mundo simulado. Tienes dos opciones: <strong class="text-neutral-100">tu robot del módulo 4.2</strong> en Gazebo (Harmonic con Jazzy, Jetty con Lyrical), siempre que tenga un LiDAR simulado que publique <span class="font-mono text-xs">/scan</span>; o el <strong class="text-neutral-100">TurtleBot simulado</strong> que viene con los ejemplos de Nav2, sin tener que armar nada. slam_toolbox no nota la diferencia: solo necesita <span class="font-mono text-xs">/scan</span>, la odometría y el TF.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-4-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> instalar los paquetes, abrir el TurtleBot en un mundo simulado con SLAM activado y manejarlo con el teclado hasta que aparezca el mapa. Los nombres de los launch files de simulación cambian entre distribuciones: consulta la página «Getting Started» de docs.nav2.org.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code><span class="c"># instalar SLAM, Nav2 y los robots de ejemplo (reemplaza &lt;distro&gt; por jazzy o lyrical)</span>
@@ -682,7 +682,7 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard</code></pre>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>¿Aparece «Package not found» en el launch? Es posible que tu Nav2 use <span class="font-mono text-xs">tb3_simulation_launch.py</span>; lista <span class="font-mono text-xs">$(ros2 pkg prefix nav2_bringup)/share/nav2_bringup/launch</span>.</span></li>
 </ul>
 </div>
-<p class="text-neutral-300 leading-relaxed mb-3" data-inema-block="m4-4-t4-p3">Con tu propio robot simulado (o real), slam_toolbox se inicia por sí solo. El modo <strong class="text-neutral-100">online_async</strong> procesa los escaneos «lo más rápido posible» y se salta algunos si la computadora está ocupada; es el modo recomendado para empezar y para Raspberry Pi 5.</p>
+<p class="text-neutral-300 leading-relaxed mb-3" data-ARCKHÉ-block="m4-4-t4-p3">Con tu propio robot simulado (o real), slam_toolbox se inicia por sí solo. El modo <strong class="text-neutral-100">online_async</strong> procesa los escaneos «lo más rápido posible» y se salta algunos si la computadora está ocupada; es el modo recomendado para empezar y para Raspberry Pi 5.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code><span class="c"># con tu robot ya publicando /scan, /odom y el TF (simulado: usa_sim_time:=true)</span>
@@ -698,7 +698,7 @@ ros2 run tf2_tools view_frames</code></pre>
 <p class="text-neutral-300 text-sm">En la simulación, el reloj es el de Gazebo (tópico <span class="font-mono text-xs">/clock</span>). Si un nodo usa el reloj de la PC y otro el del simulador, los mensajes parecen «del futuro» o «demasiado antiguos» y TF da errores. Regla: en la simulación, <span class="font-mono text-xs">use_sim_time:=true</span> en todos los nodos; en el robot real, <span class="font-mono text-xs">false</span> en todos.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t4-p4">En la simulación puedes equivocarte sin costo: chocar contra la pared, rehacer el mapa, cambiar parámetros, sin batería agotada ni muebles rayados. Cuando pases al robot real, solo cambian las fuentes de <span class="font-mono text-xs">/scan</span> e <span class="font-mono text-xs">/odom</span>.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t4-p4">En la simulación puedes equivocarte sin costo: chocar contra la pared, rehacer el mapa, cambiar parámetros, sin batería agotada ni muebles rayados. Cuando pases al robot real, solo cambian las fuentes de <span class="font-mono text-xs">/scan</span> e <span class="font-mono text-xs">/odom</span>.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">online_async</div><div class="text-xs text-neutral-400">modo para empezar</div></div>
@@ -706,19 +706,19 @@ ros2 run tf2_tools view_frames</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">use_sim_time</div><div class="text-xs text-neutral-400">reloj del simulador</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">view_frames</div><div class="text-xs text-neutral-400">comprueba el TF</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🏠 Mapea tu casa o salón de clases</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t5-p1">Mapear un lugar real requiere más «habilidad para conducir» que código. slam_toolbox hace los cálculos; tú decides la ruta, la velocidad y si vuelves a lugares que ya viste. Un buen mapa se obtiene con un recorrido lento, giros suaves y pasando dos veces por los mismos puntos de referencia. En esta etapa todavía conduces el robot (teleop); la navegación autónoma llega en el módulo 4.5.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t5-p1">Mapear un lugar real requiere más «habilidad para conducir» que código. slam_toolbox hace los cálculos; tú decides la ruta, la velocidad y si vuelves a lugares que ya viste. Un buen mapa se obtiene con un recorrido lento, giros suaves y pasando dos veces por los mismos puntos de referencia. En esta etapa todavía conduces el robot (teleop); la navegación autónoma llega en el módulo 4.5.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Guía para mapear</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Prepara el entorno</h4><p class="text-neutral-300 text-sm">Deja las puertas en la posición en que estarán, retira del suelo los cables y juguetes, y avisa a las personas y los animales. Cierra o bloquea el acceso a las escaleras.</p></div></div>
@@ -747,10 +747,10 @@ ros2 run tf2_tools view_frames</code></pre>
 </div>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-4-t5-p2">¿Todavía no tienes el robot real? Puedes hacer toda esta guía en la simulación del tema 4, incluso en un salón de clases con un proyector: un estudiante conduce, el grupo observa el mapa e indica dónde se cerró el bucle. Gazebo también te permite crear un mundo parecido a tu salón, con cajas en lugar de muebles.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-4-t5-p2">¿Todavía no tienes el robot real? Puedes hacer toda esta guía en la simulación del tema 4, incluso en un salón de clases con un proyector: un estudiante conduce, el grupo observa el mapa e indica dónde se cerró el bucle. Gazebo también te permite crear un mundo parecido a tu salón, con cajas en lugar de muebles.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t5-p3">El mapa es la base de todo lo que viene después: si tiene paredes duplicadas o huecos, Nav2 planeará rutas que atraviesan paredes o rechazará rutas posibles. Diez minutos de mapeo cuidadoso te ahorran horas de ajustes de navegación.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t5-p3">El mapa es la base de todo lo que viene después: si tiene paredes duplicadas o huecos, Nav2 planeará rutas que atraviesan paredes o rechazará rutas posibles. Diez minutos de mapeo cuidadoso te ahorran horas de ajustes de navegación.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Origen</div><div class="text-xs text-neutral-400">donde empezaste</div></div>
@@ -758,19 +758,19 @@ ros2 run tf2_tools view_frames</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Bucle cerrado</div><div class="text-xs text-neutral-400">vuelve al inicio</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Escalera</div><div class="text-xs text-neutral-400">bloquéala antes</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">💾 Guarda y carga mapas</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t6-p1">El mapa que publica slam_toolbox es un <strong class="text-amber-400">mapa de ocupación</strong>: el suelo dividido en cuadritos (celdas) de unos centímetros, cada uno marcado como libre, ocupado o desconocido. Al guardar este mapa se generan dos archivos: una imagen <span class="font-mono text-xs">.pgm</span> (la «foto» de las celdas) y un <span class="font-mono text-xs">.yaml</span> que indica el tamaño de cada celda y dónde se encuentra el origen.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t6-p1">El mapa que publica slam_toolbox es un <strong class="text-amber-400">mapa de ocupación</strong>: el suelo dividido en cuadritos (celdas) de unos centímetros, cada uno marcado como libre, ocupado o desconocido. Al guardar este mapa se generan dos archivos: una imagen <span class="font-mono text-xs">.pgm</span> (la «foto» de las celdas) y un <span class="font-mono text-xs">.yaml</span> que indica el tamaño de cada celda y dónde se encuentra el origen.</p>
 <figure class="fig mb-3">
 <svg aria-label="Mapa de ocupación en cuadrícula: las celdas blancas están libres (valor 0), las negras están ocupadas (valor 100) y las grises son desconocidas (valor -1); cada celda tiene una resolución de 5 cm." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><pattern height="32" id="m44-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs>
@@ -797,7 +797,7 @@ ros2 run tf2_tools view_frames</code></pre>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> cada cuadrito es una celda del mapa. El gris indica por dónde nunca pasó el LiDAR; el blanco es suelo libre; el negro es una pared o un mueble. El cuadrado negro del medio es un obstáculo aislado, como un armario. Con celdas de 5 cm, una habitación de 5 m × 4 m se convierte en una imagen de 100 × 80 píxeles.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-4-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> guardar el mapa actual en <span class="font-mono text-xs">~/mapas</span>, revisar el archivo de configuración y volver a abrir el mapa guardado para usarlo en Nav2.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-4-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> guardar el mapa actual en <span class="font-mono text-xs">~/mapas</span>, revisar el archivo de configuración y volver a abrir el mapa guardado para usarlo en Nav2.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code><span class="c"># con slam_toolbox TODAVÍA en ejecución y el mapa en pantalla</span>
@@ -826,7 +826,7 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml</code></pr
 <p class="text-neutral-300 text-sm">O <span class="font-mono text-xs">map_saver_cli</span> guarda la imagen que Nav2 usa para navegar. slam_toolbox también puede guardar su propio <strong class="text-neutral-100">grafo</strong> (botón «Serialize Map» en el panel SlamToolboxPlugin de RViz2): con él puedes continuar el mapeo otro día o usar el modo de localización propio de slam_toolbox. Guarda ambos archivos; incluso puedes retocar el PGM en un editor de imágenes (pintar de negro una zona prohibida).</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-4-t6-p3">Volver a mapear cada vez que enciendes el robot es lento e inestable. Con el mapa guardado, el robot se enciende, se localiza y ya puede navegar, que es justo lo que Nav2 espera en el próximo módulo.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-4-t6-p3">Volver a mapear cada vez que enciendes el robot es lento e inestable. Con el mapa guardado, el robot se enciende, se localiza y ya puede navegar, que es justo lo que Nav2 espera en el próximo módulo.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Ocupación</div><div class="text-xs text-neutral-400">libre/ocupado/?</div></div>
@@ -834,8 +834,8 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml</code></pr
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">.pgm + .yaml</div><div class="text-xs text-neutral-400">imagen + escala</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Serialize</div><div class="text-xs text-neutral-400">grafo de SLAM</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -873,7 +873,7 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml</code></pr
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -894,15 +894,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

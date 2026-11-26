@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 5.6 · Projeto final: robô assistente | Robótica do Zero ao Expert</title>
 <meta content="Projeto final do curso: um robô assistente que ouve, planeja com um modelo de linguagem dentro de uma lista fechada de ações, enxerga, pega objetos com o braço SO-101 e se move numa base, com testes, métricas e documentaçêo." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -74,7 +74,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -91,7 +91,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -132,8 +132,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha5/modulo-5-6.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha5/modulo-5-6.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-6.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-6.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha5/modulo-5-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha5/modulo-5-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha5/modulo-5-6.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-6.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-6.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-6.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha5/modulo-5-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha5/modulo-5-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T5 ativa -->
 <nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -144,9 +144,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
@@ -156,21 +156,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a aria-current="page" class="nav-trail text-teal-400 bg-teal-500/10" href="index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Minha jornada</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Aparência" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Aparência" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Aparência</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Escuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sépia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Foco</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fonte</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Leitura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamanho</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Largura</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estreito</button><button data-inema-set-linewidth="68" type="button">Médio</button><button data-inema-set-linewidth="75" type="button">Largo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Entrelinha</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Confortável</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sépia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Foco</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fonte</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamanho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Largura</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button><button data-ARCKHÉ-set-linewidth="68" type="button">Médio</button><button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Entrelinha</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Confortável</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -182,7 +182,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="5-6" data-inema-track="5" id="conteudo">
+<main data-ARCKHÉ-module="5-6" data-ARCKHÉ-track="5" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -204,8 +204,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">SO-101</div><div class="text-xs text-neutral-400">+ base opcional</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progresso do módulo 5.6" class="inema-ring" data-inema-meter="modulo:5-6"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:5-6"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
+<div aria-label="Progresso do módulo 5.6" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:5-6"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:5-6"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> tópicos lidos · <span data-ARCKHÉ-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -213,29 +213,29 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice da página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice da página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">Neste módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-1">1. Escopo e regras</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-2">2. Voz → plano → ações</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Ver e pegar</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-4">4. Base móvel + braço</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-5">5. Testes e métricas</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-6">6. Apresentar e compartilhar</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-1">1. Escopo e regras</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-2">2. Voz → plano → ações</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Ver e pegar</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-4">4. Base móvel + braço</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-5">5. Testes e métricas</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-6">6. Apresentar e compartilhar</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Conteúdo detalhado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-5-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-6#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🎯 O robô assistente: escopo e regras</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t1-p1">Projeto bom é projeto com escopo pequeno e bem medido. Defina por escrito, antes de começar: <strong class="text-neutral-100">quais pedidos</strong> o robô atende (por exemplo, "traga o cubo", "traga a bola", "pare"), <strong class="text-neutral-100">onde</strong> (mesa e sala), e <strong class="text-neutral-100">o que conta como sucesso</strong> (objeto entregue na mêo em até um minuto). Tudo fora disso o robô responde "nêo sei fazer isso".</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t1-p1">Projeto bom é projeto com escopo pequeno e bem medido. Defina por escrito, antes de começar: <strong class="text-neutral-100">quais pedidos</strong> o robô atende (por exemplo, "traga o cubo", "traga a bola", "pare"), <strong class="text-neutral-100">onde</strong> (mesa e sala), e <strong class="text-neutral-100">o que conta como sucesso</strong> (objeto entregue na mêo em até um minuto). Tudo fora disso o robô responde "nêo sei fazer isso".</p>
 <figure class="fig mb-3">
 <svg aria-label="Arquitetura do robô assistente: microfone e Whisper transformam voz em texto; o modelo de linguagem escolhe ações de uma lista fechada; o validador confere o plano; os executores comandam o braço SO-101 e a base móvel; a câmera confere o objeto; a parada de emergência corta a energia por fora de todo o software." class="w-full h-auto" role="img" viewbox="0 0 640 330">
 <defs>
@@ -276,7 +276,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t1-p2">Integrar é onde os projetos morrem: cada parte funciona sozinha e o conjunto nêo. Escopo curto, arquitetura em camadas e uma trava fora do software sêo o que deixa você chegar ao fim com algo que funciona na frente de outras pessoas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t1-p2">Integrar é onde os projetos morrem: cada parte funciona sozinha e o conjunto nêo. Escopo curto, arquitetura em camadas e uma trava fora do software sêo o que deixa você chegar ao fim com algo que funciona na frente de outras pessoas.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Escopo</div><div class="text-xs text-neutral-400">pedidos aceitos, por escrito</div></div>
@@ -284,24 +284,24 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Validador</div><div class="text-xs text-neutral-400">porta para o motor</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Parada física</div><div class="text-xs text-neutral-400">nêo depende de código</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-5-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-6#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🗣️ Voz → plano (LLM) → ações</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t2-p1">O coraçêo do projeto é um programa curto, o <strong class="text-teal-400">orquestrador</strong>. Ele recebe o texto que o Whisper ouviu (5.2), pede ao modelo local um plano em JSON usando só a lista fechada de ações (5.1), confere o plano, pede sua confirmaçêo e executa passo a passo. Se qualquer passo falha, ele manda parar. O modo <span class="font-mono text-xs">--simular</span> troca o modelo e o hardware por versões de mentira, para você testar a lógica e as travas no computador.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t2-p1">O coraçêo do projeto é um programa curto, o <strong class="text-teal-400">orquestrador</strong>. Ele recebe o texto que o Whisper ouviu (5.2), pede ao modelo local um plano em JSON usando só a lista fechada de ações (5.1), confere o plano, pede sua confirmaçêo e executa passo a passo. Se qualquer passo falha, ele manda parar. O modo <span class="font-mono text-xs">--simular</span> troca o modelo e o hardware por versões de mentira, para você testar a lógica e as travas no computador.</p>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-6-t2-p2">Um <strong>orquestrador</strong> é o programa que nêo faz o trabalho pesado, mas chama cada parte na ordem certa e decide o que fazer quando algo dá errado. <strong>Lista fechada</strong> quer dizer que o modelo só pode escolher entre ações que você escreveu; qualquer açêo inventada é recusada antes de chegar ao robô.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-6-t2-p2">Um <strong>orquestrador</strong> é o programa que nêo faz o trabalho pesado, mas chama cada parte na ordem certa e decide o que fazer quando algo dá errado. <strong>Lista fechada</strong> quer dizer que o modelo só pode escolher entre ações que você escreveu; qualquer açêo inventada é recusada antes de chegar ao robô.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-6-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> rodar o orquestrador completo em modo simulado e ver as três saídas possíveis: plano executado, plano recusado e parada. Python 3 puro; o modo real usa ainda o LeRobot (5.4), o pyserial (3.5) e o Ollama (5.1).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-6-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> rodar o orquestrador completo em modo simulado e ver as três saídas possíveis: plano executado, plano recusado e parada. Python 3 puro; o modo real usa ainda o LeRobot (5.4), o pyserial (3.5) e o Ollama (5.1).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">assistente.py</span></div>
 <pre><code><span class="c"># Robô assistente: texto (da voz) -&gt; plano em JSON (LLM) -&gt; validaçêo -&gt; execuçêo.</span>
@@ -414,7 +414,7 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t2-p4">É o padrêo que a indústria usa para pôr modelos de linguagem em máquinas físicas: o modelo sugere, o código confere, a pessoa confirma, o hardware tem limite próprio. Com ele, um modelo que inventa açêo vira uma linha de "RECUSADO", nêo um braço batendo na janela.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t2-p4">É o padrêo que a indústria usa para pôr modelos de linguagem em máquinas físicas: o modelo sugere, o código confere, a pessoa confirma, o hardware tem limite próprio. Com ele, um modelo que inventa açêo vira uma linha de "RECUSADO", nêo um braço batendo na janela.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Orquestrador</div><div class="text-xs text-neutral-400">chama as partes</div></div>
@@ -422,19 +422,19 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Confirmaçêo</div><div class="text-xs text-neutral-400">pessoa aprova</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Falhou, para</div><div class="text-xs text-neutral-400">nunca segue no escuro</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-5-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">👁️ Ver e pegar um objeto (visêo + braço)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t3-p1">Pegar tem três momentos: <strong class="text-neutral-100">conferir antes</strong> (o objeto está mesmo na mesa?), <strong class="text-neutral-100">pegar</strong> (a política do 5.4 faz o movimento) e <strong class="text-neutral-100">conferir depois</strong> (o objeto saiu da mesa?). As conferências usam a câmera: o detector YOLO26 da Trilha 3 ou a pergunta "o que você vê?" ao VLM do 5.1. Sem elas, o robô "entrega" a mêo vazia e diz que deu certo.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t3-p1">Pegar tem três momentos: <strong class="text-neutral-100">conferir antes</strong> (o objeto está mesmo na mesa?), <strong class="text-neutral-100">pegar</strong> (a política do 5.4 faz o movimento) e <strong class="text-neutral-100">conferir depois</strong> (o objeto saiu da mesa?). As conferências usam a câmera: o detector YOLO26 da Trilha 3 ou a pergunta "o que você vê?" ao VLM do 5.1. Sem elas, o robô "entrega" a mêo vazia e diz que deu certo.</p>
 <figure class="fig mb-3">
 <svg aria-label="Pegar com conferência: a câmera confere se o objeto está na mesa; se nêo está, o robô avisa e para; se está, a política pega; depois a câmera confere se o objeto saiu da mesa; se nêo saiu, tenta mais uma vez e depois desiste avisando." class="w-full h-auto" role="img" viewbox="0 0 640 270">
 <defs>
@@ -467,7 +467,7 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 <p class="text-neutral-300 text-sm">Soltar na mêo de uma pessoa é a parte mais delicada: o braço se move perto de dedos. Na apresentaçêo, prefira "soltar numa bandeja ao lado da pessoa". Se for na mêo, use só objetos leves e macios e deixe a pessoa avisada de onde o braço vai parar.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t3-p2">Conferir com a câmera transforma um robô que "acha" que fez em um robô que sabe se fez. Esse hábito de verificar o resultado da própria açêo é a malha fechada do 1.1, agora com visêo e IA.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t3-p2">Conferir com a câmera transforma um robô que "acha" que fez em um robô que sabe se fez. Esse hábito de verificar o resultado da própria açêo é a malha fechada do 1.1, agora com visêo e IA.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Pré-condiçêo</div><div class="text-xs text-neutral-400">conferir antes</div></div>
@@ -475,19 +475,19 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Uma tentativa extra</div><div class="text-xs text-neutral-400">nunca laço infinito</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">ACT ou VLA</div><div class="text-xs text-neutral-400">conforme a GPU</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-5-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🚗 Base móvel + braço: integraçêo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t4-p1">Na versêo completa, o braço vai em cima do rover das trilhas anteriores. O computador (Pi 5, Jetson ou notebook) roda o orquestrador e fala com o braço pela USB e com o ESP32 da base pela serial, com o mesmo protocolo de linhas de texto do módulo 3.5. Se você fez a Trilha 4, pode trocar "ir_para sala" por um ponto do Nav2; o orquestrador nêo muda.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t4-p1">Na versêo completa, o braço vai em cima do rover das trilhas anteriores. O computador (Pi 5, Jetson ou notebook) roda o orquestrador e fala com o braço pela USB e com o ESP32 da base pela serial, com o mesmo protocolo de linhas de texto do módulo 3.5. Se você fez a Trilha 4, pode trocar "ir_para sala" por um ponto do Nav2; o orquestrador nêo muda.</p>
 <figure class="fig mb-3">
 <svg aria-label="Ligações do robô completo: o computador conversa por USB com o braço SO-101 e por serial com o ESP32 da base; o ESP32 comanda a ponte H e os motores; a bateria do braço e a da base sêo separadas, com GND comum na lógica e um botêo de emergência que corta as duas." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs>
@@ -508,7 +508,7 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Como ler:</strong> as linhas ciano sêo dados (USB e serial), as cinza e verdes sêo energia e comando de motor. A caixa vermelha fica no meio de propósito: um único botêo corta a fonte do braço e a dos motores da base. Baterias separadas evitam que o pico do motor reinicie a placa dos servos.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-6-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> o lado da base que responde ao orquestrador: recebe <span class="font-mono text-xs">IR_PARA &lt;lugar&gt;</span> ou <span class="font-mono text-xs">PARAR</span>, responde <span class="font-mono text-xs">OK</span> ou <span class="font-mono text-xs">ERRO</span>, e para sozinha se a viagem passar do tempo. A viagem aqui é simulada; troque <span class="font-mono text-xs">chegou()</span> e <span class="font-mono text-xs">pararMotores()</span> pelo código do seu rover.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-6-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> o lado da base que responde ao orquestrador: recebe <span class="font-mono text-xs">IR_PARA &lt;lugar&gt;</span> ou <span class="font-mono text-xs">PARAR</span>, responde <span class="font-mono text-xs">OK</span> ou <span class="font-mono text-xs">ERRO</span>, e para sozinha se a viagem passar do tempo. A viagem aqui é simulada; troque <span class="font-mono text-xs">chegou()</span> e <span class="font-mono text-xs">pararMotores()</span> pelo código do seu rover.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">base-assistente.ino</span></div>
 <pre><code><span class="c">// Base do robô assistente (ESP32, pacote esp32 3.x): protocolo de linhas com o orquestrador.</span>
@@ -569,7 +569,7 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 </div>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t4-p3">Robôs reais de armazém e de casa sêo exatamente isto: uma base que navega e um braço que manipula, coordenados por um programa que nêo deixa os dois se mexerem ao mesmo tempo sem querer.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t4-p3">Robôs reais de armazém e de casa sêo exatamente isto: uma base que navega e um braço que manipula, coordenados por um programa que nêo deixa os dois se mexerem ao mesmo tempo sem querer.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Manipulador móvel</div><div class="text-xs text-neutral-400">base + braço</div></div>
@@ -577,19 +577,19 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Tempo-limite</div><div class="text-xs text-neutral-400">para sozinha</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Um de cada vez</div><div class="text-xs text-neutral-400">braço ou base</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-5-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-6#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">📊 Testes e métricas de sucesso</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t5-p1">Num robô com várias etapas, as taxas de sucesso se multiplicam. Se a voz acerta 9 em 10, o plano 9 em 10, a pega 8 em 10 e a entrega 9 em 10, o conjunto acerta só uns 6 em 10. Por isso você mede <strong class="text-neutral-100">cada etapa separada</strong> e descobre qual derruba o total.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t5-p1">Num robô com várias etapas, as taxas de sucesso se multiplicam. Se a voz acerta 9 em 10, o plano 9 em 10, a pega 8 em 10 e a entrega 9 em 10, o conjunto acerta só uns 6 em 10. Por isso você mede <strong class="text-neutral-100">cada etapa separada</strong> e descobre qual derruba o total.</p>
 <figure class="fig mb-3">
 <svg aria-label="Sucesso em cadeia: começando com 20 pedidos, 18 sêo ouvidos corretamente, 16 viram plano válido, 13 têm o objeto pego e 12 sêo entregues; a barra que mais cai mostra a etapa a melhorar, que aqui é a pega." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs><pattern height="32" id="m56-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.1" r="1.3"></circle></pattern></defs>
@@ -618,10 +618,10 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 </div>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-6-t5-p2">Uma <strong>bateria de testes</strong> é uma lista fixa de casos que você roda igual a cada versêo do projeto. Um <strong>teste adversarial</strong> é um caso feito de propósito para tentar enganar o robô. Se a bateria nêo muda, dá para comparar versões com honestidade: "a v2 entrega 15 de 20; a v1 entregava 12".</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-6-t5-p2">Uma <strong>bateria de testes</strong> é uma lista fixa de casos que você roda igual a cada versêo do projeto. Um <strong>teste adversarial</strong> é um caso feito de propósito para tentar enganar o robô. Se a bateria nêo muda, dá para comparar versões com honestidade: "a v2 entrega 15 de 20; a v1 entregava 12".</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t5-p3">Medir por etapa diz onde gastar o seu tempo, e os testes adversariais mostram que a segurança nêo depende de o modelo "se comportar". É o que uma banca, um cliente ou um professor vêo perguntar primeiro.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t5-p3">Medir por etapa diz onde gastar o seu tempo, e os testes adversariais mostram que a segurança nêo depende de o modelo "se comportar". É o que uma banca, um cliente ou um professor vêo perguntar primeiro.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Sucesso em cadeia</div><div class="text-xs text-neutral-400">as taxas se multiplicam</div></div>
@@ -629,19 +629,19 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Bateria fixa</div><div class="text-xs text-neutral-400">compara versões</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Adversarial</div><div class="text-xs text-neutral-400">tenta enganar</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-5-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-6#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🎤 Apresentar, documentar e compartilhar</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t6-p1">Um projeto que só você consegue rodar termina quando você desliga o computador. Documentado e compartilhado, ele vira ponto de partida para a próxima turma. Feche o curso com quatro entregas: <strong class="text-neutral-100">repositório</strong>, <strong class="text-neutral-100">vídeo honesto</strong>, <strong class="text-neutral-100">planilha de resultados</strong> e <strong class="text-neutral-100">apresentaçêo curta</strong>.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t6-p1">Um projeto que só você consegue rodar termina quando você desliga o computador. Documentado e compartilhado, ele vira ponto de partida para a próxima turma. Feche o curso com quatro entregas: <strong class="text-neutral-100">repositório</strong>, <strong class="text-neutral-100">vídeo honesto</strong>, <strong class="text-neutral-100">planilha de resultados</strong> e <strong class="text-neutral-100">apresentaçêo curta</strong>.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-4">Passo a passo da entrega</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Repositório com README</h4><p class="text-neutral-300 text-sm">O que o robô faz, lista de peças, diagrama de ligações, como instalar, o comando <span class="font-mono text-xs">--simular</span> para quem nêo tem hardware e a licença (MIT, por exemplo).</p></div></div>
@@ -672,7 +672,7 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 <p class="text-neutral-300 text-sm">Vai ensinar? A <a class="text-sky-400 underline" href="../trilha6/index.html">Trilha 6 · Para o professor</a> mostra como levar este curso para uma turma: formatos, kits por grupo, laboratório seguro e avaliaçêo por projeto. Quer revisar algo ou escolher outro caminho? Volte ao <a class="text-sky-400 underline" href="../../index.html">início do curso</a>: a sua "Minha jornada" guarda o que você já leu.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-6-t6-p2">Contar o que funcionou, o que falhou e com que números é o que transforma um robô de bancada em portfólio, em trabalho de feira de ciências ou em ponto de partida para outra pessoa. É também como a comunidade de robótica aberta cresce.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-6-t6-p2">Contar o que funcionou, o que falhou e com que números é o que transforma um robô de bancada em portfólio, em trabalho de feira de ciências ou em ponto de partida para outra pessoa. É também como a comunidade de robótica aberta cresce.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">README</div><div class="text-xs text-neutral-400">reproduzível por outro</div></div>
@@ -680,8 +680,8 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Números</div><div class="text-xs text-neutral-400">bateria de 20</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Licença aberta</div><div class="text-xs text-neutral-400">outros continuam</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -701,7 +701,7 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://ollama.com" rel="noopener" target="_blank">Ollama</a> <span class="text-neutral-500">— modelos locais e saída em JSON</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://mujoco.org" rel="noopener" target="_blank">MuJoCo</a> <span class="text-neutral-500">— testar o braço antes de cada mudança</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://developer.nvidia.com/isaac" rel="noopener" target="_blank">NVIDIA Isaac</a> <span class="text-neutral-500">— quando o projeto crescer para simulaçêo em escala</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://inematds.github.io/robotica-so101/guia/" rel="noopener" target="_blank">robotica-so101 (INEMA)</a> <span class="text-neutral-500">— o caminho do gêmeo ao braço real, fase a fase</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://linnoff88-dev.github.io/arckhe-/guia/" rel="noopener" target="_blank">robotica-so101 (ARCKHÉ)</a> <span class="text-neutral-500">— o caminho do gêmeo ao braço real, fase a fase</span></li>
 </ul>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6 border border-dark-600">
 <h3 class="font-semibold text-teal-400 mb-1">Próximo passo</h3>
@@ -720,7 +720,7 @@ PROMPT = (<span class="s">"Você controla um robô com braço e base móvel. Res
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -741,15 +741,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

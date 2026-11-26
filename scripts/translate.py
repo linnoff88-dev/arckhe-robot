@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Traduz i18n/source.json → i18n/<lang>.json (cache incremental). Só o tradutor central do INEMA
-(inema-traduz, INEMA_TRADUCAO_* em ~/.config/inema/modelos.env, hoje Sonnet 5.5) pela assinatura. Sem API. Uso: python3 scripts/translate.py en es [--jobs 4]"""
+"""Traduz i18n/source.json → i18n/<lang>.json (cache incremental). Só o tradutor central do ARCKHÉ
+(ARCKHÉ-traduz, ARCKHÉ_TRADUCAO_* em ~/.config/ARCKHÉ/modelos.env, hoje Sonnet 5.5) pela assinatura. Sem API. Uso: python3 scripts/translate.py en es [--jobs 4]"""
 import json, os, re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -11,7 +11,7 @@ NAME = {'en': 'clear, natural English (global audience)', 'es': 'neutral Latin A
 SYSTEM = """You are a careful professional translator of an educational ROBOTICS course (Arduino/ESP32, Raspberry Pi, computer vision, ROS 2, LeRobot) from Brazilian Portuguese into {name}.
 Translate ALL provided content. Do not summarize, omit or add. Return ONLY a JSON object mapping each exact input ID to the translated string (no other keys).
 Rules:
-- Keep product, library, model, command, function, file, pin and variable names EXACTLY (ESP32, ledcAttach, ROS 2, Nav2, slam_toolbox, YOLO26, LeRobot, SO-101, INEMA.CLUB, Wokwi, GPIO 2, etc.). Never translate inside URLs or paths.
+- Keep product, library, model, command, function, file, pin and variable names EXACTLY (ESP32, ledcAttach, ROS 2, Nav2, slam_toolbox, YOLO26, LeRobot, SO-101, ARCKHÉ AI, Wokwi, GPIO 2, etc.). Never translate inside URLs or paths.
 - Fragments may start/end mid-sentence (inline markup was split): translate only the fragment, keep leading/trailing punctuation and spacing.
 - Items with kind "pre" are CODE BLOCKS (C++/Arduino, Python, shell, YAML, URDF/XML). Keep EVERY character of the code identical, including identifiers, numbers, indentation and newlines. Translate ONLY the human-language parts: comments (after //, #, inside /* */ or <!-- -->) and the text inside string literals that is shown to a person (e.g. Serial.println("Distância: ") → "Distance: "). Do not translate format specifiers, topic names, file names or JSON keys.
 - Keep numbers, units (V, mA, Ω, cm), prices in R$ and dates unchanged.
@@ -19,13 +19,13 @@ Rules:
 - Use a friendly, direct second person ("you"/"tú"), no hype."""
 
 
-_TRADUTOR = os.path.expanduser("~/projetos/wifi/scripts/inema-traduz")
+_TRADUTOR = os.path.expanduser("~/projetos/wifi/scripts/ARCKHÉ-traduz")
 def chamar_tradutor(pedido: str, timeout: int = 900) -> str:
-    """Traduçêo pelo tradutor central do INEMA (INEMA_TRADUCAO_* em ~/.config/inema/modelos.env). Assinatura, nunca API."""
+    """Traduçêo pelo tradutor central do ARCKHÉ (ARCKHÉ_TRADUCAO_* em ~/.config/ARCKHÉ/modelos.env). Assinatura, nunca API."""
     if os.path.exists(_TRADUTOR):
         cmd = [_TRADUTOR]
     else:  # fora da máquina do Nei: Claude Code da assinatura com o modelo da variável (padrêo Sonnet 5.5)
-        cmd = ["claude", "-p", "--model", os.environ.get("INEMA_TRADUCAO_MODELO", "claude-sonnet-5-5"),
+        cmd = ["claude", "-p", "--model", os.environ.get("ARCKHÉ_TRADUCAO_MODELO", "claude-sonnet-5-5"),
                "--output-format", "text", "--tools", ""]
     env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "CLAUDECODE")}
     with tempfile.TemporaryDirectory() as d:

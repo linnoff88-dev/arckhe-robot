@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 4.5 · Navegación con Nav2 | Robótica desde cero hasta experto</title>
 <meta content="Nav2 en la práctica: localización con AMCL, mapas de costo, planificadores, enviar el robot a un punto por RViz2 y Python (nav2_simple_commander), recuperación y ronda por waypoints." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha4/modulo-4-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha4/modulo-4-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha4/modulo-4-5.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha4/modulo-4-5.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha4/modulo-4-5.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha4/modulo-4-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-4-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha4/modulo-4-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-5.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-5.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-5.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha4/modulo-4-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-4-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T4 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="4-5" data-inema-track="4" id="conteudo">
+<main data-ARCKHÉ-module="4-5" data-ARCKHÉ-track="4" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Mapa guardado</div><div class="text-xs text-neutral-400">Requisito previo (4.4)</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 4.5" class="inema-ring" data-inema-meter="modulo:4-5"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:4-5"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 4.5" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:4-5"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:4-5"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. La pila de Nav2</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Localización con AMCL</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. Costos y planificadores</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Ir hasta un punto</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Recuperación</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Waypoints: la ronda</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. La pila de Nav2</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Localización con AMCL</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. Costos y planificadores</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Ir hasta un punto</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Recuperación</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Waypoints: la ronda</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🧱 Nav2: la pila de navegación</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t1-p1">O <strong class="text-amber-400">Nav2</strong> es el conjunto de paquetes de navegación de ROS 2. No es un solo nodo: es un equipo de servidores, cada uno con una tarea. Uno carga el mapa, otro descubre dónde está el robot, otro traza la ruta en todo el mapa, otro decide la velocidad en cada instante y otro intenta destrabar el robot. Quien coordina al equipo es el <strong class="text-neutral-100">BT Navigator</strong>, que sigue un árbol de comportamiento.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t1-p1">O <strong class="text-amber-400">Nav2</strong> es el conjunto de paquetes de navegación de ROS 2. No es un solo nodo: es un equipo de servidores, cada uno con una tarea. Uno carga el mapa, otro descubre dónde está el robot, otro traza la ruta en todo el mapa, otro decide la velocidad en cada instante y otro intenta destrabar el robot. Quien coordina al equipo es el <strong class="text-neutral-100">BT Navigator</strong>, que sigue un árbol de comportamiento.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-5-t1-p2">Una <strong>acción</strong> de ROS 2 (módulo 4.1) es una solicitud que tarda y devuelve resultados parciales: «ve hasta allí» y, mientras avanza, «faltan 2 m». Nav2 recibe tus objetivos mediante la acción <span class="font-mono text-xs">navigate_to_pose</span>. Al final, publica velocidades en <span class="font-mono text-xs">/cmd_vel</span>, el mismo tópico que escucha el ESP32 con micro-ROS en el módulo 4.3.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-5-t1-p2">Una <strong>acción</strong> de ROS 2 (módulo 4.1) es una solicitud que tarda y devuelve resultados parciales: «ve hasta allí» y, mientras avanza, «faltan 2 m». Nav2 recibe tus objetivos mediante la acción <span class="font-mono text-xs">navigate_to_pose</span>. Al final, publica velocidades en <span class="font-mono text-xs">/cmd_vel</span>, el mismo tópico que escucha el ESP32 con micro-ROS en el módulo 4.3.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Arquitectura de Nav2: el objetivo entra en BT Navigator, que llama al planner (ruta global en el mapa de costo global), al controller (velocidad en cada instante en el mapa de costo local) y al behavior server (recuperación); map server y AMCL proporcionan el mapa y la posición; la salida es /cmd_vel para los motores." class="w-full h-auto" role="img" viewbox="0 0 640 340">
@@ -438,7 +438,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> el objetivo entra por arriba y el BT Navigator distribuye el trabajo entre los tres servidores ámbar. Las flechas cian discontinuas representan los datos de apoyo (mapa, posición y costos). Lo único que sale de Nav2 hacia el mundo es la velocidad en <span class="font-mono">/cmd_vel</span>.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t1-p3"><strong class="text-neutral-100">Objetivo:</strong> ver toda la pila en funcionamiento en el TurtleBot simulado antes de usar tu robot. Si ya instalaste los paquetes en el módulo 4.4, omite el <span class="font-mono text-xs">apt</span>.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-5-t1-p3"><strong class="text-neutral-100">Objetivo:</strong> ver toda la pila en funcionamiento en el TurtleBot simulado antes de usar tu robot. Si ya instalaste los paquetes en el módulo 4.4, omite el <span class="font-mono text-xs">apt</span>.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code><span class="c"># &lt;distro&gt; = jazzy ou lyrical</span>
@@ -454,7 +454,7 @@ ros2 node list | grep -E "planner|controller|bt_navigator|amcl|behavior"</code><
 </div>
 <p class="text-xs text-neutral-400 mb-6"><strong class="text-amber-400">Cómo verificar:</strong> RViz2 se abre con el mapa, el robot y los botones «2D Pose Estimate» y «Nav2 Goal» en la barra; la lista de nodos muestra <span class="font-mono">planner_server</span>, <span class="font-mono">controller_server</span>, <span class="font-mono">bt_navigator</span>, <span class="font-mono">amcl</span> e <span class="font-mono">behavior_server</span>.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t1-p4">Cuando el robot «no se mueve», saber qué hace cada servidor transforma un misterio en una pregunta concreta: ¿no sabe dónde está (AMCL), no encuentra una ruta (planner) o encuentra una ruta, pero no puede seguirla (controller)?</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t1-p4">Cuando el robot «no se mueve», saber qué hace cada servidor transforma un misterio en una pregunta concreta: ¿no sabe dónde está (AMCL), no encuentra una ruta (planner) o encuentra una ruta, pero no puede seguirla (controller)?</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">BT Navigator</div><div class="text-xs text-neutral-400">el coordinador</div></div>
@@ -462,19 +462,19 @@ ros2 node list | grep -E "planner|controller|bt_navigator|amcl|behavior"</code><
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Controller</div><div class="text-xs text-neutral-400">velocidad local</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">/cmd_vel</div><div class="text-xs text-neutral-400">la única salida</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">📍 Localización con AMCL en el mapa guardado</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t2-p1">Con el mapa listo, el robot ya no necesita SLAM: solo necesita descubrir <strong class="text-neutral-100">dónde está dentro de un mapa que ya conoce</strong>. Quien hace esto en Nav2 es <strong class="text-amber-400">AMCL</strong>. Distribuye cientos de «posibles» posiciones (partículas) por el mapa, compara lo que el LiDAR debería ver en cada una con lo que realmente ve y conserva las que coinciden. A medida que el robot avanza, la nube se concentra alrededor de la posición real.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t2-p1">Con el mapa listo, el robot ya no necesita SLAM: solo necesita descubrir <strong class="text-neutral-100">dónde está dentro de un mapa que ya conoce</strong>. Quien hace esto en Nav2 es <strong class="text-amber-400">AMCL</strong>. Distribuye cientos de «posibles» posiciones (partículas) por el mapa, compara lo que el LiDAR debería ver en cada una con lo que realmente ve y conserva las que coinciden. A medida que el robot avanza, la nube se concentra alrededor de la posición real.</p>
 <figure class="fig mb-3">
 <svg aria-label="Tres cuadros de AMCL: al inicio las partículas están dispersas por la habitación; después de avanzar un poco, se agrupan en dos grupos; al final, forman una nube pequeña alrededor del robot." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <defs><pattern height="32" id="m45-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m45-grid2)" height="230" width="640"></rect>
@@ -489,9 +489,9 @@ ros2 node list | grep -E "planner|controller|bt_navigator|amcl|behavior"</code><
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> de izquierda a derecha, el robot avanza y AMCL descarta las posibles posiciones que no coinciden con el LiDAR. El cuadro del medio muestra el caso difícil: dos esquinas iguales. Avanzar un poco más (o indicar la posición inicial) resuelve la duda.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-5-t2-p2"><strong>Pose</strong> es posición más orientación: (x, y) en el suelo y hacia qué lado está orientado el robot (el ángulo, llamado <em>yaw</em>). <strong>Posición inicial</strong> es la posible posición que le das a AMCL al inicio; con ella, la nube comienza pequeña y el robot se localiza en segundos.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-5-t2-p2"><strong>Pose</strong> es posición más orientación: (x, y) en el suelo y hacia qué lado está orientado el robot (el ángulo, llamado <em>yaw</em>). <strong>Posición inicial</strong> es la posible posición que le das a AMCL al inicio; con ella, la nube comienza pequeña y el robot se localiza en segundos.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> iniciar Nav2 con el mapa guardado e indicar dónde está el robot. En la simulación, agrega <span class="font-mono text-xs">use_sim_time:=True</span>.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-5-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> iniciar Nav2 con el mapa guardado e indicar dónde está el robot. En la simulación, agrega <span class="font-mono text-xs">use_sim_time:=True</span>.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code><span class="c"># terminal 1: Nav2 con el mapa del módulo 4.4 (el robot ya publica /scan, /odom y TF)</span>
@@ -514,7 +514,7 @@ ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t2-p4">Toda navegación depende de una buena localización. Si el robot cree que está medio metro a la izquierda, planeará una ruta perfecta hacia un lugar donde no está y chocará con el marco de la puerta.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t2-p4">Toda navegación depende de una buena localización. Si el robot cree que está medio metro a la izquierda, planeará una ruta perfecta hacia un lugar donde no está y chocará con el marco de la puerta.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">AMCL</div><div class="text-xs text-neutral-400">localización por partículas</div></div>
@@ -522,19 +522,19 @@ ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">/initialpose</div><div class="text-xs text-neutral-400">estimación inicial</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">map_server</div><div class="text-xs text-neutral-400">carga el .yaml</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🧮 Mapas de costos y planificadores</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t3-p1">El mapa guardado solo indica "libre" o "pared". Para planificar, Nav2 necesita algo más: <strong class="text-neutral-100">cuánto cuesta pasar por cada celda</strong>. Este es el <strong class="text-amber-400">mapa de costos</strong> (costmap). Se compone de capas sumadas: la capa estática proviene del mapa guardado, la de obstáculos proviene del LiDAR en tiempo real (la silla que cambió de lugar) y la de inflación crea un "margen" alrededor de todo, con un costo alto cerca de la pared y bajo en medio del pasillo.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t3-p1">El mapa guardado solo indica "libre" o "pared". Para planificar, Nav2 necesita algo más: <strong class="text-neutral-100">cuánto cuesta pasar por cada celda</strong>. Este es el <strong class="text-amber-400">mapa de costos</strong> (costmap). Se compone de capas sumadas: la capa estática proviene del mapa guardado, la de obstáculos proviene del LiDAR en tiempo real (la silla que cambió de lugar) y la de inflación crea un "margen" alrededor de todo, con un costo alto cerca de la pared y bajo en medio del pasillo.</p>
 <figure class="fig mb-3">
 <svg aria-label="Tres capas del mapa de costo apiladas: estática (paredes del mapa guardado), obstáculos (lo que ve el LiDAR ahora) e inflación (franja de margen alrededor); al sumarlas, forman el mapa de costo que usa el planificador." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><pattern height="32" id="m45-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
@@ -547,7 +547,7 @@ ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> Imagina tres hojas transparentes apiladas. La de arriba nunca cambia; la del medio cambia con cada vuelta del LiDAR; la de abajo "distribuye" el costo alrededor de lo que marcan las otras. El radio de esa franja ámbar es el parámetro que más vas a ajustar.</p>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t3-p2">Hay dos mapas de costos. El <strong class="text-neutral-100">global</strong> cubre todo el mapa y sirve al <strong class="text-neutral-100">planner</strong>, que traza la ruta del punto A al B (algoritmos como NavFn o Smac). El <strong class="text-neutral-100">local</strong> es una ventana pequeña que se mueve con el robot y sirve al <strong class="text-neutral-100">controller</strong>, que elige la velocidad en cada instante para seguir la ruta sin chocar (algoritmos como DWB, MPPI o Regulated Pure Pursuit).</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t3-p2">Hay dos mapas de costos. El <strong class="text-neutral-100">global</strong> cubre todo el mapa y sirve al <strong class="text-neutral-100">planner</strong>, que traza la ruta del punto A al B (algoritmos como NavFn o Smac). El <strong class="text-neutral-100">local</strong> es una ventana pequeña que se mueve con el robot y sirve al <strong class="text-neutral-100">controller</strong>, que elige la velocidad en cada instante para seguir la ruta sin chocar (algoritmos como DWB, MPPI o Regulated Pure Pursuit).</p>
 <figure class="fig mb-3">
 <svg aria-label="Ruta global discontinua del robot hasta el objetivo pasando por la puerta; dentro de la ventana local alrededor del robot, el controlador esquiva una caja que no estaba en el mapa." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><pattern height="32" id="m45-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m45-grid4)" height="250" width="640"></rect>
@@ -561,7 +561,7 @@ ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> la línea ámbar discontinua es el plan en todo el mapa, que pasa por la puerta. Dentro del rectángulo cian (el mapa de costos local), apareció una caja nueva: el controlador traza la curva cian alrededor de ella y vuelve a la ruta sin necesidad de recalcular todo.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> crear tu archivo de parámetros a partir del archivo predeterminado de Nav2 y ajustar el tamaño del robot, el margen y la velocidad máxima. Los nombres de abajo están en el archivo predeterminado; la ubicación exacta cambia según la versión, así que usa la búsqueda del editor.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-5-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> crear tu archivo de parámetros a partir del archivo predeterminado de Nav2 y ajustar el tamaño del robot, el margen y la velocidad máxima. Los nombres de abajo están en el archivo predeterminado; la ubicación exacta cambia según la versión, así que usa la búsqueda del editor.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal + mi_nav2.yaml</span></div>
 <pre><code><span class="c"># 1) copia el archivo predeterminado para editarlo</span>
@@ -597,7 +597,7 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 </div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t3-p4">Casi cualquier comportamiento extraño de Nav2 (pasar rozando, rechazar una puerta, zigzaguear en el pasillo) se explica al mirar los dos mapas de costos en RViz2. Es la "radiografía" de la navegación.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t3-p4">Casi cualquier comportamiento extraño de Nav2 (pasar rozando, rechazar una puerta, zigzaguear en el pasillo) se explica al mirar los dos mapas de costos en RViz2. Es la "radiografía" de la navegación.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Costmap</div><div class="text-xs text-neutral-400">costo por celda</div></div>
@@ -605,24 +605,24 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Global y local</div><div class="text-xs text-neutral-400">ruta y desvío</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">params_file</div><div class="text-xs text-neutral-400">tus ajustes</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🎯 Enviar el robot a un punto (RViz y Python)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t4-p1">La forma más rápida de probar es usar el botón <strong class="text-neutral-100">"Nav2 Goal"</strong> de RViz2: haz clic en el destino y arrastra para indicar hacia dónde debe quedar orientado el robot. Para un robot que realiza tareas por su cuenta, querrás hacer la misma solicitud mediante código. El paquete <strong class="text-amber-400">nav2_simple_commander</strong> incluye la clase <span class="font-mono text-xs">BasicNavigator</span>, que oculta la acción de ROS 2 detrás de funciones sencillas como <span class="font-mono text-xs">goToPose</span>.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t4-p1">La forma más rápida de probar es usar el botón <strong class="text-neutral-100">"Nav2 Goal"</strong> de RViz2: haz clic en el destino y arrastra para indicar hacia dónde debe quedar orientado el robot. Para un robot que realiza tareas por su cuenta, querrás hacer la misma solicitud mediante código. El paquete <strong class="text-amber-400">nav2_simple_commander</strong> incluye la clase <span class="font-mono text-xs">BasicNavigator</span>, que oculta la acción de ROS 2 detrás de funciones sencillas como <span class="font-mono text-xs">goToPose</span>.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-5-t4-p2">En ROS 2, el ángulo se guarda como <strong>cuaternión</strong> (cuatro números: x, y, z, w), un formato que evita problemas de cálculo en 3D. Para un robot en el suelo que gira solo alrededor del eje vertical, basta con: <span class="font-mono text-xs">z = sin(ángulo/2)</span> e <span class="font-mono text-xs">w = cos(ángulo/2)</span>. El ángulo 0 apunta hacia el eje x del mapa.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-5-t4-p2">En ROS 2, el ángulo se guarda como <strong>cuaternión</strong> (cuatro números: x, y, z, w), un formato que evita problemas de cálculo en 3D. Para un robot en el suelo que gira solo alrededor del eje vertical, basta con: <span class="font-mono text-xs">z = sin(ángulo/2)</span> e <span class="font-mono text-xs">w = cos(ángulo/2)</span>. El ángulo 0 apunta hacia el eje x del mapa.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> un script de Python que indica la posición inicial, espera a que Nav2 esté listo, envía el robot a (1,5; 0,5) orientado a 90° y muestra cuánto falta. Cambia las coordenadas por un punto libre de tu mapa (pasa el mouse sobre RViz2 para leer x e y).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-5-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> un script de Python que indica la posición inicial, espera a que Nav2 esté listo, envía el robot a (1,5; 0,5) orientado a 90° y muestra cuánto falta. Cambia las coordenadas por un punto libre de tu mapa (pasa el mouse sobre RViz2 para leer x e y).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">ir_hasta_punto.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -670,7 +670,7 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 <span class="k">if</span> __name__ == <span class="s">'__main__'</span>:
     main()</code></pre>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t4-p5"><strong class="text-neutral-100">Para ejecutar:</strong> con Nav2 ya en funcionamiento, en una terminal con <span class="font-mono text-xs">source /opt/ros/&lt;distro&gt;/setup.bash</span>, ejecuta <span class="font-mono text-xs">python3 ir_ate_ponto.py</span>. Si falta el módulo, instala <span class="font-mono text-xs">ros-&lt;distro&gt;-nav2-simple-commander</span> con apt.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-5-t4-p5"><strong class="text-neutral-100">Para ejecutar:</strong> con Nav2 ya en funcionamiento, en una terminal con <span class="font-mono text-xs">source /opt/ros/&lt;distro&gt;/setup.bash</span>, ejecuta <span class="font-mono text-xs">python3 ir_ate_ponto.py</span>. Si falta el módulo, instala <span class="font-mono text-xs">ros-&lt;distro&gt;-nav2-simple-commander</span> con apt.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Cómo verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
@@ -680,7 +680,7 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t4-p4">Con el objetivo en código, otro programa puede decidir adónde va el robot: un botón en el celular (Trilha 2), un objeto detectado por la cámara (Trilha 3) o un comando de voz interpretado por un modelo de lenguaje (Trilha 5).</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t4-p4">Con el objetivo en código, otro programa puede decidir adónde va el robot: un botón en el celular (Trilha 2), un objeto detectado por la cámara (Trilha 3) o un comando de voz interpretado por un modelo de lenguaje (Trilha 5).</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Nav2 Goal</div><div class="text-xs text-neutral-400">haz clic en RViz2</div></div>
@@ -688,19 +688,19 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">goToPose</div><div class="text-xs text-neutral-400">ir hasta un punto</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Cuaternión</div><div class="text-xs text-neutral-400">z y w del ángulo</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🛟 Recuperación cuando el robot se atasca</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t5-p1">En el mundo real, el robot se va a atascar: una silla bloquea el camino, una persona se detiene enfrente, una rueda se queda atrapada en la alfombra. Nav2 no se rinde ante el primer fallo. La <strong class="text-amber-400">árbol de comportamiento</strong> del BT Navigator indica qué intentar: primero limpiar el mapa de costos (puede que el obstáculo ya no esté), después girar en el lugar para que el LiDAR vea mejor, esperar, retroceder un poco y volver a planificar. Solo después de varios intentos se considera que el objetivo falló.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t5-p1">En el mundo real, el robot se va a atascar: una silla bloquea el camino, una persona se detiene enfrente, una rueda se queda atrapada en la alfombra. Nav2 no se rinde ante el primer fallo. La <strong class="text-amber-400">árbol de comportamiento</strong> del BT Navigator indica qué intentar: primero limpiar el mapa de costos (puede que el obstáculo ya no esté), después girar en el lugar para que el LiDAR vea mejor, esperar, retroceder un poco y volver a planificar. Solo después de varios intentos se considera que el objetivo falló.</p>
 <figure class="fig mb-3">
 <svg aria-label="Árbol de comportamiento simplificado: el nodo de recuperación primero intenta navegar (planificar y seguir); si falla, ejecuta en secuencia limpiar el mapa de costo, girar, esperar y retroceder, e intenta navegar de nuevo, hasta alcanzar un número máximo de intentos." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><pattern height="32" id="m45-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
@@ -719,9 +719,9 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> se lee de arriba abajo y de izquierda a derecha. La rama ámbar es el camino normal (planificar y seguir). Si falla, la rama cian ejecuta las acciones de recuperación en orden y la parte superior indica que se vuelva a intentar navegar, hasta agotar los intentos.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-5-t5-p2">Una <strong>árbol de comportamiento</strong> (behavior tree) es una forma de escribir decisiones como un organigrama: cada cuadro devuelve "éxito", "fallo" o "en ejecución", y los nodos de arriba deciden qué hacer con la respuesta. En Nav2 está en un archivo XML que puedes cambiar sin recompilar nada. Empieza usando el predeterminado; personalizarlo puede esperar.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-5-t5-p2">Una <strong>árbol de comportamiento</strong> (behavior tree) es una forma de escribir decisiones como un organigrama: cada cuadro devuelve "éxito", "fallo" o "en ejecución", y los nodos de arriba deciden qué hacer con la respuesta. En Nav2 está en un archivo XML que puedes cambiar sin recompilar nada. Empieza usando el predeterminado; personalizarlo puede esperar.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> evitar que tu script espere para siempre. Esta versión cancela el objetivo si pasan más de 60 segundos, y puedes probar la recuperación poniendo una caja (un bloque en Gazebo) en el camino.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-5-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> evitar que tu script espere para siempre. Esta versión cancela el objetivo si pasan más de 60 segundos, y puedes probar la recuperación poniendo una caja (un bloque en Gazebo) en el camino.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">ir_com_limite.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -769,7 +769,7 @@ rclpy.shutdown()</code></pre>
 <p class="text-neutral-300 text-sm">El retroceso de recuperación se hace "a ciegas" si tu LiDAR no cubre la parte trasera (por ejemplo, si está montado detrás de un mástil). En un robot real, cerca de personas o de escaleras, empieza con distancias de retroceso cortas y mantén siempre una forma física de cortar la energía de los motores.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t5-p4">Un robot que solo funciona cuando el camino está perfecto no sale del banco de trabajo. Entender la recuperación y poner un límite en tu propio programa es lo que distingue una demostración de un robot que patrulla todos los días.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t5-p4">Un robot que solo funciona cuando el camino está perfecto no sale del banco de trabajo. Entender la recuperación y poner un límite en tu propio programa es lo que distingue una demostración de un robot que patrulla todos los días.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Behavior tree</div><div class="text-xs text-neutral-400">decisiones en XML</div></div>
@@ -777,19 +777,19 @@ rclpy.shutdown()</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Clear costmap</div><div class="text-xs text-neutral-400">olvidar obstáculo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">cancelTask</div><div class="text-xs text-neutral-400">tu límite de tiempo</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🔁 Waypoints: una ronda por la casa</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t6-p1">Una ronda es una lista de <strong class="text-amber-400">waypoints</strong> (puntos de paso): sala, pasillo, cocina y regreso a la base. Nav2 <span class="font-mono text-xs">BasicNavigator</span> tiene <span class="font-mono text-xs">followWaypoints</span>, que visita los puntos en orden e informa en cuál está. Si falla un punto (puerta cerrada), de forma predeterminada continúa al siguiente y, al final, indica cuáles fallaron.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t6-p1">Una ronda es una lista de <strong class="text-amber-400">waypoints</strong> (puntos de paso): sala, pasillo, cocina y regreso a la base. Nav2 <span class="font-mono text-xs">BasicNavigator</span> tiene <span class="font-mono text-xs">followWaypoints</span>, que visita los puntos en orden e informa en cuál está. Si falla un punto (puerta cerrada), de forma predeterminada continúa al siguiente y, al final, indica cuáles fallaron.</p>
 <figure class="fig mb-3">
 <svg aria-label="Plano de una casa con cuatro habitaciones y una ronda: base en la sala, punto 1 en el pasillo, punto 2 en la cocina, punto 3 en el dormitorio y regreso a la base; la escalera está marcada como área prohibida." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><pattern height="32" id="m45-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
@@ -803,7 +803,7 @@ rclpy.shutdown()</code></pre>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> el robot sale de la base (B, cian), pasa por los puntos 1, 2 y 3 en orden y regresa. El área rayada en rojo es la escalera: ningún waypoint queda cerca de ella. En el módulo 4.6 también la vas a bloquear en el mapa.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> una ronda de tres puntos con regreso a la base, repetida dos veces. Cambia las coordenadas por los puntos de tu mapa.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-5-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> una ronda de tres puntos con regreso a la base, repetida dos veces. Cambia las coordenadas por los puntos de tu mapa.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">ronda.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -876,7 +876,7 @@ rclpy.shutdown()</code></pre>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t6-p3">Las rondas son la base de los robots de vigilancia, de entrega entre habitaciones y de inventario. Con una lista de puntos ya tienes un "trabajo" para el robot, que se convertirá en el proyecto del próximo módulo.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t6-p3">Las rondas son la base de los robots de vigilancia, de entrega entre habitaciones y de inventario. Con una lista de puntos ya tienes un "trabajo" para el robot, que se convertirá en el proyecto del próximo módulo.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Waypoint</div><div class="text-xs text-neutral-400">punto de paso</div></div>
@@ -884,8 +884,8 @@ rclpy.shutdown()</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">current_waypoint</div><div class="text-xs text-neutral-400">en cuál está</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Área prohibida</div><div class="text-xs text-neutral-400">lejos de la escalera</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -923,7 +923,7 @@ rclpy.shutdown()</code></pre>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -944,15 +944,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

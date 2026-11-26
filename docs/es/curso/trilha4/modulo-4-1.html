@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 4.1 · ROS 2 sin miedo | Robótica desde cero hasta experto</title>
 <meta content="ROS 2 para principiantes: qué es, Lyrical o Jazzy, instalar en Ubuntu, Docker o Raspberry Pi, nodos, tópicos, servicios, acciones, parámetros y tu primer nodo en Python con rclpy." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha4/modulo-4-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha4/modulo-4-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha4/modulo-4-1.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha4/modulo-4-1.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha4/modulo-4-1.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha4/modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha4/modulo-4-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-1.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-1.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-1.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha4/modulo-4-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-4-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T4 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="4-1" data-inema-track="4" id="conteudo">
+<main data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Solo la PC</div><div class="text-xs text-neutral-400">Hardware necesario</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 4.1" class="inema-ring" data-inema-meter="modulo:4-1"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:4-1"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 4.1" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:4-1"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:4-1"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. Qué es ROS 2</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Lyrical o Jazzy</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. Instalar</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Nodos y tópicos</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Servicios, acciones, parámetros</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Primer nodo en Python</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. Qué es ROS 2</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Lyrical o Jazzy</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. Instalar</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Nodos y tópicos</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Servicios, acciones, parámetros</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Primer nodo en Python</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-1#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🧠 Qué es ROS 2 y por qué usarlo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t1-p1">Hasta la Ruta 3, el robot era uno o dos programas que escribías completos. Cuando se incorporan LiDAR, mapas, cámara y navegación, un solo programa se vuelve imposible de mantener. El <strong class="text-amber-400">ROS 2</strong> (Robot Operating System 2) resuelve esto: cada tarea se convierte en un programa pequeño y todos intercambian datos por <strong class="text-neutral-100">nombre</strong>, sin saber quién está del otro lado ni en qué computadora. A pesar de su nombre, no es un sistema operativo: funciona sobre Linux, como un conjunto de bibliotecas y herramientas.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t1-p1">Hasta la Ruta 3, el robot era uno o dos programas que escribías completos. Cuando se incorporan LiDAR, mapas, cámara y navegación, un solo programa se vuelve imposible de mantener. El <strong class="text-amber-400">ROS 2</strong> (Robot Operating System 2) resuelve esto: cada tarea se convierte en un programa pequeño y todos intercambian datos por <strong class="text-neutral-100">nombre</strong>, sin saber quién está del otro lado ni en qué computadora. A pesar de su nombre, no es un sistema operativo: funciona sobre Linux, como un conjunto de bibliotecas y herramientas.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-1-t1-p2"><strong>Middleware</strong> es el software «intermedio»: está entre tus programas y la red y se encarga de entregar los mensajes. En ROS 2, esa función la cumple <strong>DDS</strong> (Data Distribution Service), un estándar industrial que descubre automáticamente quién publica y quién se suscribe a cada dato. Un <strong>paquete</strong> es la unidad de código que instalas o escribes: un controlador de LiDAR, Nav2, tu robot.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-1-t1-p2"><strong>Middleware</strong> es el software «intermedio»: está entre tus programas y la red y se encarga de entregar los mensajes. En ROS 2, esa función la cumple <strong>DDS</strong> (Data Distribution Service), un estándar industrial que descubre automáticamente quién publica y quién se suscribe a cada dato. Un <strong>paquete</strong> es la unidad de código que instalas o escribes: un controlador de LiDAR, Nav2, tu robot.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="El robot como grafo de ROS 2: cuatro nodos (controlador del LiDAR, cámara, navegación y base con motores) conectados a una franja central de comunicación DDS, que puede estar en la misma computadora o en la red Wi-Fi." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -458,22 +458,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t1-p3">ROS 2 es el lenguaje común de la robótica de investigación y de buena parte de la industria. Al aprender lo básico, puedes usar gratis controladores de sensores, slam_toolbox para crear mapas y Nav2 para la navegación, en vez de escribirlo todo desde cero.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t1-p3">ROS 2 es el lenguaje común de la robótica de investigación y de buena parte de la industria. Al aprender lo básico, puedes usar gratis controladores de sensores, slam_toolbox para crear mapas y Nav2 para la navegación, en vez de escribirlo todo desde cero.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Middleware</div><div class="text-xs text-neutral-400">entrega los mensajes</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">DDS</div><div class="text-xs text-neutral-400">descubre quién habla</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Grafo de ROS</div><div class="text-xs text-neutral-400">nodos + conexiones</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Paquete</div><div class="text-xs text-neutral-400">unidad de código</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-1#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">📅 Qué distro elegir: Lyrical o Jazzy</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t2-p1">ROS 2 se publica en <strong class="text-neutral-100">distribuciones</strong> (distros), con nombres de tortugas, una por año. Las de número par, que se publican en mayo, son <strong class="text-amber-400">LTS</strong> (soporte prolongado, cinco años) y corresponden a una versión LTS de Ubuntu. En octubre de 2026 hay dos buenas opciones: <strong class="text-neutral-100">Lyrical Luth</strong>, publicada el 22/05/2026 para Ubuntu 26.04 y con soporte hasta mayo de 2031, y <strong class="text-neutral-100">Jazzy Jalisco</strong>, la LTS anterior, para Ubuntu 24.04, con soporte hasta 2029 y más tutoriales y paquetes listos para usar.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t2-p1">ROS 2 se publica en <strong class="text-neutral-100">distribuciones</strong> (distros), con nombres de tortugas, una por año. Las de número par, que se publican en mayo, son <strong class="text-amber-400">LTS</strong> (soporte prolongado, cinco años) y corresponden a una versión LTS de Ubuntu. En octubre de 2026 hay dos buenas opciones: <strong class="text-neutral-100">Lyrical Luth</strong>, publicada el 22/05/2026 para Ubuntu 26.04 y con soporte hasta mayo de 2031, y <strong class="text-neutral-100">Jazzy Jalisco</strong>, la LTS anterior, para Ubuntu 24.04, con soporte hasta 2029 y más tutoriales y paquetes listos para usar.</p>
 <figure class="fig mb-3">
 <svg aria-label="Cronología del soporte: Humble llega a su fin en mayo de 2027; Jazzy va de 2024 a 2029 con Ubuntu 24.04 y Gazebo Harmonic; Lyrical va de 2026 a 2031 con Ubuntu 26.04 y Gazebo Jetty. La marca de octubre de 2026 muestra que Jazzy y Lyrical están a mitad de su periodo de soporte." class="w-full h-auto" role="img" viewbox="0 0 640 270">
 <defs><pattern height="32" id="m41-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs>
@@ -505,32 +505,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-1-t2-p2">En este curso, los comandos usan <span class="font-mono text-xs">&lt;distro&gt;</span> como parte variable: reemplázala por <span class="font-mono text-xs">lyrical</span> o <span class="font-mono text-xs">jazzy</span>, siempre en minúsculas. Ejemplo: <span class="font-mono text-xs">source /opt/ros/jazzy/setup.bash</span>. El resto del comando es igual en ambas.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-1-t2-p2">En este curso, los comandos usan <span class="font-mono text-xs">&lt;distro&gt;</span> como parte variable: reemplázala por <span class="font-mono text-xs">lyrical</span> o <span class="font-mono text-xs">jazzy</span>, siempre en minúsculas. Ejemplo: <span class="font-mono text-xs">source /opt/ros/jazzy/setup.bash</span>. El resto del comando es igual en ambas.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t2-p3">La mayoría de los «no funciona» en ROS se deben a mezclas: un tutorial de una distro, un paquete de otra y Gazebo de una tercera. Elegir la distro al principio y mantener la combinación Ubuntu ↔ ROS ↔ Gazebo evita este tipo de fallas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t2-p3">La mayoría de los «no funciona» en ROS se deben a mezclas: un tutorial de una distro, un paquete de otra y Gazebo de una tercera. Elegir la distro al principio y mantener la combinación Ubuntu ↔ ROS ↔ Gazebo evita este tipo de fallas.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Distro</div><div class="text-xs text-neutral-400">versión de ROS con nombre propio</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">LTS</div><div class="text-xs text-neutral-400">cinco años de soporte</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Pareja oficial</div><div class="text-xs text-neutral-400">Ubuntu ↔ ROS ↔ Gazebo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">&lt;distro&gt;</div><div class="text-xs text-neutral-400">lyrical o jazzy</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-1#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">📦 Instalar (Ubuntu, Docker o Pi)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t3-p1">Hay tres opciones. En <strong class="text-neutral-100">Ubuntu</strong> (en la PC o en una máquina virtual), instalas paquetes listos para usar y obtienes el mejor rendimiento en Gazebo. Con <strong class="text-neutral-100">Docker</strong>, ejecutas un contenedor que ya incluye ROS, en cualquier Linux (y en Windows o macOS, aunque configurar las ventanas gráficas requiere más ajustes). En <strong class="text-neutral-100">Raspberry Pi 5</strong>, lo más directo es instalar Ubuntu de la misma versión que la distro; en Raspberry Pi OS, usa Docker.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t3-p1">Hay tres opciones. En <strong class="text-neutral-100">Ubuntu</strong> (en la PC o en una máquina virtual), instalas paquetes listos para usar y obtienes el mejor rendimiento en Gazebo. Con <strong class="text-neutral-100">Docker</strong>, ejecutas un contenedor que ya incluye ROS, en cualquier Linux (y en Windows o macOS, aunque configurar las ventanas gráficas requiere más ajustes). En <strong class="text-neutral-100">Raspberry Pi 5</strong>, lo más directo es instalar Ubuntu de la misma versión que la distro; en Raspberry Pi OS, usa Docker.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Paso a paso en Ubuntu</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Comprueba Ubuntu</h4><p class="text-neutral-300 text-sm">Lyrical requiere Ubuntu 26.04; Jazzy requiere 24.04. Compruébalo con <span class="font-mono text-xs">lsb_release -a</span>.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Agrega el repositorio de ROS</h4><p class="text-neutral-300 text-sm">Sigue la sección «Setup Sources» de la página oficial de instalación de tu distro en docs.ros.org. Este paso cambia de vez en cuando; copia las instrucciones de ahí, no de tutoriales antiguos.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Instala y activa</h4><p class="text-neutral-300 text-sm">Ejecuta el bloque de abajo. El paquete <span class="font-mono text-xs">desktop</span> incluye RViz2, ejemplos y herramientas; <span class="font-mono text-xs">ros-dev-tools</span> incluye colcon y rosdep.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-1-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> instalar ROS 2 y dejarlo activado automáticamente en cada terminal nueva.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-1-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> instalar ROS 2 y dejarlo activado automáticamente en cada terminal nueva.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal (Ubuntu)</span></div>
 <pre><code><span class="c"># después de configurar el repositorio desde la página oficial</span>
@@ -551,7 +551,7 @@ ros2 run demo_nodes_py listener</code></pre>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>¿«ros2: command not found»? Falta ejecutar <span class="font-mono text-xs">source</span> en esta terminal.</span></li>
 </ul>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-1-t3-p3"><strong class="text-neutral-100">Opción rápida con Docker:</strong> la imagen oficial <span class="font-mono text-xs">osrf/ros:&lt;distro&gt;-desktop</span> ya incluye todo. Las opciones de <span class="font-mono text-xs">DISPLAY</span> permiten que el contenedor abra ventanas (RViz, turtlesim) en tu Linux. Revisa las etiquetas disponibles en Docker Hub antes de descargar.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-1-t3-p3"><strong class="text-neutral-100">Opción rápida con Docker:</strong> la imagen oficial <span class="font-mono text-xs">osrf/ros:&lt;distro&gt;-desktop</span> ya incluye todo. Las opciones de <span class="font-mono text-xs">DISPLAY</span> permiten que el contenedor abra ventanas (RViz, turtlesim) en tu Linux. Revisa las etiquetas disponibles en Docker Hub antes de descargar.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal (Docker en Linux)</span></div>
 <pre><code><span class="c"># permite que el contenedor use la pantalla (ejecútalo una vez por sesión)</span>
@@ -569,25 +569,25 @@ ros2 run turtlesim turtlesim_node</code></pre>
 <p class="text-neutral-300 text-sm">Graba Ubuntu Server de la versión correspondiente (26.04 para Lyrical, 24.04 para Jazzy) con Raspberry Pi Imager e instala <span class="font-mono text-xs">ros-&lt;distro&gt;-ros-base</span> (sin las herramientas gráficas). Visualiza en la PC: RViz y Gazebo son demasiado pesados para la Pi. Si quieres conservar Raspberry Pi OS de la Ruta 3, usa la imagen <span class="font-mono text-xs">ros:&lt;distro&gt;-ros-base</span> en Docker.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t3-p4">Instalarlo correctamente una vez te ahorra horas después. Docker también es la solución para el aula: todos los estudiantes ejecutan exactamente la misma imagen, sin diferencias entre máquinas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t3-p4">Instalarlo correctamente una vez te ahorra horas después. Docker también es la solución para el aula: todos los estudiantes ejecutan exactamente la misma imagen, sin diferencias entre máquinas.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">desktop</div><div class="text-xs text-neutral-400">ROS + herramientas gráficas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">ros-base</div><div class="text-xs text-neutral-400">ligero, para el robot</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">source</div><div class="text-xs text-neutral-400">activa ROS en la terminal</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Contenedor</div><div class="text-xs text-neutral-400">el mismo entorno en todas las PC</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-1#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🔗 Nodos, tópicos, mensajes</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t4-p1">Un <strong class="text-amber-400">nodo</strong> es un proceso que hace una cosa: leer el LiDAR, girar los motores, planificar la ruta. Los nodos se comunican por <strong class="text-amber-400">tópicos</strong>, canales con nombres como <span class="font-mono text-sm">/cmd_vel</span> o <span class="font-mono text-sm">/scan</span>. Quien envía es el <strong class="text-neutral-100">publisher</strong>; quien recibe es el <strong class="text-neutral-100">subscriber</strong>. Un tópico puede tener varios de cada lado. El contenido tiene un formato fijo; el <strong class="text-amber-400">mensaje</strong>: <span class="font-mono text-sm">/cmd_vel</span> usa <span class="font-mono text-sm">geometry_msgs/msg/Twist</span>, con velocidad lineal y angular.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t4-p1">Un <strong class="text-amber-400">nodo</strong> es un proceso que hace una cosa: leer el LiDAR, girar los motores, planificar la ruta. Los nodos se comunican por <strong class="text-amber-400">tópicos</strong>, canales con nombres como <span class="font-mono text-sm">/cmd_vel</span> o <span class="font-mono text-sm">/scan</span>. Quien envía es el <strong class="text-neutral-100">publisher</strong>; quien recibe es el <strong class="text-neutral-100">subscriber</strong>. Un tópico puede tener varios de cada lado. El contenido tiene un formato fijo; el <strong class="text-amber-400">mensaje</strong>: <span class="font-mono text-sm">/cmd_vel</span> usa <span class="font-mono text-sm">geometry_msgs/msg/Twist</span>, con velocidad lineal y angular.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-1-t4-p2"><strong>Twist</strong> es el mensaje de «quiero moverme así»: <span class="font-mono text-xs">linear.x</span> en metros por segundo (hacia adelante) y <span class="font-mono text-xs">angular.z</span> en radianes por segundo (girar; positivo es en sentido antihorario visto desde arriba). Un robot diferencial ignora los otros cuatro campos. <strong>QoS</strong> (calidad de servicio) es el acuerdo de entrega de cada tópico, como «guardar los últimos 10 mensajes».</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-1-t4-p2"><strong>Twist</strong> es el mensaje de «quiero moverme así»: <span class="font-mono text-xs">linear.x</span> en metros por segundo (hacia adelante) y <span class="font-mono text-xs">angular.z</span> en radianes por segundo (girar; positivo es en sentido antihorario visto desde arriba). Un robot diferencial ignora los otros cuatro campos. <strong>QoS</strong> (calidad de servicio) es el acuerdo de entrega de cada tópico, como «guardar los últimos 10 mensajes».</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Grafo de nodos y tópicos: el nodo teleop publica en el tópico /cmd_vel, al que está suscrito el nodo base; el nodo lidar publica en /scan, al que están suscritos slam y rviz2. Los nodos son cajas y los tópicos son cápsulas." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -614,7 +614,7 @@ ros2 run turtlesim turtlesim_node</code></pre>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> los rectángulos son nodos (programas); las cápsulas cian son tópicos (canales). La flecha sale de quien publica y llega a quien se suscribe. Observa que /scan tiene dos suscriptores: el mismo dato del láser alimenta el mapa y la pantalla sin ningún código adicional.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-1-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> inspeccionar un grafo real con turtlesim. Abre tres terminales (todas con ROS activado).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-1-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> inspeccionar un grafo real con turtlesim. Abre tres terminales (todas con ROS activado).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code><span class="c"># terminal 1: el simulador de la tortuga</span>
@@ -639,22 +639,22 @@ ros2 topic pub --rate 2 /turtle1/cmd_vel geometry_msgs/msg/Twist <span class="s"
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t4-p4">Cuando el robot no se mueve, el primer paso siempre es el mismo: <span class="font-mono text-sm">ros2 topic echo /cmd_vel</span>. Si el comando llega, la falla está en el motor; si no llega, está en quien publica. Leer el grafo desde la terminal es la herramienta de diagnóstico más usada de toda la ruta.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t4-p4">Cuando el robot no se mueve, el primer paso siempre es el mismo: <span class="font-mono text-sm">ros2 topic echo /cmd_vel</span>. Si el comando llega, la falla está en el motor; si no llega, está en quien publica. Leer el grafo desde la terminal es la herramienta de diagnóstico más usada de toda la ruta.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Nodo</div><div class="text-xs text-neutral-400">un proceso, una tarea</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Tópico</div><div class="text-xs text-neutral-400">canal con nombre</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Mensaje</div><div class="text-xs text-neutral-400">formato del dato</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">topic echo</div><div class="text-xs text-neutral-400">ver lo que circula</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-1#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🔁 Servicios, acciones y parámetros</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t5-p1">El tópico es un flujo continuo, sin respuesta. Para los otros casos, ROS 2 tiene tres elementos más. Un <strong class="text-amber-400">servicio</strong> es una pregunta y respuesta rápida: «crea una tortuga aquí», «guarda el mapa». Una <strong class="text-amber-400">acción</strong> es una tarea prolongada con progreso y posibilidad de cancelarla: «ve a la cocina» (todo Nav2 funciona así). Un <strong class="text-amber-400">parámetro</strong> es un ajuste del nodo que cambias sin volver a compilar: velocidad máxima, nombre del puerto serial, color del fondo.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t5-p1">El tópico es un flujo continuo, sin respuesta. Para los otros casos, ROS 2 tiene tres elementos más. Un <strong class="text-amber-400">servicio</strong> es una pregunta y respuesta rápida: «crea una tortuga aquí», «guarda el mapa». Una <strong class="text-amber-400">acción</strong> es una tarea prolongada con progreso y posibilidad de cancelarla: «ve a la cocina» (todo Nav2 funciona así). Un <strong class="text-amber-400">parámetro</strong> es un ajuste del nodo que cambias sin volver a compilar: velocidad máxima, nombre del puerto serial, color del fondo.</p>
 <figure class="fig mb-3">
 <svg aria-label="Tres patrones de comunicación lado a lado: tópico, un flujo continuo de mensajes en un sentido; servicio, una solicitud seguida de una respuesta; acción, un objetivo seguido de varias actualizaciones de progreso y un resultado final." class="w-full h-auto" role="img" viewbox="0 0 640 290">
 <defs>
@@ -715,22 +715,22 @@ ros2 action send_goal --feedback /turtle1/rotate_absolute turtlesim/action/Rotat
 </div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t5-p2">En el módulo 4.5 enviarás el robot hasta un punto mediante una acción de Nav2 y, en el 4.4, guardarás el mapa mediante un servicio. Reconocer el patrón hace que la documentación de estos paquetes sea fácil de entender.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t5-p2">En el módulo 4.5 enviarás el robot hasta un punto mediante una acción de Nav2 y, en el 4.4, guardarás el mapa mediante un servicio. Reconocer el patrón hace que la documentación de estos paquetes sea fácil de entender.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Servicio</div><div class="text-xs text-neutral-400">solicitud → respuesta</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Acción</div><div class="text-xs text-neutral-400">objetivo, progreso, resultado</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Parámetro</div><div class="text-xs text-neutral-400">ajuste sin volver a compilar</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">.srv / .action</div><div class="text-xs text-neutral-400">formatos de interfaz</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🐍 Tu primer nodo en Python (rclpy) publicando y escuchando</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t6-p1">Ahora escribes tus nodos. En Python, la biblioteca es <strong class="text-amber-400">rclpy</strong>. Cada nodo sigue el mismo patrón: inicia rclpy, crea un objeto <span class="font-mono text-sm">Node</span>, registra publishers, subscribers y timers, y entrega el control a <span class="font-mono text-sm">spin</span>, que espera eventos y llama a tus funciones. Vas a crear un paquete <span class="font-mono text-sm">meu_robo</span> con dos nodos: <span class="font-mono text-sm">falante</span> publica una frase dos veces por segundo; <span class="font-mono text-sm">ouvinte</span> recibe e imprime.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t6-p1">Ahora escribes tus nodos. En Python, la biblioteca es <strong class="text-amber-400">rclpy</strong>. Cada nodo sigue el mismo patrón: inicia rclpy, crea un objeto <span class="font-mono text-sm">Node</span>, registra publishers, subscribers y timers, y entrega el control a <span class="font-mono text-sm">spin</span>, que espera eventos y llama a tus funciones. Vas a crear un paquete <span class="font-mono text-sm">meu_robo</span> con dos nodos: <span class="font-mono text-sm">falante</span> publica una frase dos veces por segundo; <span class="font-mono text-sm">ouvinte</span> recibe e imprime.</p>
 <figure class="fig mb-3">
 <svg aria-label="Flujo del primer paquete: el timer del nodo falante se activa cada 0,5 segundos y publica una String en el tópico /conversa; el nodo ouvinte se suscribe a /conversa y su función callback imprime el mensaje." class="w-full h-auto" role="img" viewbox="0 0 640 220">
 <defs>
@@ -752,7 +752,7 @@ ros2 action send_goal --feedback /turtle1/rotate_absolute turtlesim/action/Rotat
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Cómo leer:</strong> el reloj (timer) del falante llama a <span class="font-mono">publicar()</span>, que envía una String al tópico. El ouvinte no pregunta nada: ROS llama a <span class="font-mono">ao_receber()</span> cada vez que llega un mensaje. Ese «tú no llamas, te llaman» es el callback.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-1-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> crear el workspace y el paquete. El comando <span class="font-mono text-xs">ros2 pkg create</span> genera la estructura; después solo tienes que reemplazar los archivos por los bloques de abajo.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-1-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> crear el workspace y el paquete. El comando <span class="font-mono text-xs">ros2 pkg create</span> genera la estructura; después solo tienes que reemplazar los archivos por los bloques de abajo.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code>mkdir -p ~/ros2_ws/src &amp;&amp; cd ~/ros2_ws/src
@@ -826,7 +826,7 @@ touch meu_robo/meu_robo/falante.py meu_robo/meu_robo/ouvinte.py</code></pre>
 <span class="k">if</span> __name__ == <span class="s">'__main__'</span>:
     main()</code></pre>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-1-t6-p3">O <span class="font-mono text-xs">setup.py</span> indica a ROS qué comandos ofrece el paquete (los <span class="font-mono text-xs">entry_points</span>), e o <span class="font-mono text-xs">package.xml</span> enumera las dependencias. Reemplaza los dos archivos generados por las versiones mínimas de abajo.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-1-t6-p3">O <span class="font-mono text-xs">setup.py</span> indica a ROS qué comandos ofrece el paquete (los <span class="font-mono text-xs">entry_points</span>), e o <span class="font-mono text-xs">package.xml</span> enumera las dependencias. Reemplaza los dos archivos generados por las versiones mínimas de abajo.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">meu_robo/setup.py</span></div>
 <pre><code><span class="k">from</span> setuptools <span class="k">import</span> find_packages, setup
@@ -893,11 +893,11 @@ ros2 run meu_robo ouvinte        <span class="c"># terminal 2 (vuelve a ejecutar
 <p class="text-neutral-300 text-sm">Cambia el falante para que publique <span class="font-mono text-xs">geometry_msgs/msg/Twist</span> en <span class="font-mono text-xs">/turtle1/cmd_vel</span> (agrega <span class="font-mono text-xs">geometry_msgs</span> a package.xml) y haz que la tortuga dibuje un cuadrado: avanza 2 s, gira 90 grados y repite. Eso es exactamente lo que hace un nodo de navegación con tu robot.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-1-t6-p4">Este patrón (clase Node, publisher, subscriber, timer, spin) es la base de todos los nodos de la ruta: el que calcula la odometría en el 4.3 y el que envía el robot a un punto en el 4.5. Cambian los tipos de mensaje y la lógica del callback; la estructura es la misma.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-1-t6-p4">Este patrón (clase Node, publisher, subscriber, timer, spin) es la base de todos los nodos de la ruta: el que calcula la odometría en el 4.3 y el que envía el robot a un punto en el 4.5. Cambian los tipos de mensaje y la lógica del callback; la estructura es la misma.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">rclpy</div><div class="text-xs text-neutral-400">ROS 2 en Python</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Callback</div><div class="text-xs text-neutral-400">ROS te llama</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">entry_points</div><div class="text-xs text-neutral-400">nombre del ros2 run</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">colcon build</div><div class="text-xs text-neutral-400">compila e instala</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -934,7 +934,7 @@ ros2 run meu_robo ouvinte        <span class="c"># terminal 2 (vuelve a ejecutar
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -955,15 +955,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

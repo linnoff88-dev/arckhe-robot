@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 1.4 · Sensores: el robot percibe | Robótica de cero a experto</title>
 <meta content="Sensores en el ESP32: digital, analógico, pulso e I2C; distancia con HC-SR04 y divisor en ECHO; infrarrojo de línea y obstáculo; filtro de promedio; escáner I2C y VL53L0X; lectura sin delay con millis." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha1/modulo-1-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha1/modulo-1-4.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-4.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha1/modulo-1-4.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-4.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-4.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-4.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a aria-current="page" class="nav-trail text-emerald-400 bg-emerald-500/10" href="index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="1-4" data-inema-track="1" id="conteudo">
+<main data-ARCKHÉ-module="1-4" data-ARCKHÉ-track="1" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">HC-SR04 + IR</div><div class="text-xs text-neutral-400">Hardware (o Wokwi)</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 1.4" class="inema-ring" data-inema-meter="modulo:1-4"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:1-4"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 1.4" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:1-4"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:1-4"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Cómo «habla» un sensor</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. HC-SR04: distancia</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Infrarrojos</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Ruido y filtro</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Sensores I2C</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Varios sensores sin bloquear</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Cómo «habla» un sensor</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. HC-SR04: distancia</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Infrarrojos</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Ruido y filtro</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Sensores I2C</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Varios sensores sin bloquear</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🗣️ Cómo «habla» un sensor con la placa</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t1-p1">Antes de conectar cualquier sensor, averigua en qué «idioma» entrega el dato. Hay cuatro: <strong class="text-emerald-400">digital</strong> (sí o no, como «hay un obstáculo»), <strong class="text-emerald-400">analógica</strong> (un voltaje que varía, como la reflectancia del suelo), <strong class="text-emerald-400">ancho de pulso</strong> (el dato está en la duración de un pulso, como en el HC-SR04) y <strong class="text-emerald-400">bus</strong> (el sensor envía números ya preparados mediante un protocolo, como I2C). El idioma determina el pin, la función de lectura y las precauciones eléctricas.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t1-p1">Antes de conectar cualquier sensor, averigua en qué «idioma» entrega el dato. Hay cuatro: <strong class="text-emerald-400">digital</strong> (sí o no, como «hay un obstáculo»), <strong class="text-emerald-400">analógica</strong> (un voltaje que varía, como la reflectancia del suelo), <strong class="text-emerald-400">ancho de pulso</strong> (el dato está en la duración de un pulso, como en el HC-SR04) y <strong class="text-emerald-400">bus</strong> (el sensor envía números ya preparados mediante un protocolo, como I2C). El idioma determina el pin, la función de lectura y las precauciones eléctricas.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-4-t1-p2">Un <strong>módulo sensor</strong> es el sensor ya montado en una plaquita con resistencias y, a veces, un comparador que transforma la señal analógica en digital. La <strong>hoja de datos</strong> (datasheet) es el documento del fabricante que indica el voltaje de trabajo, los pines y los tiempos. Un <strong>bus</strong> es un par de cables compartido por varios dispositivos, cada uno con su dirección.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-4-t1-p2">Un <strong>módulo sensor</strong> es el sensor ya montado en una plaquita con resistencias y, a veces, un comparador que transforma la señal analógica en digital. La <strong>hoja de datos</strong> (datasheet) es el documento del fabricante que indica el voltaje de trabajo, los pines y los tiempos. Un <strong>bus</strong> es un par de cables compartido por varios dispositivos, cada uno con su dirección.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Los cuatro idiomas de los sensores: digital, un nivel entre 0 y 1; analógico, una curva continua; ancho de pulso, donde la duración del pulso contiene el valor; y bus I2C, donde los bits viajan en secuencia con una dirección." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -445,21 +445,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </table>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t1-p3">Cuando conoces el idioma, cualquier sensor nuevo se convierte en una pregunta rápida: qué pin, qué función, qué voltaje. Dejas de depender de un tutorial para cada pieza y empiezas a leer la hoja de datos.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t1-p3">Cuando conoces el idioma, cualquier sensor nuevo se convierte en una pregunta rápida: qué pin, qué función, qué voltaje. Dejas de depender de un tutorial para cada pieza y empiezas a leer la hoja de datos.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Señal digital</div><div class="text-xs text-neutral-400">sí o no</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">ADC</div><div class="text-xs text-neutral-400">el voltaje se convierte en un número</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Pulso</div><div class="text-xs text-neutral-400">la duración es el dato</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">I2C</div><div class="text-xs text-neutral-400">dos cables, direcciones</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🦇 HC-SR04: distancia por eco</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t2-p1">O <strong class="text-emerald-400">HC-SR04</strong> funciona como un murciélago. Envías un pulso corto al pin <strong class="text-neutral-100">TRIG</strong>; emite un chillido ultrasónico (40 kHz, que no puedes oír) y mantiene el pin <strong class="text-neutral-100">ECHO</strong> en nivel alto hasta que regresa el eco. La duración de ese pulso es el tiempo de ida y vuelta. Como el sonido viaja a unos 343 m/s (0,0343 cm por microsegundo), la distancia es <strong class="text-neutral-100">duración × 0,0343 ÷ 2</strong>, dividido entre 2 porque el sonido fue y volvió.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t2-p1">O <strong class="text-emerald-400">HC-SR04</strong> funciona como un murciélago. Envías un pulso corto al pin <strong class="text-neutral-100">TRIG</strong>; emite un chillido ultrasónico (40 kHz, que no puedes oír) y mantiene el pin <strong class="text-neutral-100">ECHO</strong> en nivel alto hasta que regresa el eco. La duración de ese pulso es el tiempo de ida y vuelta. Como el sonido viaja a unos 343 m/s (0,0343 cm por microsegundo), la distancia es <strong class="text-neutral-100">duración × 0,0343 ÷ 2</strong>, dividido entre 2 porque el sonido fue y volvió.</p>
 <figure class="fig mb-3">
 <svg aria-label="Funcionamiento y conexión del HC-SR04: el pulso de 10 microsegundos en TRIG activa el ultrasonido, la onda rebota en el obstáculo y vuelve; ECHO permanece en alto durante el tiempo de ida y vuelta y pasa por un divisor de 1 y 2 kiloohmios antes de llegar al GPIO 18 del ESP32." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><pattern height="32" id="m14-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern><filter height="180%" id="m14-glow2" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -483,7 +483,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">TRIG directo</h4><p class="text-neutral-300 text-sm">TRIG al GPIO 5, con un jumper simple.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">ECHO por el divisor</h4><p class="text-neutral-300 text-sm">ECHO → 1 kΩ → punto medio → GPIO 18; desde el punto medio, 2 kΩ hasta GND. Cálculo del módulo 1.2: 5 × 2 ÷ 3 ≈ 3,3 V. En Wokwi no hace falta el divisor, pero móntalo para practicar.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-4-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> medir la distancia cinco veces por segundo y mostrarla en centímetros, avisando cuando no haya eco. En Wokwi, agrega «HC-SR04» y haz clic en él durante la simulación para cambiar la distancia.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> medir la distancia cinco veces por segundo y mostrarla en centímetros, avisando cuando no haya eco. En Wokwi, agrega «HC-SR04» y haz clic en él durante la simulación para cambiar la distancia.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">hc-sr04.ino</span></div>
 <pre><code><span class="c">// HC-SR04: distancia por eco (ESP32, paquete esp32 3.x)</span>
@@ -541,24 +541,24 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t2-p3">Es el «ojo» del rover que esquiva obstáculos en el módulo 1.6. Conocer sus límites (superficies blandas, ángulos) explica por qué el robot a veces choca con una cortina y no con una pared.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t2-p3">Es el «ojo» del rover que esquiva obstáculos en el módulo 1.6. Conocer sus límites (superficies blandas, ángulos) explica por qué el robot a veces choca con una cortina y no con una pared.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">TRIG / ECHO</div><div class="text-xs text-neutral-400">activa / mide</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Velocidad del sonido</div><div class="text-xs text-neutral-400">0,0343 cm/µs</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">pulseIn</div><div class="text-xs text-neutral-400">mide el pulso, con tiempo de espera máximo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Divisor en ECHO</div><div class="text-xs text-neutral-400">5 V → 3,3 V</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🔦 Infrarrojo: línea y obstáculos</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t3-p1">Los sensores <strong class="text-emerald-400">infrarrojos (IR)</strong> de reflexión tienen un LED que emite luz invisible y un receptor al lado. Una superficie clara refleja mucho; una superficie negra absorbe. En el <strong class="text-neutral-100">sensor de línea</strong> (TCRT5000), apuntado al suelo a pocos milímetros, esto permite distinguir la cinta negra del piso. En el <strong class="text-neutral-100">sensor de obstáculos</strong>, apuntado hacia adelante, un objeto cercano devuelve luz y el módulo avisa. Muchos módulos incluyen un comparador con <strong class="text-neutral-100">trimpot</strong> (tornillito azul) que transforma la señal analógica en digital.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t3-p1">Los sensores <strong class="text-emerald-400">infrarrojos (IR)</strong> de reflexión tienen un LED que emite luz invisible y un receptor al lado. Una superficie clara refleja mucho; una superficie negra absorbe. En el <strong class="text-neutral-100">sensor de línea</strong> (TCRT5000), apuntado al suelo a pocos milímetros, esto permite distinguir la cinta negra del piso. En el <strong class="text-neutral-100">sensor de obstáculos</strong>, apuntado hacia adelante, un objeto cercano devuelve luz y el módulo avisa. Muchos módulos incluyen un comparador con <strong class="text-neutral-100">trimpot</strong> (tornillito azul) que transforma la señal analógica en digital.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-4-t3-p2">O <strong>umbral</strong> (threshold) es el valor que separa «línea» de «suelo»: por encima es una cosa, por debajo es otra. <strong>Calibrar</strong> consiste en medir el valor en la zona clara y en la oscura de la superficie real y poner el umbral a la mitad. En muchos módulos, la salida digital DO queda en LOW cuando detecta; comprueba el LED indicador de la plaquita.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-4-t3-p2">O <strong>umbral</strong> (threshold) es el valor que separa «línea» de «suelo»: por encima es una cosa, por debajo es otra. <strong>Calibrar</strong> consiste en medir el valor en la zona clara y en la oscura de la superficie real y poner el umbral a la mitad. En muchos módulos, la salida digital DO queda en LOW cuando detecta; comprueba el LED indicador de la plaquita.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Sensor IR de reflexión sobre el suelo: en el piso claro, la luz infrarroja vuelve con fuerza al receptor y la lectura es baja; sobre la cinta negra casi nada vuelve y la lectura es alta; el umbral queda a medio camino entre ambas calibraciones." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -576,7 +576,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">Cómo leer:</strong> las flechas rojas representan la luz infrarroja. A la izquierda vuelve toda; en el centro, casi nada vuelve. En los módulos TCRT5000 comunes, menos luz en el receptor = un número MAYOR en el ADC (los valores 300 y 3500 son ejemplos; los tuyos serán distintos). A la derecha, la regla: el umbral queda a mitad de camino entre la lectura del claro y la del negro, medidas en el piso que usarás.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-4-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> calibrar el sensor de línea (AO en GPIO 35) durante los primeros 5 segundos, pasándolo sobre el claro y el negro, y después indicar «LINHA» o «chao»; leer al mismo tiempo un sensor de obstáculos (DO en GPIO 27). En Wokwi, usa un potenciómetro en lugar del AO y un botón en lugar del DO.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> calibrar el sensor de línea (AO en GPIO 35) durante los primeros 5 segundos, pasándolo sobre el claro y el negro, y después indicar «LINHA» o «chao»; leer al mismo tiempo un sensor de obstáculos (DO en GPIO 27). En Wokwi, usa un potenciómetro en lugar del AO y un botón en lugar del DO.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">ir-linha-obstaculo.ino</span></div>
 <pre><code><span class="c">// IR de línea (analógico) con calibración + IR de obstáculos (digital)</span>
@@ -620,24 +620,24 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t3-p4">Son los sensores más baratos del kit y la base del seguidor de línea de la Trilha 2, donde cinco de ellos, uno al lado del otro, forman una barra. La calibración automática que acabas de escribir es la misma que usa el proyecto 2.6.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t3-p4">Son los sensores más baratos del kit y la base del seguidor de línea de la Trilha 2, donde cinco de ellos, uno al lado del otro, forman una barra. La calibración automática que acabas de escribir es la misma que usa el proyecto 2.6.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Reflexión</div><div class="text-xs text-neutral-400">el claro refleja, el negro absorbe</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Umbral</div><div class="text-xs text-neutral-400">frontera entre dos estados</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Calibración</div><div class="text-xs text-neutral-400">medir el claro y el oscuro reales</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Trimpot</div><div class="text-xs text-neutral-400">ajusta la salida digital</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">📉 Ruido y filtro de promedio</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t4-p1">Ningún sensor da el mismo número dos veces. La lectura «salta» por <strong class="text-emerald-400">ruido</strong> eléctrico, vibración, eco perdido. A veces aparece un valor absurdo (0 cm, 900 cm) que, si el robot lo toma en serio, hace que frene de repente. Dos herramientas sencillas resuelven casi todo: <strong class="text-neutral-100">descartar</strong> lo que esté fuera del rango posible y calcular el <strong class="text-neutral-100">promedio móvil</strong> de las últimas N lecturas válidas.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t4-p1">Ningún sensor da el mismo número dos veces. La lectura «salta» por <strong class="text-emerald-400">ruido</strong> eléctrico, vibración, eco perdido. A veces aparece un valor absurdo (0 cm, 900 cm) que, si el robot lo toma en serio, hace que frene de repente. Dos herramientas sencillas resuelven casi todo: <strong class="text-neutral-100">descartar</strong> lo que esté fuera del rango posible y calcular el <strong class="text-neutral-100">promedio móvil</strong> de las últimas N lecturas válidas.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-4-t4-p2">A <strong>promedio móvil</strong> guarda las últimas N lecturas en una lista circular y devuelve su promedio; con cada lectura nueva, sale la más antigua. La <strong>mediana</strong> ordena los valores y toma el del medio; es excelente contra los picos aislados. El costo del filtro es el <strong>retraso</strong>: con N grande, la curva queda lisa, pero tarda en reaccionar.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-4-t4-p2">A <strong>promedio móvil</strong> guarda las últimas N lecturas en una lista circular y devuelve su promedio; con cada lectura nueva, sale la más antigua. La <strong>mediana</strong> ordena los valores y toma el del medio; es excelente contra los picos aislados. El costo del filtro es el <strong>retraso</strong>: con N grande, la curva queda lisa, pero tarda en reaccionar.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Gráfico de una lectura de distancia con ruido: la línea sin filtrar oscila y tiene dos picos absurdos; la línea filtrada con un promedio móvil de cinco muestras y descarte queda suave y sigue el cambio real con un pequeño retraso." class="w-full h-auto" role="img" viewbox="0 0 640 260">
@@ -650,7 +650,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">Cómo leer:</strong> la línea cian es lo que entrega el sensor; la verde es lo que debe usar el robot. Los círculos rojos son lecturas imposibles, descartadas antes de calcular el promedio. Observa que, cuando el objeto se acerca, la línea verde baja un poco después que la cian: ese es el retraso del filtro, pequeño con 5 muestras.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-4-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> aplicar descarte + promedio móvil de 5 lecturas al HC-SR04 del tema 2 y ver ambas curvas juntas en el Serial Plotter.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> aplicar descarte + promedio móvil de 5 lecturas al HC-SR04 del tema 2 y ver ambas curvas juntas en el Serial Plotter.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">filtro-media.ino</span></div>
 <pre><code><span class="c">// Descarte + promedio móvil en el HC-SR04 (ESP32, paquete esp32 3.x)</span>
@@ -709,21 +709,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t4-p4">Un robot que reacciona al ruido frena, gira y duda sin motivo. Con el filtro, la decisión del módulo 1.6 es confiable. En la Trilha 2, la misma idea aparece como filtro complementario de la IMU y filtro en la derivada del PID.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t4-p4">Un robot que reacciona al ruido frena, gira y duda sin motivo. Con el filtro, la decisión del módulo 1.6 es confiable. En la Trilha 2, la misma idea aparece como filtro complementario de la IMU y filtro en la derivada del PID.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Promedio móvil</div><div class="text-xs text-neutral-400">últimas N lecturas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Mediana</div><div class="text-xs text-neutral-400">el valor del medio</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Fuera del rango</div><div class="text-xs text-neutral-400">descartar primero</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Retraso</div><div class="text-xs text-neutral-400">el costo de la suavidad</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🔗 Sensores I2C: dos cables, varios sensores</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t5-p1">O <strong class="text-emerald-400">I2C</strong> es un bus de dos cables, <strong class="text-neutral-100">SDA</strong> (datos) y <strong class="text-neutral-100">SCL</strong> (reloj), compartido por varios dispositivos. Cada uno tiene una <strong class="text-neutral-100">dirección</strong> de 7 bits, escrita en hexadecimal: el sensor láser de distancia VL53L0X suele responder en 0x29, la IMU MPU-6050 en 0x68 y la pequeña pantalla OLED en 0x3C. En el ESP32 clásico, los pines predeterminados son <strong class="text-neutral-100">SDA = GPIO 21</strong> e <strong class="text-neutral-100">SCL = GPIO 22</strong>, y la biblioteca es la <span class="font-mono text-xs">Wire</span>, que ya viene en el paquete.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t5-p1">O <strong class="text-emerald-400">I2C</strong> es un bus de dos cables, <strong class="text-neutral-100">SDA</strong> (datos) y <strong class="text-neutral-100">SCL</strong> (reloj), compartido por varios dispositivos. Cada uno tiene una <strong class="text-neutral-100">dirección</strong> de 7 bits, escrita en hexadecimal: el sensor láser de distancia VL53L0X suele responder en 0x29, la IMU MPU-6050 en 0x68 y la pequeña pantalla OLED en 0x3C. En el ESP32 clásico, los pines predeterminados son <strong class="text-neutral-100">SDA = GPIO 21</strong> e <strong class="text-neutral-100">SCL = GPIO 22</strong>, y la biblioteca es la <span class="font-mono text-xs">Wire</span>, que ya viene en el paquete.</p>
 <figure class="fig mb-3">
 <svg aria-label="Bus I2C: el ESP32 conecta los cables SDA al GPIO 21 y SCL al GPIO 22; tres módulos, VL53L0X en la dirección 0x29, MPU-6050 en 0x68 y OLED en 0x3C, se conectan a los mismos dos cables, con resistencias pull-up a 3,3 voltios." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs><pattern height="32" id="m14-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern><filter height="180%" id="m14-glow5" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -744,7 +744,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Ejecuta el escáner</h4><p class="text-neutral-300 text-sm">Pregunta quién responde en cada una de las 127 direcciones. Si aparece tu sensor, el cableado está correcto.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Instala la biblioteca del sensor</h4><p class="text-neutral-300 text-sm">Herramientas → Administrar bibliotecas. Para el VL53L0X, busca «VL53L0X» e instala la de Pololu. Abre uno de sus ejemplos en Archivo → Ejemplos para comprobar la versión.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-4-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> listar todos los dispositivos I2C conectados en el Monitor Serial. En Wokwi, agrega un "MPU6050" conectado a 21/22 y el escáner debería encontrar 0x68.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> listar todos los dispositivos I2C conectados en el Monitor Serial. En Wokwi, agrega un "MPU6050" conectado a 21/22 y el escáner debería encontrar 0x68.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">i2c-scanner.ino</span></div>
 <pre><code><span class="c">// Escáner I2C: ¿quién está en el bus? (ESP32, paquete esp32 3.x)</span>
@@ -771,7 +771,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span class="k">void</span> loop() {}</code></pre>
 </div>
 <p class="text-xs text-neutral-400 mb-3"><strong class="text-emerald-400">Cómo verificar:</strong> con un VL53L0X, aparece "encontrado en 0x29" y "1 dispositivo(s)."; con el MPU-6050 de Wokwi, 0x68. Cero dispositivos = SDA y SCL intercambiados, falta GND o el módulo no tiene alimentación.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-4-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> leer la distancia en milímetros del VL53L0X (placa real; Wokwi no tiene esta pieza), con la biblioteca VL53L0X de Pololu.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> leer la distancia en milímetros del VL53L0X (placa real; Wokwi no tiene esta pieza), con la biblioteca VL53L0X de Pololu.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">vl53l0x.ino</span></div>
 <pre><code><span class="c">// Distancia por láser VL53L0X mediante I2C (biblioteca VL53L0X de Pololu)</span>
@@ -800,24 +800,24 @@ VL53L0X sensor;
 </div>
 <p class="text-xs text-neutral-400 mb-6"><strong class="text-emerald-400">Cómo verificar:</strong> con la mano a 10 cm, aparece algo cercano a "distancia: 100 mm"; sin nada enfrente (a más de unos 1,2 m), valores cercanos a 8190 indican "fuera de alcance".</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t5-p4">Las IMU, las pantallas y los sensores de color, presión y distancia por láser usan I2C. Con dos pines conectas varios, algo que te hará falta en la Trilha 2, cuando el robot tenga IMU y encoders y empiecen a escasear los pines.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t5-p4">Las IMU, las pantallas y los sensores de color, presión y distancia por láser usan I2C. Con dos pines conectas varios, algo que te hará falta en la Trilha 2, cuando el robot tenga IMU y encoders y empiecen a escasear los pines.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">SDA / SCL</div><div class="text-xs text-neutral-400">datos / reloj</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Dirección</div><div class="text-xs text-neutral-400">0x29, 0x68, 0x3C</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Biblioteca Wire</div><div class="text-xs text-neutral-400">I2C de Arduino</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Escáner</div><div class="text-xs text-neutral-400">revisa el cableado</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">⏱️ Leer varios sensores sin bloquear</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t6-p1">Un <span class="font-mono text-xs">delay(500)</span> parece inofensivo, pero durante ese medio segundo el ESP32 no hace nada más: no lee el IR, no ve la pared, no detiene el motor. La solución es cambiar la espera por una pregunta: <strong class="text-neutral-100">"¿ya pasó suficiente tiempo desde la última vez?"</strong>, usando <span class="font-mono text-xs">millis()</span>. Cada sensor tiene su propio reloj y el <span class="font-mono text-xs">loop()</span> gira miles de veces por segundo, atendiendo a quien le toque.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t6-p1">Un <span class="font-mono text-xs">delay(500)</span> parece inofensivo, pero durante ese medio segundo el ESP32 no hace nada más: no lee el IR, no ve la pared, no detiene el motor. La solución es cambiar la espera por una pregunta: <strong class="text-neutral-100">"¿ya pasó suficiente tiempo desde la última vez?"</strong>, usando <span class="font-mono text-xs">millis()</span>. Cada sensor tiene su propio reloj y el <span class="font-mono text-xs">loop()</span> gira miles de veces por segundo, atendiendo a quien le toque.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-4-t6-p2">Código <strong>bloqueante</strong> es lo que detiene todo mientras espera (como <span class="font-mono text-xs">delay</span>). <strong>No bloqueante</strong> revisa el reloj y sigue adelante. Una <strong>tarea periódica</strong> es un fragmento de código que se ejecuta cada X milisegundos. La cuenta <span class="font-mono text-xs">millis() - ultimo &gt;= intervalo</span>, con <span class="font-mono text-xs">unsigned long</span>, sigue siendo correcta incluso cuando el contador da la vuelta, después de unos 49 días encendido.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-4-t6-p2">Código <strong>bloqueante</strong> es lo que detiene todo mientras espera (como <span class="font-mono text-xs">delay</span>). <strong>No bloqueante</strong> revisa el reloj y sigue adelante. Una <strong>tarea periódica</strong> es un fragmento de código que se ejecuta cada X milisegundos. La cuenta <span class="font-mono text-xs">millis() - ultimo &gt;= intervalo</span>, con <span class="font-mono text-xs">unsigned long</span>, sigue siendo correcta incluso cuando el contador da la vuelta, después de unos 49 días encendido.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Línea de tiempo comparativa: con delay, el programa lee la distancia y queda detenido medio segundo, y el obstáculo que aparece durante ese intervalo se detecta demasiado tarde; con millis, las lecturas de IR, distancia y serial se intercalan a sus propios ritmos y el obstáculo se detecta enseguida." class="w-full h-auto" role="img" viewbox="0 0 640 270">
@@ -832,7 +832,7 @@ VL53L0X sensor;
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">Cómo leer:</strong> arriba, cada bloque rojo representa medio segundo en que el programa está sordo y ciego; el obstáculo (línea ámbar) solo se detecta en la siguiente lectura. Abajo, tres tareas con ritmos propios: IR cada 10 ms, distancia cada 60 ms, mensaje cada 250 ms. Ninguna espera a las otras, y el obstáculo se detecta en la próxima lectura de distancia.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-4-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> combinar HC-SR04, IR de línea y un LED de alerta en un solo programa sin ningún <span class="font-mono text-xs">delay</span> en el loop. El LED del GPIO 2 se enciende cuando hay un obstáculo a menos de 20 cm. Es la estructura básica de la parte de "sentir" del rover del módulo 1.6.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-4-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> combinar HC-SR04, IR de línea y un LED de alerta en un solo programa sin ningún <span class="font-mono text-xs">delay</span> en el loop. El LED del GPIO 2 se enciende cuando hay un obstáculo a menos de 20 cm. Es la estructura básica de la parte de "sentir" del rover del módulo 1.6.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">sensores-sin-bloquear.ino</span></div>
 <pre><code><span class="c">// Varios sensores sin bloquear: millis() en lugar de delay (ESP32, 3.x)</span>
@@ -891,10 +891,10 @@ VL53L0X sensor;
 <p class="text-neutral-300 text-sm">O <span class="font-mono text-xs">pulseIn</span> se bloquea hasta que vuelve el eco, por eso el timeout de 25 ms: en el peor caso, el loop pierde 25 ms, nunca medio segundo. En la Trilha 2 separarás esto definitivamente con tareas de FreeRTOS e interrupciones.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-4-t6-p4">Un delay largo deja al robot ciego y hace que choque antes de darse cuenta. Con tareas periódicas, el rover del módulo 1.6 mide, decide y se mueve al mismo tiempo, y puedes agregar sensores sin reescribir el resto.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-4-t6-p4">Un delay largo deja al robot ciego y hace que choque antes de darse cuenta. Con tareas periódicas, el rover del módulo 1.6 mide, decide y se mueve al mismo tiempo, y puedes agregar sensores sin reescribir el resto.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">millis()</div><div class="text-xs text-neutral-400">reloj desde que se encendió</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Tarea periódica</div><div class="text-xs text-neutral-400">se ejecuta cada X ms</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">No bloqueante</div><div class="text-xs text-neutral-400">revisa y sigue</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Timeout</div><div class="text-xs text-neutral-400">límite para la espera</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -933,7 +933,7 @@ VL53L0X sensor;
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -954,15 +954,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

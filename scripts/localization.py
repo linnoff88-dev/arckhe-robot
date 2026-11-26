@@ -10,7 +10,7 @@ REPO = Path(__file__).resolve().parents[1]
 ROOT = REPO / 'docs'
 I18N = REPO / 'i18n'
 ATTRS = ('aria-label', 'title', 'alt', 'placeholder')
-SKIP = {'INEMA.CLUB', 'PRO', 'PT', 'EN', 'ES', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'ESP32', 'ESP32-S3', 'Arduino',
+SKIP = {'ARCKHÉ AI', 'PRO', 'PT', 'EN', 'ES', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'ESP32', 'ESP32-S3', 'Arduino',
         'Raspberry Pi', 'Raspberry Pi 5', 'ROS 2', 'LeRobot', 'SO-101', 'YOLO26', 'Nav2', 'OpenCV', 'Wokwi',
         'GitHub', 'MIT', 'micro-ROS', 'Gazebo', 'LiDAR', 'PID', 'IMU', 'BLE', 'Wi-Fi', 'GND', 'VCC', 'PWM', 'GPIO'}
 
@@ -55,7 +55,7 @@ def text_nodes(soup):
     for n in soup.find_all(string=True):
         if isinstance(n, (Comment, Doctype)) or n.parent.name in ('script', 'style', 'noscript'):
             continue
-        if n.find_parent(class_='inema-lang') or n.find_parent(attrs={'translate': 'no'}):
+        if n.find_parent(class_='ARCKHÉ-lang') or n.find_parent(attrs={'translate': 'no'}):
             continue
         if n.find_parent('code') and not n.find_parent('pre'):
             continue
@@ -98,7 +98,7 @@ def catalog():
             add(t['content'])
         if soup.title:
             add(soup.title.get_text())
-        m = soup.select_one('[data-inema-manifest]')
+        m = soup.select_one('[data-ARCKHÉ-manifest]')
         if m:
             for tr in json.loads(m.string)['tracks']:
                 add(tr['title'])

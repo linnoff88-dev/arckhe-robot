@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 5.2 · Voz local: escuchar y hablar | Robótica de cero a experto</title>
 <meta content="Voz sin conexión en el robot: pipeline para escuchar, entender y hablar con faster-whisper y Piper en portugués, palabra de activación, comando validado y latencia medida." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha5/modulo-5-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha5/modulo-5-2.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-2.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha5/modulo-5-2.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha5/modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha5/modulo-5-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-2.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-2.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-2.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha5/modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T5 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a aria-current="page" class="nav-trail text-teal-400 bg-teal-500/10" href="index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="5-2" data-inema-track="5" id="conteudo">
+<main data-ARCKHÉ-module="5-2" data-ARCKHÉ-track="5" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Micrófono USB</div><div class="text-xs text-neutral-400">Hardware adicional</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 5.2" class="inema-ring" data-inema-meter="modulo:5-2"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:5-2"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 5.2" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:5-2"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:5-2"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-1">1. Flujo de voz</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-2">2. Whisper local</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Activación y micrófono</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-4">4. Del texto al comando</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-5">5. Piper: voz sin conexión</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-6">6. Latencia y privacidad</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-1">1. Flujo de voz</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-2">2. Whisper local</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Activación y micrófono</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-4">4. Del texto al comando</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-5">5. Piper: voz sin conexión</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-6">6. Latencia y privacidad</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🔊 Flujo de voz: escuchar, entender, hablar</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t1-p1">Un asistente de voz no es un solo modelo: es una <strong class="text-teal-400">línea de ensamblaje</strong> de cuatro estaciones. El micrófono capta el sonido; el reconocimiento de voz convierte el sonido en texto; el cerebro del módulo 5.1 elige y valida la acción; la síntesis de voz convierte la respuesta en sonido. Cada estación es un programa independiente que puedes probar y cambiar sin modificar las demás.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t1-p1">Un asistente de voz no es un solo modelo: es una <strong class="text-teal-400">línea de ensamblaje</strong> de cuatro estaciones. El micrófono capta el sonido; el reconocimiento de voz convierte el sonido en texto; el cerebro del módulo 5.1 elige y valida la acción; la síntesis de voz convierte la respuesta en sonido. Cada estación es un programa independiente que puedes probar y cambiar sin modificar las demás.</p>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-2-t1-p2"><strong>STT</strong> (speech-to-text) es el reconocimiento de voz: el sonido se convierte en texto. <strong>TTS</strong> (text-to-speech) es el proceso inverso. <strong>VAD</strong> (detección de actividad de voz) separa los segmentos con voz de los segmentos en silencio. La <strong>frecuencia de muestreo</strong> indica cuántas mediciones del sonido hace el micrófono por segundo; Whisper trabaja con 16 000 (16 kHz), en un solo canal (mono).</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-2-t1-p2"><strong>STT</strong> (speech-to-text) es el reconocimiento de voz: el sonido se convierte en texto. <strong>TTS</strong> (text-to-speech) es el proceso inverso. <strong>VAD</strong> (detección de actividad de voz) separa los segmentos con voz de los segmentos en silencio. La <strong>frecuencia de muestreo</strong> indica cuántas mediciones del sonido hace el micrófono por segundo; Whisper trabaja con 16 000 (16 kHz), en un solo canal (mono).</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Pipeline de voz: micrófono, Whisper que convierte el sonido en texto, cerebro del módulo 5.1 con validador, ESP32 que ejecuta y Piper que convierte la respuesta en sonido en el altavoz." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -448,7 +448,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t1-p3">La voz es la interfaz más natural para quien no programa: un niño, un visitante, un estudiante en la feria de ciencias. Armar el pipeline por partes te enseña a desconfiar de cada estación y a encontrar dónde está la demora o el error.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t1-p3">La voz es la interfaz más natural para quien no programa: un niño, un visitante, un estudiante en la feria de ciencias. Armar el pipeline por partes te enseña a desconfiar de cada estación y a encontrar dónde está la demora o el error.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">STT</div><div class="text-xs text-neutral-400">sonido → texto</div></div>
@@ -456,19 +456,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">VAD</div><div class="text-xs text-neutral-400">habla o silencio</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">16 kHz mono</div><div class="text-xs text-neutral-400">el audio de Whisper</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">👂 Whisper local (faster-whisper / whisper.cpp)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t2-p1">O <strong class="text-teal-400">Whisper</strong> es un modelo abierto de reconocimiento de voz que entiende portugués. Dos versiones funcionan bien sin usar la nube: <strong class="text-neutral-100">faster-whisper</strong>, en Python, que usa la CPU con números de 8 bits (int8) o la GPU NVIDIA; y <strong class="text-neutral-100">whisper.cpp</strong>, en C++, ligero y adecuado para la Pi. El curso usa faster-whisper porque se comunica directamente con el script del módulo 5.1. El modelo se descarga de internet la primera vez; después, funciona sin conexión.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t2-p1">O <strong class="text-teal-400">Whisper</strong> es un modelo abierto de reconocimiento de voz que entiende portugués. Dos versiones funcionan bien sin usar la nube: <strong class="text-neutral-100">faster-whisper</strong>, en Python, que usa la CPU con números de 8 bits (int8) o la GPU NVIDIA; y <strong class="text-neutral-100">whisper.cpp</strong>, en C++, ligero y adecuado para la Pi. El curso usa faster-whisper porque se comunica directamente con el script del módulo 5.1. El modelo se descarga de internet la primera vez; después, funciona sin conexión.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm">
 <thead class="bg-dark-700"><tr><th class="text-left p-3 text-teal-400">Modelo</th><th class="text-left p-3 text-teal-400">Precisión en portugués</th><th class="text-left p-3 text-teal-400">Dónde usarlo</th></tr></thead>
@@ -488,7 +488,7 @@ sudo apt install -y libportaudio2      <span class="c"># Linux/Pi: sounddevice l
 pip install faster-whisper sounddevice numpy
 python3 -m sounddevice                 <span class="c"># lista los micrófonos: anota el número del tuyo</span></code></pre>
 </div>
-<p class="text-sm text-neutral-300 mb-3 mt-6" data-inema-block="m5-2-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> grabar algunos segundos desde el micrófono e imprimir lo que dijiste. El archivo también sirve como módulo: el asistente del tema 4 importa las funciones <span class="font-mono text-xs">grabar</span> e <span class="font-mono text-xs">transcribir</span> desde aquí.</p>
+<p class="text-sm text-neutral-300 mb-3 mt-6" data-ARCKHÉ-block="m5-2-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> grabar algunos segundos desde el micrófono e imprimir lo que dijiste. El archivo también sirve como módulo: el asistente del tema 4 importa las funciones <span class="font-mono text-xs">grabar</span> e <span class="font-mono text-xs">transcribir</span> desde aquí.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">ouvir.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -538,7 +538,7 @@ _modelo = None
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t2-p3">El reconocimiento de voz es la puerta de entrada: si entiende "treinta" como "tres", todo lo demás también se equivoca. Medir el tiempo y probar modelos de distintos tamaños en tu hardware te permitirá decidir si tu robot responde en un segundo o en diez.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t2-p3">El reconocimiento de voz es la puerta de entrada: si entiende "treinta" como "tres", todo lo demás también se equivoca. Medir el tiempo y probar modelos de distintos tamaños en tu hardware te permitirá decidir si tu robot responde en un segundo o en diez.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">faster-whisper</div><div class="text-xs text-neutral-400">Whisper en Python, rápido</div></div>
@@ -546,19 +546,19 @@ _modelo = None
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">int8</div><div class="text-xs text-neutral-400">números más pequeños, más rápido</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">language="pt"</div><div class="text-xs text-neutral-400">no pierde tiempo adivinando</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🔔 Palabra de activación y micrófono en el robot</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t3-p1">El robot no debe transcribir todo lo que oye. Necesita un <strong class="text-teal-400">disparador</strong> para empezar a prestar atención. Lo más sencillo y confiable es <strong class="text-neutral-100">presionar para hablar</strong>: una tecla en la PC o un botón en el GPIO de la Pi. La alternativa es una <strong class="text-neutral-100">palabra de activación</strong> ("oye, robot"), detectada por un modelo diminuto que funciona todo el tiempo; proyectos abiertos como openWakeWord hacen esto, y puedes entrenar una palabra propia (consulta la documentación del proyecto elegido).</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t3-p1">El robot no debe transcribir todo lo que oye. Necesita un <strong class="text-teal-400">disparador</strong> para empezar a prestar atención. Lo más sencillo y confiable es <strong class="text-neutral-100">presionar para hablar</strong>: una tecla en la PC o un botón en el GPIO de la Pi. La alternativa es una <strong class="text-neutral-100">palabra de activación</strong> ("oye, robot"), detectada por un modelo diminuto que funciona todo el tiempo; proyectos abiertos como openWakeWord hacen esto, y puedes entrenar una palabra propia (consulta la documentación del proyecto elegido).</p>
 <figure class="fig mb-3">
 <svg aria-label="Máquina de estados de voz: en espera; con el botón o la palabra de activación pasa a escuchando; después, pensando; luego, hablando y ejecutando; y vuelve a en espera. El error o el silencio también la hacen volver a en espera." class="w-full h-auto" role="img" viewbox="0 0 640 270">
 <defs><pattern height="32" id="m52-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern><marker id="m52-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#2dd4bf"></path></marker><marker id="m52-ah3c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
@@ -589,10 +589,10 @@ _modelo = None
 </div>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-2-t3-p2">En Raspberry Pi, un botón de "presionar para hablar" es un botón común entre un GPIO y GND. Con la biblioteca <strong>gpiozero</strong> (módulo 3.1), <span class="font-mono text-xs">Button(17).wait_for_press()</span> reemplaza <span class="font-mono text-xs">input()</span> del script: el robot espera que presiones el botón en vez de esperar a que presiones Enter.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-2-t3-p2">En Raspberry Pi, un botón de "presionar para hablar" es un botón común entre un GPIO y GND. Con la biblioteca <strong>gpiozero</strong> (módulo 3.1), <span class="font-mono text-xs">Button(17).wait_for_press()</span> reemplaza <span class="font-mono text-xs">input()</span> del script: el robot espera que presiones el botón en vez de esperar a que presiones Enter.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t3-p3">Un robot que obedece cualquier frase que escucha en la sala es impredecible. El disparador y una buena ubicación del micrófono resuelven la mayoría de los problemas de reconocimiento antes de que necesites un modelo más grande.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t3-p3">Un robot que obedece cualquier frase que escucha en la sala es impredecible. El disparador y una buena ubicación del micrófono resuelven la mayoría de los problemas de reconocimiento antes de que necesites un modelo más grande.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Presionar para hablar</div><div class="text-xs text-neutral-400">el disparador más seguro</div></div>
@@ -600,26 +600,26 @@ _modelo = None
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Máquina de estados</div><div class="text-xs text-neutral-400">esperar, escuchar, pensar, hablar</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Ruido</div><div class="text-xs text-neutral-400">motor, eco, ventilador</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🔗 Del texto al comando (con el 5.1)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t4-p1">El texto que sale de Whisper entra exactamente donde, en el módulo 5.1, entraba lo que escribías. Nada cambia en el validador: la voz es solo otra vía de entrada. La novedad es la <strong class="text-teal-400">confirmación hablada</strong>: para movimientos grandes, el robot pregunta "¿confirmas?" y solo sigue si oye "sí".</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t4-p1">El texto que sale de Whisper entra exactamente donde, en el módulo 5.1, entraba lo que escribías. Nada cambia en el validador: la voz es solo otra vía de entrada. La novedad es la <strong class="text-teal-400">confirmación hablada</strong>: para movimientos grandes, el robot pregunta "¿confirmas?" y solo sigue si oye "sí".</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-4">Paso a paso</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Junta los archivos en una carpeta</h4><p class="text-neutral-300 text-sm"><span class="font-mono text-xs">cerebro_llm.py</span> (módulo 5.1), <span class="font-mono text-xs">ouvir.py</span> (tema 2) y <span class="font-mono text-xs">falar.py</span> (tema 5). El asistente importa funciones de los tres.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Prueba en modo simulado</h4><p class="text-neutral-300 text-sm">Ejecuta con <span class="font-mono text-xs">--simular</span>: el robot habla, pero no se envía ninguna línea por el puerto serial. Revisa el texto que oyó y la acción elegida para cada solicitud.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Conecta el ESP32 con el robot suspendido</h4><p class="text-neutral-300 text-sm">Graba en el ESP32 el ejecutor del módulo 5.1, deja las ruedas en el aire o el brazo con espacio libre y solo entonces ejecútalo sin <span class="font-mono text-xs">--simular</span>.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-2-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> el asistente completo: Enter para hablar, transcripción, elección de la acción por el modelo local, validación, confirmación por voz cuando el movimiento es grande, envío al ESP32 y respuesta hablada, con el tiempo de cada etapa en la terminal.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-2-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> el asistente completo: Enter para hablar, transcripción, elección de la acción por el modelo local, validación, confirmación por voz cuando el movimiento es grande, envío al ESP32 y respuesta hablada, con el tiempo de cada etapa en la terminal.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">assistente_voz.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -686,7 +686,7 @@ FRASES = {<span class="s">"ANDAR"</span>: <span class="s">"avanzando {} centíme
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t4-p3">Combinar piezas probadas es como se construyen los sistemas reales. Como cada archivo tiene una función clara, el proyecto final del módulo 5.6 reutiliza los tres sin reescribir nada.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t4-p3">Combinar piezas probadas es como se construyen los sistemas reales. Como cada archivo tiene una función clara, el proyecto final del módulo 5.6 reutiliza los tres sin reescribir nada.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Importar módulos</div><div class="text-xs text-neutral-400">reutilizar el 5.1</div></div>
@@ -694,19 +694,19 @@ FRASES = {<span class="s">"ANDAR"</span>: <span class="s">"avanzando {} centíme
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">perf_counter</div><div class="text-xs text-neutral-400">cronómetro preciso</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Falla segura</div><div class="text-xs text-neutral-400">error = no mover</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🗣️ Piper: voz sin conexión en portugués</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t5-p1">O <strong class="text-teal-400">Piper</strong> es un sintetizador de voz abierto, lo bastante rápido para Raspberry Pi. Cada voz es un archivo <span class="font-mono text-xs">.onnx</span> (el modelo) con un <span class="font-mono text-xs">.onnx.json</span> al lado (la configuración). Hay voces en portugués de Brasil, como <span class="font-mono text-xs">pt_BR-faber-medium</span>; la lista completa está en el repositorio de voces. El proyecto dejó su dirección original (rhasspy/piper) y continúa como <strong class="text-neutral-100">piper1-gpl</strong>, de Open Home Foundation; el paquete <span class="font-mono text-xs">piper-tts</span> de pip acompaña este cambio, y la función de síntesis cambió de nombre entre versiones. El siguiente script funciona con ambas.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t5-p1">O <strong class="text-teal-400">Piper</strong> es un sintetizador de voz abierto, lo bastante rápido para Raspberry Pi. Cada voz es un archivo <span class="font-mono text-xs">.onnx</span> (el modelo) con un <span class="font-mono text-xs">.onnx.json</span> al lado (la configuración). Hay voces en portugués de Brasil, como <span class="font-mono text-xs">pt_BR-faber-medium</span>; la lista completa está en el repositorio de voces. El proyecto dejó su dirección original (rhasspy/piper) y continúa como <strong class="text-neutral-100">piper1-gpl</strong>, de Open Home Foundation; el paquete <span class="font-mono text-xs">piper-tts</span> de pip acompaña este cambio, y la función de síntesis cambió de nombre entre versiones. El siguiente script funciona con ambas.</p>
 <figure class="fig mb-3">
 <svg aria-label="Cómo habla Piper: el texto se convierte en fonemas, los fonemas entran en el modelo ONNX de la voz en portugués, que genera la onda sonora a 22 mil muestras por segundo, que se reproduce en el altavoz." class="w-full h-auto" role="img" viewbox="0 0 640 220">
 <defs><pattern height="32" id="m52-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern><marker id="m52-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#2dd4bf"></path></marker></defs>
@@ -723,7 +723,7 @@ FRASES = {<span class="s">"ANDAR"</span>: <span class="s">"avanzando {} centíme
 python3 -m piper.download_voices pt_BR-faber-medium   <span class="c"># descarga .onnx y .onnx.json en la carpeta actual</span>
 <span class="c"># ¿versión antigua del paquete? descarga los dos archivos de la voz en huggingface.co/rhasspy/piper-voices</span></code></pre>
 </div>
-<p class="text-sm text-neutral-300 mb-3 mt-6" data-inema-block="m5-2-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> una función <span class="font-mono text-xs">falar(texto)</span> que sintetiza en la memoria y reproduce el audio en el altavoz predeterminado, sin guardar ningún archivo en el disco.</p>
+<p class="text-sm text-neutral-300 mb-3 mt-6" data-ARCKHÉ-block="m5-2-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> una función <span class="font-mono text-xs">falar(texto)</span> que sintetiza en la memoria y reproduce el audio en el altavoz predeterminado, sin guardar ningún archivo en el disco.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">falar.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -759,7 +759,7 @@ _voz = None
 </div>
 <p class="text-xs text-neutral-400 mb-6"><strong class="text-teal-400">Cómo verificar:</strong> <span class="font-mono">python3 falar.py "Girando noventa grados"</span> reproduce la frase en portugués en menos de un segundo en una PC (un poco más en la Pi). Si aparece "No such file", el nombre en <span class="font-mono">VOZ</span> no coincide con el archivo descargado; si no se oye nada, revisa el dispositivo de salida con <span class="font-mono">python3 -m sounddevice</span>.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t5-p3">Un robot que dice lo que va a hacer es más seguro y más fácil de depurar: oyes "girando noventa grados" antes del movimiento y tienes tiempo de presionar el botón de parada si no era eso.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t5-p3">Un robot que dice lo que va a hacer es más seguro y más fácil de depurar: oyes "girando noventa grados" antes del movimiento y tienes tiempo de presionar el botón de parada si no era eso.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Piper</div><div class="text-xs text-neutral-400">TTS abierto y ligero</div></div>
@@ -767,19 +767,19 @@ _voz = None
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Fonema</div><div class="text-xs text-neutral-400">unidad de sonido del idioma</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">pt_BR</div><div class="text-xs text-neutral-400">voces de Brasil</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">⏱️ Latencia y privacidad</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t6-p1"><strong class="text-teal-400">Latencia</strong> es el tiempo entre que dejas de hablar y el robot reacciona. Es la suma de las etapas, y casi siempre una de ellas predomina. Por eso el asistente imprime los tiempos por separado: optimizas la etapa más lenta, no la que parece más lenta. La figura muestra la forma típica en una PC sin GPU; los números de tu hardware serán distintos, así que mídelo.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t6-p1"><strong class="text-teal-400">Latencia</strong> es el tiempo entre que dejas de hablar y el robot reacciona. Es la suma de las etapas, y casi siempre una de ellas predomina. Por eso el asistente imprime los tiempos por separado: optimizas la etapa más lenta, no la que parece más lenta. La figura muestra la forma típica en una PC sin GPU; los números de tu hardware serán distintos, así que mídelo.</p>
 <figure class="fig mb-3">
 <svg aria-label="Ejemplo de latencia por etapa en barras: grabación de duración fija, transcripción con Whisper, decisión del modelo de lenguaje, que suele ser la etapa más larga, y síntesis con Piper, la más corta. Valores ilustrativos." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><pattern height="32" id="m52-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern></defs><rect fill="url(#m52-grid6)" height="250" width="640"></rect><g font-family="Inter,sans-serif"><text fill="#bfe6ff" font-size="15" x="20" y="52">grabar</text><rect fill="#0e1b26" height="24" rx="6" stroke="#38bdf8" stroke-dasharray="5 4" stroke-width="2" width="200" x="150" y="36"></rect><text fill="#7dd3fc" font-size="14" x="360" y="54">fijo: el tiempo que hablas</text>
@@ -808,7 +808,7 @@ _voz = None
 </ul>
 </div>
 </div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t6-p2"><strong class="text-teal-400">Privacidad</strong> es la otra mitad de la elección. En un servicio de voz en la nube, el audio de tu habitación viaja hasta un servidor de terceros. En un salón de clases, con voces de niños, esto requiere autorización y cuidado con la ley de protección de datos. En el pipeline local, el sonido se procesa y se descarta dentro del robot.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t6-p2"><strong class="text-teal-400">Privacidad</strong> es la otra mitad de la elección. En un servicio de voz en la nube, el audio de tu habitación viaja hasta un servidor de terceros. En un salón de clases, con voces de niños, esto requiere autorización y cuidado con la ley de protección de datos. En el pipeline local, el sonido se procesa y se descarta dentro del robot.</p>
 <figure class="fig mb-3">
 <svg aria-label="Comparación de privacidad: en la ruta local, el micrófono, el Pi y el altavoz están dentro de casa; en la ruta en la nube, el audio atraviesa internet hasta el servidor de una empresa y regresa." class="w-full h-auto" role="img" viewbox="0 0 640 240">
 <defs><pattern height="32" id="m52-grid7" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern><marker id="m52-ah7" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#2dd4bf"></path></marker><marker id="m52-ah7r" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#f87171"></path></marker>
@@ -820,7 +820,7 @@ _voz = None
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Cómo leer:</strong> a la izquierda, la flecha corta queda dentro del marco teal: el audio nunca sale del dispositivo. A la derecha, la flecha roja discontinua cruza internet. La nube puede ser más precisa o más rápida; la elección depende de quién habla cerca del robot y de lo que puedes enviar fuera.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t6-p3">Medir la latencia transforma «está lento» en «el modelo de lenguaje tarda tanto», algo que tiene solución. Y pensar en la privacidad desde el inicio evita rehacer el proyecto cuando llegue a una escuela, una feria o la casa de alguien.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-2-t6-p3">Medir la latencia transforma «está lento» en «el modelo de lenguaje tarda tanto», algo que tiene solución. Y pensar en la privacidad desde el inicio evita rehacer el proyecto cuando llegue a una escuela, una feria o la casa de alguien.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Latencia</div><div class="text-xs text-neutral-400">suma de las etapas</div></div>
@@ -828,8 +828,8 @@ _voz = None
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Sin conexión</div><div class="text-xs text-neutral-400">funciona sin internet</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Los datos de voz</div><div class="text-xs text-neutral-400">requieren autorización</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -868,7 +868,7 @@ _voz = None
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -889,15 +889,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

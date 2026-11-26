@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Module 4.3 · micro-ROS on the ESP32 | Robotics from Zero to Expert</title>
 <meta content="micro-ROS on the ESP32: the agent in Docker, firmware that publishes encoder readings and follows /cmd_vel with a watchdog, odometry in Python on ROS 2, and solutions to common problems (serial, Wi-Fi, time)." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha4/modulo-4-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha4/modulo-4-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha4/modulo-4-3.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha4/modulo-4-3.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha4/modulo-4-3.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-4-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">EN</a><a href="../../../es/curso/trilha4/modulo-4-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha4/modulo-4-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-3.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-3.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha4/modulo-4-3.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-4-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">EN</a><a href="../../../es/curso/trilha4/modulo-4-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T4 ativa -->
 <nav aria-label="Main navigation" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robotics</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Getting started</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">Modern AI</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Teacher</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="My learning journey" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="My learning journey" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">My learning journey</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Appearance" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Appearance" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Appearance</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Theme</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Dark</button><button data-inema-set-theme="claro" type="button">Light</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Focus</button><button data-inema-set-theme="contraste" type="button">High contrast</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Font</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">System</button><button data-inema-set-font="leitura" type="button">Reading</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Size</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Width</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Narrow</button><button data-inema-set-linewidth="68" type="button">Medium</button><button data-inema-set-linewidth="75" type="button">Wide</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Line spacing</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compact</button><button data-inema-set-leading="1.7" type="button">Comfortable</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Accent</span><div class="inema-accent-grid"><button aria-label="Emerald accent" data-inema-set-accent="emerald" type="button"></button><button aria-label="Blue accent" data-inema-set-accent="blue" type="button"></button><button aria-label="Purple accent" data-inema-set-accent="purple" type="button"></button><button aria-label="Amber accent" data-inema-set-accent="amber" type="button"></button><button aria-label="Teal accent" data-inema-set-accent="teal" type="button"></button><button aria-label="Pink accent" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Theme</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Dark</button><button data-ARCKHÉ-set-theme="claro" type="button">Light</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Focus</button><button data-ARCKHÉ-set-theme="contraste" type="button">High contrast</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Font</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">System</button><button data-ARCKHÉ-set-font="leitura" type="button">Reading</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Size</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Width</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Narrow</button><button data-ARCKHÉ-set-linewidth="68" type="button">Medium</button><button data-ARCKHÉ-set-linewidth="75" type="button">Wide</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Line spacing</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compact</button><button data-ARCKHÉ-set-leading="1.7" type="button">Comfortable</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Accent</span><div class="ARCKHÉ-accent-grid"><button aria-label="Emerald accent" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Blue accent" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Purple accent" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Amber accent" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Teal accent" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Pink accent" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="4-3" data-inema-track="4" id="conteudo">
+<main data-ARCKHÉ-module="4-3" data-ARCKHÉ-track="4" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Trail navigation" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">ESP32</div><div class="text-xs text-neutral-400">+ motors with encoders</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Module 4.3 progress" class="inema-ring" data-inema-meter="modulo:4-3"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:4-3"><strong data-inema-meter-frac="">0 of 0</strong> topics read · <span data-inema-section-counter="">Section 1 of 6</span></div>
+<div aria-label="Module 4.3 progress" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:4-3"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:4-3"><strong data-ARCKHÉ-meter-frac="">0 of 0</strong> topics read · <span data-ARCKHÉ-section-counter="">Section 1 of 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Page index" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Page index" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">In this module</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. What micro-ROS is</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. The agent</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. The ESP32 publishing</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Listening to /cmd_vel</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Real odometry</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Common problems</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. What micro-ROS is</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. The agent</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. The ESP32 publishing</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Listening to /cmd_vel</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Real odometry</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Common problems</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Detailed content</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🧬 What micro-ROS is</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t1-p1">The ESP32 has little memory and doesn't run Linux, so it can't fit the full ROS 2 stack. micro-ROS <strong class="text-amber-400">micro-ROS</strong> is a lightweight version made for microcontrollers: the ESP32 creates nodes, publishers, and subscribers with the <strong class="text-neutral-100">rclc</strong> library (the C API), and a program on the PC or Pi, the <strong class="text-amber-400">micro-ROS Agent</strong>, connects it to the rest of the graph. To other nodes, the ESP32 appears as another ROS 2 node, with topics you can read using <span class="font-mono text-sm">ros2 topic echo</span>.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t1-p1">The ESP32 has little memory and doesn't run Linux, so it can't fit the full ROS 2 stack. micro-ROS <strong class="text-amber-400">micro-ROS</strong> is a lightweight version made for microcontrollers: the ESP32 creates nodes, publishers, and subscribers with the <strong class="text-neutral-100">rclc</strong> library (the C API), and a program on the PC or Pi, the <strong class="text-amber-400">micro-ROS Agent</strong>, connects it to the rest of the graph. To other nodes, the ESP32 appears as another ROS 2 node, with topics you can read using <span class="font-mono text-sm">ros2 topic echo</span>.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-3-t1-p2">The ESP32 doesn't speak DDS directly: it speaks <strong>XRCE-DDS</strong> (DDS for extremely resource-constrained devices), a lightweight protocol in which the ESP32 is the <strong>client</strong> and the agent is the <strong>server</strong> that translates everything to DDS. That's why the agent needs to be running first: without it, the ESP32 has no one to talk to. The <strong>executor</strong> is the firmware loop that calls your callbacks when a message arrives or the timer expires.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-3-t1-p2">The ESP32 doesn't speak DDS directly: it speaks <strong>XRCE-DDS</strong> (DDS for extremely resource-constrained devices), a lightweight protocol in which the ESP32 is the <strong>client</strong> and the agent is the <strong>server</strong> that translates everything to DDS. That's why the agent needs to be running first: without it, the ESP32 has no one to talk to. The <strong>executor</strong> is the firmware loop that calls your callbacks when a message arrives or the timer expires.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="micro-ROS flow: the ESP32, running rclc and the XRCE-DDS client, communicates over USB serial or Wi-Fi UDP with the micro-ROS Agent on the PC or Pi, which translates to DDS. On the other side of DDS are regular ROS 2 nodes such as teleop, odometry, and RViz." class="w-full h-auto" role="img" viewbox="0 0 640 260">
@@ -446,22 +446,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-3">✗ Don't put on the ESP32</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>SLAM, maps, or route planning.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Large messages (images, point clouds).</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Dozens of topics: each one uses memory.</span></li></ul></div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t1-p3">It’s the same division of labor as in Track 3 (the Pi thinks, the ESP32 acts), but now there’s no need to invent a protocol: the ESP32 speaks ROS. What works with the Gazebo robot (teleop, SLAM, Nav2) also works with the real robot by changing only who publishes and subscribes to the topics.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t1-p3">It’s the same division of labor as in Track 3 (the Pi thinks, the ESP32 acts), but now there’s no need to invent a protocol: the ESP32 speaks ROS. What works with the Gazebo robot (teleop, SLAM, Nav2) also works with the real robot by changing only who publishes and subscribes to the topics.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">micro-ROS</div><div class="text-xs text-neutral-400">ROS 2 for microcontrollers</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Agent</div><div class="text-xs text-neutral-400">bridge to DDS</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">rclc</div><div class="text-xs text-neutral-400">C firmware API</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Executor</div><div class="text-xs text-neutral-400">calls the callbacks</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🛰️ Install the micro-ROS Agent</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t2-p1">The simplest way to run the agent is with the official Docker image <span class="font-mono text-sm">microros/micro-ros-agent:&lt;distro&gt;</span>: nothing to compile. The agent, ESP32 library, and your ROS 2 installation must all use the same distro. The agent listens on a <strong class="text-neutral-100">transport</strong>: <strong class="text-amber-400">serial</strong> (the ESP32’s USB cable) or <strong class="text-amber-400">UDP</strong> (Wi-Fi, on the port you choose, conventionally 8888). Start with the cable: it’s easier to diagnose.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t2-p1">The simplest way to run the agent is with the official Docker image <span class="font-mono text-sm">microros/micro-ros-agent:&lt;distro&gt;</span>: nothing to compile. The agent, ESP32 library, and your ROS 2 installation must all use the same distro. The agent listens on a <strong class="text-neutral-100">transport</strong>: <strong class="text-amber-400">serial</strong> (the ESP32’s USB cable) or <strong class="text-amber-400">UDP</strong> (Wi-Fi, on the port you choose, conventionally 8888). Start with the cable: it’s easier to diagnose.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">terminal (PC or Pi)</span></div>
 <pre><code><span class="c"># find the ESP32 port (DevKit: ttyUSB0; S3 with native USB: ttyACM0)</span>
@@ -496,29 +496,29 @@ docker run -it --rm --net=host microros/micro-ros-agent:&lt;distro&gt; udp4 --po
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">How to read this map:</strong> The amber column is the cable; the cyan one is Wi-Fi. For the robot in Track 3, the best of both worlds is a USB cable between the ESP32 and Raspberry Pi, with the agent running on the Pi: it’s stable, and the robot stays free to move. Wi-Fi makes sense when there’s no Pi on board.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t2-p2">Almost every case of “the ESP32 doesn’t show up in ROS” comes down to the agent being off, the wrong port, or a different distro. Knowing how to start the agent and read its messages solves most problems before you open the firmware.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t2-p2">Almost every case of “the ESP32 doesn’t show up in ROS” comes down to the agent being off, the wrong port, or a different distro. Knowing how to start the agent and read its messages solves most problems before you open the firmware.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Transport</div><div class="text-xs text-neutral-400">serial or UDP</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">/dev/ttyUSB0</div><div class="text-xs text-neutral-400">the cable port</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">udp4 8888</div><div class="text-xs text-neutral-400">agent on the network</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Same distro</div><div class="text-xs text-neutral-400">agent, ESP32, and ROS</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">📤 ESP32 publishing data (encoders, IMU)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t3-p1">The firmware below is for the whole robot: this topic explains the part that <strong class="text-neutral-100">publishes</strong>, and the next one explains the part that <strong class="text-neutral-100">subscribes</strong>. Every 50 ms, a timer copies the counts from both encoders into a <span class="font-mono text-sm">std_msgs/msg/Int32MultiArray</span> message and publishes it on <span class="font-mono text-sm">/ticks</span>. The position calculation happens on the PC (topic 5): the ESP32 just measures, quickly and without missing pulses.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t3-p1">The firmware below is for the whole robot: this topic explains the part that <strong class="text-neutral-100">publishes</strong>, and the next one explains the part that <strong class="text-neutral-100">subscribes</strong>. Every 50 ms, a timer copies the counts from both encoders into a <span class="font-mono text-sm">std_msgs/msg/Int32MultiArray</span> message and publishes it on <span class="font-mono text-sm">/ticks</span>. The position calculation happens on the PC (topic 5): the ESP32 just measures, quickly and without missing pulses.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Library setup, step by step</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Download the release for your distro</h4><p class="text-neutral-300 text-sm">On the repository’s releases page <span class="font-mono text-xs">micro-ROS/micro_ros_arduino</span> on GitHub, download the .zip marked with your distro (there are releases for Jazzy; check whether one is available for Lyrical).</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Install it in Arduino IDE 2.x</h4><p class="text-neutral-300 text-sm">Sketch → Include Library → Add .ZIP Library. The release README specifies which versions of the esp32 package it supports; if it doesn’t compile with the 3.x package you have installed, follow its instructions or use the ESP-IDF component <span class="font-mono text-xs">micro_ros_espidf_component</span> (Jazzy = 24.x, Lyrical = 26.x).</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Connect and upload</h4><p class="text-neutral-300 text-sm">Wire the TB6612FNG as in Track 1 (pins are at the top of the code), connect the encoders to GPIO 18 and 19, and use a common GND. Upload with the agent OFF (it occupies the port), then start the agent.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-3-t3-p2"><strong class="text-neutral-100">Goal:</strong> ESP32 as a node <span class="font-mono text-xs">/esp32_base</span>, publishing <span class="font-mono text-xs">/ticks</span> and following <span class="font-mono text-xs">/cmd_vel</span>, with automatic stopping. PWM uses the 3.x API (<span class="font-mono text-xs">ledcAttach</span> e <span class="font-mono text-xs">ledcWrite</span> takes the pin).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-3-t3-p2"><strong class="text-neutral-100">Goal:</strong> ESP32 as a node <span class="font-mono text-xs">/esp32_base</span>, publishing <span class="font-mono text-xs">/ticks</span> and following <span class="font-mono text-xs">/cmd_vel</span>, with automatic stopping. PWM uses the 3.x API (<span class="font-mono text-xs">ledcAttach</span> e <span class="font-mono text-xs">ledcWrite</span> takes the pin).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">robo_microros.ino</span></div>
 <pre><code><span class="c">// Robot base with micro-ROS (micro_ros_arduino library for YOUR distro, esp32 package 3.x)</span>
@@ -641,24 +641,24 @@ rcl_timer_t timer;
 <p class="text-neutral-300 text-sm">To publish the MPU-6050 from Track 2, use the type <span class="font-mono text-xs">sensor_msgs/msg/Imu</span> (linear acceleration in m/s², angular velocity in rad/s) in a second publisher on the same timer, with <span class="font-mono text-xs">header.frame_id</span> pointing to a link <span class="font-mono text-xs">imu_link</span> that you add to the URDF. Start with the encoders alone: they’re enough to map.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t3-p3">The pattern “timer copies the data, executor publishes” works for any sensor: distance, battery, emergency stop button. Counting pulses on the ESP32 using interrupts is what ensures no wheel rotation is missed while the Pi is busy with the map.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t3-p3">The pattern “timer copies the data, executor publishes” works for any sensor: distance, battery, emergency stop button. Counting pulses on the ESP32 using interrupts is what ensures no wheel rotation is missed while the Pi is busy with the map.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">/ticks</div><div class="text-xs text-neutral-400">encoder count</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">50 ms timer</div><div class="text-xs text-neutral-400">publishes at 20 Hz</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Interrupt</div><div class="text-xs text-neutral-400">doesn't miss pulses</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Int32MultiArray</div><div class="text-xs text-neutral-400">fixed-size array</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">📥 ESP32 listening to /cmd_vel and turning the motors</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t4-p1">O <span class="font-mono text-sm">/cmd_vel</span> says how the entire robot should move: <span class="font-mono text-sm">v</span> (meters per second forward) and <span class="font-mono text-sm">ω</span> (radians per second of rotation). The ESP32 needs to convert this into the speed of each wheel. This is <strong class="text-amber-400">differential kinematics</strong>: to turn left, the right wheel moves faster than the left. In the firmware function <span class="font-mono text-sm">aoReceberCmd</span> that's two lines.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t4-p1">O <span class="font-mono text-sm">/cmd_vel</span> says how the entire robot should move: <span class="font-mono text-sm">v</span> (meters per second forward) and <span class="font-mono text-sm">ω</span> (radians per second of rotation). The ESP32 needs to convert this into the speed of each wheel. This is <strong class="text-amber-400">differential kARCKHÉtics</strong>: to turn left, the right wheel moves faster than the left. In the firmware function <span class="font-mono text-sm">aoReceberCmd</span> that's two lines.</p>
 <figure class="fig mb-3">
-<svg aria-label="Differential drive kinematics: the v and omega command becomes two wheel speeds. Left wheel equals v minus omega times L over 2; right wheel equals v plus omega times L over 2, where L is the distance between the wheels. With positive omega, the right wheel is faster and the robot turns left." class="w-full h-auto" role="img" viewbox="0 0 640 280">
+<svg aria-label="Differential drive kARCKHÉtics: the v and omega command becomes two wheel speeds. Left wheel equals v minus omega times L over 2; right wheel equals v plus omega times L over 2, where L is the distance between the wheels. With positive omega, the right wheel is faster and the robot turns left." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs>
 <pattern height="32" id="m43-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
 <filter height="180%" id="m43-glow4" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -684,9 +684,9 @@ rcl_timer_t timer;
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">How to read this map:</strong> top view, facing right; the top wheel is the robot's left wheel. The cyan arrows are proportional in length to each wheel's speed: the bottom one (right wheel) is longer, so it turns left, upward in the figure (amber arrow). L is the distance between the wheels, the firmware constant <span class="font-mono">SEPARACAO</span> in the firmware.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-3-t4-p2"><strong>Command watchdog</strong> means "if no new command arrives within 0.5 s, stop." Teleop and Nav2 publish several times per second; if Wi-Fi drops or the PC freezes, messages stop, and without a watchdog the robot would keep moving at its last speed until it hits something. In the firmware, it runs at the end of <span class="font-mono text-xs">aoTimer</span>.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-3-t4-p2"><strong>Command watchdog</strong> means "if no new command arrives within 0.5 s, stop." Teleop and Nav2 publish several times per second; if Wi-Fi drops or the PC freezes, messages stop, and without a watchdog the robot would keep moving at its last speed until it hits something. In the firmware, it runs at the end of <span class="font-mono text-xs">aoTimer</span>.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-3-t4-p3"><strong class="text-neutral-100">Goal:</strong> test the subscription with the robot SUSPENDED (wheels off the ground), first with a fixed command and then with the keyboard.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-3-t4-p3"><strong class="text-neutral-100">Goal:</strong> test the subscription with the robot SUSPENDED (wheels off the ground), first with a fixed command and then with the keyboard.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">terminal (agent running, ESP32 connected)</span></div>
 <pre><code><span class="c"># 1) both wheels forward at 0.15 m/s for 3 seconds (10 messages/s)</span>
@@ -709,22 +709,22 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard</code></pre>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-3">✗ Never</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Remove the watchdog "because it's in the way".</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Test it on the floor, near the stairs, the first time.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Power the motors through the ESP32's USB port.</span></li></ul></div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t4-p4">This is when the real robot starts obeying ROS 2. From here on, any node that publishes to <span class="font-mono text-sm">/cmd_vel</span>, from the keyboard to Nav2, drives your robot without adding a single line to the firmware.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t4-p4">This is when the real robot starts obeying ROS 2. From here on, any node that publishes to <span class="font-mono text-sm">/cmd_vel</span>, from the keyboard to Nav2, drives your robot without adding a single line to the firmware.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Key concepts</h3>
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Differential kinematics</div><div class="text-xs text-neutral-400">v, ω → two wheels</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">rclc subscriber</div><div class="text-xs text-neutral-400">callback in the executor</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Watchdog</div><div class="text-xs text-neutral-400">no command, stop</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">V_MAX</div><div class="text-xs text-neutral-400">m/s → PWM, calibrated</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Differential kARCKHÉtics</div><div class="text-xs text-neutral-400">v, ω → two wheels</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">rclc subscriber</div><div class="text-xs text-neutral-400">callback in the executor</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Watchdog</div><div class="text-xs text-neutral-400">no command, stop</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">V_MAX</div><div class="text-xs text-neutral-400">m/s → PWM, calibrated</div></div></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">📍 Real robot odometry in ROS 2</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t5-p1">In Gazebo, the DiffDrive plugin provided <span class="font-mono text-sm">/odom</span> and the TF <span class="font-mono text-sm">odom → base_link</span> for free. On the real robot, you do it: a Python node on the Pi or PC subscribes to <span class="font-mono text-sm">/ticks</span>, converts pulses to meters, and accumulates the position (x, y, θ)—the same odometry from Track 2, now published in the format SLAM and Nav2 expect.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t5-p1">In Gazebo, the DiffDrive plugin provided <span class="font-mono text-sm">/odom</span> and the TF <span class="font-mono text-sm">odom → base_link</span> for free. On the real robot, you do it: a Python node on the Pi or PC subscribes to <span class="font-mono text-sm">/ticks</span>, converts pulses to meters, and accumulates the position (x, y, θ)—the same odometry from Track 2, now published in the format SLAM and Nav2 expect.</p>
 <figure class="fig mb-3">
 <svg aria-label="Odometry pipeline: the ESP32 publishes /ticks; the odometry node on the PC calculates the pulse difference, converts it to meters, integrates x, y, and theta, and publishes two outputs: the /odom topic of type nav_msgs/Odometry and the TF transform from odom to base_link." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <defs>
@@ -746,7 +746,7 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard</code></pre>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">How to read this map:</strong> pulses enter on the left; in the middle, three calculations convert pulses into displacement and displacement into accumulated position; on the right are the two outputs Gazebo provided. That's why the slam_toolbox from 4.4 works the same in simulation and on the real robot.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-3-t5-p2"><strong class="text-neutral-100">Goal:</strong> add the node <span class="font-mono text-xs">odometry</span> to the package <span class="font-mono text-xs">meu_robo</span> from 4.1. The three parameters come from your robot: pulses per wheel revolution (check the motor datasheet, or count by turning it one full revolution by hand), wheel radius, and distance between the wheels.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-3-t5-p2"><strong class="text-neutral-100">Goal:</strong> add the node <span class="font-mono text-xs">odometry</span> to the package <span class="font-mono text-xs">meu_robo</span> from 4.1. The three parameters come from your robot: pulses per wheel revolution (check the motor datasheet, or count by turning it one full revolution by hand), wheel radius, and distance between the wheels.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">meu_robo/meu_robo/odometria.py</span></div>
 <pre><code><span class="c"># Converts /ticks (ESP32) into /odom and the odom -&gt; base_link TF</span>
@@ -837,22 +837,22 @@ ros2 run meu_robo odometria --ros-args -p ticks_por_volta:=&lt;pulsos&gt; -p rai
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t5-p3">Calibrated odometry is half of a good map. SLAM from 4.4 gradually corrects errors, but it starts from where odometry says the robot is: if odometry is off by 10% every meter, the map bends before any correction can happen.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t5-p3">Calibrated odometry is half of a good map. SLAM from 4.4 gradually corrects errors, but it starts from where odometry says the robot is: if odometry is off by 10% every meter, the map bends before any correction can happen.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">nav_msgs/Odometry</div><div class="text-xs text-neutral-400">pose + velocity</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">TransformBroadcaster</div><div class="text-xs text-neutral-400">publishes to TF</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Quaternion</div><div class="text-xs text-neutral-400">angle in ROS format</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Calibration</div><div class="text-xs text-neutral-400">1 m straight, 1 revolution</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🩺 Common issues (Wi-Fi vs. serial, time synchronization)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t6-p1">Almost every micro-ROS issue falls into four groups: <strong class="text-neutral-100">connection</strong> (agent, port, Wi-Fi), <strong class="text-neutral-100">version</strong> (different distributions across the three ends), <strong class="text-neutral-100">memory</strong> (too many topics on the ESP32), and <strong class="text-neutral-100">time</strong> (the ESP32 clock differs from the PC clock). Work down the table from top to bottom before changing the code.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t6-p1">Almost every micro-ROS issue falls into four groups: <strong class="text-neutral-100">connection</strong> (agent, port, Wi-Fi), <strong class="text-neutral-100">version</strong> (different distributions across the three ends), <strong class="text-neutral-100">memory</strong> (too many topics on the ESP32), and <strong class="text-neutral-100">time</strong> (the ESP32 clock differs from the PC clock). Work down the table from top to bottom before changing the code.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm">
 <thead class="bg-dark-700"><tr><th class="text-left p-3 text-neutral-200">Symptom</th><th class="text-left p-3 text-neutral-200">Likely cause and fix</th></tr></thead>
@@ -866,7 +866,7 @@ ros2 run meu_robo odometria --ros-args -p ticks_por_volta:=&lt;pulsos&gt; -p rai
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-3-t6-p2"><strong class="text-neutral-100">Switching to Wi-Fi:</strong> in the firmware, replace the serial transport line with this one, filling in the three values between the angle brackets; on the PC, use the agent <span class="font-mono text-xs">udp4 --port 8888</span> from topic 2. The IP is the address of the computer running the agent (<span class="font-mono text-xs">hostname -I</span>).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m4-3-t6-p2"><strong class="text-neutral-100">Switching to Wi-Fi:</strong> in the firmware, replace the serial transport line with this one, filling in the three values between the angle brackets; on the PC, use the agent <span class="font-mono text-xs">udp4 --port 8888</span> from topic 2. The IP is the address of the computer running the agent (<span class="font-mono text-xs">hostname -I</span>).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">robo_microros.ino (setup snippet)</span></div>
 <pre><code><span class="k">char</span> rede[] = <span class="s">"&lt;sua_rede_wifi&gt;"</span>;
@@ -877,7 +877,7 @@ set_microros_wifi_transports(rede, senha, ip_agente, 8888);   <span class="c">//
 <p class="text-xs text-neutral-400 mb-6"><strong class="text-amber-400">How to check:</strong> the UDP agent shows "create_client" with the ESP32's IP; <span class="font-mono">ros2 topic hz /ticks</span> it stays close to 20 Hz with the robot far from the PC.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-3-t6-p3"><strong>Synchronizing time</strong>: the ESP32 starts up with its clock at zero, while the PC uses real time. If the ESP32 timestamps messages with its own clock, ROS thinks they are from 1970 and TF discards them. So, in this module, the odometry node on the PC timestamps messages when they arrive. If you need to timestamp on the ESP32 (for a fast IMU, for example), call <span class="font-mono text-xs">rmw_uros_sync_session(1000)</span> after connecting and use <span class="font-mono text-xs">rmw_uros_epoch_nanos()</span> as the time, with <span class="font-mono text-xs">#include &lt;rmw_microros/rmw_microros.h&gt;</span>.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m4-3-t6-p3"><strong>Synchronizing time</strong>: the ESP32 starts up with its clock at zero, while the PC uses real time. If the ESP32 timestamps messages with its own clock, ROS thinks they are from 1970 and TF discards them. So, in this module, the odometry node on the PC timestamps messages when they arrive. If you need to timestamp on the ESP32 (for a fast IMU, for example), call <span class="font-mono text-xs">rmw_uros_sync_session(1000)</span> after connecting and use <span class="font-mono text-xs">rmw_uros_epoch_nanos()</span> as the time, with <span class="font-mono text-xs">#include &lt;rmw_microros/rmw_microros.h&gt;</span>.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Automatic reconnection</h3>
@@ -888,11 +888,11 @@ set_microros_wifi_transports(rede, senha, ip_agente, 8888);   <span class="c">//
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-3">✗ Time waster</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Changing the firmware before checking the agent.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Debugging with Serial.print: the serial port is used by micro-ROS.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Starting with Wi-Fi before getting it to work over the cable.</span></li></ul></div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t6-p4">In project 4.6, the robot will run far from the PC, connected for hours. Knowing how to diagnose the connection, version, and time is what separates a robot that works on the bench from one that works in the room.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-3-t6-p4">In project 4.6, the robot will run far from the PC, connected for hours. Knowing how to diagnose the connection, version, and time is what separates a robot that works on the bench from one that works in the room.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Port in use</div><div class="text-xs text-neutral-400">agent vs. upload</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Agent ping</div><div class="text-xs text-neutral-400">reconnection foundation</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Time sync</div><div class="text-xs text-neutral-400">reliable timestamp</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Wi-Fi UDP</div><div class="text-xs text-neutral-400">after the cable</div></div></div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -930,7 +930,7 @@ set_microros_wifi_transports(rede, senha, ip_agente, 8888);   <span class="c">//
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -951,15 +951,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

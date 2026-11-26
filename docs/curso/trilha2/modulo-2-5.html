@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 2.5 · Telemetria e registro de dados | Robótica do Zero ao Expert</title>
 <meta content="Telemetria do robô com ESP32: o que medir e com que frequência, Serial Plotter, log CSV em cartêo microSD, MQTT com PubSubClient, painel no navegador ou Node-RED/Grafana e análise do log em Python com pandas." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -74,7 +74,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -91,7 +91,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -132,8 +132,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha2/modulo-2-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha2/modulo-2-5.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-5.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-5.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha2/modulo-2-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha2/modulo-2-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha2/modulo-2-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-5.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-5.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-5.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha2/modulo-2-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha2/modulo-2-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
 <nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -144,9 +144,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
@@ -156,21 +156,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Minha jornada</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Aparência" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Aparência" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Aparência</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Escuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sépia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Foco</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fonte</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Leitura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamanho</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Largura</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estreito</button><button data-inema-set-linewidth="68" type="button">Médio</button><button data-inema-set-linewidth="75" type="button">Largo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Entrelinha</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Confortável</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sépia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Foco</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fonte</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamanho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Largura</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button><button data-ARCKHÉ-set-linewidth="68" type="button">Médio</button><button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Entrelinha</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Confortável</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -182,7 +182,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="2-5" data-inema-track="2" id="conteudo">
+<main data-ARCKHÉ-module="2-5" data-ARCKHÉ-track="2" id="conteudo">
 <nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
@@ -202,40 +202,40 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">ESP32 + microSD</div><div class="text-xs text-neutral-400">Hardware</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progresso do módulo 2.5" class="inema-ring" data-inema-meter="modulo:2-5"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:2-5"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
+<div aria-label="Progresso do módulo 2.5" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:2-5"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:2-5"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> tópicos lidos · <span data-ARCKHÉ-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
 <div class="lg:flex lg:gap-10">
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice da página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice da página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">Neste módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. O que medir e quando</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. Serial Plotter</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. CSV no microSD</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. MQTT na rede</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Painel ao vivo</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Log em Python</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. O que medir e quando</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. Serial Plotter</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. CSV no microSD</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. MQTT na rede</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Painel ao vivo</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Log em Python</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Conteúdo detalhado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">📏 O que medir e com que frequência</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t1-p1"><strong class="text-blue-400">Telemetria</strong> é o robô relatando o próprio estado enquanto trabalha. A regra prática: registre a <strong class="text-neutral-100">entrada</strong> (o que o sensor leu), a <strong class="text-neutral-100">decisêo</strong> (erro, saída do PID, estado da máquina) e a <strong class="text-neutral-100">saída</strong> (PWM de cada motor), sempre com o tempo em milissegundos. Com essas três colunas você descobre se o problema está no sentir, no pensar ou no agir.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t1-p1"><strong class="text-blue-400">Telemetria</strong> é o robô relatando o próprio estado enquanto trabalha. A regra prática: registre a <strong class="text-neutral-100">entrada</strong> (o que o sensor leu), a <strong class="text-neutral-100">decisêo</strong> (erro, saída do PID, estado da máquina) e a <strong class="text-neutral-100">saída</strong> (PWM de cada motor), sempre com o tempo em milissegundos. Com essas três colunas você descobre se o problema está no sentir, no pensar ou no agir.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-5-t1-p2"><strong>Frequência de amostragem</strong> é quantas medidas por segundo você guarda, em hertz (Hz): 50 Hz = uma linha a cada 20 ms. <strong>Baud</strong> é a velocidade da porta serial em bits por segundo; a 115200 baud cabem cerca de 11 500 caracteres por segundo, porque cada caractere gasta 10 bits.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-5-t1-p2"><strong>Frequência de amostragem</strong> é quantas medidas por segundo você guarda, em hertz (Hz): 50 Hz = uma linha a cada 20 ms. <strong>Baud</strong> é a velocidade da porta serial em bits por segundo; a 115200 baud cabem cerca de 11 500 caracteres por segundo, porque cada caractere gasta 10 bits.</p>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-3">O que</th><th class="text-left p-3">Exemplo</th><th class="text-left p-3">Ritmo sugerido</th></tr></thead>
@@ -269,23 +269,23 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t1-p3">No seguidor de linha do 2.6 você vai ajustar Kp e Kd olhando gráficos de antes e depois. Se o log nêo tiver as colunas certas no ritmo certo, o gráfico nêo mostra a oscilaçêo que você quer corrigir.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t1-p3">No seguidor de linha do 2.6 você vai ajustar Kp e Kd olhando gráficos de antes e depois. Se o log nêo tiver as colunas certas no ritmo certo, o gráfico nêo mostra a oscilaçêo que você quer corrigir.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Telemetria</div><div class="text-xs text-neutral-400">o robô relata a si mesmo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Hz</div><div class="text-xs text-neutral-400">medidas por segundo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Entrada/decisêo/saída</div><div class="text-xs text-neutral-400">as três colunas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Orçamento</div><div class="text-xs text-neutral-400">bytes × Hz cabem?</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">📈 Gráfico ao vivo pelo Serial Plotter</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t2-p1">A Arduino IDE 2.x tem um <strong class="text-blue-400">Serial Plotter</strong> (menu Ferramentas, ou o ícone de gráfico no canto superior direito). Ele lê cada linha da Serial e desenha uma curva por valor. O formato é uma linha por instante, com pares <span class="font-mono text-sm">nome:valor</span> separados por vírgula. Só uma janela pode usar a porta: feche o Serial Monitor antes de abrir o Plotter.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t2-p1">A Arduino IDE 2.x tem um <strong class="text-blue-400">Serial Plotter</strong> (menu Ferramentas, ou o ícone de gráfico no canto superior direito). Ele lê cada linha da Serial e desenha uma curva por valor. O formato é uma linha por instante, com pares <span class="font-mono text-sm">nome:valor</span> separados por vírgula. Só uma janela pode usar a porta: feche o Serial Monitor antes de abrir o Plotter.</p>
 <figure class="fig mb-3">
 <svg aria-label="Simulaçêo do Serial Plotter: a leitura crua do sensor (azul) treme muito, o valor filtrado (ciano) segue a tendência sem tremer e o alvo (tracejado) fica parado em 2000." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <rect fill="url(#m25-grid1)" height="260" width="640"></rect>
@@ -300,7 +300,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> o eixo horizontal é o tempo (as linhas chegando), o vertical é o valor. A curva azul é o que o sensor entrega; a ciano é a mesma leitura depois do filtro, mais lisa e um pouco atrasada; o tracejado é o alvo fixo. Comparar as curvas lado a lado é o jeito mais rápido de ver ruído, atraso e erro.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> desenhar três curvas ao vivo: a leitura crua de um potenciômetro (ou sensor IR) no GPIO 34, a versêo filtrada e um alvo fixo. Funciona no Wokwi, que também tem Serial Plotter.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-5-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> desenhar três curvas ao vivo: a leitura crua de um potenciômetro (ou sensor IR) no GPIO 34, a versêo filtrada e um alvo fixo. Funciona no Wokwi, que também tem Serial Plotter.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">plotter-tres-curvas.ino</span></div>
 <pre><code><span class="c">// Três curvas no Serial Plotter da Arduino IDE 2.x (ESP32, pacote esp32 3.x)</span>
@@ -327,26 +327,26 @@ void loop() {
 <p class="text-neutral-300 text-sm">Troque as variáveis por <span class="font-mono text-xs">erro:%d,corr:%d,esq:%d,dir:%d</span> e você vê o PID do 2.3 trabalhando: a correçêo sobe quando o erro aparece e as rodas se separam. Com o robô sobre a mesa, preso ao cabo, isso já revela sinal trocado e ganho exagerado.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t2-p3">É a telemetria de custo zero: nenhum fio extra, nenhum programa extra. Para testes de bancada (sensor, filtro, sinal do PID) resolve a maior parte das dúvidas em minutos.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t2-p3">É a telemetria de custo zero: nenhum fio extra, nenhum programa extra. Para testes de bancada (sensor, filtro, sinal do PID) resolve a maior parte das dúvidas em minutos.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">nome:valor</div><div class="text-xs text-neutral-400">uma curva por par</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Filtro exponencial</div><div class="text-xs text-neutral-400">alisa sem guardar histórico</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Porta ocupada</div><div class="text-xs text-neutral-400">Monitor ou Plotter</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Bancada</div><div class="text-xs text-neutral-400">robô parado, no cabo</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">💾 Gravar em cartêo microSD (CSV)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t3-p1">Robô andando nêo pode arrastar cabo USB. A soluçêo é levar um <strong class="text-neutral-100">caderno de bordo</strong>: um módulo de cartêo microSD gravando um arquivo <strong class="text-blue-400">CSV</strong> a 50 ou 100 linhas por segundo. Depois do teste, você tira o cartêo e abre no computador, na planilha ou no Python. O cartêo conversa com o ESP32 pelo barramento SPI.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t3-p1">Robô andando nêo pode arrastar cabo USB. A soluçêo é levar um <strong class="text-neutral-100">caderno de bordo</strong>: um módulo de cartêo microSD gravando um arquivo <strong class="text-blue-400">CSV</strong> a 50 ou 100 linhas por segundo. Depois do teste, você tira o cartêo e abre no computador, na planilha ou no Python. O cartêo conversa com o ESP32 pelo barramento SPI.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-5-t3-p2"><strong>CSV</strong> (valores separados por vírgula) é um texto em que cada linha é um registro e cada vírgula separa uma coluna; a primeira linha dá os nomes. <strong>SPI</strong> é um barramento de quatro fios (relógio SCK, dados MOSI e MISO, seleçêo CS) mais rápido que o I2C, usado por cartões, telas e alguns sensores.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-5-t3-p2"><strong>CSV</strong> (valores separados por vírgula) é um texto em que cada linha é um registro e cada vírgula separa uma coluna; a primeira linha dá os nomes. <strong>SPI</strong> é um barramento de quatro fios (relógio SCK, dados MOSI e MISO, seleçêo CS) mais rápido que o I2C, usado por cartões, telas e alguns sensores.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Ligaçêo do módulo microSD no ESP32: CS no GPIO 5, SCK no GPIO 18, MISO no GPIO 19, MOSI no GPIO 23, alimentaçêo e GND comuns." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -362,7 +362,7 @@ void loop() {
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> cada fio liga o pino do ESP32 (esquerda) ao pino de mesmo papel no módulo (direita). Os quatro de cima sêo o SPI padrêo do ESP32 (VSPI). O vermelho é a alimentaçêo: há módulos de 3,3 V e módulos com regulador que pedem 5 V no VCC; leia a serigrafia antes de ligar.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> criar um arquivo novo a cada ligaçêo (<span class="font-mono text-xs">/log001.csv</span>, <span class="font-mono text-xs">/log002.csv</span>...), gravar 50 linhas por segundo e fechar com segurança ao apertar BOOT. Cartêo formatado em FAT32.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-5-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> criar um arquivo novo a cada ligaçêo (<span class="font-mono text-xs">/log001.csv</span>, <span class="font-mono text-xs">/log002.csv</span>...), gravar 50 linhas por segundo e fechar com segurança ao apertar BOOT. Cartêo formatado em FAT32.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">sd-log.ino</span></div>
 <pre><code><span class="c">// Log CSV no cartêo microSD (ESP32, pacote esp32 3.x, módulo microSD por SPI)</span>
@@ -410,26 +410,26 @@ void loop() {
 <p class="text-neutral-300 text-sm">O ESP32 junta as linhas na memória e só escreve no cartêo de tempos em tempos. Se a bateria cair antes, o fim do teste se perde e o arquivo pode corromper. <span class="font-mono text-xs">flush()</span> a cada meio segundo limita a perda a 0,5 s; <span class="font-mono text-xs">close()</span> antes de tirar o cartêo evita arquivo quebrado.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t3-p4">O cartêo grava rápido, sem rede e sem cabo, e guarda testes inteiros para comparar depois. É o registro que você vai usar no ajuste do seguidor de linha.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t3-p4">O cartêo grava rápido, sem rede e sem cabo, e guarda testes inteiros para comparar depois. É o registro que você vai usar no ajuste do seguidor de linha.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">CSV</div><div class="text-xs text-neutral-400">texto em colunas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">SPI</div><div class="text-xs text-neutral-400">CS, SCK, MOSI, MISO</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">flush()</div><div class="text-xs text-neutral-400">grava o que está pendente</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">FAT32</div><div class="text-xs text-neutral-400">formato do cartêo</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">📡 MQTT: publicar telemetria na rede</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t4-p1">Para ver o robô ao vivo, sem cabo, use <strong class="text-blue-400">MQTT</strong>: um protocolo leve de mensagens, feito para aparelhos pequenos. O robô <strong class="text-neutral-100">publica</strong> num tópico (<span class="font-mono text-sm">robo/telemetria</span>) e nêo precisa saber quem está ouvindo. Um servidor chamado <strong class="text-neutral-100">broker</strong> entrega a mensagem a todo mundo que <strong class="text-neutral-100">assinou</strong> aquele tópico: o painel no navegador, o Node-RED, um script Python. Comandos fazem o caminho inverso, por outro tópico.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t4-p1">Para ver o robô ao vivo, sem cabo, use <strong class="text-blue-400">MQTT</strong>: um protocolo leve de mensagens, feito para aparelhos pequenos. O robô <strong class="text-neutral-100">publica</strong> num tópico (<span class="font-mono text-sm">robo/telemetria</span>) e nêo precisa saber quem está ouvindo. Um servidor chamado <strong class="text-neutral-100">broker</strong> entrega a mensagem a todo mundo que <strong class="text-neutral-100">assinou</strong> aquele tópico: o painel no navegador, o Node-RED, um script Python. Comandos fazem o caminho inverso, por outro tópico.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-5-t4-p2">O <strong>broker</strong> é o correio central (o mais usado é o Mosquitto, gratuito). Um <strong>tópico</strong> é o endereço da mensagem, com níveis separados por barra; <span class="font-mono text-xs">robo/#</span> assina tudo abaixo de <span class="font-mono text-xs">robo/</span>. <strong>Publicar</strong> é enviar; <strong>assinar</strong> é pedir para receber.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-5-t4-p2">O <strong>broker</strong> é o correio central (o mais usado é o Mosquitto, gratuito). Um <strong>tópico</strong> é o endereço da mensagem, com níveis separados por barra; <span class="font-mono text-xs">robo/#</span> assina tudo abaixo de <span class="font-mono text-xs">robo/</span>. <strong>Publicar</strong> é enviar; <strong>assinar</strong> é pedir para receber.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Fluxo MQTT: o robô publica em robo/telemetria; o broker Mosquitto repassa para o painel no navegador, o Node-RED e o Python; o painel publica em robo/comando e o broker entrega ao robô." class="w-full h-auto" role="img" viewbox="0 0 640 270">
@@ -473,7 +473,7 @@ sudo systemctl restart mosquitto
 mosquitto_sub -h localhost -t <span class="s">'robo/#'</span> -v         <span class="c"># mostra tudo que o robô publica</span>
 mosquitto_pub -h localhost -t robo/comando -m parar   <span class="c"># em outro terminal: manda um comando</span></code></pre>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> o ESP32 publica um JSON curto 5 vezes por segundo e obedece a "parar" e "andar" (o LED do GPIO 2 indica parado). Instale a biblioteca <strong class="text-neutral-100">PubSubClient</strong> (Nick O'Leary) pelo Gerenciador de Bibliotecas. Troque os campos entre <span class="font-mono text-xs">&lt; &gt;</span>.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-5-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> o ESP32 publica um JSON curto 5 vezes por segundo e obedece a "parar" e "andar" (o LED do GPIO 2 indica parado). Instale a biblioteca <strong class="text-neutral-100">PubSubClient</strong> (Nick O'Leary) pelo Gerenciador de Bibliotecas. Troque os campos entre <span class="font-mono text-xs">&lt; &gt;</span>.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">mqtt-telemetria.ino</span></div>
 <pre><code><span class="c">// Telemetria por MQTT (ESP32, pacote esp32 3.x + biblioteca PubSubClient)</span>
@@ -506,7 +506,7 @@ void setup() {
 void loop() {
   if (!mqtt.connected() &amp;&amp; millis() - tTentativa &gt; 2000) {    <span class="c">// reconecta sem travar o robô</span>
     tTentativa = millis();
-    if (mqtt.connect(<span class="s">"robo-inema-01"</span>)) { mqtt.subscribe(<span class="s">"robo/comando"</span>); Serial.println(<span class="s">"MQTT conectado"</span>); }
+    if (mqtt.connect(<span class="s">"robo-ARCKHÉ-01"</span>)) { mqtt.subscribe(<span class="s">"robo/comando"</span>); Serial.println(<span class="s">"MQTT conectado"</span>); }
   }
   mqtt.loop();                                                 <span class="c">// envia e recebe; chame em toda volta</span>
   if (mqtt.connected() &amp;&amp; millis() - tPub &gt;= 200) {           <span class="c">// 5 mensagens por segundo</span>
@@ -519,32 +519,32 @@ void loop() {
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
-<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O terminal do <span class="font-mono text-xs">mosquitto_sub</span> mostra <span class="font-mono text-xs">robo/telemetria {"t":12345,"sensor":2048,...}</span> 5 vezes por segundo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O <span class="font-mono text-xs">mosquitto_pub ... -m parar</span> acende o LED; "andar" apaga.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Nunca conecta? Firewall do PC bloqueando a porta 1883, IP errado ou PC e ESP32 em redes diferentes (rede de convidados isola aparelhos). Em broker público, use um tópico só seu, como <span class="font-mono text-xs">inema/seunome/telemetria</span>.</span></li></ul>
+<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O terminal do <span class="font-mono text-xs">mosquitto_sub</span> mostra <span class="font-mono text-xs">robo/telemetria {"t":12345,"sensor":2048,...}</span> 5 vezes por segundo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O <span class="font-mono text-xs">mosquitto_pub ... -m parar</span> acende o LED; "andar" apaga.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Nunca conecta? Firewall do PC bloqueando a porta 1883, IP errado ou PC e ESP32 em redes diferentes (rede de convidados isola aparelhos). Em broker público, use um tópico só seu, como <span class="font-mono text-xs">ARCKHÉ/seunome/telemetria</span>.</span></li></ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t4-p4">MQTT é o idioma comum da internet das coisas: o mesmo robô fala com painel, planilha, Home Assistant ou outro robô sem mudar uma linha. E é a mesma ideia de publicar e assinar tópicos que você vai reencontrar no ROS 2, na Trilha 4.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t4-p4">MQTT é o idioma comum da internet das coisas: o mesmo robô fala com painel, planilha, Home Assistant ou outro robô sem mudar uma linha. E é a mesma ideia de publicar e assinar tópicos que você vai reencontrar no ROS 2, na Trilha 4.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Broker</div><div class="text-xs text-neutral-400">correio central</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tópico</div><div class="text-xs text-neutral-400">endereço com barras</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Publicar/assinar</div><div class="text-xs text-neutral-400">enviar / pedir para receber</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">mqtt.loop()</div><div class="text-xs text-neutral-400">em toda volta do loop</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🖥️ Painel no navegador ou no Node-RED/Grafana</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t5-p1">Com a telemetria no broker, qualquer programa pode desenhar o painel. Há três caminhos, do mais simples ao mais completo. Comece pelo primeiro e só suba quando precisar.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t5-p1">Com a telemetria no broker, qualquer programa pode desenhar o painel. Há três caminhos, do mais simples ao mais completo. Comece pelo primeiro e só suba quando precisar.</p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-5"><div class="font-semibold mb-1">🌐 Página HTML</div><p class="text-sm text-neutral-400">Um arquivo só, abre no navegador e fala com o broker pela porta WebSocket (9001). Bom para a bancada e para mostrar em aula.</p></div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-5"><div class="font-semibold mb-1">🧩 Node-RED</div><p class="text-sm text-neutral-400">Monta fluxos arrastando blocos: <span class="font-mono text-xs">mqtt in</span> → <span class="font-mono text-xs">json</span> → gráfico. Com o pacote de dashboard da FlowFuse, vira painel com medidores e botões.</p></div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-5"><div class="font-semibold mb-1">📊 Grafana</div><p class="text-sm text-neutral-400">Gráficos de longo prazo e históricos. Em geral guarda os dados num banco de séries temporais (InfluxDB, por exemplo) alimentado pelo Node-RED ou pelo Telegraf.</p></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> uma página que mostra o sensor e o sinal Wi-Fi ao vivo, desenha o gráfico dos últimos 120 valores e tem botões Parar e Andar. Salve como <span class="font-mono text-xs">painel.html</span> e abra no navegador do PC que roda o broker (ou troque o endereço).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-5-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> uma página que mostra o sensor e o sinal Wi-Fi ao vivo, desenha o gráfico dos últimos 120 valores e tem botões Parar e Andar. Salve como <span class="font-mono text-xs">painel.html</span> e abra no navegador do PC que roda o broker (ou troque o endereço).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">painel.html</span></div>
 <pre><code>&lt;!doctype html&gt;
@@ -581,23 +581,23 @@ function cmd(c) { cli.publish('robo/comando', c); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Ligue os blocos</h4><p class="text-neutral-300 text-sm"><span class="font-mono text-xs">mqtt in</span> (servidor localhost:1883, tópico robo/telemetria) → <span class="font-mono text-xs">json</span> → <span class="font-mono text-xs">change</span> (<span class="font-mono text-xs">msg.payload = msg.payload.sensor</span>) → <span class="font-mono text-xs">ui-chart</span>. Um <span class="font-mono text-xs">ui-button</span> com payload "parar" ligado a um <span class="font-mono text-xs">mqtt out</span> em robo/comando. Clique em Deploy e abra <span class="font-mono text-xs">/dashboard</span>.</p></div></div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t5-p3">Um painel transforma o robô numa caixa transparente para quem está em volta: o grupo inteiro vê o erro e a bateria enquanto ele anda. Em sala de aula, é o que permite discutir o comportamento do robô com dados, nêo com impressêo.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t5-p3">Um painel transforma o robô numa caixa transparente para quem está em volta: o grupo inteiro vê o erro e a bateria enquanto ele anda. Em sala de aula, é o que permite discutir o comportamento do robô com dados, nêo com impressêo.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">WebSocket</div><div class="text-xs text-neutral-400">MQTT dentro do navegador</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Fluxo</div><div class="text-xs text-neutral-400">blocos ligados no Node-RED</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Série temporal</div><div class="text-xs text-neutral-400">valor + hora, para o Grafana</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">5 a 10 Hz</div><div class="text-xs text-neutral-400">basta para os olhos</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-2-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🐍 Analisar o log em Python (pandas + gráfico)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t6-p1">A planilha abre o CSV, mas trava com 50 000 linhas e nêo compara dois testes com facilidade. O <strong class="text-blue-400">pandas</strong> lê o arquivo numa tabela em uma linha de código, calcula médias e intervalos, e o <strong class="text-blue-400">matplotlib</strong> desenha os gráficos. O script abaixo serve para qualquer log deste curso: você diz o arquivo e as colunas.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t6-p1">A planilha abre o CSV, mas trava com 50 000 linhas e nêo compara dois testes com facilidade. O <strong class="text-blue-400">pandas</strong> lê o arquivo numa tabela em uma linha de código, calcula médias e intervalos, e o <strong class="text-blue-400">matplotlib</strong> desenha os gráficos. O script abaixo serve para qualquer log deste curso: você diz o arquivo e as colunas.</p>
 <figure class="fig mb-3">
 <svg aria-label="Do cartêo ao gráfico em quatro passos: o arquivo CSV do microSD vai para o pandas, que calcula estatísticas e o intervalo entre linhas, e o matplotlib gera uma imagem PNG com os gráficos." class="w-full h-auto" role="img" viewbox="0 0 640 170">
 <defs><marker id="m25-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker></defs>
@@ -613,7 +613,7 @@ function cmd(c) { cli.publish('robo/comando', c); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> siga as caixas da esquerda para a direita. O passo do meio é o que mais ensina: a diferença entre um <span class="font-mono">t_ms</span> e o seguinte deveria ser sempre 20 ms; um pico ali revela onde o laço atrasou (cartêo lento, Wi-Fi, um delay esquecido).</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> ler o CSV do tópico 3, imprimir um resumo e salvar um PNG com as curvas e o intervalo entre linhas. Prepare o ambiente uma vez: <span class="font-mono text-xs">python3 -m venv .venv</span>, <span class="font-mono text-xs">source .venv/bin/activate</span> (no Windows, <span class="font-mono text-xs">.venv\Scripts\activate</span>) e <span class="font-mono text-xs">pip install pandas matplotlib</span>.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-5-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> ler o CSV do tópico 3, imprimir um resumo e salvar um PNG com as curvas e o intervalo entre linhas. Prepare o ambiente uma vez: <span class="font-mono text-xs">python3 -m venv .venv</span>, <span class="font-mono text-xs">source .venv/bin/activate</span> (no Windows, <span class="font-mono text-xs">.venv\Scripts\activate</span>) e <span class="font-mono text-xs">pip install pandas matplotlib</span>.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">analisa_log.py</span></div>
 <pre><code><span class="c"># analisa_log.py: resumo e gráfico de um log CSV do robô</span>
@@ -656,12 +656,12 @@ plt.show()</code></pre>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t6-p3">Este script é a ferramenta de ajuste do projeto 2.6: grave um teste, rode o script, mude um parâmetro, grave de novo e compare os PNG. É também a porta para a Trilha 3, onde Python é a língua principal.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-5-t6-p3">Este script é a ferramenta de ajuste do projeto 2.6: grave um teste, rode o script, mude um parâmetro, grave de novo e compare os PNG. É também a porta para a Trilha 3, onde Python é a língua principal.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">DataFrame</div><div class="text-xs text-neutral-400">tabela do pandas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">describe()</div><div class="text-xs text-neutral-400">média, mínimo, máximo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">diff()</div><div class="text-xs text-neutral-400">diferença entre linhas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">venv</div><div class="text-xs text-neutral-400">bibliotecas do projeto</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -701,7 +701,7 @@ plt.show()</code></pre>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <script>
@@ -721,14 +721,14 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

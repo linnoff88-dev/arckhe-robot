@@ -33,7 +33,7 @@ git add .
 git commit -m "🎉 Inicial commit - Curso completo de Robótica"
 
 # Adicionar remote
-git remote add origin https://github.com/inematds/robot.git
+git remote add origin https://github.com/linnoff88-dev/robot.git
 
 # Push para GitHub
 git push -u origin master
@@ -67,10 +67,10 @@ O deploy será automático a cada push na branch `main`!
 Após alguns minutos, seu site estará disponível em:
 
 ```
-https://inematds.github.io/robot/
+https://linnoff88-dev.github.io/arckhe-/
 ```
 
-✅ **Seu site está publicado em:** https://inematds.github.io/robot/
+✅ **Seu site está publicado em:** https://linnoff88-dev.github.io/arckhe-/
 
 ## 🔄 Atualizando o Site
 
@@ -99,7 +99,7 @@ Se você quiser mudar o nome do repo depois:
 2. Digite o novo nome
 3. Clique em **Rename**
 
-A URL mudará para: `https://inematds.github.io/NOVO-NOME/`
+A URL mudará para: `https://linnoff88-dev.github.io/arckhe-/`
 
 ### Custom Domain (Opcional)
 
@@ -111,7 +111,7 @@ Se você tem um domínio próprio:
    ```
 2. Configure o DNS do domínio apontando para:
    ```
-   inematds.github.io
+   linnoff88-dev.github.io
    ```
 
 ## 📊 Monitorar Deploys
@@ -195,4 +195,4 @@ robot/
 
 🤖 **Boa sorte com seu projeto!**
 
-Para dúvidas, abra uma [Issue no repositório](https://github.com/inematds/robot/issues).
+Para dúvidas, abra uma [Issue no repositório](https://github.com/linnoff88-dev/robot/issues).

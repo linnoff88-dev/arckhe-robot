@@ -8,7 +8,7 @@ from localization import *
 from bs4 import NavigableString
 import posixpath
 
-BASE = 'https://inematds.github.io/robot/'
+BASE = 'https://linnoff88-dev.github.io/arckhe-/'
 LANGS = {'pt': 'pt-BR', 'en': 'en', 'es': 'es'}
 COURSE_PAGES = {p.relative_to(ROOT).as_posix() for p in pages()}
 SEL_STYLE = ('position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;'
@@ -23,7 +23,7 @@ def url_rel(rel):
 
 
 def lang_ui(soup, rel, lang):
-    for old in soup.select('.inema-lang,link[rel="canonical"],link[rel="alternate"][hreflang]'):
+    for old in soup.select('.ARCKHÉ-lang,link[rel="canonical"],link[rel="alternate"][hreflang]'):
         old.decompose()
     pre = '' if lang == 'pt' else lang + '/'
     for code, loc in LANGS.items():
@@ -31,7 +31,7 @@ def lang_ui(soup, rel, lang):
         soup.head.append(soup.new_tag('link', rel='alternate', hreflang=loc, href=BASE + p + url_rel(rel)))
     soup.head.append(soup.new_tag('link', rel='alternate', hreflang='x-default', href=BASE + url_rel(rel)))
     soup.head.append(soup.new_tag('link', rel='canonical', href=BASE + pre + url_rel(rel)))
-    div = soup.new_tag('div', attrs={'class': 'inema-lang', 'style': SEL_STYLE, 'translate': 'no', 'aria-label': 'Idioma / Language'})
+    div = soup.new_tag('div', attrs={'class': 'ARCKHÉ-lang', 'style': SEL_STYLE, 'translate': 'no', 'aria-label': 'Idioma / Language'})
     here = posixpath.dirname(pre + rel)
     for code, loc in LANGS.items():
         tgt = ('' if code == 'pt' else code + '/') + rel
@@ -88,7 +88,7 @@ def render(lang):
         for t in meta_targets(soup):
             t['content'] = tr(t['content']).strip()
         soup.html['lang'] = LANGS[lang]
-        m = soup.select_one('[data-inema-manifest]')
+        m = soup.select_one('[data-ARCKHÉ-manifest]')
         if m:
             man = json.loads(m.string)
             for t in man['tracks']:

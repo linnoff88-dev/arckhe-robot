@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 1.2 · Eletrônica essencial | Robótica do Zero ao Expert</title>
 <meta content="Eletrônica para robótica do zero: tensêo, corrente e resistência, lei de Ohm e o resistor do LED, protoboard, multímetro, lógica de 3,3 V do ESP32, divisor de tensêo e pull-up." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -74,7 +74,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -91,7 +91,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -132,8 +132,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha1/modulo-1-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha1/modulo-1-2.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-2.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-2.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha1/modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-2.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-2.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-2.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha1/modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
 <nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -144,9 +144,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a aria-current="page" class="nav-trail text-emerald-400 bg-emerald-500/10" href="index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
@@ -156,21 +156,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Minha jornada</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Aparência" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Aparência" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Aparência</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Escuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sépia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Foco</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fonte</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Leitura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamanho</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Largura</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estreito</button><button data-inema-set-linewidth="68" type="button">Médio</button><button data-inema-set-linewidth="75" type="button">Largo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Entrelinha</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Confortável</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sépia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Foco</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fonte</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamanho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Largura</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button><button data-ARCKHÉ-set-linewidth="68" type="button">Médio</button><button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Entrelinha</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Confortável</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -182,7 +182,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="1-2" data-inema-track="1" id="conteudo">
+<main data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -204,8 +204,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Opcional</div><div class="text-xs text-neutral-400">Hardware (Wokwi serve)</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progresso do módulo 1.2" class="inema-ring" data-inema-meter="modulo:1-2"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:1-2"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
+<div aria-label="Progresso do módulo 1.2" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:1-2"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:1-2"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> tópicos lidos · <span data-ARCKHÉ-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -213,32 +213,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice da página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice da página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">Neste módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Tensêo, corrente, resistência</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Lei de Ohm e o LED</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Protoboard</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Multímetro</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Digital, analógico, 3,3 V</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Divisor e pull-up</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Tensêo, corrente, resistência</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Lei de Ohm e o LED</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Protoboard</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Multímetro</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Digital, analógico, 3,3 V</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Divisor e pull-up</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Conteúdo detalhado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">💧 Tensêo, corrente e resistência</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t1-p1">Pense numa caixa-d'água ligada a um cano. A altura da água empurra a água para baixo: isso é a <strong class="text-emerald-400">tensêo</strong>. A quantidade de água que passa por segundo no cano é a <strong class="text-emerald-400">corrente</strong>. Um trecho estreito do cano segura o fluxo: isso é a <strong class="text-emerald-400">resistência</strong>. Nos circuitos é igual, só que no lugar da água estêo elétrons, e o "cano" precisa formar um caminho fechado de volta à fonte.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t1-p1">Pense numa caixa-d'água ligada a um cano. A altura da água empurra a água para baixo: isso é a <strong class="text-emerald-400">tensêo</strong>. A quantidade de água que passa por segundo no cano é a <strong class="text-emerald-400">corrente</strong>. Um trecho estreito do cano segura o fluxo: isso é a <strong class="text-emerald-400">resistência</strong>. Nos circuitos é igual, só que no lugar da água estêo elétrons, e o "cano" precisa formar um caminho fechado de volta à fonte.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-2-t1-p2"><strong>Tensêo</strong> (V, volt) é a diferença de "pressêo elétrica" entre dois pontos; você sempre mede entre dois pontos, um deles geralmente o GND. <strong>Corrente</strong> (A, ampère) é quanto de carga passa por segundo; no ESP32 falamos em miliampères (mA, milésimos de ampère). <strong>Resistência</strong> (Ω, ohm) é quanto um componente dificulta a passagem. <strong>GND</strong> é o ponto de referência, o "zero volt" do circuito.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-2-t1-p2"><strong>Tensêo</strong> (V, volt) é a diferença de "pressêo elétrica" entre dois pontos; você sempre mede entre dois pontos, um deles geralmente o GND. <strong>Corrente</strong> (A, ampère) é quanto de carga passa por segundo; no ESP32 falamos em miliampères (mA, milésimos de ampère). <strong>Resistência</strong> (Ω, ohm) é quanto um componente dificulta a passagem. <strong>GND</strong> é o ponto de referência, o "zero volt" do circuito.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Analogia da caixa-d'água: a altura da água é a tensêo, o fluxo no cano é a corrente e o estreitamento do cano é a resistência; o circuito elétrico equivalente tem bateria, fio, resistor e retorno ao GND." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -289,7 +289,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </table>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t1-p3">Toda escolha de peça do robô é uma pergunta sobre essas três grandezas: a bateria tem tensêo suficiente? O driver aguenta a corrente do motor? Que resistor protege o LED? Sem elas, você compra no escuro e descobre o erro pelo cheiro de queimado.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t1-p3">Toda escolha de peça do robô é uma pergunta sobre essas três grandezas: a bateria tem tensêo suficiente? O driver aguenta a corrente do motor? Que resistor protege o LED? Sem elas, você compra no escuro e descobre o erro pelo cheiro de queimado.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Volt (V)</div><div class="text-xs text-neutral-400">pressêo entre dois pontos</div></div>
@@ -297,22 +297,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Ohm (Ω)</div><div class="text-xs text-neutral-400">quanto segura o fluxo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Circuito fechado</div><div class="text-xs text-neutral-400">sempre volta ao GND</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🧮 Lei de Ohm e o resistor do LED</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t2-p1">A <strong class="text-emerald-400">lei de Ohm</strong> liga as três grandezas: <strong class="text-neutral-100">V = R × I</strong>. Sabendo duas, você calcula a terceira. Na bancada, a conta que mais aparece é a do resistor do LED: o LED "consome" uma parte fixa da tensêo e o resistor precisa segurar o resto, limitando a corrente a um valor seguro para o LED e para o pino do ESP32.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t2-p1">A <strong class="text-emerald-400">lei de Ohm</strong> liga as três grandezas: <strong class="text-neutral-100">V = R × I</strong>. Sabendo duas, você calcula a terceira. Na bancada, a conta que mais aparece é a do resistor do LED: o LED "consome" uma parte fixa da tensêo e o resistor precisa segurar o resto, limitando a corrente a um valor seguro para o LED e para o pino do ESP32.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-2-t2-p2">A <strong>queda de tensêo</strong> (Vf) do LED é a tensêo que ele "usa" quando acende: cerca de 2,0 V no vermelho, 2,1 V no amarelo e perto de 3,0 V no azul e no branco. Um <strong>resistor</strong> nêo tem lado certo; o LED tem. Os valores vêm pintados em <strong>código de cores</strong>: 220 Ω = vermelho, vermelho, marrom; 10 kΩ = marrom, preto, laranja (a quarta faixa, dourada, é a tolerância de 5%).</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-2-t2-p2">A <strong>queda de tensêo</strong> (Vf) do LED é a tensêo que ele "usa" quando acende: cerca de 2,0 V no vermelho, 2,1 V no amarelo e perto de 3,0 V no azul e no branco. Um <strong>resistor</strong> nêo tem lado certo; o LED tem. Os valores vêm pintados em <strong>código de cores</strong>: 220 Ω = vermelho, vermelho, marrom; 10 kΩ = marrom, preto, laranja (a quarta faixa, dourada, é a tolerância de 5%).</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Cálculo do resistor do LED: o pino dá 3,3 volts, o LED vermelho usa 2,0 volts, sobram 1,3 volt no resistor; com 220 ohms a corrente fica em cerca de 6 miliampères." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -369,7 +369,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t2-p3">É a conta mais repetida da robótica de bancada. A mesma lógica (tensêo que sobra dividida pela corrente desejada) aparece no divisor de tensêo do HC-SR04, na escolha do resistor de base de um transistor e na leitura de bateria do rover.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t2-p3">É a conta mais repetida da robótica de bancada. A mesma lógica (tensêo que sobra dividida pela corrente desejada) aparece no divisor de tensêo do HC-SR04, na escolha do resistor de base de um transistor e na leitura de bateria do rover.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">V = R × I</div><div class="text-xs text-neutral-400">duas dêo a terceira</div></div>
@@ -377,19 +377,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Corrente segura</div><div class="text-xs text-neutral-400">5 a 10 mA por LED</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Código de cores</div><div class="text-xs text-neutral-400">220 Ω = vermelho, vermelho, marrom</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🧩 Protoboard: como as trilhas se ligam</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t3-p1">A <strong class="text-emerald-400">protoboard</strong> (placa de ensaio) deixa você montar circuitos sem solda, só encaixando fios e componentes. Por dentro, cada furo está ligado a outros por lâminas de metal escondidas. Quem nêo conhece esse mapa monta tudo "certo" na fileira errada. Sêo duas regras: no meio, os <strong class="text-neutral-100">5 furos de uma mesma coluna</strong> estêo ligados entre si; nas bordas, as <strong class="text-neutral-100">linhas compridas de + e −</strong> (os barramentos) correm ao longo da placa.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t3-p1">A <strong class="text-emerald-400">protoboard</strong> (placa de ensaio) deixa você montar circuitos sem solda, só encaixando fios e componentes. Por dentro, cada furo está ligado a outros por lâminas de metal escondidas. Quem nêo conhece esse mapa monta tudo "certo" na fileira errada. Sêo duas regras: no meio, os <strong class="text-neutral-100">5 furos de uma mesma coluna</strong> estêo ligados entre si; nas bordas, as <strong class="text-neutral-100">linhas compridas de + e −</strong> (os barramentos) correm ao longo da placa.</p>
 <figure class="fig mb-3">
 <svg aria-label="Mapa interno da protoboard: os barramentos de mais e menos correm na horizontal pelas bordas; no centro, cada coluna de cinco furos está ligada na vertical; o vêo central separa as duas metades." class="w-full h-auto" role="img" viewbox="0 0 640 320">
 <defs>
@@ -441,10 +441,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-2-t3-p2">Um <strong>jumper</strong> é o fiozinho com ponta rígida (macho-macho para protoboard, macho-fêmea para ligar em pinos de módulos). Um <strong>curto-circuito</strong> é quando + e − se encontram sem nada no meio para limitar a corrente: a fonte entrega tudo o que pode, o fio esquenta e a bateria pode estufar.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-2-t3-p2">Um <strong>jumper</strong> é o fiozinho com ponta rígida (macho-macho para protoboard, macho-fêmea para ligar em pinos de módulos). Um <strong>curto-circuito</strong> é quando + e − se encontram sem nada no meio para limitar a corrente: a fonte entrega tudo o que pode, o fio esquenta e a bateria pode estufar.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t3-p3">Metade dos circuitos que "nêo funcionam" estêo certos no papel e errados uma fileira para o lado. Conhecer o mapa interno faz você achar o defeito olhando, em vez de reescrever o código.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t3-p3">Metade dos circuitos que "nêo funcionam" estêo certos no papel e errados uma fileira para o lado. Conhecer o mapa interno faz você achar o defeito olhando, em vez de reescrever o código.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Barramento</div><div class="text-xs text-neutral-400">linha comprida de + e −</div></div>
@@ -452,22 +452,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Curto-circuito</div><div class="text-xs text-neutral-400">+ encontra − sem carga</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Montagem limpa</div><div class="text-xs text-neutral-400">cores fixas, fios curtos</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">📏 Multímetro: medir antes de ligar</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t4-p1">O <strong class="text-emerald-400">multímetro</strong> é o instrumento que transforma "acho que está certo" em certeza. Um modelo digital simples resolve tudo o que a Trilha 1 pede: medir a <strong class="text-neutral-100">tensêo</strong> de uma bateria, conferir o valor de um <strong class="text-neutral-100">resistor</strong> e testar a <strong class="text-neutral-100">continuidade</strong> de um fio (se ele está inteiro ou se dois pontos estêo ligados).</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t4-p1">O <strong class="text-emerald-400">multímetro</strong> é o instrumento que transforma "acho que está certo" em certeza. Um modelo digital simples resolve tudo o que a Trilha 1 pede: medir a <strong class="text-neutral-100">tensêo</strong> de uma bateria, conferir o valor de um <strong class="text-neutral-100">resistor</strong> e testar a <strong class="text-neutral-100">continuidade</strong> de um fio (se ele está inteiro ou se dois pontos estêo ligados).</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-2-t4-p2"><strong>DC</strong> (corrente contínua, símbolo V com traço reto) é o que pilhas, baterias e o ESP32 usam; <strong>AC</strong> (alternada, símbolo com onda) é a tomada, que você nêo vai medir neste curso. <strong>Continuidade</strong> é o modo que apita quando há ligaçêo entre as pontas. A ponteira <strong>preta</strong> vai no borne COM e no GND do circuito; a <strong>vermelha</strong> vai no borne VΩ e no ponto que você quer medir.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-2-t4-p2"><strong>DC</strong> (corrente contínua, símbolo V com traço reto) é o que pilhas, baterias e o ESP32 usam; <strong>AC</strong> (alternada, símbolo com onda) é a tomada, que você nêo vai medir neste curso. <strong>Continuidade</strong> é o modo que apita quando há ligaçêo entre as pontas. A ponteira <strong>preta</strong> vai no borne COM e no GND do circuito; a <strong>vermelha</strong> vai no borne VΩ e no ponto que você quer medir.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-4">Três medidas que você vai repetir sempre</h3>
 <div class="space-y-4 mb-6">
@@ -502,7 +502,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">No Wokwi existe a peça "Voltmeter" e o próprio ESP32 mede tensêo pelo ADC (tópico 6). Mas um multímetro digital básico é das ferramentas mais baratas e úteis da bancada; vale tê-lo antes dos motores.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t4-p3">Quando o rover do módulo 1.6 parar no meio da sala, a primeira pergunta é "a bateria está boa?". Quem mede em segundos nêo perde a tarde desconfiando do programa. E conferir continuidade antes de ligar é o que salva placas de um curto que você nêo viu.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t4-p3">Quando o rover do módulo 1.6 parar no meio da sala, a primeira pergunta é "a bateria está boa?". Quem mede em segundos nêo perde a tarde desconfiando do programa. E conferir continuidade antes de ligar é o que salva placas de um curto que você nêo viu.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Escala DC</div><div class="text-xs text-neutral-400">V com traço reto</div></div>
@@ -510,22 +510,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Preta no GND</div><div class="text-xs text-neutral-400">referência da medida</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Desligado</div><div class="text-xs text-neutral-400">para medir Ω e continuidade</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🔢 Digital, analógico e lógica de 3,3 V</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t5-p1">Um sinal <strong class="text-emerald-400">digital</strong> só tem dois estados: ligado (HIGH) ou desligado (LOW), como um interruptor. Um sinal <strong class="text-emerald-400">analógico</strong> varia continuamente, como a tensêo de um potenciômetro girando ou de uma bateria descarregando. O ESP32 lê os dois: o digital com <span class="font-mono text-xs">digitalRead()</span> e o analógico pelo ADC com <span class="font-mono text-xs">analogRead()</span>. E aqui está o ponto crítico: <strong class="text-neutral-100">no ESP32, HIGH é 3,3 V, nêo 5 V</strong>.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t5-p1">Um sinal <strong class="text-emerald-400">digital</strong> só tem dois estados: ligado (HIGH) ou desligado (LOW), como um interruptor. Um sinal <strong class="text-emerald-400">analógico</strong> varia continuamente, como a tensêo de um potenciômetro girando ou de uma bateria descarregando. O ESP32 lê os dois: o digital com <span class="font-mono text-xs">digitalRead()</span> e o analógico pelo ADC com <span class="font-mono text-xs">analogRead()</span>. E aqui está o ponto crítico: <strong class="text-neutral-100">no ESP32, HIGH é 3,3 V, nêo 5 V</strong>.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-2-t5-p2"><strong>GPIO</strong> (entrada e saída de uso geral) é um pino que o programa configura como entrada ou saída. <strong>ADC</strong> (conversor analógico-digital) transforma uma tensêo em número: no ESP32 ele tem 12 bits, ou seja, de 0 a 4095. <strong>Nível lógico</strong> é a faixa de tensêo que a placa entende como 0 ou 1. Um <strong>conversor de nível</strong> é um módulo pequeno que traduz sinais de 5 V para 3,3 V e vice-versa.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-2-t5-p2"><strong>GPIO</strong> (entrada e saída de uso geral) é um pino que o programa configura como entrada ou saída. <strong>ADC</strong> (conversor analógico-digital) transforma uma tensêo em número: no ESP32 ele tem 12 bits, ou seja, de 0 a 4095. <strong>Nível lógico</strong> é a faixa de tensêo que a placa entende como 0 ou 1. Um <strong>conversor de nível</strong> é um módulo pequeno que traduz sinais de 5 V para 3,3 V e vice-versa.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Comparaçêo de sinais: o digital salta entre 0 e 3,3 volts; o analógico sobe e desce suavemente e o ADC transforma cada valor em um número de 0 a 4095; acima de 3,3 volts fica a zona proibida para os pinos do ESP32." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -568,7 +568,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">No ESP32 clássico (WROOM-32), prefira os pinos do ADC1 (GPIO 32 a 39). Os do ADC2 param de ler quando o Wi-Fi está ligado, e isso só aparece na Trilha 2, quando você já esqueceu o motivo. Os GPIO 34 a 39 sêo só entrada: ótimos para ler sensores, inúteis para acender LED.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t5-p3">Muitos tutoriais e módulos foram feitos para o Arduino Uno, que trabalha em 5 V. Ligar um desses direto no ESP32 é o jeito mais rápido de matar um pino, às vezes a placa inteira. Saber qual sinal cada peça devolve decide o pino, a funçêo de leitura e se precisa de proteçêo.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t5-p3">Muitos tutoriais e módulos foram feitos para o Arduino Uno, que trabalha em 5 V. Ligar um desses direto no ESP32 é o jeito mais rápido de matar um pino, às vezes a placa inteira. Saber qual sinal cada peça devolve decide o pino, a funçêo de leitura e se precisa de proteçêo.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">HIGH / LOW</div><div class="text-xs text-neutral-400">3,3 V / 0 V no ESP32</div></div>
@@ -576,22 +576,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">GPIO</div><div class="text-xs text-neutral-400">pino de entrada ou saída</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Conversor de nível</div><div class="text-xs text-neutral-400">5 V ↔ 3,3 V</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🪜 Divisor de tensêo e resistor de pull-up</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t6-p1">Dois circuitos de dois componentes aparecem em quase todo robô. O <strong class="text-emerald-400">divisor de tensêo</strong> usa dois resistores em série para entregar uma fraçêo da tensêo: <strong class="text-neutral-100">Vsaída = Ventrada × R2 ÷ (R1 + R2)</strong>. Com dois resistores iguais, a saída é a metade. O <strong class="text-emerald-400">pull-up</strong> é um resistor que "puxa" uma entrada para 3,3 V enquanto nada acontece, para o pino nunca ficar indefinido.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t6-p1">Dois circuitos de dois componentes aparecem em quase todo robô. O <strong class="text-emerald-400">divisor de tensêo</strong> usa dois resistores em série para entregar uma fraçêo da tensêo: <strong class="text-neutral-100">Vsaída = Ventrada × R2 ÷ (R1 + R2)</strong>. Com dois resistores iguais, a saída é a metade. O <strong class="text-emerald-400">pull-up</strong> é um resistor que "puxa" uma entrada para 3,3 V enquanto nada acontece, para o pino nunca ficar indefinido.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-2-t6-p2">Uma <strong>entrada flutuante</strong> é um pino de entrada ligado a nada: ele capta ruído do ambiente e a leitura troca sozinha entre 0 e 1. O ESP32 tem um <strong>pull-up interno</strong> (um resistor de dezenas de kΩ dentro do chip) que você liga no código com <span class="font-mono text-xs">INPUT_PULLUP</span>. Com ele, o botêo fica entre o pino e o GND: solto lê 1, apertado lê 0.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-2-t6-p2">Uma <strong>entrada flutuante</strong> é um pino de entrada ligado a nada: ele capta ruído do ambiente e a leitura troca sozinha entre 0 e 1. O ESP32 tem um <strong>pull-up interno</strong> (um resistor de dezenas de kΩ dentro do chip) que você liga no código com <span class="font-mono text-xs">INPUT_PULLUP</span>. Com ele, o botêo fica entre o pino e o GND: solto lê 1, apertado lê 0.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Dois circuitos: à esquerda, divisor com dois resistores de 10 quiloohms reduz os cerca de 5,2 volts da bateria para 2,6 volts no GPIO 34; à direita, botêo entre o GPIO 4 e o GND, com pull-up interno ligando o pino a 3,3 volts." class="w-full h-auto" role="img" viewbox="0 0 640 320">
@@ -637,7 +637,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">Como ler:</strong> à esquerda, siga a tensêo de cima para baixo: os dois resistores iguais dividem a bateria ao meio e o ponto verde do meio vai ao GPIO 34, sempre abaixo de 3,3 V. À direita, o resistor interno liga o GPIO 4 aos 3,3 V; quando você aperta o botêo, o pino fica ligado direto ao GND e lê 0. A lógica "invertida" (apertado = 0) é normal com pull-up.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-2-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> ler a tensêo de 4 pilhas AA pelo divisor e o estado de um botêo com pull-up interno, mostrando os dois no Serial Monitor duas vezes por segundo. No Wokwi, troque a bateria por um potenciômetro ligado entre 3,3 V e GND (a saída do meio no GPIO 34) e veja a tensêo "da bateria" mudar.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-2-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> ler a tensêo de 4 pilhas AA pelo divisor e o estado de um botêo com pull-up interno, mostrando os dois no Serial Monitor duas vezes por segundo. No Wokwi, troque a bateria por um potenciômetro ligado entre 3,3 V e GND (a saída do meio no GPIO 34) e veja a tensêo "da bateria" mudar.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">bateria-e-botao.ino</span></div>
 <pre><code><span class="c">// Divisor de tensêo + botêo com pull-up (ESP32, pacote esp32 3.x)</span>
@@ -681,7 +681,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">Com 2 células 18650 em série (até 8,4 V), dois resistores iguais entregariam 4,2 V ao pino: acima do limite. Use R1 = 20 kΩ e R2 = 10 kΩ (divide por 3, máximo de 2,8 V) e troque o FATOR_DIVISOR para 3.0. Sempre refaça a conta com a tensêo MÁXIMA da bateria carregada.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-2-t6-p4">O divisor é o que protege o ESP32 do pino ECHO de 5 V do HC-SR04 (módulo 1.4) e o que deixa o rover avisar que a bateria está acabando. O pull-up é o que faz botões, chaves de fim de curso e sensores de "colisêo" lerem sem dar sinais fantasmas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-2-t6-p4">O divisor é o que protege o ESP32 do pino ECHO de 5 V do HC-SR04 (módulo 1.4) e o que deixa o rover avisar que a bateria está acabando. O pull-up é o que faz botões, chaves de fim de curso e sensores de "colisêo" lerem sem dar sinais fantasmas.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Divisor</div><div class="text-xs text-neutral-400">Vin × R2 ÷ (R1 + R2)</div></div>
@@ -689,8 +689,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Entrada flutuante</div><div class="text-xs text-neutral-400">lê ruído ao acaso</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">analogReadMilliVolts</div><div class="text-xs text-neutral-400">ADC já em mV</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -729,7 +729,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -750,15 +750,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

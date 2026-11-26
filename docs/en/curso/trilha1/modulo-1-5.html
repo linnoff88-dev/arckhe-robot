@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Module 1.5 · Motors and power | Robotics from Zero to Expert</title>
 <meta content="DC, servo, or stepper motor; H-bridge with TB6612FNG and DRV8833; speed and direction with PWM using the ESP32 API 3.x; servo with ESP32Servo; safe use of NiMH, 18650, and LiPo batteries; buck converter, common GND, and motor noise." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha1/modulo-1-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha1/modulo-1-5.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-5.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha1/modulo-1-5.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">EN</a><a href="../../../es/curso/trilha1/modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-5.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-5.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-5.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">EN</a><a href="../../../es/curso/trilha1/modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
 <nav aria-label="Main navigation" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robotics</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a aria-current="page" class="nav-trail text-emerald-400 bg-emerald-500/10" href="index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Getting started</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">Modern AI</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Teacher</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="My learning journey" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="My learning journey" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">My learning journey</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Appearance" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Appearance" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Appearance</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Theme</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Dark</button><button data-inema-set-theme="claro" type="button">Light</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Focus</button><button data-inema-set-theme="contraste" type="button">High contrast</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Font</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">System</button><button data-inema-set-font="leitura" type="button">Reading</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Size</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Width</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Narrow</button><button data-inema-set-linewidth="68" type="button">Medium</button><button data-inema-set-linewidth="75" type="button">Wide</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Line spacing</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compact</button><button data-inema-set-leading="1.7" type="button">Comfortable</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Accent</span><div class="inema-accent-grid"><button aria-label="Emerald accent" data-inema-set-accent="emerald" type="button"></button><button aria-label="Blue accent" data-inema-set-accent="blue" type="button"></button><button aria-label="Purple accent" data-inema-set-accent="purple" type="button"></button><button aria-label="Amber accent" data-inema-set-accent="amber" type="button"></button><button aria-label="Teal accent" data-inema-set-accent="teal" type="button"></button><button aria-label="Pink accent" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Theme</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Dark</button><button data-ARCKHÉ-set-theme="claro" type="button">Light</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Focus</button><button data-ARCKHÉ-set-theme="contraste" type="button">High contrast</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Font</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">System</button><button data-ARCKHÉ-set-font="leitura" type="button">Reading</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Size</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Width</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Narrow</button><button data-ARCKHÉ-set-linewidth="68" type="button">Medium</button><button data-ARCKHÉ-set-linewidth="75" type="button">Wide</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Line spacing</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compact</button><button data-ARCKHÉ-set-leading="1.7" type="button">Comfortable</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Accent</span><div class="ARCKHÉ-accent-grid"><button aria-label="Emerald accent" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Blue accent" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Purple accent" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Amber accent" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Teal accent" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Pink accent" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="1-5" data-inema-track="1" id="conteudo">
+<main data-ARCKHÉ-module="1-5" data-ARCKHÉ-track="1" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Trail navigation" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Motor + driver</div><div class="text-xs text-neutral-400">Hardware required</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Module 1.5 progress" class="inema-ring" data-inema-meter="modulo:1-5"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:1-5"><strong data-inema-meter-frac="">0 of 0</strong> topics read · <span data-inema-section-counter="">Section 1 of 6</span></div>
+<div aria-label="Module 1.5 progress" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:1-5"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:1-5"><strong data-ARCKHÉ-meter-frac="">0 of 0</strong> topics read · <span data-ARCKHÉ-section-counter="">Section 1 of 6</span></div>
 </div>
 </div>
 </header>
@@ -392,29 +392,29 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Page index" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Page index" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">In this module</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. DC, servo, or stepper</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. H-bridge</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Speed control with PWM</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Servo with ESP32Servo</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Batteries</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Regulator and common GND</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. DC, servo, or stepper</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. H-bridge</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Speed control with PWM</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Servo with ESP32Servo</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Batteries</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Regulator and common GND</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Detailed content</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold pt-1">🔄 DC, servo, or stepper motor: which one to use</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t1-p1">Almost every movement in a benchtop robot comes from one of three motor types. A <strong class="text-emerald-400">DC motor</strong> spins continuously while it receives power: it’s the rover’s wheel. A <strong class="text-emerald-400">servo</strong> goes to an angle and stays there: it’s the “neck” that turns the sensor. The <strong class="text-emerald-400">stepper motor</strong> moves in small, precise steps: it’s the axis of a 3D printer. The right question isn’t “which is better?” but “what movement does the task require?”</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t1-p1">Almost every movement in a benchtop robot comes from one of three motor types. A <strong class="text-emerald-400">DC motor</strong> spins continuously while it receives power: it’s the rover’s wheel. A <strong class="text-emerald-400">servo</strong> goes to an angle and stays there: it’s the “neck” that turns the sensor. The <strong class="text-emerald-400">stepper motor</strong> moves in small, precise steps: it’s the axis of a 3D printer. The right question isn’t “which is better?” but “what movement does the task require?”</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-5-t1-p2"><strong>Torque</strong> is rotational force: how hard the motor can push the robot uphill. <strong>RPM</strong> is speed, in revolutions per minute. The <strong>gearbox</strong> (the yellow gears in the TT motor) trades speed for torque: the shaft turns more slowly, but with more force. Without gearing, a small DC motor spins fast and can’t even move its own weight.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-5-t1-p2"><strong>Torque</strong> is rotational force: how hard the motor can push the robot uphill. <strong>RPM</strong> is speed, in revolutions per minute. The <strong>gearbox</strong> (the yellow gears in the TT motor) trades speed for torque: the shaft turns more slowly, but with more force. Without gearing, a small DC motor spins fast and can’t even move its own weight.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Three motors side by side: the DC motor spins continuously and controls speed; the servo moves to an angle between 0 and 180 degrees and holds its position; the stepper motor moves in equal steps and keeps track of how many it has taken." class="w-full h-auto" role="img" viewbox="0 0 640 270">
@@ -454,7 +454,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">There are “360°” servos that spin continuously: the angle setting becomes speed (90 = stopped, 0 and 180 = maximum speed in each direction). It doesn’t need an H-bridge and works well for a very simple rover. The trade-off is less force and less precise speed control than a TT motor with a driver.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t1-p3">The wrong motor leaves the robot weak, slow, or imprecise, and no code can fix that. Choosing based on the type of movement also determines the rest: which driver to buy, how much current the battery needs to deliver, and how many ESP32 pins you’ll use.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t1-p3">The wrong motor leaves the robot weak, slow, or imprecise, and no code can fix that. Choosing based on the type of movement also determines the rest: which driver to buy, how much current the battery needs to deliver, and how many ESP32 pins you’ll use.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Torque</div><div class="text-xs text-neutral-400">rotational force</div></div>
@@ -462,19 +462,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Position</div><div class="text-xs text-neutral-400">servos and steppers know where they are</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Gearing</div><div class="text-xs text-neutral-400">trades speed for force</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold pt-1">🔀 H-bridge: TB6612FNG and DRV8833</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t2-p1">An ESP32 pin supplies only a few milliamps at 3.3 V; a TT motor draws hundreds of milliamps and over 1 A at startup. Connecting the motor directly to the pin will burn it out. Between them, you need a <strong class="text-emerald-400">motor driver</strong>: the ESP32 sends only the signal, and the driver opens the path for current from the battery.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t2-p1">An ESP32 pin supplies only a few milliamps at 3.3 V; a TT motor draws hundreds of milliamps and over 1 A at startup. Connecting the motor directly to the pin will burn it out. Between them, you need a <strong class="text-emerald-400">motor driver</strong>: the ESP32 sends only the signal, and the driver opens the path for current from the battery.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-5-t2-p2">A <strong>H-bridge</strong> is a set of four electronic switches around the motor, arranged like the letter H. Closing two diagonal switches sends current through the motor in one direction; closing the other two sends it in the opposite direction. That’s how the same motor moves forward and backward. The TB6612FNG and DRV8833 are chips with two H-bridges each: one chip controls both wheels.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-5-t2-p2">A <strong>H-bridge</strong> is a set of four electronic switches around the motor, arranged like the letter H. Closing two diagonal switches sends current through the motor in one direction; closing the other two sends it in the opposite direction. That’s how the same motor moves forward and backward. The TB6612FNG and DRV8833 are chips with two H-bridges each: one chip controls both wheels.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="An H-bridge with four switches, S1 to S4, around motor M. With S1 and S4 closed, current flows through the motor from left to right and it turns forward. With S2 and S3 closed, current flows the other way and it turns backward." class="w-full h-auto" role="img" viewbox="0 0 640 350">
@@ -532,7 +532,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t2-p3">The driver is the bridge between the code and the power. Understanding its pins (power, logic, direction, speed, on/off) means the rover wiring in 1.6 is no longer a memorized recipe: you know why each wire is there and can switch drivers with confidence.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t2-p3">The driver is the bridge between the code and the power. Understanding its pins (power, logic, direction, speed, on/off) means the rover wiring in 1.6 is no longer a memorized recipe: you know why each wire is there and can switch drivers with confidence.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">H-bridge</div><div class="text-xs text-neutral-400">4 switches, 2 directions</div></div>
@@ -540,16 +540,16 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">STBY</div><div class="text-xs text-neutral-400">high = driver enabled</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Peak current</div><div class="text-xs text-neutral-400">the startup surge</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold pt-1">🎚️ Speed and direction with PWM</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t3-p1">Direction comes from the IN1/IN2 pins. Speed comes from <strong class="text-emerald-400">PWM</strong>, which you already used in module 1.3 to control the LED brightness: the driver switches battery power to the motor on and off thousands of times per second, and the motor responds to the average. The greater the fraction of each cycle that’s “on,” the <strong class="text-neutral-100">duty cycle</strong>, the faster it spins.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t3-p1">Direction comes from the IN1/IN2 pins. Speed comes from <strong class="text-emerald-400">PWM</strong>, which you already used in module 1.3 to control the LED brightness: the driver switches battery power to the motor on and off thousands of times per second, and the motor responds to the average. The greater the fraction of each cycle that’s “on,” the <strong class="text-neutral-100">duty cycle</strong>, the faster it spins.</p>
 <figure class="fig mb-3">
 <svg aria-label="Three PWM signals with the same voltage level: at a 25 percent duty cycle, the TT motor is in the dead zone and doesn't turn; at 50 percent it turns at half speed; at 90 percent it runs close to maximum speed." class="w-full h-auto" role="img" viewbox="0 0 640 290">
 <defs><pattern height="32" id="m15-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern></defs>
@@ -570,9 +570,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">How to read this map:</strong> all three waves have the same height (the battery voltage) and the same rhythm; only the width of the high section changes. At 25%, the TT motor usually just buzzes: the average force isn’t enough to overcome the gearbox friction. This useless range is the <strong>dead zone</strong>, and the code below skips over it.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-5-t3-p2">A <strong>ramp</strong> gradually increases the speed instead of jumping from 0 to 100%: the robot moves smoothly and the battery avoids a sudden voltage drop. The <strong>frequency</strong> of the PWM is the number of cycles per second; we use 20 kHz (20 thousand), above the range of human hearing, so the motor doesn’t “whistle.” In API 3.x, <span class="font-mono text-xs">ledcAttach(pino, 20000, 8)</span> sets up the pin, and <span class="font-mono text-xs">ledcWrite(pino, 0..255)</span> sets the speed.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-5-t3-p2">A <strong>ramp</strong> gradually increases the speed instead of jumping from 0 to 100%: the robot moves smoothly and the battery avoids a sudden voltage drop. The <strong>frequency</strong> of the PWM is the number of cycles per second; we use 20 kHz (20 thousand), above the range of human hearing, so the motor doesn’t “whistle.” In API 3.x, <span class="font-mono text-xs">ledcAttach(pino, 20000, 8)</span> sets up the pin, and <span class="font-mono text-xs">ledcWrite(pino, 0..255)</span> sets the speed.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-5-t3-p3"><strong class="text-neutral-100">Goal:</strong> create the rover’s “verbs” (forward, reverse, turn, stop, and ramp) with a TB6612FNG and see each one in the Serial Monitor. The pins are the same as in project 1.6: left motor on PWMA 25, AIN1 26, AIN2 27; right motor on PWMB 33, BIN1 32, BIN2 4; STBY on 13.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-5-t3-p3"><strong class="text-neutral-100">Goal:</strong> create the rover’s “verbs” (forward, reverse, turn, stop, and ramp) with a TB6612FNG and see each one in the Serial Monitor. The pins are the same as in project 1.6: left motor on PWMA 25, AIN1 26, AIN2 27; right motor on PWMB 33, BIN1 32, BIN2 4; STBY on 13.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">motores-teste.ino</span></div>
 <pre><code><span class="c">// Motor test with TB6612FNG (ESP32, esp32 core 3.x)</span>
@@ -643,7 +643,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">The DRV8833 has no separate speed pin: both input pins for each motor receive PWM. To move forward, apply PWM to AIN1 and 0 to AIN2; for reverse, do the opposite; setting both to 0 lets the motor coast. The rover sketch in module 1.6 includes both versions, selected by a line at the top of the code.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t3-p4">Forward, reverse, turn, and stop are the verbs the rover’s state machine will use. Writing them once as small functions keeps the project code short and readable: “if the wall is close, <span class="font-mono text-xs">parar()</span>, then <span class="font-mono text-xs">re()</span>".</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t3-p4">Forward, reverse, turn, and stop are the verbs the rover’s state machine will use. Writing them once as small functions keeps the project code short and readable: “if the wall is close, <span class="font-mono text-xs">parar()</span>, then <span class="font-mono text-xs">re()</span>".</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Duty cycle</div><div class="text-xs text-neutral-400">portion of the cycle that is on</div></div>
@@ -651,16 +651,16 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Brake vs. coast</div><div class="text-xs text-neutral-400">stops firmly or rolls</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Dead zone</div><div class="text-xs text-neutral-400">low PWM won't move it</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold pt-1">📐 Servo on the ESP32 with ESP32Servo</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t4-p1">The servo has three wires: brown (GND), red (5 V), and orange (signal). It doesn’t read the duty cycle like a DC motor; it reads the <strong class="text-emerald-400">pulse width</strong>. A pulse arrives every 20 ms (50 times per second), and its duration determines the angle. The <strong class="text-neutral-100">ESP32Servo</strong> library calculates these pulses for you. The <span class="font-mono text-xs">Servo.h</span> from Arduino Uno doesn’t work on the ESP32.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t4-p1">The servo has three wires: brown (GND), red (5 V), and orange (signal). It doesn’t read the duty cycle like a DC motor; it reads the <strong class="text-emerald-400">pulse width</strong>. A pulse arrives every 20 ms (50 times per second), and its duration determines the angle. The <strong class="text-neutral-100">ESP32Servo</strong> library calculates these pulses for you. The <span class="font-mono text-xs">Servo.h</span> from Arduino Uno doesn’t work on the ESP32.</p>
 <figure class="fig mb-3">
 <svg aria-label="Servo pulses: a pulse arrives every 20 milliseconds. A 0.5 millisecond pulse moves the arm to 0 degrees, a 1.5 millisecond pulse to 90 degrees, and a 2.4 millisecond pulse to 180 degrees." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs><pattern height="32" id="m15-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern></defs>
@@ -688,7 +688,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Connect the three wires</h4><p class="text-neutral-300 text-sm">Orange to GPIO 23, brown to shared GND, red to the regulator’s 5 V (topic 6). For a quick test without a load, you can use the 5V pin on the board while it’s connected to USB.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Try it in Wokwi first, if you like</h4><p class="text-neutral-300 text-sm">Wokwi has a servo and the ESP32Servo library: build the same circuit, paste in the code, and watch the virtual arm move.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-5-t4-p2"><strong class="text-neutral-100">Goal:</strong> make the servo “look” forward, to the right, forward again, and to the left, as the rover’s neck will do in 1.6.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-5-t4-p2"><strong class="text-neutral-100">Goal:</strong> make the servo “look” forward, to the right, forward again, and to the left, as the rover’s neck will do in 1.6.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">servo-olhar.ino</span></div>
 <pre><code><span class="c">// SG90 servo on the ESP32 with the ESP32Servo library (esp32 core 3.x)</span>
@@ -725,7 +725,7 @@ Servo cabeca;   <span class="c">// the servo that turns the rover's sensor</span
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t4-p3">With the distance sensor mounted on the servo, the rover looks to both sides before deciding which way to turn, instead of always turning the same way. It’s the same “pointing” technique you’ll use with the gripper, the camera that follows an object, and the arm in Track 5.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t4-p3">With the distance sensor mounted on the servo, the rover looks to both sides before deciding which way to turn, instead of always turning the same way. It’s the same “pointing” technique you’ll use with the gripper, the camera that follows an object, and the arm in Track 5.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">50 Hz</div><div class="text-xs text-neutral-400">one pulse every 20 ms</div></div>
@@ -733,19 +733,19 @@ Servo cabeca;   <span class="c">// the servo that turns the rover's sensor</span
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">ESP32Servo</div><div class="text-xs text-neutral-400">the ESP32 library</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">separate 5 V supply</div><div class="text-xs text-neutral-400">never from the 3V3 pin</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold pt-1">🔋 Batteries: NiMH, 18650, LiPo, and BMS</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t5-p1">A robot battery needs two things: the <strong class="text-neutral-100">voltage</strong> right one for the motors and <strong class="text-neutral-100">current</strong> enough for startup. This is where the square 9 V battery fails: the voltage looks good, but it delivers too little current, drops on the first acceleration, and the ESP32 restarts. For Track 1, the safe choice is 4 rechargeable AA batteries (NiMH) or 2 18650 cells with a protection board.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t5-p1">A robot battery needs two things: the <strong class="text-neutral-100">voltage</strong> right one for the motors and <strong class="text-neutral-100">current</strong> enough for startup. This is where the square 9 V battery fails: the voltage looks good, but it delivers too little current, drops on the first acceleration, and the ESP32 restarts. For Track 1, the safe choice is 4 rechargeable AA batteries (NiMH) or 2 18650 cells with a protection board.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-5-t5-p2"><strong>mAh</strong> (milliamp-hours) is the capacity: a 2000 mAh battery theoretically powers a 500 mA load for about 240 minutes. <strong>2S</strong> means two lithium cells in series: 2 × 3,7 V = 7,4 V nominal, 8,4 V when charged. The <strong>BMS</strong> (battery management system) is the small board that cuts power if the cell discharges too much, overcharges, or short-circuits.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-5-t5-p2"><strong>mAh</strong> (milliamp-hours) is the capacity: a 2000 mAh battery theoretically powers a 500 mA load for about 240 minutes. <strong>2S</strong> means two lithium cells in series: 2 × 3,7 V = 7,4 V nominal, 8,4 V when charged. The <strong>BMS</strong> (battery management system) is the small board that cuts power if the cell discharges too much, overcharges, or short-circuits.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Battery comparison by the current they can deliver: a 9-volt rectangular battery delivers very little and isn't suitable for a motor; 4 AA NiMH batteries deliver enough to get started; two 18650 cells with BMS deliver plenty; a 2S LiPo delivers a lot, but requires more care." class="w-full h-auto" role="img" viewbox="0 0 640 290">
@@ -787,7 +787,7 @@ Servo cabeca;   <span class="c">// the servo that turns the rover's sensor</span
 <p class="text-neutral-300 text-sm">TT motors are designed for about 3 to 6 V. Two fully charged 18650 cells provide 8,4 V: the motor runs, but it gets hot and wears out. The rover code has a speed limit (about 70% PWM) to keep the average voltage close to 6 V. With 4 NiMH batteries, the limit can be raised to 100%.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t5-p3">The wrong power supply is the number one cause of a robot that “restarts by itself,” and lithium batteries are the biggest real hazard on the workbench. Knowing how to read voltage, capacity, and protection helps your rover run longer and keeps the classroom (and your home) safer.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t5-p3">The wrong power supply is the number one cause of a robot that “restarts by itself,” and lithium batteries are the biggest real hazard on the workbench. Knowing how to read voltage, capacity, and protection helps your rover run longer and keeps the classroom (and your home) safer.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">mAh</div><div class="text-xs text-neutral-400">how long it lasts</div></div>
@@ -795,16 +795,16 @@ Servo cabeca;   <span class="c">// the servo that turns the rover's sensor</span
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">BMS</div><div class="text-xs text-neutral-400">cuts power before it becomes dangerous</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Fire-resistant bag</div><div class="text-xs text-neutral-400">where the LiPo charges</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4"><span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold pt-1">⚡ Voltage regulator, common GND, and motor noise</h2></div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t6-p1">The battery provides 7,4 V; the ESP32, sensor, and servo need 5 V. The conversion is done by a <strong class="text-emerald-400">buck regulator</strong>, a small board that lowers the voltage while wasting little energy as heat. The wiring has two branches: the battery connects directly to VM on the driver (motor power) and, through the buck, to the electronics' 5 V supply. All the negative terminals meet at a single point: the <strong class="text-neutral-100">Common GND</strong>.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span>I have a question</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t6-p1">The battery provides 7,4 V; the ESP32, sensor, and servo need 5 V. The conversion is done by a <strong class="text-emerald-400">buck regulator</strong>, a small board that lowers the voltage while wasting little energy as heat. The wiring has two branches: the battery connects directly to VM on the driver (motor power) and, through the buck, to the electronics' 5 V supply. All the negative terminals meet at a single point: the <strong class="text-neutral-100">Common GND</strong>.</p>
 <figure class="fig mb-3">
 <svg aria-label="Rover power distribution: the battery passes through the switch and splits into two branches. One goes to the driver's VM, which powers the motors through capacitors. The other passes through the 5-volt buck converter and powers the ESP32, the HC-SR04, and the servo. The ESP32's 3V3 powers the driver's logic. All GND connections meet at a common point." class="w-full h-auto" role="img" viewbox="0 0 640 360">
 <defs>
@@ -835,9 +835,9 @@ Servo cabeca;   <span class="c">// the servo that turns the rover's sensor</span
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">How to read this map:</strong> The amber path is the battery voltage, which only goes to the driver and the buck. Green is the clean 5 V supply for the electronics. The dashed cyan line is the 3,3 V that the ESP32 sends to the driver's logic. The dotted gray lines are the GND connections: they all end at the same circle. If one is missing, the signals lose their reference and the robot behaves unpredictably.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 New here?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-5-t6-p2"><strong>Brownout</strong> is a rapid drop in voltage: the motor starts, draws a current spike, the voltage drops for a few milliseconds, and the ESP32 restarts to protect itself. A <strong>decoupling capacitor</strong> is a small charge reservoir placed near the component drawing power: a 100 nF ceramic capacitor soldered across each motor's terminals absorbs electrical sparks from the brushes, and a 470 µF to 1000 µF electrolytic capacitor on the driver's VM line helps handle current spikes.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-5-t6-p2"><strong>Brownout</strong> is a rapid drop in voltage: the motor starts, draws a current spike, the voltage drops for a few milliseconds, and the ESP32 restarts to protect itself. A <strong>decoupling capacitor</strong> is a small charge reservoir placed near the component drawing power: a 100 nF ceramic capacitor soldered across each motor's terminals absorbs electrical sparks from the brushes, and a 470 µF to 1000 µF electrolytic capacitor on the driver's VM line helps handle current spikes.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-5-t6-p3"><strong class="text-neutral-100">Goal:</strong> find out why the ESP32 restarted. Run the sketch by itself to see the “normal” reason. Then copy the function <span class="font-mono text-xs">reason()</span> and the lines from <span class="font-mono text-xs">setup()</span> to the start of the motor test in topic 3: each time the board restarts, the first line in the Serial Monitor tells you why.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-5-t6-p3"><strong class="text-neutral-100">Goal:</strong> find out why the ESP32 restarted. Run the sketch by itself to see the “normal” reason. Then copy the function <span class="font-mono text-xs">reason()</span> and the lines from <span class="font-mono text-xs">setup()</span> to the start of the motor test in topic 3: each time the board restarts, the first line in the Serial Monitor tells you why.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copy</span><span class="copy-done">Copied</span></button><span class="code-file">reset-reason.ino</span></div>
 <pre><code><span class="c">// Why did the ESP32 restart? (esp32 3.x package)</span>
@@ -887,7 +887,7 @@ Servo cabeca;   <span class="c">// the servo that turns the rover's sensor</span
 </div>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Why learn this</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-5-t6-p4">Without a regulator, capacitors, and common GND, motor noise restarts the ESP32 exactly when it most needs to work: while braking and turning in front of the wall. This fault looks like a “code bug” and makes many people give up; now you know to check the power supply first.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-5-t6-p4">Without a regulator, capacitors, and common GND, motor noise restarts the ESP32 exactly when it most needs to work: while braking and turning in front of the wall. This fault looks like a “code bug” and makes many people give up; now you know to check the power supply first.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Key concepts</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Buck</div><div class="text-xs text-neutral-400">lowers the voltage without heating up</div></div>
@@ -895,8 +895,8 @@ Servo cabeca;   <span class="c">// the servo that turns the rover's sensor</span
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Brownout</div><div class="text-xs text-neutral-400">voltage drop that causes a reset</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Common GND</div><div class="text-xs text-neutral-400">one reference for everything</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Mark as read</span><span class="ARCKHÉ-label-done">Read</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -934,7 +934,7 @@ Servo cabeca;   <span class="c">// the servo that turns the rover's sensor</span
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -955,15 +955,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

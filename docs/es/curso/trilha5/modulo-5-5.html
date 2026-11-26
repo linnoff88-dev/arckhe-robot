@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 5.5 · Simular antes de pasar al mundo real | Robótica desde cero hasta nivel experto</title>
 <meta content="Por qué simular el robot antes de encender el motor: MuJoCo y el gemelo del SO-101, cuándo conviene usar Isaac Sim/Isaac Lab, real2sim (la foto de la mesa se convierte en una escena), la brecha sim2real y los datos sintéticos para entrenar." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha5/modulo-5-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha5/modulo-5-5.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha5/modulo-5-5.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha5/modulo-5-5.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha5/modulo-5-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-5-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha5/modulo-5-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-5.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-5.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-5.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha5/modulo-5-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-5-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T5 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a aria-current="page" class="nav-trail text-teal-400 bg-teal-500/10" href="index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="5-5" data-inema-track="5" id="conteudo">
+<main data-ARCKHÉ-module="5-5" data-ARCKHÉ-track="5" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Solo la PC</div><div class="text-xs text-neutral-400">Hardware necesario</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 5.5" class="inema-ring" data-inema-meter="modulo:5-5"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:5-5"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 5.5" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:5-5"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:5-5"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -392,32 +392,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-1">1. Por qué simular primero</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-2">2. MuJoCo y el gemelo</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Isaac Sim/Isaac Lab</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-4">4. Real2sim</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-5">5. Sim2real</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-6">6. Datos sintéticos</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-1">1. Por qué simular primero</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-2">2. MuJoCo y el gemelo</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Isaac Sim/Isaac Lab</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-4">4. Real2sim</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-5">5. Sim2real</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-6">6. Datos sintéticos</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🧭 Por qué simular primero</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t1-p1">Con el brazo real, cada intento tiene un costo: preparas la mesa, esperas el movimiento, desgastas los servos y corres el riesgo de tirar algo. En la simulación, la computadora calcula la física y ejecuta cientos de intentos mientras tomas un café. Por eso la regla del curso es sencilla: <strong class="text-neutral-100">ningún plan ni política llega al brazo real sin pasar antes por la simulación</strong>.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t1-p1">Con el brazo real, cada intento tiene un costo: preparas la mesa, esperas el movimiento, desgastas los servos y corres el riesgo de tirar algo. En la simulación, la computadora calcula la física y ejecuta cientos de intentos mientras tomas un café. Por eso la regla del curso es sencilla: <strong class="text-neutral-100">ningún plan ni política llega al brazo real sin pasar antes por la simulación</strong>.</p>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-5-t1-p2">Un <strong>simulador de física</strong> es un programa que calcula, paso a paso, cómo se mueven y chocan los objetos con masa, fricción y motores. Un <strong>gemelo digital</strong> es una copia de un robot (y a veces de la sala) dentro del simulador, con las mismas medidas, articulaciones y límites que el real, para que lo que funciona en uno tenga posibilidades de funcionar en el otro.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-5-t1-p2">Un <strong>simulador de física</strong> es un programa que calcula, paso a paso, cómo se mueven y chocan los objetos con masa, fricción y motores. Un <strong>gemelo digital</strong> es una copia de un robot (y a veces de la sala) dentro del simulador, con las mismas medidas, articulaciones y límites que el real, para que lo que funciona en uno tenga posibilidades de funcionar en el otro.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Embudo de pruebas: muchas pruebas económicas en la simulación; unas pocas aprobadas pasan a pruebas lentas en el brazo real, a velocidad reducida, y solo lo que supera esas pruebas pasa al uso normal." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -458,7 +458,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t1-p3">Los robots con IA se equivocan de maneras impredecibles. La simulación es un lugar seguro para descubrir esos errores y también una fábrica de datos que reduce la cantidad de demostraciones que necesitas grabar a mano.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t1-p3">Los robots con IA se equivocan de maneras impredecibles. La simulación es un lugar seguro para descubrir esos errores y también una fábrica de datos que reduce la cantidad de demostraciones que necesitas grabar a mano.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Simulador</div><div class="text-xs text-neutral-400">física calculada</div></div>
@@ -466,22 +466,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Embudo de pruebas</div><div class="text-xs text-neutral-400">simulación → real lentamente → uso</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Costo del error</div><div class="text-xs text-neutral-400">cero en la simulación</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🦾 MuJoCo y el gemelo del SO-101</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t2-p1">O <strong class="text-teal-400">MuJoCo</strong> es un simulador de física de código abierto y gratuito, mantenido por Google DeepMind, lo suficientemente ligero para ejecutarse en una laptop sin tarjeta gráfica dedicada. Su colección oficial de modelos, <strong class="text-neutral-100">MuJoCo Menagerie</strong>, ya incluye el SO-101 listo, con las mismas 6 articulaciones que el brazo real. Lo instalas con <span class="font-mono text-xs">pip</span> y controlas todo con Python.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t2-p1">O <strong class="text-teal-400">MuJoCo</strong> es un simulador de física de código abierto y gratuito, mantenido por Google DeepMind, lo suficientemente ligero para ejecutarse en una laptop sin tarjeta gráfica dedicada. Su colección oficial de modelos, <strong class="text-neutral-100">MuJoCo Menagerie</strong>, ya incluye el SO-101 listo, con las mismas 6 articulaciones que el brazo real. Lo instalas con <span class="font-mono text-xs">pip</span> y controlas todo con Python.</p>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-5-t2-p2"><strong>MJCF</strong> es el archivo XML que describe el robot para MuJoCo: piezas, articulaciones, masas y motores (parecido al URDF de ROS, visto en el 4.2). El <strong>paso de física</strong> es el intervalo que avanza el simulador en cada cálculo; en el modelo del SO-101 es de 5 ms, así que 2 segundos simulados son 400 pasos.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-5-t2-p2"><strong>MJCF</strong> es el archivo XML que describe el robot para MuJoCo: piezas, articulaciones, masas y motores (parecido al URDF de ROS, visto en el 4.2). El <strong>paso de física</strong> es el intervalo que avanza el simulador en cada cálculo; en el modelo del SO-101 es de 5 ms, así que 2 segundos simulados son 400 pasos.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Gemelo digital del SO-101: a la izquierda, el brazo real con servos y piezas impresas; a la derecha, el modelo MJCF con las mismas 6 articulaciones, desde shoulder_pan hasta gripper; ambos reciben el mismo comando de posición." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -507,7 +507,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Cómo leer:</strong> el recuadro del medio muestra la lista de articulaciones, igual en ambos lados. El mismo comando ("hombro a 0,6 rad") sirve para el brazo real y para el gemelo. Si el gemelo y el real llegan a lugares distintos con el mismo comando, acabas de medir la distancia sim2real del tema 5.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-5-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> instalar MuJoCo en un entorno virtual, descargar solo el SO-101 de Menagerie y abrir el gemelo en una ventana 3D.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-5-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> instalar MuJoCo en un entorno virtual, descargar solo el SO-101 de Menagerie y abrir el gemelo en una ventana 3D.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">instalar-sim.sh</span></div>
 <pre><code>python3 -m venv .venv-sim
@@ -521,7 +521,7 @@ git -C mujoco_menagerie sparse-checkout set robotstudio_so101
 <span class="c"># ventana 3D: arrastra para girar, haz doble clic en una pieza y usa Ctrl+arrastrar para empujar</span>
 .venv-sim/bin/python -m mujoco.viewer --mjcf=mujoco_menagerie/robotstudio_so101/scene.xml</code></pre>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-5-t2-p4">Ahora el mismo gemelo controlado por código: envía dos articulaciones a una posición y mide dónde quedó la pinza.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-5-t2-p4">Ahora el mismo gemelo controlado por código: envía dos articulaciones a una posición y mide dónde quedó la pinza.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">gemeo_so101.py</span></div>
 <pre><code><span class="c"># Gemelo del SO-101 en MuJoCo: carga el modelo, mueve las articulaciones y mide dónde quedó la pinza.</span>
@@ -561,10 +561,10 @@ print(<span class="s">"error final de shoulder_pan:"</span>, round(erro, 4), <sp
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Ver también: robotica-so101</h3>
-<p class="text-neutral-300 text-sm">El proyecto INEMA <a class="text-sky-400 underline" href="https://inematds.github.io/robotica-so101/guia/" rel="noopener" target="_blank">robotica-so101</a> lleva este gemelo más lejos: recoge un cubo, una pelota y un frasquito y los coloca en una bandeja (50 de 50 episodios en la simulación), graba con tres cámaras y ejecuta una prueba con medidas variadas antes de que se mueva el brazo real.</p>
+<p class="text-neutral-300 text-sm">El proyecto ARCKHÉ <a class="text-sky-400 underline" href="https://linnoff88-dev.github.io/arckhe-/guia/" rel="noopener" target="_blank">robotica-so101</a> lleva este gemelo más lejos: recoge un cubo, una pelota y un frasquito y los coloca en una bandeja (50 de 50 episodios en la simulación), graba con tres cámaras y ejecuta una prueba con medidas variadas antes de que se mueva el brazo real.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t2-p5">Con el gemelo pruebas el alcance, la posición de la cámara y la lógica del proyecto antes de imprimir una pieza. También es la forma de que todo el grupo trabaje con el brazo cuando la escuela tiene uno solo.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t2-p5">Con el gemelo pruebas el alcance, la posición de la cámara y la lógica del proyecto antes de imprimir una pieza. También es la forma de que todo el grupo trabaje con el brazo cuando la escuela tiene uno solo.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">MuJoCo</div><div class="text-xs text-neutral-400">física ligera y abierta</div></div>
@@ -572,19 +572,19 @@ print(<span class="s">"error final de shoulder_pan:"</span>, round(erro, 4), <sp
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">MJCF</div><div class="text-xs text-neutral-400">descripción del robot</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">ctrl / qpos</div><div class="text-xs text-neutral-400">comando / posición</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🖥️ Isaac Sim/Isaac Lab: cuándo conviene</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t3-p1">O <strong class="text-teal-400">NVIDIA Isaac Sim</strong> es un simulador con imágenes casi fotográficas, sensores detallados e integración con ROS 2. El <strong class="text-teal-400">Isaac Lab</strong>, construido sobre él, ejecuta miles de copias del robot en paralelo en la GPU, lo que hace viable el aprendizaje por refuerzo (el robot aprende por ensayo y error, con una recompensa). El costo es el hardware: exige una tarjeta NVIDIA RTX con bastante memoria y una instalación mucho más pesada.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t3-p1">O <strong class="text-teal-400">NVIDIA Isaac Sim</strong> es un simulador con imágenes casi fotográficas, sensores detallados e integración con ROS 2. El <strong class="text-teal-400">Isaac Lab</strong>, construido sobre él, ejecuta miles de copias del robot en paralelo en la GPU, lo que hace viable el aprendizaje por refuerzo (el robot aprende por ensayo y error, con una recompensa). El costo es el hardware: exige una tarjeta NVIDIA RTX con bastante memoria y una instalación mucho más pesada.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm">
 <thead class="bg-dark-700"><tr><th class="text-left p-3">Criterio</th><th class="text-left p-3">MuJoCo</th><th class="text-left p-3">Isaac Sim / Isaac Lab</th></tr></thead>
@@ -620,7 +620,7 @@ print(<span class="s">"error final de shoulder_pan:"</span>, round(erro, 4), <sp
 <p class="text-neutral-300 text-sm">Gazebo (Trilha 4) es el simulador natural para un robot móvil con ROS 2, mapas y Nav2. Para un brazo con contacto preciso y generación de episodios para LeRobot, MuJoCo es más directo. En el proyecto final puedes usar ambos: Gazebo para la base y MuJoCo para el brazo.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t3-p2">Elegir el simulador según el problema, y no por su fama, ahorra semanas de instalación. La mayor parte de lo que hace este curso cabe en MuJoCo; Isaac entra cuando el proyecto requiere escala o imágenes realistas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t3-p2">Elegir el simulador según el problema, y no por su fama, ahorra semanas de instalación. La mayor parte de lo que hace este curso cabe en MuJoCo; Isaac entra cuando el proyecto requiere escala o imágenes realistas.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Isaac Sim</div><div class="text-xs text-neutral-400">imagen realista</div></div>
@@ -628,19 +628,19 @@ print(<span class="s">"error final de shoulder_pan:"</span>, round(erro, 4), <sp
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Refuerzo</div><div class="text-xs text-neutral-400">aprende mediante recompensas</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Gazebo</div><div class="text-xs text-neutral-400">base móvil con ROS 2</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">📷 Real2sim: una foto de la mesa se convierte en una escena</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t4-p1">Armar una escena a mano (dónde está la caja, cuánto mide el cubo) lleva tiempo. <strong class="text-teal-400">Real2sim</strong> es el camino inverso de sim2real: partir del mundo real para construir la simulación. Un modelo de visión observa la foto de la mesa, estima los objetos, sus tamaños y posiciones en metros, y un programa construye la escena en MuJoCo. A partir de ella, la simulación genera episodios y pone a prueba el plan antes de que se mueva el brazo.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t4-p1">Armar una escena a mano (dónde está la caja, cuánto mide el cubo) lleva tiempo. <strong class="text-teal-400">Real2sim</strong> es el camino inverso de sim2real: partir del mundo real para construir la simulación. Un modelo de visión observa la foto de la mesa, estima los objetos, sus tamaños y posiciones en metros, y un programa construye la escena en MuJoCo. A partir de ella, la simulación genera episodios y pone a prueba el plan antes de que se mueva el brazo.</p>
 <figure class="fig mb-3">
 <svg aria-label="Flujo real2sim: la foto de la mesa pasa por un modelo de visión y se convierte en escena.json con objetos y medidas; la escena se convierte en el gemelo en MuJoCo; el gemelo genera episodios y prueba el plan en 20 variaciones, y el resultado es aprobado o rechazado." class="w-full h-auto" role="img" viewbox="0 0 640 290">
 <defs>
@@ -673,10 +673,10 @@ print(<span class="s">"error final de shoulder_pan:"</span>, round(erro, 4), <sp
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Genera o escribe la escena</h4><p class="text-neutral-300 text-sm">El proyecto usa un modelo de visión para leer la foto. Si no tienes uno, copia el ejemplo <span class="font-mono text-xs">exemplos/mesa-teste/cena.json</span> y completa las medidas con una cinta métrica.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Graba, genera episodios y prueba</h4><p class="text-neutral-300 text-sm">Compara la grabación del gemelo con la foto. Solo después ejecuta la prueba del plan.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-5-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> ejecutar el ejemplo listo del proyecto (con el brazo Franka Panda de la colección de MuJoCo) sin depender de ningún servicio externo.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-5-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> ejecutar el ejemplo listo del proyecto (con el brazo Franka Panda de la colección de MuJoCo) sin depender de ningún servicio externo.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">real2sim.sh</span></div>
-<pre><code>git clone https://github.com/inematds/robotica-real2sim
+<pre><code>git clone https://github.com/linnoff88-dev/robotica-real2sim
 cd robotica-real2sim
 ./instalar.sh                     <span class="c"># entorno virtual + MuJoCo + modelo del brazo + pruebas</span>
 <span class="c"># sin monitor (servidor, WSL): export MUJOCO_GL=egl  (sin GPU: osmesa)</span>
@@ -694,7 +694,7 @@ cd robotica-real2sim
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t4-p3">El resultado de la prueba deja una lección: un plan que parecía obvio falló 16 veces de 20 y solo la simulación lo mostró, sin tirar nada al suelo. Construir la escena a partir de tu mesa es lo que convierte la simulación de una demostración bonita en una herramienta de verdad.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t4-p3">El resultado de la prueba deja una lección: un plan que parecía obvio falló 16 veces de 20 y solo la simulación lo mostró, sin tirar nada al suelo. Construir la escena a partir de tu mesa es lo que convierte la simulación de una demostración bonita en una herramienta de verdad.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Real2sim</div><div class="text-xs text-neutral-400">de lo real a la simulación</div></div>
@@ -702,22 +702,22 @@ cd robotica-real2sim
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Prueba</div><div class="text-xs text-neutral-400">N variaciones, nota mínima</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Cinta métrica</div><div class="text-xs text-neutral-400">verifica la visión</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">📏 Sim2real: la distancia entre lo simulado y lo real</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t5-p1">Toda simulación es una aproximación. La diferencia entre lo que ocurre en el gemelo y en el brazo real tiene un nombre: <strong class="text-teal-400">distancia sim2real</strong> (en inglés, <em>reality gap</em>). Se debe a la fricción, la holgura y el retraso de los servos, la masa real de las piezas, y la luz y la textura que ve la cámara. No eliminas esa distancia; la mides y entrenas la política para que la tolere.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t5-p1">Toda simulación es una aproximación. La diferencia entre lo que ocurre en el gemelo y en el brazo real tiene un nombre: <strong class="text-teal-400">distancia sim2real</strong> (en inglés, <em>reality gap</em>). Se debe a la fricción, la holgura y el retraso de los servos, la masa real de las piezas, y la luz y la textura que ve la cámara. No eliminas esa distancia; la mides y entrenas la política para que la tolere.</p>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-5-t5-p2"><strong>Aleatorización de dominio</strong> consiste en sortear, en cada episodio simulado, valores un poco diferentes de fricción, masa, fuerza del motor, color y luz. La política que funciona en todas estas versiones "incorrectas" tiende a funcionar también en el mundo real, que es solo otra versión diferente.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m5-5-t5-p2"><strong>Aleatorización de dominio</strong> consiste en sortear, en cada episodio simulado, valores un poco diferentes de fricción, masa, fuerza del motor, color y luz. La política que funciona en todas estas versiones "incorrectas" tiende a funcionar también en el mundo real, que es solo otra versión diferente.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Brecha sim2real: la curva del ángulo de una articulación en el gemelo llega al objetivo de forma limpia; la curva real se retrasa, se pasa un poco y queda con error; la franja sombreada muestra la variación aleatoria de la aleatorización, que cubre la curva real." class="w-full h-auto" role="img" viewbox="0 0 640 290">
@@ -740,7 +740,7 @@ cd robotica-real2sim
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Cómo leer:</strong> la curva verde (gemelo) sube limpiamente hasta el objetivo. La roja discontinua (real) empieza con retraso, se pasa del punto y se detiene con un pequeño error, algo típico de un servo barato con holgura. La franja azul es el conjunto de gemelos sorteados: si cubre la curva real, la política entrenada con ella ya "vio" algo parecido al mundo real.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-5-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> ejecutar el mismo comando en 20 versiones del SO-101 con fricción, fuerza del servo y masa de la pinza sorteadas, y medir cuánto se dispersa la posición de la pinza.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-5-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> ejecutar el mismo comando en 20 versiones del SO-101 con fricción, fuerza del servo y masa de la pinza sorteadas, y medir cuánto se dispersa la posición de la pinza.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">variar_so101.py</span></div>
 <pre><code><span class="c"># Aleatorización de dominio: el mismo comando, 20 brazos "un poco diferentes".</span>
@@ -785,7 +785,7 @@ print(<span class="s">"dispersión (desviación, mm):"</span>, np.round(finais.s
 <p class="text-neutral-300 text-sm">En robotica-real2sim, cambiar el modelo de visión modificó el tipo de error de medición, pero no lo eliminó. Lo que lo resolvió fue medir la mesa con una cinta métrica y probar el plan en el peor caso (bandeja 15% más pequeña). La regla que queda es: solo pasa al brazo real lo que supera la prueba del peor caso plausible.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t5-p4">Quien ignora la distancia sim2real cree que la simulación "mintió" cuando falla el brazo real. Quien la mide sabe de antemano dónde fallará y ya entrenó para eso.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t5-p4">Quien ignora la distancia sim2real cree que la simulación "mintió" cuando falla el brazo real. Quien la mide sabe de antemano dónde fallará y ya entrenó para eso.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Sim2real</div><div class="text-xs text-neutral-400">llevar al mundo real</div></div>
@@ -793,19 +793,19 @@ print(<span class="s">"dispersión (desviación, mm):"</span>, np.round(finais.s
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Aleatorización</div><div class="text-xs text-neutral-400">sortear la física</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Peor caso</div><div class="text-xs text-neutral-400">filtro para pasar al mundo real</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🧬 Generar datos sintéticos para entrenar</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t6-p1">Grabar 50 demostraciones a mano cansa; generar 1.000 en la simulación lleva poco tiempo de computadora. Estos <strong class="text-teal-400">datos sintéticos</strong> aportan variedad (posiciones, tamaños, masas), y unos pocos episodios reales corrigen la física en la que se equivocó la simulación. La receta más usada hoy es la mezcla: muchos sintéticos + algunos reales.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t6-p1">Grabar 50 demostraciones a mano cansa; generar 1.000 en la simulación lleva poco tiempo de computadora. Estos <strong class="text-teal-400">datos sintéticos</strong> aportan variedad (posiciones, tamaños, masas), y unos pocos episodios reales corrigen la física en la que se equivocó la simulación. La receta más usada hoy es la mezcla: muchos sintéticos + algunos reales.</p>
 <figure class="fig mb-3">
 <svg aria-label="Mezcla de datos: muchos episodios sintéticos del gemelo y unos pocos episodios reales grabados con el líder se combinan para entrenar una política; la evaluación compara tres versiones: solo datos reales, solo simulación y datos reales más simulación." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs>
@@ -830,7 +830,7 @@ print(<span class="s">"dispersión (desviación, mm):"</span>, np.round(finais.s
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Cómo leer:</strong> la cuadrícula verde de la izquierda (sintéticos) es mucho más grande que la línea azul (reales), pero ambos entran en el mismo entrenamiento. A la derecha están las tres políticas que comparas en el brazo real. Si "real + simulación" supera a "solo real" con los mismos episodios reales, el gemelo está ayudando.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-5-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> generar episodios con cámaras en robotica-real2sim, exportarlos en el formato de LeRobot y entrenar una ACT directamente desde la carpeta local.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m5-5-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> generar episodios con cámaras en robotica-real2sim, exportarlos en el formato de LeRobot y entrenar una ACT directamente desde la carpeta local.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">sinteticos.sh</span></div>
 <pre><code><span class="c"># dentro de la carpeta robotica-real2sim</span>
@@ -871,7 +871,7 @@ print(<span class="s">"dispersión (desviación, mm):"</span>, np.round(finais.s
 </div>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-5-t6-p3">Los datos son el cuello de botella de la robótica con IA. Saber generar datos en la simulación y demostrar, comparando tres versiones, que ayudan es la habilidad que distingue un proyecto de feria de uno que mejora en cada ronda.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m5-5-t6-p3">Los datos son el cuello de botella de la robótica con IA. Saber generar datos en la simulación y demostrar, comparando tres versiones, que ayudan es la habilidad que distingue un proyecto de feria de uno que mejora en cada ronda.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Sintético</div><div class="text-xs text-neutral-400">generado en la simulación</div></div>
@@ -879,8 +879,8 @@ print(<span class="s">"dispersión (desviación, mm):"</span>, np.round(finais.s
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Exportar</div><div class="text-xs text-neutral-400">formato de LeRobot</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">3 versiones</div><div class="text-xs text-neutral-400">demuestra que ayuda</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -900,7 +900,7 @@ print(<span class="s">"dispersión (desviación, mm):"</span>, np.round(finais.s
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/google-deepmind/mujoco_menagerie" rel="noopener" target="_blank">MuJoCo Menagerie</a> <span class="text-neutral-500">— modelos listos para usar, incluido el SO-101</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://developer.nvidia.com/isaac" rel="noopener" target="_blank">NVIDIA Isaac</a> <span class="text-neutral-500">— Isaac Sim e Isaac Lab, requisitos de hardware</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://huggingface.co/docs/lerobot" rel="noopener" target="_blank">Documentación de LeRobot</a> <span class="text-neutral-500">— formato del dataset y entrenamiento</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://inematds.github.io/robotica-so101/guia/" rel="noopener" target="_blank">robotica-so101 (INEMA)</a> e <a class="text-sky-400 hover:text-sky-300 underline" href="https://inematds.github.io/robotica-real2sim/guia/" rel="noopener" target="_blank">robotica-real2sim (INEMA)</a> <span class="text-neutral-500">— gemelo del SO-101 y una foto de la mesa se convierte en simulación</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://linnoff88-dev.github.io/arckhe-/guia/" rel="noopener" target="_blank">robotica-so101 (ARCKHÉ)</a> e <a class="text-sky-400 hover:text-sky-300 underline" href="https://linnoff88-dev.github.io/arckhe-/guia/" rel="noopener" target="_blank">robotica-real2sim (ARCKHÉ)</a> <span class="text-neutral-500">— gemelo del SO-101 y una foto de la mesa se convierte en simulación</span></li>
 </ul>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6 border border-dark-600">
 <h3 class="font-semibold text-teal-400 mb-1">Siguiente módulo</h3>
@@ -918,7 +918,7 @@ print(<span class="s">"dispersión (desviación, mm):"</span>, np.round(finais.s
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -939,15 +939,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

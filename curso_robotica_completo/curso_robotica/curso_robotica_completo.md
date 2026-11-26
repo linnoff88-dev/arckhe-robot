@@ -3051,12 +3051,12 @@ O desafio central aqui é a **coordenaçêo olho-mêo**: como traduzir a posiç�
 
 A cinemática é o estudo do movimento sem considerar as forças que o causam. Para um braço robótico, existem dois problemas cinemáticos fundamentais:
 
-### 1. Cinemática Direta (Forward Kinematics - FK)
+### 1. Cinemática Direta (Forward KARCKHÉtics - FK)
 
 -   **A Pergunta**: Se eu sei os ângulos de todas as juntas do meu braço robótico, onde no espaço estará a sua ponta (o efetuador final ou garra)?
 -   **A Soluçêo**: Este é o problema "fácil". Usando trigonometria (senos e cossenos), podemos calcular a posiçêo (X, Y, Z) do efetuador final a partir dos ângulos das juntas e dos comprimentos dos elos do braço. Cada junta adiciona uma transformaçêo (rotaçêo e translaçêo) à cadeia cinemática.
 
-### 2. Cinemática Inversa (Inverse Kinematics - IK)
+### 2. Cinemática Inversa (Inverse KARCKHÉtics - IK)
 
 -   **A Pergunta**: Se eu quero que a ponta do meu braço robótico vá para uma posiçêo específica (X, Y, Z) no espaço, quais sêo os ângulos que cada uma das juntas precisa ter?
 -   **A Soluçêo**: Este é o problema "difícil" e o mais importante para a automaçêo. A soluçêo matemática para a IK pode ser muito complexa, muitas vezes nêo tendo uma soluçêo única (o braço pode alcançar o mesmo ponto de várias maneiras) ou, às vezes, nenhuma soluçêo (o ponto está fora do alcance). Para braços robóticos simples (como um braço 2D com 2 ou 3 juntas), a soluçêo pode ser encontrada com geometria. Para braços mais complexos, sêo usados métodos numéricos iterativos (o computador "chuta" uma soluçêo e a refina até encontrar uma que funcione).

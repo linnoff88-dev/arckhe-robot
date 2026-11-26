@@ -26,6 +26,6 @@ Formato: `- AAAA-MM-DD HH:MM · fato|aprendizado|glossário|armadilha · texto`
 ## 17/10/2026 — fechamento (sessêo robot-v2 retomada)
 - armadilha · translate.py: o modelo às vezes devolve {"source": "<traduçêo>", "kind": ...} em vez de string → lote inteiro rejeitado. Corrigido (normaliza dict→source); 2.011 recuperados das rejeições sem nova chamada.
 - armadilha · render-locales (BeautifulSoup) reordena atributos → validate.py com regex de ordem fixa acusava 114 falsos problemas. validate.py agora usa lookahead.
-- fato · learn.js tinha ~55 mensagens PT (contador "0 de 36", Minha jornada, notas). Dicionário __INEMA_D en/es no topo + __INEMA_T('...') pelo lang do <html>. Script: scratchpad learn-i18n.py (idempotente pelo marcador __INEMA_T).
+- fato · learn.js tinha ~55 mensagens PT (contador "0 de 36", Minha jornada, notas). Dicionário __ARCKHÉ_D en/es no topo + __ARCKHÉ_T('...') pelo lang do <html>. Script: scratchpad learn-i18n.py (idempotente pelo marcador __ARCKHÉ_T).
 - armadilha · traduçêo de string Python em aspas simples com apóstrofo ("couldn't") quebra o código; o code_skeleton pega, mas aceitar à mêo exige olhar.
 - fato · T4: launch 4-6 agora sobe Node(meu_robo/odometria) e lê meu_robo_description/urdf/robo.urdf.xacro. T2: mapa único (PWMB 14, BIN1 16, BIN2 17, STBY 3V3) + tabela #pinos no índice.

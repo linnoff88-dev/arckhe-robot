@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 2.1 · Controle pelo celular: Wi-Fi e BLE | Robótica do Zero ao Expert</title>
 <meta content="Controle o rover pelo celular com ESP32 (pacote 3.x): Wi-Fi em modo estaçêo e ponto de acesso, servidor web com botões, WebSocket com joystick, BLE e watchdog de comando para parar quando o sinal cai." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -74,7 +74,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -91,7 +91,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -132,8 +132,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-1.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-1.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-1.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-1.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T2 ativa -->
 <nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -144,9 +144,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
@@ -156,21 +156,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Minha jornada</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Aparência" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Aparência" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Aparência</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Escuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sépia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Foco</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fonte</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Leitura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamanho</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Largura</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estreito</button><button data-inema-set-linewidth="68" type="button">Médio</button><button data-inema-set-linewidth="75" type="button">Largo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Entrelinha</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Confortável</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sépia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Foco</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fonte</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamanho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Largura</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button><button data-ARCKHÉ-set-linewidth="68" type="button">Médio</button><button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Entrelinha</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Confortável</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -182,7 +182,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="2-1" data-inema-track="2" id="conteudo">
+<main data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -204,8 +204,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Rover da T1</div><div class="text-xs text-neutral-400">Hardware</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progresso do módulo 2.1" class="inema-ring" data-inema-meter="modulo:2-1"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:2-1"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
+<div aria-label="Progresso do módulo 2.1" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:2-1"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:2-1"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> tópicos lidos · <span data-ARCKHÉ-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -213,32 +213,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice da página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice da página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">Neste módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Estaçêo e ponto de acesso</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. Servidor web com botões</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. WebSocket sem atraso</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. BLE pelo app</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Segurança e watchdog</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Joystick no navegador</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Estaçêo e ponto de acesso</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. Servidor web com botões</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. WebSocket sem atraso</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. BLE pelo app</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Segurança e watchdog</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Joystick no navegador</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Conteúdo detalhado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">📶 Wi-Fi: modo estaçêo e ponto de acesso</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t1-p1">O Wi-Fi do ESP32 funciona de dois jeitos. No <strong class="text-blue-400">modo estaçêo</strong> (STA) ele entra na rede da sua casa ou escola, como um celular qualquer, e recebe um endereço do roteador. No <strong class="text-blue-400">modo ponto de acesso</strong> (AP) ele cria a própria rede: o celular se conecta direto no robô, sem roteador. Para o robô que vai para a rua, a feira de ciências ou a quadra, o AP é o caminho mais previsível.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t1-p1">O Wi-Fi do ESP32 funciona de dois jeitos. No <strong class="text-blue-400">modo estaçêo</strong> (STA) ele entra na rede da sua casa ou escola, como um celular qualquer, e recebe um endereço do roteador. No <strong class="text-blue-400">modo ponto de acesso</strong> (AP) ele cria a própria rede: o celular se conecta direto no robô, sem roteador. Para o robô que vai para a rua, a feira de ciências ou a quadra, o AP é o caminho mais previsível.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-1-t1-p2">O <strong>SSID</strong> é o nome da rede que aparece no celular. O <strong>endereço IP</strong> é o "número da casa" de cada aparelho na rede (ex.: 192.168.4.1). Um <strong>roteador</strong> distribui esses endereços. No modo AP, o próprio ESP32 faz esse papel e fica sempre em 192.168.4.1.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-1-t1-p2">O <strong>SSID</strong> é o nome da rede que aparece no celular. O <strong>endereço IP</strong> é o "número da casa" de cada aparelho na rede (ex.: 192.168.4.1). Um <strong>roteador</strong> distribui esses endereços. No modo AP, o próprio ESP32 faz esse papel e fica sempre em 192.168.4.1.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Comparaçêo dos dois modos de Wi-Fi: no modo estaçêo, celular e ESP32 se ligam ao roteador da casa, que dá o endereço; no modo ponto de acesso, o celular se liga direto à rede criada pelo ESP32, no endereço 192.168.4.1." class="w-full h-auto" role="img" viewbox="0 0 640 300">
@@ -253,7 +253,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> à esquerda, tudo passa pelo roteador; se ele estiver longe ou a rede pedir login, o robô fica sem controle. À direita, o ESP32 é a própria rede e o celular fala com ele direto. O sketch abaixo tenta o primeiro e cai no segundo se nêo conseguir.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-1-t1-p3"><strong class="text-neutral-100">Objetivo:</strong> tentar entrar na sua rede por 10 segundos; se falhar, criar a rede própria do robô. O Serial Monitor mostra qual modo venceu e o endereço para abrir no navegador.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-1-t1-p3"><strong class="text-neutral-100">Objetivo:</strong> tentar entrar na sua rede por 10 segundos; se falhar, criar a rede própria do robô. O Serial Monitor mostra qual modo venceu e o endereço para abrir no navegador.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">wifi-sta-ou-ap.ino</span></div>
 <pre><code><span class="c">// Wi-Fi: tenta modo estaçêo, cai para ponto de acesso (pacote esp32 3.x)</span>
@@ -261,7 +261,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 
 <span class="k">const char</span>* REDE_SSID  = <span class="s">"&lt;seu_wifi&gt;"</span>;      <span class="c">// troque pelo nome da sua rede</span>
 <span class="k">const char</span>* REDE_SENHA = <span class="s">"&lt;sua_senha&gt;"</span>;
-<span class="k">const char</span>* AP_SSID    = <span class="s">"RoverINEMA"</span>;
+<span class="k">const char</span>* AP_SSID    = <span class="s">"RoverARCKHÉ"</span>;
 <span class="k">const char</span>* AP_SENHA   = <span class="s">"troque1234"</span>;      <span class="c">// mínimo de 8 caracteres</span>
 
 <span class="k">void</span> setup() {
@@ -282,7 +282,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
     WiFi.disconnect(<span class="k">true</span>);
     WiFi.mode(WIFI_AP);
     WiFi.softAP(AP_SSID, AP_SENHA);
-    Serial.print(<span class="s">"Modo PONTO DE ACESSO. Conecte em RoverINEMA e abra http://"</span>);
+    Serial.print(<span class="s">"Modo PONTO DE ACESSO. Conecte em RoverARCKHÉ e abra http://"</span>);
     Serial.println(WiFi.softAPIP());
   }
 }
@@ -295,35 +295,35 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Com SSID e senha certos: "Modo ESTACAO. Abra http://192.168.x.y".</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Com a senha errada de propósito: depois de 10 s, a rede "RoverINEMA" aparece no celular e o contador de clientes sobe para 1 quando você entra.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Com SSID e senha certos: "Modo ESTACAO. Abra http://192.168.x.y".</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Com a senha errada de propósito: depois de 10 s, a rede "RoverARCKHÉ" aparece no celular e o contador de clientes sobe para 1 quando você entra.</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Nunca conecta? O ESP32 só enxerga redes de 2,4 GHz; redes só de 5 GHz nêo aparecem para ele.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t1-p4">Todo controle remoto deste módulo, e a telemetria do 2.5, começa com o ESP32 na rede. Escolher o modo certo evita a cena clássica da feira: o robô funcionava em casa e nêo conecta no Wi-Fi da escola, que pede login no navegador.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t1-p4">Todo controle remoto deste módulo, e a telemetria do 2.5, começa com o ESP32 na rede. Escolher o modo certo evita a cena clássica da feira: o robô funcionava em casa e nêo conecta no Wi-Fi da escola, que pede login no navegador.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">STA</div><div class="text-xs text-neutral-400">entra numa rede</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">AP</div><div class="text-xs text-neutral-400">cria a própria rede</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">IP</div><div class="text-xs text-neutral-400">endereço na rede</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">2,4 GHz</div><div class="text-xs text-neutral-400">a faixa que o ESP32 usa</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🌐 Servidor web no ESP32: uma página com botões</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t2-p1">A biblioteca <span class="font-mono text-xs">WebServer</span>, que já vem no pacote esp32 3.x, transforma a placa num pequeno site. Você registra <strong class="text-neutral-100">rotas</strong> ("quem pedir /cmd?d=F, roda esta funçêo") e o navegador do celular vira o controle remoto. Nêo precisa instalar app nenhum.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t2-p1">A biblioteca <span class="font-mono text-xs">WebServer</span>, que já vem no pacote esp32 3.x, transforma a placa num pequeno site. Você registra <strong class="text-neutral-100">rotas</strong> ("quem pedir /cmd?d=F, roda esta funçêo") e o navegador do celular vira o controle remoto. Nêo precisa instalar app nenhum.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-1-t2-p2"><strong>HTTP</strong> é a conversa do navegador com um site: o navegador faz um <strong>pedido</strong> (GET /cmd?d=F) e o servidor manda uma <strong>resposta</strong> (texto ou página). Cada clique abre uma conversa nova, que leva algumas dezenas de milissegundos. Para botões, basta; para um joystick, veremos no tópico 3 que nêo.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-1-t2-p2"><strong>HTTP</strong> é a conversa do navegador com um site: o navegador faz um <strong>pedido</strong> (GET /cmd?d=F) e o servidor manda uma <strong>resposta</strong> (texto ou página). Cada clique abre uma conversa nova, que leva algumas dezenas de milissegundos. Para botões, basta; para um joystick, veremos no tópico 3 que nêo.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-1-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> servir uma página com cinco botões. Cada toque chama uma rota, o ESP32 escreve o comando no Serial Monitor e acende o LED do GPIO 2 enquanto o robô "anda". Teste primeiro sem motores; no tópico 6 você troca o LED pelos motores.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-1-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> servir uma página com cinco botões. Cada toque chama uma rota, o ESP32 escreve o comando no Serial Monitor e acende o LED do GPIO 2 enquanto o robô "anda". Teste primeiro sem motores; no tópico 6 você troca o LED pelos motores.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">botoes-web.ino</span></div>
 <pre><code><span class="c">// Página com botões servida pelo ESP32 (WebServer do pacote esp32 3.x)</span>
@@ -336,7 +336,7 @@ WebServer server(80);
 <span class="k">const char</span> PAGINA[] = R<span class="s">"html(
 &lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
 &lt;style&gt;body{font-family:sans-serif;text-align:center;background:#111;color:#eee}
-button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h2&gt;Rover INEMA&lt;/h2&gt;
+button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h2&gt;Rover ARCKHÉ&lt;/h2&gt;
 &lt;button onclick="c('F')"&gt;Frente&lt;/button&gt;&lt;br&gt;&lt;button onclick="c('L')"&gt;Esq.&lt;/button&gt;&lt;button onclick="c('S')"&gt;Parar&lt;/button&gt;
 &lt;button onclick="c('R')"&gt;Dir.&lt;/button&gt;&lt;br&gt;&lt;button onclick="c('B')"&gt;Ré&lt;/button&gt;&lt;p id="st"&gt;pronto&lt;/p&gt;
 &lt;script&gt;function c(d){fetch('/cmd?d='+d).then(r=&gt;r.text()).then(t=&gt;document.getElementById('st').textContent=t)}&lt;/script&gt;
@@ -354,11 +354,11 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <span class="k">void</span> setup() {
   Serial.begin(115200);
   pinMode(PINO_LED, OUTPUT);
-  WiFi.softAP(<span class="s">"RoverINEMA"</span>, <span class="s">"troque1234"</span>);
+  WiFi.softAP(<span class="s">"RoverARCKHÉ"</span>, <span class="s">"troque1234"</span>);
   server.on(<span class="s">"/"</span>, paginaInicial);
   server.on(<span class="s">"/cmd"</span>, comando);
   server.begin();
-  Serial.print(<span class="s">"Conecte em RoverINEMA e abra http://"</span>);
+  Serial.print(<span class="s">"Conecte em RoverARCKHÉ e abra http://"</span>);
   Serial.println(WiFi.softAPIP());
 }
 
@@ -369,7 +369,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>No celular, entre na rede RoverINEMA e abra http://192.168.4.1: aparecem os cinco botões.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Tocar em "Frente" escreve "Comando: F" no Serial Monitor, acende o LED e a página mostra "ok: F".</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>No celular, entre na rede RoverARCKHÉ e abra http://192.168.4.1: aparecem os cinco botões.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Tocar em "Frente" escreve "Comando: F" no Serial Monitor, acende o LED e a página mostra "ok: F".</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>A página abre mas os botões nêo respondem? O celular pode ter saído da rede do robô por "falta de internet"; mande ele manter a conexêo.</span></li>
 </ul>
 </div>
@@ -390,25 +390,25 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t2-p4">Uma página servida pelo próprio robô funciona em qualquer celular, sem loja de apps. O mesmo servidor depois mostra telemetria, ajusta ganhos do PID do 2.3 e liga e desliga modos, sem regravar o ESP32.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t2-p4">Uma página servida pelo próprio robô funciona em qualquer celular, sem loja de apps. O mesmo servidor depois mostra telemetria, ajusta ganhos do PID do 2.3 e liga e desliga modos, sem regravar o ESP32.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Rota</div><div class="text-xs text-neutral-400">endereço → funçêo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">GET + parâmetro</div><div class="text-xs text-neutral-400">/cmd?d=F</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">handleClient</div><div class="text-xs text-neutral-400">atende no loop</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">fetch</div><div class="text-xs text-neutral-400">pedido sem recarregar</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">⚡ WebSocket: controle sem atraso</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t3-p1">Com HTTP, cada comando abre e fecha uma conversa. Um joystick manda a posiçêo dez vezes por segundo; abrir dez conversas por segundo gera fila, atraso e comandos chegando fora de ordem. O <strong class="text-blue-400">WebSocket</strong> abre <strong class="text-neutral-100">um canal só</strong>, que fica aberto, e as mensagens passam por ele nos dois sentidos com poucos milissegundos de atraso.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t3-p1">Com HTTP, cada comando abre e fecha uma conversa. Um joystick manda a posiçêo dez vezes por segundo; abrir dez conversas por segundo gera fila, atraso e comandos chegando fora de ordem. O <strong class="text-blue-400">WebSocket</strong> abre <strong class="text-neutral-100">um canal só</strong>, que fica aberto, e as mensagens passam por ele nos dois sentidos com poucos milissegundos de atraso.</p>
 <figure class="fig mb-3">
 <svg aria-label="Linha do tempo comparando HTTP e WebSocket: no HTTP, cada comando abre conexêo, envia e fecha, com espaços vazios entre eles; no WebSocket, uma conexêo aberta uma vez carrega muitas mensagens curtas seguidas." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs><pattern height="32" id="m21-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern>
@@ -429,44 +429,44 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Biblioteca extra</h3>
 <p class="text-neutral-300 text-sm">O pacote esp32 traz <span class="font-mono text-xs">WiFi</span> e <span class="font-mono text-xs">WebServer</span>, mas nêo um servidor WebSocket. Instale pelo Gerenciador de Bibliotecas da Arduino IDE a biblioteca <strong class="text-neutral-100">WebSockets</strong>, de Markus Sattler (links2004), e use a versêo mais recente indicada no repositório. Ela roda na porta 81, ao lado do servidor web da porta 80.</p>
 </div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t3-p2">O protocolo que você vai inventar é mínimo: o navegador manda o texto <span class="font-mono text-xs">x,y</span>, com cada número de -100 a 100 (ex.: <span class="font-mono text-xs">0,80</span> = frente a 80%). O ESP32 converte isso em velocidade de cada roda. O código completo, com página, WebSocket e motores, está no tópico 6.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t3-p2">O protocolo que você vai inventar é mínimo: o navegador manda o texto <span class="font-mono text-xs">x,y</span>, com cada número de -100 a 100 (ex.: <span class="font-mono text-xs">0,80</span> = frente a 80%). O ESP32 converte isso em velocidade de cada roda. O código completo, com página, WebSocket e motores, está no tópico 6.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t3-p3">Robô dirigido com atraso de meio segundo bate na parede antes de obedecer. O WebSocket também é a base do painel ao vivo do 2.5: o mesmo canal que leva o comando traz de volta a velocidade e o ângulo do robô.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t3-p3">Robô dirigido com atraso de meio segundo bate na parede antes de obedecer. O WebSocket também é a base do painel ao vivo do 2.5: o mesmo canal que leva o comando traz de volta a velocidade e o ângulo do robô.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Latência</div><div class="text-xs text-neutral-400">dedo → roda</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Canal aberto</div><div class="text-xs text-neutral-400">uma conexêo, muitas mensagens</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Mêo dupla</div><div class="text-xs text-neutral-400">comando vai, dado volta</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Protocolo "x,y"</div><div class="text-xs text-neutral-400">texto curto e fácil de depurar</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🔵 BLE: controlar pelo app do celular</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t4-p1">O <strong class="text-blue-400">BLE</strong> (Bluetooth Low Energy) liga o celular ao robô sem rede nenhuma, gastando pouca bateria. Em vez de páginas, ele organiza os dados em <strong class="text-neutral-100">serviços</strong> e <strong class="text-neutral-100">características</strong>: o robô anuncia "tenho um serviço de comandos", o app se conecta e escreve um valor numa característica. O pacote esp32 3.x já traz a biblioteca BLE; a alternativa NimBLE-Arduino, mais leve, é opcional.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t4-p1">O <strong class="text-blue-400">BLE</strong> (Bluetooth Low Energy) liga o celular ao robô sem rede nenhuma, gastando pouca bateria. Em vez de páginas, ele organiza os dados em <strong class="text-neutral-100">serviços</strong> e <strong class="text-neutral-100">características</strong>: o robô anuncia "tenho um serviço de comandos", o app se conecta e escreve um valor numa característica. O pacote esp32 3.x já traz a biblioteca BLE; a alternativa NimBLE-Arduino, mais leve, é opcional.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-1-t4-p2">Pense numa <strong>característica</strong> como uma caixinha com nome (um <strong>UUID</strong>, código longo e único) onde o app pode escrever ou ler. Um <strong>serviço</strong> é a gaveta que agrupa caixinhas. <strong>Anunciar</strong> (advertising) é o robô gritando o próprio nome para os celulares em volta o encontrarem.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-1-t4-p2">Pense numa <strong>característica</strong> como uma caixinha com nome (um <strong>UUID</strong>, código longo e único) onde o app pode escrever ou ler. Um <strong>serviço</strong> é a gaveta que agrupa caixinhas. <strong>Anunciar</strong> (advertising) é o robô gritando o próprio nome para os celulares em volta o encontrarem.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Estrutura BLE do rover: o celular com app genérico escreve uma letra na característica RX, dentro do serviço de comandos do ESP32; o ESP32 lê a letra e manda nos motores." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><pattern height="32" id="m21-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern><marker id="m21-ah4" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
 <filter height="180%" id="m21-glow4" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs><rect fill="url(#m21-grid4)" height="250" width="640"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle"><rect fill="#0e1b26" height="110" rx="14" stroke="#38bdf8" stroke-width="2" width="140" x="20" y="70"></rect><text fill="#7dd3fc" font-size="17" font-weight="600" x="90" y="112">celular</text><text fill="#bfe6ff" font-size="14" x="90" y="138">app BLE</text><text fill="#bfe6ff" font-size="14" x="90" y="160">escreve "F"</text>
-<rect fill="#0e1622" height="190" rx="16" stroke="#60a5fa" stroke-width="2" width="390" x="230" y="30"></rect><text fill="#60a5fa" font-size="17" font-weight="600" x="425" y="58">ESP32 "RoverINEMA"</text>
+<rect fill="#0e1622" height="190" rx="16" stroke="#60a5fa" stroke-width="2" width="390" x="230" y="30"></rect><text fill="#60a5fa" font-size="17" font-weight="600" x="425" y="58">ESP32 "RoverARCKHÉ"</text>
 <rect fill="#101a2b" height="124" rx="12" stroke="#60a5fa" stroke-dasharray="6 4" stroke-width="1.6" width="230" x="250" y="76"></rect><text fill="#dbeafe" font-size="15" x="365" y="100">serviço de comandos</text><g filter="url(#m21-glow4)"><rect fill="#0e1622" height="56" rx="10" stroke="#3b82f6" stroke-width="2.5" width="180" x="275" y="120"></rect></g>
 <text fill="#dbeafe" font-size="15" font-weight="600" x="365" y="145">característica RX</text><text fill="#bfdbfe" font-size="14" x="365" y="166">pode escrever</text>
 <rect fill="#1c1c26" height="64" rx="10" stroke="#a8a8b3" stroke-width="2" width="105" x="500" y="110"></rect><text fill="#e6e6e6" font-size="15" x="552" y="148">motores</text></g><path d="M160,140 L268,148" fill="none" marker-end="url(#m21-ah4)" stroke="#38bdf8" stroke-width="2"></path><path d="M455,148 L494,144" fill="none" marker-end="url(#m21-ah4)" stroke="#38bdf8" stroke-width="2"></path>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a caixa tracejada é o serviço; dentro dele, a característica com brilho é o único lugar onde o app escreve. A letra que chega ali vira comando de motor. Os UUIDs do código abaixo seguem o padrêo "UART sobre BLE" que muitos apps genéricos já reconhecem.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-1-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> receber letras pelo BLE (F, B, L, R, S), mostrar no Serial Monitor e acender o LED. Use um app genérico gratuito como nRF Connect ou LightBlue para escrever na característica.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-1-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> receber letras pelo BLE (F, B, L, R, S), mostrar no Serial Monitor e acender o LED. Use um app genérico gratuito como nRF Connect ou LightBlue para escrever na característica.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">ble-comandos.ino</span></div>
 <pre><code><span class="c">// Comandos por BLE com a biblioteca BLE embutida no pacote esp32 3.x</span>
@@ -499,7 +499,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <span class="k">void</span> setup() {
   Serial.begin(115200);
   pinMode(PINO_LED, OUTPUT);
-  BLEDevice::init(<span class="s">"RoverINEMA"</span>);
+  BLEDevice::init(<span class="s">"RoverARCKHÉ"</span>);
   BLEServer* srv = BLEDevice::createServer();
   srv-&gt;setCallbacks(<span class="k">new</span> ConexaoCb());
   BLEService* servico = srv-&gt;createService(SERVICO_UUID);
@@ -509,7 +509,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
   servico-&gt;start();
   BLEDevice::getAdvertising()-&gt;addServiceUUID(SERVICO_UUID);
   BLEDevice::startAdvertising();
-  Serial.println(<span class="s">"BLE pronto: procure RoverINEMA no app"</span>);
+  Serial.println(<span class="s">"BLE pronto: procure RoverARCKHÉ no app"</span>);
 }
 
 <span class="k">void</span> loop() {
@@ -520,7 +520,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>No app, "RoverINEMA" aparece na busca. Conecte: o Serial Monitor mostra "Celular conectado".</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Escreva o texto F na característica 6E400002: aparece "Comando BLE: F" e o LED acende. S apaga.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>No app, "RoverARCKHÉ" aparece na busca. Conecte: o Serial Monitor mostra "Celular conectado".</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Escreva o texto F na característica 6E400002: aparece "Comando BLE: F" e o LED acende. S apaga.</span></li>
 <li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Desligue o Bluetooth do celular com o LED aceso: aparece "Desconectou: PARADO" e o LED apaga.</span></li>
 </ul>
 </div>
@@ -529,28 +529,28 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <p class="text-neutral-300 text-sm">Cada um sozinho cabe na memória padrêo. Juntos, o programa costuma passar do espaço de aplicaçêo: em Ferramentas → Partition Scheme, escolha "Huge APP". O ESP32 divide um rádio só entre os dois, entêo o alcance e o atraso pioram um pouco. Para o rover, escolha um dos dois.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t4-p4">BLE funciona onde nêo há Wi-Fi, gasta menos e é o mesmo padrêo de controles de jogo, relógios e sensores de academia. Entender serviço e característica também ajuda a ler sensores BLE prontos no robô, sem fio.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t4-p4">BLE funciona onde nêo há Wi-Fi, gasta menos e é o mesmo padrêo de controles de jogo, relógios e sensores de academia. Entender serviço e característica também ajuda a ler sensores BLE prontos no robô, sem fio.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Serviço</div><div class="text-xs text-neutral-400">gaveta de dados</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Característica</div><div class="text-xs text-neutral-400">caixinha que o app escreve</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">UUID</div><div class="text-xs text-neutral-400">nome único</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Advertising</div><div class="text-xs text-neutral-400">robô se anuncia</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🛡️ Segurança: senha e parada se perder a conexêo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t5-p1">Sem fio, duas coisas dêo errado: alguém que nêo devia entra no controle, e o sinal cai no meio de um comando "frente". No primeiro caso, uma senha resolve. No segundo, a resposta é o <strong class="text-blue-400">watchdog de comando</strong>: o robô só se move enquanto recebe comandos novos. Se passar um tempo curto (300 ms, por exemplo) sem nada chegar, ele para sozinho, mesmo que o último comando fosse "frente".</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t5-p1">Sem fio, duas coisas dêo errado: alguém que nêo devia entra no controle, e o sinal cai no meio de um comando "frente". No primeiro caso, uma senha resolve. No segundo, a resposta é o <strong class="text-blue-400">watchdog de comando</strong>: o robô só se move enquanto recebe comandos novos. Se passar um tempo curto (300 ms, por exemplo) sem nada chegar, ele para sozinho, mesmo que o último comando fosse "frente".</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-1-t5-p2"><strong>Watchdog</strong> ("cêo de guarda") é um temporizador que precisa ser "alimentado" de tempos em tempos. Se ninguém alimentar, ele age. Aqui, cada comando que chega alimenta o cêo; o silêncio faz o robô parar. Isso se chama projetar para <strong>falha segura</strong>: o estado sem informaçêo é o estado parado.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-1-t5-p2"><strong>Watchdog</strong> ("cêo de guarda") é um temporizador que precisa ser "alimentado" de tempos em tempos. Se ninguém alimentar, ele age. Aqui, cada comando que chega alimenta o cêo; o silêncio faz o robô parar. Isso se chama projetar para <strong>falha segura</strong>: o estado sem informaçêo é o estado parado.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Gráfico no tempo: comandos chegam a cada 100 milissegundos e o motor fica ligado; o sinal cai, nenhum comando chega, e 300 milissegundos depois o watchdog desliga o motor." class="w-full h-auto" role="img" viewbox="0 0 640 270">
@@ -587,25 +587,25 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Confira</h4><p class="text-neutral-300 text-sm">As rodas param em menos de meio segundo e o Serial Monitor mostra "watchdog: sem comando, PARADO". Só entêo leve o robô ao chêo.</p></div></div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t5-p3">Robôs de verdade, de aspirador a empilhadeira autônoma, param quando perdem o controle. Você vai usar a mesma ideia no 3.5, quando o Raspberry Pi mandar comandos ao ESP32, e na Trilha 4, com o tópico /cmd_vel do ROS 2.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t5-p3">Robôs de verdade, de aspirador a empilhadeira autônoma, param quando perdem o controle. Você vai usar a mesma ideia no 3.5, quando o Raspberry Pi mandar comandos ao ESP32, e na Trilha 4, com o tópico /cmd_vel do ROS 2.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Watchdog</div><div class="text-xs text-neutral-400">silêncio = parar</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Falha segura</div><div class="text-xs text-neutral-400">sem dado, sem movimento</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Timeout</div><div class="text-xs text-neutral-400">200 a 500 ms</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Senha WPA2</div><div class="text-xs text-neutral-400">só quem deve entra</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-2-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🕹️ Joystick no navegador para o rover</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t6-p1">Agora tudo junto: o ESP32 cria a rede, serve uma página com um joystick redondo, recebe a posiçêo do dedo pelo WebSocket e converte em velocidade das duas rodas. A conversêo é a <strong class="text-blue-400">mistura diferencial</strong>: roda esquerda = y + x, roda direita = y − x. Dedo para cima, as duas giram iguais; dedo para a direita, a esquerda acelera e a direita freia, e o robô vira.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t6-p1">Agora tudo junto: o ESP32 cria a rede, serve uma página com um joystick redondo, recebe a posiçêo do dedo pelo WebSocket e converte em velocidade das duas rodas. A conversêo é a <strong class="text-blue-400">mistura diferencial</strong>: roda esquerda = y + x, roda direita = y − x. Dedo para cima, as duas giram iguais; dedo para a direita, a esquerda acelera e a direita freia, e o robô vira.</p>
 <figure class="fig mb-3">
 <svg aria-label="Mistura diferencial: o joystick dá x e y; a roda esquerda recebe y mais x e a roda direita recebe y menos x. Exemplos: para cima, as duas rodas iguais; para a direita, a esquerda para frente e a direita para trás, e o robô gira no lugar." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs><pattern height="32" id="m21-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern><marker id="m21-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker>
@@ -618,7 +618,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> o ponto azul é o dedo, a 50 para a direita e 40 para cima. As duas contas à direita viram a velocidade de cada roda, em porcentagem. Valores negativos giram a roda para trás; acima de 100 o código corta em 100.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-1-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> dirigir o rover da Trilha 1 pelo celular, com joystick, WebSocket, parada ao desconectar e watchdog de 300 ms. Ligaçêo no TB6612FNG: PWMA 25, AIN1 26, AIN2 27, PWMB 14, BIN1 16, BIN2 17, STBY ligado no 3V3 (o mesmo mapa de toda a Trilha 2; troque se o seu rover usa outros pinos). Precisa da biblioteca WebSockets (tópico 3).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-1-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> dirigir o rover da Trilha 1 pelo celular, com joystick, WebSocket, parada ao desconectar e watchdog de 300 ms. Ligaçêo no TB6612FNG: PWMA 25, AIN1 26, AIN2 27, PWMB 14, BIN1 16, BIN2 17, STBY ligado no 3V3 (o mesmo mapa de toda a Trilha 2; troque se o seu rover usa outros pinos). Precisa da biblioteca WebSockets (tópico 3).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">rover-joystick.ino</span></div>
 <pre><code><span class="c">// Rover com joystick no navegador: WebServer + WebSocket + watchdog (pacote esp32 3.x)</span>
@@ -640,7 +640,7 @@ WebSocketsServer ws(81);
 &lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
 &lt;style&gt;body{font-family:sans-serif;text-align:center;background:#111;color:#eee}
 #pad{width:260px;height:260px;margin:20px auto;border-radius:50%;background:#222;position:relative;touch-action:none}#dot{width:70px;height:70px;border-radius:50%;background:#3b82f6;position:absolute;left:95px;top:95px}&lt;/style&gt;
-&lt;/head&gt;&lt;body&gt;&lt;h2&gt;Rover INEMA&lt;/h2&gt;&lt;div id="pad"&gt;&lt;div id="dot"&gt;&lt;/div&gt;&lt;/div&gt;&lt;p id="st"&gt;conectando...&lt;/p&gt;
+&lt;/head&gt;&lt;body&gt;&lt;h2&gt;Rover ARCKHÉ&lt;/h2&gt;&lt;div id="pad"&gt;&lt;div id="dot"&gt;&lt;/div&gt;&lt;/div&gt;&lt;p id="st"&gt;conectando...&lt;/p&gt;
 &lt;script&gt;
 var pad=document.getElementById('pad'),dot=document.getElementById('dot'),st=document.getElementById('st');
 var ws=new WebSocket('ws://'+location.hostname+':81/'),x=0,y=0,ativo=false;
@@ -689,12 +689,12 @@ setInterval(function(){if(ws.readyState===1)ws.send(x+','+y)},100);
   ledcAttach(PWMA, 20000, 8);                         <span class="c">// 20 kHz, 8 bits (0 a 255)</span>
   ledcAttach(PWMB, 20000, 8);
   parar();
-  WiFi.softAP(<span class="s">"RoverINEMA"</span>, <span class="s">"troque1234"</span>);
+  WiFi.softAP(<span class="s">"RoverARCKHÉ"</span>, <span class="s">"troque1234"</span>);
   server.on(<span class="s">"/"</span>, []() { server.send(200, <span class="s">"text/html"</span>, PAGINA); });
   server.begin();
   ws.begin();
   ws.onEvent(aoReceber);
-  Serial.print(<span class="s">"Conecte em RoverINEMA e abra http://"</span>);
+  Serial.print(<span class="s">"Conecte em RoverARCKHÉ e abra http://"</span>);
   Serial.println(WiFi.softAPIP());
 }
 
@@ -716,17 +716,17 @@ setInterval(function(){if(ws.readyState===1)ws.send(x+','+y)},100);
 </div>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-1-t6-p3">O texto entre <span class="font-mono text-xs">R"html(</span> e <span class="font-mono text-xs">)html"</span> é uma <strong>string crua</strong> do C++: tudo dentro dela, aspas e quebras de linha incluídas, vira texto sem precisar de barra invertida. É o jeito mais limpo de guardar uma página HTML inteira dentro do sketch.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-1-t6-p3">O texto entre <span class="font-mono text-xs">R"html(</span> e <span class="font-mono text-xs">)html"</span> é uma <strong>string crua</strong> do C++: tudo dentro dela, aspas e quebras de linha incluídas, vira texto sem precisar de barra invertida. É o jeito mais limpo de guardar uma página HTML inteira dentro do sketch.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t6-p4">Com o rover dirigível pelo celular, você testa cada módulo seguinte com o robô no chêo e com as mêos livres: leva até a pista, posiciona, solta. É também a base do modo "manual" que você vai querer em qualquer robô autônomo, para tirá-lo de um canto quando a autonomia errar.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-1-t6-p4">Com o rover dirigível pelo celular, você testa cada módulo seguinte com o robô no chêo e com as mêos livres: leva até a pista, posiciona, solta. É também a base do modo "manual" que você vai querer em qualquer robô autônomo, para tirá-lo de um canto quando a autonomia errar.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Mistura diferencial</div><div class="text-xs text-neutral-400">y + x e y − x</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Pointer events</div><div class="text-xs text-neutral-400">dedo e mouse iguais</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">VEL_MAX</div><div class="text-xs text-neutral-400">teto no robô</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">10 envios/s</div><div class="text-xs text-neutral-400">alimenta o watchdog</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -764,7 +764,7 @@ setInterval(function(){if(ws.readyState===1)ws.send(x+','+y)},100);
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -785,15 +785,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

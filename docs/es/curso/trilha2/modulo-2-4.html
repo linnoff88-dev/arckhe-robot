@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 2.4 · Varias tareas al mismo tiempo | Robótica de cero a experto</title>
 <meta content="Un robot que no se bloquea: por qué delay() estorba, millis() y tareas sin bloqueo, máquina de estados, FreeRTOS en ESP32 (tareas, núcleos, colas y semáforos) y código organizado en archivos y clases." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha2/modulo-2-4.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha2/modulo-2-4.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-4.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-4.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="2-4" data-inema-track="2" id="conteudo">
+<main data-ARCKHÉ-module="2-4" data-ARCKHÉ-track="2" id="conteudo">
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Inicio</a><span aria-hidden="true">/</span>
@@ -381,40 +381,40 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">ESP32</div><div class="text-xs text-neutral-400">Hardware (Wokwi sirve)</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 2.4" class="inema-ring" data-inema-meter="modulo:2-4"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:2-4"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 6</span></div>
+<div aria-label="Progreso del módulo 2.4" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:2-4"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:2-4"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 6</span></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
 <div class="lg:flex lg:gap-10">
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Por qué delay() bloquea</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. millis() sin bloquear</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. Máquina de estados</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. FreeRTOS: tareas y núcleos</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Colas y semáforos</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Archivos y clases</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Por qué delay() bloquea</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. millis() sin bloquear</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. Máquina de estados</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. FreeRTOS: tareas y núcleos</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Colas y semáforos</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Archivos y clases</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">⏳ Por qué delay() bloquea el robot</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t1-p1">En la Trilha 1, <span class="font-mono text-sm">delay(500)</span> parecía inofensivo: el LED parpadea y listo. Pero, durante esos 500 ms, el procesador <strong class="text-neutral-100">no hace nada más</strong>. No lee el sensor de distancia, no corrige el motor ni detecta el botón de parada. Un rover a 0,5 m/s avanza 25 cm «con los ojos cerrados» por cada medio segundo de espera. Con un sensor y un LED esto pasa desapercibido; con Wi-Fi, PID y telemetría al mismo tiempo, el robot empieza a chocar, oscilar y perder comandos.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t1-p1">En la Trilha 1, <span class="font-mono text-sm">delay(500)</span> parecía inofensivo: el LED parpadea y listo. Pero, durante esos 500 ms, el procesador <strong class="text-neutral-100">no hace nada más</strong>. No lee el sensor de distancia, no corrige el motor ni detecta el botón de parada. Un rover a 0,5 m/s avanza 25 cm «con los ojos cerrados» por cada medio segundo de espera. Con un sensor y un LED esto pasa desapercibido; con Wi-Fi, PID y telemetría al mismo tiempo, el robot empieza a chocar, oscilar y perder comandos.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-4-t1-p2">Una función <strong>bloqueante</strong> solo devuelve el control al programa cuando termina. <span class="font-mono text-xs">delay()</span>, <span class="font-mono text-xs">while</span> esperando un botón y <span class="font-mono text-xs">pulseIn()</span> sin límite de tiempo son bloqueantes. Una función <strong>no bloqueante</strong> hace una pequeña parte del trabajo y termina enseguida, dejando que se ejecute el resto del código.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-4-t1-p2">Una función <strong>bloqueante</strong> solo devuelve el control al programa cuando termina. <span class="font-mono text-xs">delay()</span>, <span class="font-mono text-xs">while</span> esperando un botón y <span class="font-mono text-xs">pulseIn()</span> sin límite de tiempo son bloqueantes. Una función <strong>no bloqueante</strong> hace una pequeña parte del trabajo y termina enseguida, dejando que se ejecute el resto del código.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Línea de tiempo de un segundo: con delay, el procesador pasa casi todo el tiempo detenido y lee el sensor solo dos veces; con millis, ejecuta decenas de intervalos cortos y lee el sensor todo el tiempo." class="w-full h-auto" role="img" viewbox="0 0 640 250">
@@ -448,23 +448,23 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t1-p3">El PID del módulo 2.3 solo funciona si se ejecuta a un ritmo fijo, y el seguidor de línea del 2.6 necesita leer cinco sensores cientos de veces por segundo mientras envía telemetría. Si no eliminas los bloqueos, ninguna de estas partes funciona junto con las demás.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t1-p3">El PID del módulo 2.3 solo funciona si se ejecuta a un ritmo fijo, y el seguidor de línea del 2.6 necesita leer cinco sensores cientos de veces por segundo mientras envía telemetría. Si no eliminas los bloqueos, ninguna de estas partes funciona junto con las demás.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Bloqueante</div><div class="text-xs text-neutral-400">retiene el procesador</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tiempo a ciegas</div><div class="text-xs text-neutral-400">nadie mira el sensor</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Latencia</div><div class="text-xs text-neutral-400">demora hasta reaccionar</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Límite de tiempo</div><div class="text-xs text-neutral-400">espera con plazo</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">⏱️ millis() y tareas sin bloqueo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t2-p1"><span class="font-mono text-sm">millis()</span> devuelve cuántos milisegundos han pasado desde que se encendió la placa. En vez de esperar, tú <strong class="text-neutral-100">miras el reloj</strong>: «¿Ya pasaron 500 ms desde la última vez que parpadeé? Entonces parpadeo y anoto la hora». Cada tarea tiene su propio registro de tiempo y su propio período. El <span class="font-mono text-sm">loop()</span> pasa por todas, hace solo lo que toca y sigue adelante.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t2-p1"><span class="font-mono text-sm">millis()</span> devuelve cuántos milisegundos han pasado desde que se encendió la placa. En vez de esperar, tú <strong class="text-neutral-100">miras el reloj</strong>: «¿Ya pasaron 500 ms desde la última vez que parpadeé? Entonces parpadeo y anoto la hora». Cada tarea tiene su propio registro de tiempo y su propio período. El <span class="font-mono text-sm">loop()</span> pasa por todas, hace solo lo que toca y sigue adelante.</p>
 <figure class="fig mb-3">
 <svg aria-label="Programación de tres tareas en un segundo: el LED actúa cada 500 ms, el potenciómetro se lee cada 20 ms y el informe se genera cada 1000 ms; el loop pasa por todas las tareas continuamente." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <rect fill="url(#m24-grid1)" height="230" width="640"></rect>
@@ -479,7 +479,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Cómo leer:</strong> cada línea es una tarea con su propio ritmo. Las marcas muestran cuándo trabaja realmente. Ninguna espera a la otra: la misma comprobación de la última línea, repetida con distintos relojes, las coordina todas en el mismo <span class="font-mono">loop()</span>.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-4-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> ejecutar cuatro tareas en el mismo <span class="font-mono text-xs">loop()</span>, sin <span class="font-mono text-xs">delay()</span>, y medir cuántas vueltas da el loop por segundo. En Wokwi: ESP32 + LED en GPIO 2 + potenciómetro en GPIO 34.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-4-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> ejecutar cuatro tareas en el mismo <span class="font-mono text-xs">loop()</span>, sin <span class="font-mono text-xs">delay()</span>, y medir cuántas vueltas da el loop por segundo. En Wokwi: ESP32 + LED en GPIO 2 + potenciómetro en GPIO 34.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">multitarefa-millis.ino</span></div>
 <pre><code><span class="c">// Cuatro tareas en el mismo loop, sin delay() (ESP32, paquete esp32 3.x)</span>
@@ -523,23 +523,23 @@ void loop() {
 <p class="text-neutral-300 text-sm">El contador vuelve a cero después de unos 49 días. Si siempre comparas usando <strong class="text-neutral-100">resta</strong> (<span class="font-mono text-xs">ahora - tLed &gt;= 500</span>) y variables <span class="font-mono text-xs">unsigned long</span>, el cálculo sigue siendo correcto incluso cuando da la vuelta. Evita <span class="font-mono text-xs">ahora &gt;= tLed + 500</span>: esa forma falla.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t2-p3">Es la técnica más sencilla y funciona en cualquier placa, incluidas ESP32-C3 y C6, que tienen un solo núcleo. Para la mayoría de los robots de la Trilha 2, un loop bien organizado con millis() es suficiente.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t2-p3">Es la técnica más sencilla y funciona en cualquier placa, incluidas ESP32-C3 y C6, que tienen un solo núcleo. Para la mayoría de los robots de la Trilha 2, un loop bien organizado con millis() es suficiente.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">millis()</div><div class="text-xs text-neutral-400">reloj desde el arranque</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Período</div><div class="text-xs text-neutral-400">cada cuánto</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Flanco</div><div class="text-xs text-neutral-400">el instante del cambio</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">unsigned long</div><div class="text-xs text-neutral-400">sobrevive a la vuelta</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🔀 Máquina de estados real</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t3-p1">Cuando el comportamiento crece, las <span class="font-mono text-sm">if</span> se mezclan: «si está avanzando y vio una pared, pero no si ya está girando, a menos que...». La <strong class="text-blue-400">máquina de estados</strong> pone orden: el robot siempre está en <strong class="text-neutral-100">un</strong> estado con nombre (ESPERANDO, ANDANDO, RECUANDO, GIRANDO); cada estado sabe qué hacer con los motores y qué eventos lo llevan al siguiente. El tiempo dentro del estado se mide con millis(), así que nada bloquea.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t3-p1">Cuando el comportamiento crece, las <span class="font-mono text-sm">if</span> se mezclan: «si está avanzando y vio una pared, pero no si ya está girando, a menos que...». La <strong class="text-blue-400">máquina de estados</strong> pone orden: el robot siempre está en <strong class="text-neutral-100">un</strong> estado con nombre (ESPERANDO, ANDANDO, RECUANDO, GIRANDO); cada estado sabe qué hacer con los motores y qué eventos lo llevan al siguiente. El tiempo dentro del estado se mide con millis(), así que nada bloquea.</p>
 <figure class="fig mb-3">
 <svg aria-label="Diagrama de estados del rover: ESPERANDO pasa a ANDANDO al presionar el botón; ANDANDO pasa a RECUANDO cuando la distancia es menor que 20 cm; RECUANDO pasa a GIRANDO después de 400 ms; GIRANDO vuelve a ANDANDO después de 350 ms; el botón lleva cualquier estado de vuelta a ESPERANDO." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><marker id="m24-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker>
@@ -559,7 +559,7 @@ void loop() {
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Cómo leer:</strong> cada cápsula es un estado y cada flecha azul es una transición con su condición escrita al lado. La flecha roja discontinua se aplica a todos: el botón es la parada que funciona en cualquier estado. Dibuja esto en papel antes de escribir el <span class="font-mono">switch</span>.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-4-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> el rover de la Trilha 1 con la lógica para esquivar obstáculos reescrita como máquina de estados. Conexiones: TB6612FNG (PWMA 25, AIN1 26, AIN2 27, PWMB 14, BIN1 16, BIN2 17, STBY en 3V3), HC-SR04 (TRIG 13, ECHO 4 mediante divisor de tensión a 3,3 V), botón BOOT.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-4-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> el rover de la Trilha 1 con la lógica para esquivar obstáculos reescrita como máquina de estados. Conexiones: TB6612FNG (PWMA 25, AIN1 26, AIN2 27, PWMB 14, BIN1 16, BIN2 17, STBY en 3V3), HC-SR04 (TRIG 13, ECHO 4 mediante divisor de tensión a 3,3 V), botón BOOT.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">rover-estados.ino</span></div>
 <pre><code><span class="c">// Rover con máquina de estados (ESP32 3.x + TB6612FNG + HC-SR04)</span>
@@ -616,28 +616,28 @@ void loop() {
 <ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>El Serial Monitor muestra cada cambio: <span class="font-mono text-xs">[5123 ms] -&gt; ANDANDO</span>, después RECUANDO y GIRANDO al acercar la mano.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Presiona BOOT para detener los motores de inmediato, en cualquier estado.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>¿Las ruedas giran al revés? Cambia los cables de ese motor o invierte el signo de <span class="font-mono text-xs">v</span>.</span></li>
 </ul>
 </div>
-<p class="text-sm text-neutral-300 mb-6" data-inema-block="m2-4-t3-p4"><strong class="text-neutral-100">Dos errores comunes:</strong> un <span class="font-mono text-xs">delay(400)</span> dentro de RECUANDO (vuelve el tiempo ciego) y estados sin nombre (<span class="font-mono text-xs">modo = 3</span>), que nadie recuerda qué significan un mes después.</p>
+<p class="text-sm text-neutral-300 mb-6" data-ARCKHÉ-block="m2-4-t3-p4"><strong class="text-neutral-100">Dos errores comunes:</strong> un <span class="font-mono text-xs">delay(400)</span> dentro de RECUANDO (vuelve el tiempo ciego) y estados sin nombre (<span class="font-mono text-xs">modo = 3</span>), que nadie recuerda qué significan un mes después.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t3-p3">Los robots de competencia, las aspiradoras y Nav2 de la Trilha 4 piensan en estados. El registro de cambios se convierte en un diario del robot: cuando algo salga mal, lees en qué estado estaba y qué lo hizo cambiar.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t3-p3">Los robots de competencia, las aspiradoras y Nav2 de la Trilha 4 piensan en estados. El registro de cambios se convierte en un diario del robot: cuando algo salga mal, lees en qué estado estaba y qué lo hizo cambiar.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Estado</div><div class="text-xs text-neutral-400">qué está haciendo el robot</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Transición</div><div class="text-xs text-neutral-400">evento que cambia el estado</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">enum + switch</div><div class="text-xs text-neutral-400">estados con nombre</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tiempo en el estado</div><div class="text-xs text-neutral-400">millis() − inicio</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🧠 FreeRTOS en el ESP32: tareas y núcleos</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t4-p1">El ESP32 ya ejecuta un pequeño sistema operativo debajo de Arduino: <strong class="text-blue-400">FreeRTOS</strong>. Tu <span class="font-mono text-sm">loop()</span> es una tarea suya, en el núcleo 1; el Wi-Fi y el Bluetooth están en el núcleo 0. Puedes crear tus propias tareas, cada una con un <span class="font-mono text-sm">for (;;)</span> infinito, prioridad y núcleo. Cuando una tarea llama a <span class="font-mono text-sm">vTaskDelay()</span>, se duerme y el planificador le entrega el procesador a otra. Aquí la espera <strong class="text-neutral-100">no</strong> es tiempo ciego.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t4-p1">El ESP32 ya ejecuta un pequeño sistema operativo debajo de Arduino: <strong class="text-blue-400">FreeRTOS</strong>. Tu <span class="font-mono text-sm">loop()</span> es una tarea suya, en el núcleo 1; el Wi-Fi y el Bluetooth están en el núcleo 0. Puedes crear tus propias tareas, cada una con un <span class="font-mono text-sm">for (;;)</span> infinito, prioridad y núcleo. Cuando una tarea llama a <span class="font-mono text-sm">vTaskDelay()</span>, se duerme y el planificador le entrega el procesador a otra. Aquí la espera <strong class="text-neutral-100">no</strong> es tiempo ciego.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-4-t4-p2">Un <strong>RTOS</strong> (sistema operativo en tiempo real) garantiza que la tarea más importante se ejecute cuando hace falta. Una <strong>tarea</strong> es una función que se ejecuta «en paralelo» con las demás. El <strong>planificador</strong> decide quién usa cada núcleo en cada instante, según la <strong>prioridad</strong>: un número mayor tiene preferencia.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m2-4-t4-p2">Un <strong>RTOS</strong> (sistema operativo en tiempo real) garantiza que la tarea más importante se ejecute cuando hace falta. Una <strong>tarea</strong> es una función que se ejecuta «en paralelo» con las demás. El <strong>planificador</strong> decide quién usa cada núcleo en cada instante, según la <strong>prioridad</strong>: un número mayor tiene preferencia.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Los dos núcleos del ESP32: en el núcleo 0 se ejecutan Wi-Fi, Bluetooth y la tarea de telemetría; en el núcleo 1 se ejecutan la tarea de control cada 10 ms y el loop de Arduino; cada tarea duerme entre ejecuciones." class="w-full h-auto" role="img" viewbox="0 0 640 260">
@@ -665,7 +665,7 @@ void loop() {
 <tr><td class="p-3 font-mono text-xs">tarefaControle</td><td class="p-3">la función con el <span class="font-mono text-xs">for (;;)</span></td></tr><tr><td class="p-3 font-mono text-xs">«control»</td><td class="p-3">nombre, aparece en los mensajes de error</td></tr><tr><td class="p-3 font-mono text-xs">4096</td><td class="p-3">pila en <strong>bytes</strong> en el ESP32 (en el FreeRTOS estándar se expresa en palabras)</td></tr><tr><td class="p-3 font-mono text-xs">NULL</td><td class="p-3">parámetro que se entrega a la función</td></tr><tr><td class="p-3 font-mono text-xs">2</td><td class="p-3">prioridad (el <span class="font-mono text-xs">loop()</span> tiene 1)</td></tr><tr><td class="p-3 font-mono text-xs">&amp;hControle</td><td class="p-3">«referencia» para pausar o eliminar la tarea después</td></tr><tr><td class="p-3 font-mono text-xs">1</td><td class="p-3">núcleo: 0 o 1 (C3 y C6 solo tienen el 0)</td></tr>
 </tbody></table>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-4-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> una tarea de control a 100 Hz exactos en el núcleo 1 (lee el potenciómetro y ajusta el brillo del LED) y otra de telemetría en el núcleo 0. El mismo circuito del tema 2.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-4-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> una tarea de control a 100 Hz exactos en el núcleo 1 (lee el potenciómetro y ajusta el brillo del LED) y otra de telemetría en el núcleo 0. El mismo circuito del tema 2.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">freertos-duas-tarefas.ino</span></div>
 <pre><code><span class="c">// Dos tareas FreeRTOS en núcleos diferentes (ESP32 de dos núcleos, paquete esp32 3.x)</span>
@@ -708,23 +708,23 @@ void loop() { vTaskDelay(pdMS_TO_TICKS(1000)); }   <span class="c">// loop() tam
 <p class="text-neutral-300 text-sm">Si una tarea entra en un <span class="font-mono text-xs">for (;;)</span> que nunca llama a <span class="font-mono text-xs">vTaskDelay</span> (ni espera una cola o un semáforo), no libera el núcleo, la tarea inactiva no se ejecuta y el perro guardián reinicia la placa. Toda tarea necesita dormir o esperar en algún punto del bucle.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t4-p4">Con Wi-Fi, MQTT y PID juntos, el control necesita un reloj al que la red no afecte. <span class="font-mono text-sm">vTaskDelayUntil</span> da exactamente eso: el mismo dt en cada ciclo, que es lo que supone el PID del módulo 2.3.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t4-p4">Con Wi-Fi, MQTT y PID juntos, el control necesita un reloj al que la red no afecte. <span class="font-mono text-sm">vTaskDelayUntil</span> da exactamente eso: el mismo dt en cada ciclo, que es lo que supone el PID del módulo 2.3.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tarea</div><div class="text-xs text-neutral-400">función con su propio bucle</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Prioridad</div><div class="text-xs text-neutral-400">la más alta tiene preferencia</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">vTaskDelayUntil</div><div class="text-xs text-neutral-400">período fijo, sin deriva</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Watchdog</div><div class="text-xs text-neutral-400">reinicia una tarea bloqueada</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">📬 Colas y semáforos: tareas que se comunican</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t5-p1">Dos tareas que modifican la misma variable al mismo tiempo pueden leer un dato a medias. FreeRTOS ofrece dos sistemas seguros de comunicación. La <strong class="text-blue-400">cola</strong> (queue) entrega mensajes en orden: la tarea del sensor coloca una lectura y la del motor la retira; si la cola está vacía, la tarea que espera se duerme sin consumir procesador. El <strong class="text-blue-400">mutex</strong> es una llave única: solo quien la tiene puede usar el recurso (Serial, la tarjeta SD, el bus I2C) y luego la devuelve.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t5-p1">Dos tareas que modifican la misma variable al mismo tiempo pueden leer un dato a medias. FreeRTOS ofrece dos sistemas seguros de comunicación. La <strong class="text-blue-400">cola</strong> (queue) entrega mensajes en orden: la tarea del sensor coloca una lectura y la del motor la retira; si la cola está vacía, la tarea que espera se duerme sin consumir procesador. El <strong class="text-blue-400">mutex</strong> es una llave única: solo quien la tiene puede usar el recurso (Serial, la tarjeta SD, el bus I2C) y luego la devuelve.</p>
 <figure class="fig mb-3">
 <svg aria-label="La tarea sensor coloca lecturas en una cola de diez espacios y la tarea actuador las retira en el mismo orden; arriba, las dos tareas compiten por una sola llave (mutex) para escribir en Serial." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><marker id="m24-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker></defs>
@@ -742,7 +742,7 @@ void loop() { vTaskDelay(pdMS_TO_TICKS(1000)); }   <span class="c">// loop() tam
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Cómo leer:</strong> abajo, los datos avanzan de izquierda a derecha por la cola (los cuadrados más claros ya están ocupados). Arriba, las líneas punteadas muestran que ambas tareas quieren usar Serial, pero solo quien tiene la llave escribe; la otra espera su turno.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-4-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> la tarea del sensor envía lecturas por una cola; la del actuador ajusta el LED y, si pasan 100 ms sin datos, apaga todo (parada segura). Ambas escriben en Serial protegidas por un mutex.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m2-4-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> la tarea del sensor envía lecturas por una cola; la del actuador ajusta el LED y, si pasan 100 ms sin datos, apaga todo (parada segura). Ambas escriben en Serial protegidas por un mutex.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">fila-e-mutex.ino</span></div>
 <pre><code><span class="c">// Cola (sensor -&gt; actuador) y mutex (Serial compartida), FreeRTOS en el ESP32</span>
@@ -808,23 +808,23 @@ void loop() { vTaskDelay(pdMS_TO_TICKS(1000)); }</code></pre>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t5-p3">Así funcionará la telemetría del módulo 2.5 sin retrasar el control: el ciclo de control solo coloca un paquete en la cola y otra tarea, sin apuro, lo guarda en la tarjeta o lo envía por la red.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t5-p3">Así funcionará la telemetría del módulo 2.5 sin retrasar el control: el ciclo de control solo coloca un paquete en la cola y otra tarea, sin apuro, lo guarda en la tarjeta o lo envía por la red.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Cola</div><div class="text-xs text-neutral-400">mensajes en orden</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Mutex</div><div class="text-xs text-neutral-400">una llave por recurso</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Condición de carrera</div><div class="text-xs text-neutral-400">dos modifican al mismo tiempo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tiempo de espera</div><div class="text-xs text-neutral-400">detecta el silencio</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🗂️ Organizar el código en archivos y clases</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t6-p1">Un sketch de 600 líneas en un solo archivo se convierte en un laberinto. Arduino IDE 2.x acepta varias pestañas en la misma carpeta: el <span class="font-mono text-sm">.h</span> dice <strong class="text-neutral-100">qué</strong> puede hacer una pieza, el <span class="font-mono text-sm">.cpp</span> dice <strong class="text-neutral-100">cómo</strong>. Una <strong class="text-blue-400">clase</strong> agrupa datos (los pines del motor) y funciones (girar, frenar). Crear dos objetos de la misma clase, uno para cada rueda, elimina la repetición.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t6-p1">Un sketch de 600 líneas en un solo archivo se convierte en un laberinto. Arduino IDE 2.x acepta varias pestañas en la misma carpeta: el <span class="font-mono text-sm">.h</span> dice <strong class="text-neutral-100">qué</strong> puede hacer una pieza, el <span class="font-mono text-sm">.cpp</span> dice <strong class="text-neutral-100">cómo</strong>. Una <strong class="text-blue-400">clase</strong> agrupa datos (los pines del motor) y funciones (girar, frenar). Crear dos objetos de la misma clase, uno para cada rueda, elimina la repetición.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-4">Paso a paso en Arduino IDE 2.x</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Guarda el sketch</h4><p class="text-neutral-300 text-sm">Guárdalo como <span class="font-mono text-xs">robo-organizado</span>. La IDE crea la carpeta con el mismo nombre y el <span class="font-mono text-xs">.ino</span> dentro.</p></div></div>
@@ -901,12 +901,12 @@ void loop() {
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t6-p2">El código organizado te permite volver al robot después de un mes, dividir el trabajo en grupo o cambiar el puente H sin reescribirlo todo. Una pestaña por pieza (Motor, BarraIR, Pid, Telemetria) y el <span class="font-mono text-sm">.ino</span> solo conecta las piezas: es el mismo formato de las bibliotecas que instalas desde la IDE. Guarda la carpeta en un repositorio Git y haz un commit por cada ajuste que funcione.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m2-4-t6-p2">El código organizado te permite volver al robot después de un mes, dividir el trabajo en grupo o cambiar el puente H sin reescribirlo todo. Una pestaña por pieza (Motor, BarraIR, Pid, Telemetria) y el <span class="font-mono text-sm">.ino</span> solo conecta las piezas: es el mismo formato de las bibliotecas que instalas desde la IDE. Guarda la carpeta en un repositorio Git y haz un commit por cada ajuste que funcione.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">.h</div><div class="text-xs text-neutral-400">qué hace la pieza</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">.cpp</div><div class="text-xs text-neutral-400">cómo lo hace</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Clase</div><div class="text-xs text-neutral-400">datos + funciones juntos</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Objeto</div><div class="text-xs text-neutral-400">una rueda, un motor</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -944,7 +944,7 @@ void loop() {
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <script>
@@ -964,14 +964,14 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

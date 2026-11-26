@@ -30,18 +30,18 @@ for p in page_list():
     if not p.exists():
         probs.append(f'FALTA {rel}'); continue
     t = p.read_text()
-    if not re.search(r'<meta (?=[^>]*name="inema-course")(?=[^>]*content="robot")[^>]*>', t):
-        probs.append(f'{rel}: sem meta inema-course')
-    m = re.search(r'<script (?=[^>]*type="application/json")(?=[^>]*data-inema-manifest)[^>]*>(.*?)</script>', t, re.S)
+    if not re.search(r'<meta (?=[^>]*name="ARCKHÉ-course")(?=[^>]*content="robot")[^>]*>', t):
+        probs.append(f'{rel}: sem meta ARCKHÉ-course')
+    m = re.search(r'<script (?=[^>]*type="application/json")(?=[^>]*data-ARCKHÉ-manifest)[^>]*>(.*?)</script>', t, re.S)
     if not m:
         probs.append(f'{rel}: sem manifesto')
     elif lang == 'pt' and json.dumps(json.loads(m.group(1)), sort_keys=True) != man_txt:
         probs.append(f'{rel}: manifesto diferente do _shared')
-    if t.find('localStorage.getItem(\'inema.prefs\')') > t.find('cdn.tailwindcss.com') >= 0:
+    if t.find('localStorage.getItem(\'ARCKHÉ.prefs\')') > t.find('cdn.tailwindcss.com') >= 0:
         probs.append(f'{rel}: anti-FOUC depois do Tailwind')
     if 'Sora' not in t:
         probs.append(f'{rel}: sem fonte Sora')
-    if 'inema.pro' not in t:
+    if 'ARCKHÉ.pro' not in t:
         probs.append(f'{rel}: sem link PRO')
     vis = strip_code(t)
     for f in FORBID:
@@ -59,7 +59,7 @@ for tr in man['tracks']:
         if not p.exists():
             continue
         t = p.read_text()
-        ids = re.findall(r'data-inema-topic="modulo-%s#topico-(\d+)"' % mo['id'], t)
+        ids = re.findall(r'data-ARCKHÉ-topic="modulo-%s#topico-(\d+)"' % mo['id'], t)
         if sorted(set(ids), key=int) != [str(i) for i in range(1, mo['topics'] + 1)]:
             probs.append(f"{mo['href']}: tópicos {sorted(set(ids), key=int)} != 1..{mo['topics']}")
         n_svg = len(re.findall(r'<svg[^>]*role="img"', t))
@@ -68,8 +68,8 @@ for tr in man['tracks']:
         lines = t.count('\n')
         if lines < 450:
             probs.append(f"{mo['href']}: {lines} linhas (mín. ~500)")
-        if f'data-inema-module="{mo["id"]}"' not in t:
-            probs.append(f"{mo['href']}: sem data-inema-module")
+        if f'data-ARCKHÉ-module="{mo["id"]}"' not in t:
+            probs.append(f"{mo['href']}: sem data-ARCKHÉ-module")
 
 for p in probs:
     print(p)

@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Â¦Â¾ RobêÂ³tica do Zero ao Expert ê¢â¬â ediêÂ§êÂ£o 2026
 
-Curso aberto e gratuito do **INEMA.CLUB**: do primeiro LED no ESP32 ao braêÂ§o robêÂ³tico que aprende por demonstraêÂ§êÂ£o. Sem carga horêÂ¡ria: cada trilha resolve um problema e vocêÂª entra pela que precisa hoje.
+Curso aberto e gratuito do **ARCKHÉ AI**: do primeiro LED no ESP32 ao braêÂ§o robêÂ³tico que aprende por demonstraêÂ§êÂ£o. Sem carga horêÂ¡ria: cada trilha resolve um problema e vocêÂª entra pela que precisa hoje.
 
-**Acesse:** [PortuguêÂªs](https://inematds.github.io/robot/) êÂ· [English](https://inematds.github.io/robot/en/) êÂ· [EspaêÂ±ol](https://inematds.github.io/robot/es/)
+**Acesse:** [PortuguêÂªs](https://linnoff88-dev.github.io/arckhe-/) êÂ· [English](https://linnoff88-dev.github.io/arckhe-/en/) êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/arckhe-/es/)
 
 ## Trilhas
 
@@ -19,11 +19,11 @@ SêÂ£o 31 mêÂ³dulos e 188 têÂ³picos. Cada mêÂ³dulo tem explic
 
 ## O que mudou na ediêÂ§êÂ£o 2026
 
-- Formato novo (INEMA curso v2), com progresso, anotaêÂ§êÂµes e temas de leitura.
+- Formato novo (ARCKHÉ curso v2), com progresso, anotaêÂ§êÂµes e temas de leitura.
 - ConteêÂºdo atualizado: ESP32 core 3.x (`ledcAttach`), ROS 2 Lyrical/Jazzy, Gazebo, YOLO26, LeRobot com o braêÂ§o SO-101.
 - Todos os sketches de ESP32 compilados com `arduino-cli` + esp32 core 3.3.12.
 - Trilha 6 nova, para quem vai dar o curso em escola ou clube.
-- A versêÂ£o antiga continua em [/robot/v1/](https://inematds.github.io/robot/v1/).
+- A versêÂ£o antiga continua em [/robot/v1/](https://linnoff88-dev.github.io/arckhe-/v1/).
 
 ## Estrutura do repositêÂ³rio
 
@@ -44,17 +44,17 @@ Para conferir: `python3 scripts/validate.py pt|en|es` e `python3 scripts/compile
 
 ## English
 
-**Robotics from Zero to Expert, 2026 edition.** A free, open INEMA.CLUB course that goes from your first LED on an ESP32 to a robot arm that learns by demonstration. Six tracks (first steps, autonomous robot, vision and edge AI, ROS 2 and navigation, modern AI and the SO-101 arm, and a track for teachers), 31 modules, no fixed schedule. ê¢â â [inematds.github.io/robot/en/](https://inematds.github.io/robot/en/)
+**Robotics from Zero to Expert, 2026 edition.** A free, open ARCKHÉ AI course that goes from your first LED on an ESP32 to a robot arm that learns by demonstration. Six tracks (first steps, autonomous robot, vision and edge AI, ROS 2 and navigation, modern AI and the SO-101 arm, and a track for teachers), 31 modules, no fixed schedule. ê¢â â [linnoff88-dev.github.io/arckhe-/en/](https://linnoff88-dev.github.io/arckhe-/en/)
 
 ## EspaêÂ±ol
 
-**RobêÂ³tica de Cero a Experto, ediciêÂ³n 2026.** Curso abierto y gratuito de INEMA.CLUB: del primer LED en el ESP32 al brazo robêÂ³tico que aprende por demostraciêÂ³n. Seis rutas (primeros pasos, robot autêÂ³nomo, visiêÂ³n e IA embebida, ROS 2 y navegaciêÂ³n, IA moderna y el brazo SO-101, y una ruta para el docente), 31 mêÂ³dulos, sin carga horaria. ê¢â â [inematds.github.io/robot/es/](https://inematds.github.io/robot/es/)
+**RobêÂ³tica de Cero a Experto, ediciêÂ³n 2026.** Curso abierto y gratuito de ARCKHÉ AI: del primer LED en el ESP32 al brazo robêÂ³tico que aprende por demostraciêÂ³n. Seis rutas (primeros pasos, robot autêÂ³nomo, visiêÂ³n e IA embebida, ROS 2 y navegaciêÂ³n, IA moderna y el brazo SO-101, y una ruta para el docente), 31 mêÂ³dulos, sin carga horaria. ê¢â â [linnoff88-dev.github.io/arckhe-/es/](https://linnoff88-dev.github.io/arckhe-/es/)
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://www.inema.club/cursos/29-robotica-do-zero-ao-expert-do-primeiro-led-ao-robo-com-ia/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha deste curso](https://www.ARCKHÉ AI/cursos/29-robotica-do-zero-ao-expert-do-primeiro-led-ao-robo-com-ia/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
 
 ## LicenêÂ§a
 

@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 1.3 · ESP32: o primeiro programa | Robótica do Zero ao Expert</title>
 <meta content="Primeiro programa no ESP32: Arduino IDE 2.x e pacote esp32 3.x, primeiro upload, setup e loop, Serial Monitor e Plotter, botêo com debounce, leitura analógica e PWM com ledcAttach e ledcWrite." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -74,7 +74,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -91,7 +91,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -132,8 +132,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha1/modulo-1-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha1/modulo-1-3.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-3.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha1/modulo-1-3.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha1/modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-3.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-3.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-3.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha1/modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
 <nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -144,9 +144,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a aria-current="page" class="nav-trail text-emerald-400 bg-emerald-500/10" href="index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
@@ -156,21 +156,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Minha jornada" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Minha jornada</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Aparência" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Aparência" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Aparência</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Escuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sépia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Foco</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fonte</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Leitura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamanho</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Largura</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estreito</button><button data-inema-set-linewidth="68" type="button">Médio</button><button data-inema-set-linewidth="75" type="button">Largo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Entrelinha</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Confortável</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sépia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Foco</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fonte</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamanho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Largura</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button><button data-ARCKHÉ-set-linewidth="68" type="button">Médio</button><button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Entrelinha</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Confortável</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento roxo" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento âmbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -182,7 +182,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="1-3" data-inema-track="1" id="conteudo">
+<main data-ARCKHÉ-module="1-3" data-ARCKHÉ-track="1" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -204,8 +204,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">ESP32</div><div class="text-xs text-neutral-400">Hardware (ou Wokwi)</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progresso do módulo 1.3" class="inema-ring" data-inema-meter="modulo:1-3"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:1-3"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
+<div aria-label="Progresso do módulo 1.3" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:1-3"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:1-3"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> tópicos lidos · <span data-ARCKHÉ-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -213,32 +213,32 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice da página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice da página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">Neste módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. IDE 2.x e pacote esp32 3.x</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Placa, porta e upload</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. setup, loop e funções</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Serial Monitor</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Botêo e leitura analógica</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. PWM na API 3.x</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-1">1. IDE 2.x e pacote esp32 3.x</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Placa, porta e upload</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-3">3. setup, loop e funções</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Serial Monitor</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Botêo e leitura analógica</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-emerald-400" href="#topico-6">6. PWM na API 3.x</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Conteúdo detalhado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🧰 Arduino IDE 2.x e o pacote esp32 3.x</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t1-p1">A <strong class="text-emerald-400">Arduino IDE 2.x</strong> é o programa onde você escreve o código, compila e manda para a placa. Sozinha ela só conhece as placas Arduino; para o ESP32 você instala o <strong class="text-neutral-100">pacote "esp32" da Espressif</strong>, que hoje está na geraçêo <strong class="text-neutral-100">3.x</strong>. Essa versêo mudou várias funções, e é por isso que muito tutorial de 2022 ou 2023 dá erro de compilaçêo: ele foi escrito para a API 2.x.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t1-p1">A <strong class="text-emerald-400">Arduino IDE 2.x</strong> é o programa onde você escreve o código, compila e manda para a placa. Sozinha ela só conhece as placas Arduino; para o ESP32 você instala o <strong class="text-neutral-100">pacote "esp32" da Espressif</strong>, que hoje está na geraçêo <strong class="text-neutral-100">3.x</strong>. Essa versêo mudou várias funções, e é por isso que muito tutorial de 2022 ou 2023 dá erro de compilaçêo: ele foi escrito para a API 2.x.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-3-t1-p2"><strong>IDE</strong> (ambiente de desenvolvimento) é o editor com botões de compilar e enviar. <strong>Compilar</strong> é traduzir o seu texto em C++ para a linguagem de máquina do chip. Um <strong>pacote de placas</strong> (core) é o conjunto de ferramentas e bibliotecas que ensina a IDE a falar com uma família de chips. <strong>API</strong> é a lista de funções que você pode chamar, como <span class="font-mono text-xs">digitalWrite()</span>; quando ela muda, código antigo pode parar de compilar.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-3-t1-p2"><strong>IDE</strong> (ambiente de desenvolvimento) é o editor com botões de compilar e enviar. <strong>Compilar</strong> é traduzir o seu texto em C++ para a linguagem de máquina do chip. Um <strong>pacote de placas</strong> (core) é o conjunto de ferramentas e bibliotecas que ensina a IDE a falar com uma família de chips. <strong>API</strong> é a lista de funções que você pode chamar, como <span class="font-mono text-xs">digitalWrite()</span>; quando ela muda, código antigo pode parar de compilar.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-4">Instalaçêo passo a passo</h3>
 <div class="space-y-4 mb-6">
@@ -281,7 +281,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t1-p3">Saber a versêo do pacote poupa a pior frustraçêo do começo: copiar um código "que funcionava" e ver dez erros vermelhos. Com a regra "canal separado = API antiga", você corrige qualquer tutorial em um minuto.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t1-p3">Saber a versêo do pacote poupa a pior frustraçêo do começo: copiar um código "que funcionava" e ver dez erros vermelhos. Com a regra "canal separado = API antiga", você corrige qualquer tutorial em um minuto.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Gerenciador de placas</div><div class="text-xs text-neutral-400">onde se instala o pacote</div></div>
@@ -289,22 +289,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Versêo da API</div><div class="text-xs text-neutral-400">decide se o código compila</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Compilar</div><div class="text-xs text-neutral-400">texto → código de máquina</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🔌 Placa, porta e primeiro upload</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t2-p1">Para enviar um programa, a IDE precisa de duas informações: <strong class="text-neutral-100">qual placa</strong> (para compilar para o chip certo) e <strong class="text-neutral-100">qual porta</strong> (por onde mandar). Para o DevKit comum (WROOM-32), escolha <span class="font-mono text-xs">ESP32 Dev Module</span>; para placas com ESP32-S3, <span class="font-mono text-xs">ESP32S3 Dev Module</span> ou o nome exato da sua placa. A porta aparece quando você liga o cabo USB.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t2-p1">Para enviar um programa, a IDE precisa de duas informações: <strong class="text-neutral-100">qual placa</strong> (para compilar para o chip certo) e <strong class="text-neutral-100">qual porta</strong> (por onde mandar). Para o DevKit comum (WROOM-32), escolha <span class="font-mono text-xs">ESP32 Dev Module</span>; para placas com ESP32-S3, <span class="font-mono text-xs">ESP32S3 Dev Module</span> ou o nome exato da sua placa. A porta aparece quando você liga o cabo USB.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-3-t2-p2">A <strong>porta</strong> é o "endereço" do cabo no computador: COM3, COM4 no Windows; <span class="font-mono text-xs">/dev/ttyUSB0</span> ou <span class="font-mono text-xs">/dev/ttyACM0</span> no Linux; <span class="font-mono text-xs">/dev/cu.usbserial…</span> no macOS. Muitas placas têm um chip conversor USB-serial (CP2102 ou CH340) que pode precisar de <strong>driver</strong> no Windows. O <strong>botêo BOOT</strong> coloca o ESP32 no modo de receber programa; o <strong>EN</strong> (ou RST) reinicia a placa.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-3-t2-p2">A <strong>porta</strong> é o "endereço" do cabo no computador: COM3, COM4 no Windows; <span class="font-mono text-xs">/dev/ttyUSB0</span> ou <span class="font-mono text-xs">/dev/ttyACM0</span> no Linux; <span class="font-mono text-xs">/dev/cu.usbserial…</span> no macOS. Muitas placas têm um chip conversor USB-serial (CP2102 ou CH340) que pode precisar de <strong>driver</strong> no Windows. O <strong>botêo BOOT</strong> coloca o ESP32 no modo de receber programa; o <strong>EN</strong> (ou RST) reinicia a placa.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Caminho do upload: o sketch é compilado na IDE, viaja pelo cabo USB de dados até o conversor da placa, o ESP32 entra em modo de gravaçêo, recebe o programa e reinicia rodando o código; cada etapa tem a falha típica marcada embaixo." class="w-full h-auto" role="img" viewbox="0 0 640 260">
@@ -323,7 +323,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">Como ler:</strong> a fileira verde é o caminho do programa, da esquerda para a direita. Embaixo de cada etapa está a falha que mais aparece nela. Quando o upload der errado, leia a última mensagem da IDE e ache em qual caixa você está: isso já diz o que testar.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-3-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> mandar para a placa real o mesmo pisca-LED que você rodou no Wokwi no módulo 1.1 (o LED externo no GPIO 2 com 220 Ω, ou só o LED azul da placa, se ela tiver).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-3-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> mandar para a placa real o mesmo pisca-LED que você rodou no Wokwi no módulo 1.1 (o LED externo no GPIO 2 com 220 Ω, ou só o LED azul da placa, se ela tiver).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">pisca-led.ino</span></div>
 <pre><code><span class="c">// Primeiro upload na placa real (ESP32, pacote esp32 3.x)</span>
@@ -369,7 +369,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t2-p4">O primeiro upload é onde mais gente desiste, quase sempre por cabo ou porta. Com o mapa das quatro etapas, o erro fica previsível e a soluçêo leva minutos.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t2-p4">O primeiro upload é onde mais gente desiste, quase sempre por cabo ou porta. Com o mapa das quatro etapas, o erro fica previsível e a soluçêo leva minutos.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Porta COM/tty</div><div class="text-xs text-neutral-400">endereço do cabo</div></div>
@@ -377,19 +377,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Botêo BOOT</div><div class="text-xs text-neutral-400">modo de gravaçêo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Cabo de dados</div><div class="text-xs text-neutral-400">nêo só de carga</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🧱 setup, loop, variáveis e funções</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t3-p1">Todo sketch tem duas funções obrigatórias. <span class="font-mono text-xs">setup()</span> roda uma vez quando a placa liga: é onde você configura pinos e o Serial. <span class="font-mono text-xs">loop()</span> roda de novo assim que termina, para sempre: é o "pensar" do ciclo sentir-pensar-agir. Dentro delas você usa <strong class="text-emerald-400">variáveis</strong> para guardar valores, <strong class="text-emerald-400">if</strong> para decidir, <strong class="text-emerald-400">for</strong> para repetir e <strong class="text-emerald-400">funções</strong> próprias para dar nome a cada pedaço do comportamento.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t3-p1">Todo sketch tem duas funções obrigatórias. <span class="font-mono text-xs">setup()</span> roda uma vez quando a placa liga: é onde você configura pinos e o Serial. <span class="font-mono text-xs">loop()</span> roda de novo assim que termina, para sempre: é o "pensar" do ciclo sentir-pensar-agir. Dentro delas você usa <strong class="text-emerald-400">variáveis</strong> para guardar valores, <strong class="text-emerald-400">if</strong> para decidir, <strong class="text-emerald-400">for</strong> para repetir e <strong class="text-emerald-400">funções</strong> próprias para dar nome a cada pedaço do comportamento.</p>
 <figure class="fig mb-3">
 <svg aria-label="Fluxo de um sketch: ao ligar, as variáveis globais sêo criadas, setup roda uma vez e depois loop se repete para sempre, chamando funções suas como lerSensor, decidir e mover." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs><pattern height="32" id="m13-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern><marker id="m13-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"></path></marker>
@@ -417,7 +417,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-3-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> um semáforo de um LED só, escrito com funções e um <span class="font-mono text-xs">for</span>, para você ver como o loop fica legível. Rode no Wokwi com um LED no GPIO 2.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-3-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> um semáforo de um LED só, escrito com funções e um <span class="font-mono text-xs">for</span>, para você ver como o loop fica legível. Rode no Wokwi com um LED no GPIO 2.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">funcoes.ino</span></div>
 <pre><code><span class="c">// Variáveis, if, for e funções (ESP32, pacote esp32 3.x)</span>
@@ -454,7 +454,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <p class="text-xs text-neutral-400 mb-6"><strong class="text-emerald-400">Como verificar:</strong> o LED alterna entre 4 piscadas rápidas e 2 lentas, com uma pausa de 1 s entre os grupos; o Serial Monitor escreve "ciclo impar..." e "ciclo par..." alternados.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t3-p3">O rover do módulo 1.6 vai ter um loop de poucas linhas chamando <span class="font-mono text-xs">lerDistancia()</span>, <span class="font-mono text-xs">decidir()</span> e <span class="font-mono text-xs">mover()</span>. Código organizado assim é o que deixa você ajustar uma parte sem quebrar as outras.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t3-p3">O rover do módulo 1.6 vai ter um loop de poucas linhas chamando <span class="font-mono text-xs">lerDistancia()</span>, <span class="font-mono text-xs">decidir()</span> e <span class="font-mono text-xs">mover()</span>. Código organizado assim é o que deixa você ajustar uma parte sem quebrar as outras.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Tipo de variável</div><div class="text-xs text-neutral-400">int, float, bool</div></div>
@@ -462,24 +462,24 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">if / for</div><div class="text-xs text-neutral-400">decidir e repetir</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Funçêo</div><div class="text-xs text-neutral-400">um nome, uma tarefa</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">🔍 Serial Monitor para depurar</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t4-p1">Robô nêo tem tela. O <strong class="text-emerald-400">Serial Monitor</strong> é sua janela para dentro dele: o programa escreve com <span class="font-mono text-xs">Serial.print()</span> e você lê no computador. O <strong class="text-emerald-400">Serial Plotter</strong>, no mesmo menu Ferramentas, desenha os números como gráfico ao vivo, o que deixa ruído e tendências visíveis num relance. <strong class="text-neutral-100">Depurar</strong> é exatamente isso: imprimir o que o programa está pensando até achar onde ele pensa errado.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t4-p1">Robô nêo tem tela. O <strong class="text-emerald-400">Serial Monitor</strong> é sua janela para dentro dele: o programa escreve com <span class="font-mono text-xs">Serial.print()</span> e você lê no computador. O <strong class="text-emerald-400">Serial Plotter</strong>, no mesmo menu Ferramentas, desenha os números como gráfico ao vivo, o que deixa ruído e tendências visíveis num relance. <strong class="text-neutral-100">Depurar</strong> é exatamente isso: imprimir o que o programa está pensando até achar onde ele pensa errado.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-3-t4-p2"><strong>Baud rate</strong> é a velocidade da conversa serial, em bits por segundo. O número em <span class="font-mono text-xs">Serial.begin(115200)</span> tem que ser igual ao escolhido no canto do Serial Monitor; se for diferente, aparecem símbolos sem sentido. <span class="font-mono text-xs">print</span> escreve e continua na mesma linha; <span class="font-mono text-xs">println</span> escreve e pula linha.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-3-t4-p2"><strong>Baud rate</strong> é a velocidade da conversa serial, em bits por segundo. O número em <span class="font-mono text-xs">Serial.begin(115200)</span> tem que ser igual ao escolhido no canto do Serial Monitor; se for diferente, aparecem símbolos sem sentido. <span class="font-mono text-xs">print</span> escreve e continua na mesma linha; <span class="font-mono text-xs">println</span> escreve e pula linha.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-3-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> gerar duas curvas (uma onda e uma rampa) no formato que o Serial Plotter entende, <span class="font-mono text-xs">nome:valor</span> separados por vírgula, e uma mensagem de estado no Serial Monitor. Funciona no Wokwi sem ligar nada.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-3-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> gerar duas curvas (uma onda e uma rampa) no formato que o Serial Plotter entende, <span class="font-mono text-xs">nome:valor</span> separados por vírgula, e uma mensagem de estado no Serial Monitor. Funciona no Wokwi sem ligar nada.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">serial-plotter.ino</span></div>
 <pre><code><span class="c">// Serial Monitor e Serial Plotter (ESP32, pacote esp32 3.x)</span>
@@ -516,7 +516,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">Imprima nome e valor ("dist=23.4", nêo só "23.4") e uma mensagem em cada ramo do if para saber por onde o código passou. Evite milhares de linhas por segundo sem delay (a janela trava) e lembre que Monitor e Plotter nêo podem usar a porta ao mesmo tempo.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t4-p4">Quando o robô fizer algo inesperado, o serial é como você vai descobrir se o sensor leu errado, se a decisêo foi errada ou se o motor nêo obedeceu. Na Trilha 2 o mesmo hábito vira telemetria por Wi-Fi.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t4-p4">Quando o robô fizer algo inesperado, o serial é como você vai descobrir se o sensor leu errado, se a decisêo foi errada ou se o motor nêo obedeceu. Na Trilha 2 o mesmo hábito vira telemetria por Wi-Fi.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Baud rate</div><div class="text-xs text-neutral-400">115200 dos dois lados</div></div>
@@ -524,22 +524,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Serial Plotter</div><div class="text-xs text-neutral-400">gráfico ao vivo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">nome:valor</div><div class="text-xs text-neutral-400">legenda no gráfico</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🔘 Entradas: botêo e leitura analógica</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t5-p1">Até aqui a placa só "falou". Agora ela escuta. Um <strong class="text-emerald-400">botêo</strong> com <span class="font-mono text-xs">INPUT_PULLUP</span> (visto no módulo 1.2) é lido com <span class="font-mono text-xs">digitalRead()</span>; um <strong class="text-emerald-400">potenciômetro</strong> (resistor com botêo giratório) é lido com <span class="font-mono text-xs">analogRead()</span>, que devolve de 0 a 4095. Botões mecânicos têm um detalhe: o contato "quica" por alguns milissegundos e o programa pode contar vários apertos em um.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t5-p1">Até aqui a placa só "falou". Agora ela escuta. Um <strong class="text-emerald-400">botêo</strong> com <span class="font-mono text-xs">INPUT_PULLUP</span> (visto no módulo 1.2) é lido com <span class="font-mono text-xs">digitalRead()</span>; um <strong class="text-emerald-400">potenciômetro</strong> (resistor com botêo giratório) é lido com <span class="font-mono text-xs">analogRead()</span>, que devolve de 0 a 4095. Botões mecânicos têm um detalhe: o contato "quica" por alguns milissegundos e o programa pode contar vários apertos em um.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-3-t5-p2"><strong>Debounce</strong> é ignorar mudanças que duram menos que um tempo mínimo (uns 30 ms), para contar só apertos reais. <span class="font-mono text-xs">millis()</span> devolve quantos milissegundos se passaram desde que a placa ligou; comparar dois valores de <span class="font-mono text-xs">millis()</span> mede intervalos sem parar o programa. O <strong>potenciômetro</strong> tem três pernas: as das pontas vêo em 3,3 V e GND, a do meio entrega a tensêo variável.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-3-t5-p2"><strong>Debounce</strong> é ignorar mudanças que duram menos que um tempo mínimo (uns 30 ms), para contar só apertos reais. <span class="font-mono text-xs">millis()</span> devolve quantos milissegundos se passaram desde que a placa ligou; comparar dois valores de <span class="font-mono text-xs">millis()</span> mede intervalos sem parar o programa. O <strong>potenciômetro</strong> tem três pernas: as das pontas vêo em 3,3 V e GND, a do meio entrega a tensêo variável.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Ligaçêo das entradas: botêo entre o GPIO 4 e o GND usando pull-up interno; potenciômetro com as pontas em 3,3 volts e GND e o pino do meio no GPIO 34; LED com 220 ohms no GPIO 2 para mostrar o resultado." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -558,7 +558,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">Como ler:</strong> à esquerda, o botêo liga o GPIO 4 ao GND quando apertado (sem resistor externo: o pull-up está dentro do chip). À direita, o potenciômetro recebe 3,3 V (vermelho) e GND (ciano) nas pontas; a seta é o cursor do meio, que vai ao GPIO 34. Embaixo, o LED do GPIO 2 mostra o resultado. Nunca ligue o potenciômetro em 5 V: o GPIO 34 receberia mais de 3,3 V no fim do curso.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-3-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> contar apertos do botêo com debounce (cada aperto inverte o LED) e mostrar a posiçêo do potenciômetro em porcentagem. Monte igual à figura no Wokwi ("Pushbutton", "Potentiometer", "LED" e "Resistor").</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-3-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> contar apertos do botêo com debounce (cada aperto inverte o LED) e mostrar a posiçêo do potenciômetro em porcentagem. Monte igual à figura no Wokwi ("Pushbutton", "Potentiometer", "LED" e "Resistor").</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">botao-e-potenciometro.ino</span></div>
 <pre><code><span class="c">// Botêo com debounce + potenciômetro (ESP32, pacote esp32 3.x)</span>
@@ -611,7 +611,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t5-p4">É a mesma leitura que você fará com sensores de verdade no módulo 1.4: digital para o sensor IR de obstáculo, analógica para o sensor de linha. E o truque do <span class="font-mono text-xs">millis()</span> no lugar do <span class="font-mono text-xs">delay()</span> volta, em grande, no último tópico de sensores.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t5-p4">É a mesma leitura que você fará com sensores de verdade no módulo 1.4: digital para o sensor IR de obstáculo, analógica para o sensor de linha. E o truque do <span class="font-mono text-xs">millis()</span> no lugar do <span class="font-mono text-xs">delay()</span> volta, em grande, no último tópico de sensores.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">INPUT_PULLUP</div><div class="text-xs text-neutral-400">botêo sem resistor externo</div></div>
@@ -619,22 +619,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Debounce</div><div class="text-xs text-neutral-400">ignorar o quique</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">map()</div><div class="text-xs text-neutral-400">converte faixas</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">🎚️ PWM na API 3.x: brilho e som</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t6-p1">Um pino digital só sabe dar 0 ou 3,3 V. Para um LED ter meio brilho, o truque é ligar e desligar muito rápido: se ele fica ligado metade do tempo, o olho vê metade do brilho. Isso é <strong class="text-emerald-400">PWM</strong> (modulaçêo por largura de pulso). No ESP32 quem gera o PWM é o periférico LEDC, e na API 3.x bastam duas funções: <span class="font-mono text-xs">ledcAttach(pino, frequência, bits)</span> e <span class="font-mono text-xs">ledcWrite(pino, valor)</span>. Para som, <span class="font-mono text-xs">ledcWriteTone(pino, frequência)</span> muda a frequência e mantém o pulso pela metade.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t6-p1">Um pino digital só sabe dar 0 ou 3,3 V. Para um LED ter meio brilho, o truque é ligar e desligar muito rápido: se ele fica ligado metade do tempo, o olho vê metade do brilho. Isso é <strong class="text-emerald-400">PWM</strong> (modulaçêo por largura de pulso). No ESP32 quem gera o PWM é o periférico LEDC, e na API 3.x bastam duas funções: <span class="font-mono text-xs">ledcAttach(pino, frequência, bits)</span> e <span class="font-mono text-xs">ledcWrite(pino, valor)</span>. Para som, <span class="font-mono text-xs">ledcWriteTone(pino, frequência)</span> muda a frequência e mantém o pulso pela metade.</p>
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-emerald-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m1-3-t6-p2"><strong>Ciclo de trabalho</strong> (duty cycle) é a porcentagem do tempo em que o sinal fica ligado. <strong>Frequência</strong> é quantas vezes por segundo o ciclo se repete (Hz). <strong>Resoluçêo</strong> é em quantos degraus você divide o ciclo: com 8 bits, de 0 a 255; com 10 bits, de 0 a 1023. Um <strong>buzzer passivo</strong> só toca se receber uma frequência; o ativo apita sozinho quando ligado.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m1-3-t6-p2"><strong>Ciclo de trabalho</strong> (duty cycle) é a porcentagem do tempo em que o sinal fica ligado. <strong>Frequência</strong> é quantas vezes por segundo o ciclo se repete (Hz). <strong>Resoluçêo</strong> é em quantos degraus você divide o ciclo: com 8 bits, de 0 a 255; com 10 bits, de 0 a 1023. Um <strong>buzzer passivo</strong> só toca se receber uma frequência; o ativo apita sozinho quando ligado.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Três sinais PWM com a mesma frequência: com 25 por cento de ciclo de trabalho o LED fica fraco, com 50 por cento médio e com 75 por cento forte; em 8 bits isso corresponde a ledcWrite com 64, 128 e 191." class="w-full h-auto" role="img" viewbox="0 0 640 290">
@@ -649,7 +649,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">Como ler:</strong> as três linhas têm o mesmo ritmo (frequência); muda só quanto tempo cada pulso fica no alto. À direita, o brilho que o olho percebe e o valor de <span class="font-mono">ledcWrite</span> em 8 bits (255 = 100%). No módulo 1.5, o mesmo número vai virar velocidade de motor.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m1-3-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> o potenciômetro do tópico 5 controla o brilho do LED do GPIO 2, e o botêo toca uma escala curta num buzzer passivo no GPIO 25. No Wokwi, use a peça "Buzzer" (ela é passiva).</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m1-3-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> o potenciômetro do tópico 5 controla o brilho do LED do GPIO 2, e o botêo toca uma escala curta num buzzer passivo no GPIO 25. No Wokwi, use a peça "Buzzer" (ela é passiva).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">pwm-brilho-e-som.ino</span></div>
 <pre><code><span class="c">// PWM na API 3.x: brilho pelo potenciômetro e som no buzzer (ESP32)</span>
@@ -706,7 +706,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">LED: acima de 1 kHz (5 kHz é um bom padrêo) para nêo piscar em câmera. Motor DC: entre 1 e 20 kHz, conforme o driver. Servo: 50 Hz, mas use a biblioteca ESP32Servo no módulo 1.5. Quanto maior a frequência, menor a resoluçêo máxima disponível; 8 a 10 bits sobram para robôs.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m1-3-t6-p4">O PWM é como o ESP32 controla a velocidade dos motores através da ponte H no módulo 1.5 e o ângulo dos servos. A buzina do rover, nos próximos passos do módulo 1.6, é o mesmo <span class="font-mono text-xs">ledcWriteTone</span> deste exemplo.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m1-3-t6-p4">O PWM é como o ESP32 controla a velocidade dos motores através da ponte H no módulo 1.5 e o ângulo dos servos. A buzina do rover, nos próximos passos do módulo 1.6, é o mesmo <span class="font-mono text-xs">ledcWriteTone</span> deste exemplo.</p>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Ciclo de trabalho</div><div class="text-xs text-neutral-400">% do tempo ligado</div></div>
@@ -714,8 +714,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">Resoluçêo em bits</div><div class="text-xs text-neutral-400">8 bits = 0 a 255</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-emerald-400 font-semibold text-sm">ledcWriteTone</div><div class="text-xs text-neutral-400">nota no buzzer</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -754,7 +754,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -775,15 +775,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

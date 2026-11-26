@@ -4,27 +4,27 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="robot" name="inema-course"/>
+<meta content="robot" name="ARCKHÉ-course"/>
 <title>Módulo 6.1 · Cómo impartir este curso | Robótica de cero a experto</title>
 <meta content="Guía para profesores: recorridos según el perfil del grupo, formatos para las sesiones, kits por grupo, plan de sesión listo, laboratorio seguro, rúbrica, bitácora, competencias, BNCC de Computación y cómo acompañar a los estudiantes mediante Mi recorrido." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
-  var html = document.documentElement, DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+  var html = document.documentElement, DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
   function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; } var p = clone(DEF);
-  try { var raw = localStorage.getItem('inema.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; } } catch (e) { p = clone(DEF); }
-  var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-  var t = THEMES[p.theme] || THEMES['inema-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+  try { var raw = localStorage.getItem('ARCKHÉ.prefs'); if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } } else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; } } catch (e) { p = clone(DEF); }
+  var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+  var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark']; if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
   if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme'); html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
   html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
-  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+  var s = html.style, scale = (+p.fontScale || 100); s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%'); s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
   s.setProperty('--font-body', p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif'));
   var ACC = { emerald: [152, 76, 45], blue: [217, 91, 60], purple: [258, 90, 66], amber: [38, 92, 50], teal: [174, 72, 41], rose: [350, 89, 60] }, a = ACC[p.accent] || ACC.emerald;
   s.setProperty('--accent-h', a[0] + ''); s.setProperty('--accent-s', a[1] + '%'); s.setProperty('--accent-l', a[2] + '%'); s.setProperty('--accent', 'hsl(' + a[0] + ' ' + a[1] + '% ' + a[2] + '%)');
 } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch (e) {} } })();
 </script>
 <!-- 2) MANIFESTO (verbatim de _shared/manifest.json — Erro #28) -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "robot",
   "tracks": [
@@ -253,7 +253,7 @@
   ]
 }
 </script>
-<!-- 3) Tailwind + config (tokens INEMA 2026) -->
+<!-- 3) Tailwind + config (tokens ARCKHÉ 2026) -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
@@ -270,7 +270,7 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
 .dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .inema-ring__value { z-index: 1; }
+html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
@@ -311,8 +311,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/robot/curso/trilha6/modulo-6-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/robot/en/curso/trilha6/modulo-6-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha6/modulo-6-1.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/robot/curso/trilha6/modulo-6-1.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/robot/es/curso/trilha6/modulo-6-1.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha6/modulo-6-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-6-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha6/modulo-6-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha6/modulo-6-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha6/modulo-6-1.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha6/modulo-6-1.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha6/modulo-6-1.html" rel="canonical"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha6/modulo-6-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha6/modulo-6-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-6-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T6 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -323,9 +323,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <span aria-hidden="true" class="text-xl sm:text-2xl">🦾</span><span class="font-sora font-bold text-lg hidden sm:inline">Robótica</span>
 </a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="text-neutral-500 hidden sm:inline">-</span>
-<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="text-amber-700 dark:text-slate-300 hover:underline text-sm font-semibold hidden sm:inline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </div>
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeros pasos</span></a>
@@ -335,21 +335,21 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a aria-current="page" class="nav-trail text-rose-400 bg-rose-500/10" href="index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Docente</span></a>
 <span aria-hidden="true" class="w-px h-6 bg-dark-600 mx-1 hidden sm:inline-block"></span>
-<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" type="button">
+<button aria-label="Mi recorrido" class="inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">◷</span><span class="hidden md:inline">Mi recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-expanded="false" aria-label="Apariencia" class="inema-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#inema-appearance-panel" type="button">
+<button aria-expanded="false" aria-label="Apariencia" class="ARCKHÉ-appearance-trigger inline-flex items-center gap-1.5 px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#ARCKHÉ-appearance-panel" type="button">
 <span aria-hidden="true">◑</span><span class="hidden md:inline">Apariencia</span>
 </button>
-<div class="inema-appearance-pop right-0" data-inema-appearance="" id="inema-appearance-panel">
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tema</span><div class="inema-segment"><button data-inema-set-theme="inema-dark" type="button">Oscuro</button><button data-inema-set-theme="claro" type="button">Claro</button><button data-inema-set-theme="sepia" type="button">Sepia</button></div><div class="inema-segment"><button data-inema-set-theme="foco" type="button">Enfoque</button><button data-inema-set-theme="contraste" type="button">Alto contraste</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Fuente</span><div class="inema-segment"><button data-inema-set-font="inter" type="button">Inter</button><button data-inema-set-font="system" type="button">Sistema</button><button data-inema-set-font="leitura" type="button">Lectura</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Tamaño</span><div class="inema-segment"><button data-inema-set-fontscale="100" type="button">A</button><button data-inema-set-fontscale="112" type="button">A+</button><button data-inema-set-fontscale="125" type="button">A++</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Ancho</span><div class="inema-segment"><button data-inema-set-linewidth="60" type="button">Estrecho</button><button data-inema-set-linewidth="68" type="button">Mediano</button><button data-inema-set-linewidth="75" type="button">Ancho</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Interlineado</span><div class="inema-segment"><button data-inema-set-leading="1.45" type="button">Compacto</button><button data-inema-set-leading="1.7" type="button">Cómodo</button></div></div>
-<div class="inema-pref-group"><span class="inema-pref-group__label">Acento</span><div class="inema-accent-grid"><button aria-label="Acento esmeralda" data-inema-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-inema-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-inema-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-inema-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-inema-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-inema-set-accent="rose" type="button"></button></div></div>
+<div class="ARCKHÉ-appearance-pop right-0" data-ARCKHÉ-appearance="" id="ARCKHÉ-appearance-panel">
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tema</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button><button data-ARCKHÉ-set-theme="claro" type="button">Claro</button><button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button></div><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button><button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Fuente</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-font="inter" type="button">Inter</button><button data-ARCKHÉ-set-font="system" type="button">Sistema</button><button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Tamaño</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-fontscale="100" type="button">A</button><button data-ARCKHÉ-set-fontscale="112" type="button">A+</button><button data-ARCKHÉ-set-fontscale="125" type="button">A++</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Ancho</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button><button data-ARCKHÉ-set-linewidth="68" type="button">Mediano</button><button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Interlineado</span><div class="ARCKHÉ-segment"><button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button><button data-ARCKHÉ-set-leading="1.7" type="button">Cómodo</button></div></div>
+<div class="ARCKHÉ-pref-group"><span class="ARCKHÉ-pref-group__label">Acento</span><div class="ARCKHÉ-accent-grid"><button aria-label="Acento esmeralda" data-ARCKHÉ-set-accent="emerald" type="button"></button><button aria-label="Acento azul" data-ARCKHÉ-set-accent="blue" type="button"></button><button aria-label="Acento morado" data-ARCKHÉ-set-accent="purple" type="button"></button><button aria-label="Acento ámbar" data-ARCKHÉ-set-accent="amber" type="button"></button><button aria-label="Acento teal" data-ARCKHÉ-set-accent="teal" type="button"></button><button aria-label="Acento rosa" data-ARCKHÉ-set-accent="rose" type="button"></button></div></div>
 </div>
 </div>
 <!-- i18n:seletor -->
@@ -361,7 +361,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 </nav>
-<main data-inema-module="6-1" data-inema-track="6" id="conteudo">
+<main data-ARCKHÉ-module="6-1" data-ARCKHÉ-track="6" id="conteudo">
 <!-- BREADCRUMB -->
 <nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
@@ -383,8 +383,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-rose-400">Modelos</div><div class="text-xs text-neutral-400">Listos para copiar</div></div>
 </div>
 <div class="flex items-center gap-3 mt-8">
-<div aria-label="Progreso del módulo 6.1" class="inema-ring" data-inema-meter="modulo:6-1"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:6-1"><strong data-inema-meter-frac="">0 de 0</strong> temas leídos · <span data-inema-section-counter="">Sección 1 de 8</span></div>
+<div aria-label="Progreso del módulo 6.1" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:6-1"><span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-meter-label" data-ARCKHÉ-meter="modulo:6-1"><strong data-ARCKHÉ-meter-frac="">0 de 0</strong> temas leídos · <span data-ARCKHÉ-section-counter="">Sección 1 de 8</span></div>
 </div>
 </div>
 </header>
@@ -392,34 +392,34 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="lg:flex lg:gap-10">
 <!-- TOC sticky + scrollspy -->
 <aside class="hidden lg:block lg:w-56 flex-shrink-0">
-<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-inema-toc="">
+<nav aria-label="Índice de la página" class="sticky top-20 self-start" data-ARCKHÉ-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">En este módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-1">1. Perfiles y recorridos</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-2">2. Formatos de encuentros</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-3">3. Kits y presupuesto</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-4">4. Plan del encuentro</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-5">5. Laboratorio seguro</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-6">6. Evaluación mediante proyectos</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-7">7. Inclusión y roles</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-8">8. Competencias y recorrido</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-1">1. Perfiles y recorridos</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-2">2. Formatos de encuentros</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-3">3. Kits y presupuesto</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-4">4. Plan del encuentro</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-5">5. Laboratorio seguro</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-6">6. Evaluación mediante proyectos</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-7">7. Inclusión y roles</a></li>
+<li><a class="ARCKHÉ-toc-link block py-1 text-neutral-400 hover:text-rose-400" href="#topico-8">8. Competencias y recorrido</a></li>
 </ol>
 </nav>
 </aside>
-<article class="inema-prose flex-1 min-w-0">
+<article class="ARCKHÉ-prose flex-1 min-w-0">
 <h2 class="text-2xl font-bold mb-8">Contenido detallado</h2>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-1" id="topico-1" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold pt-1">🧭 Perfiles de grupo y recorridos según las necesidades</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t1-p1">Este curso no tiene un orden obligatorio ni una carga horaria. Tiene <strong class="text-neutral-100">cinco rutas que suben de nivel</strong>, cada una termina con un robot que funciona, y tú eliges el tramo que se ajusta a tu grupo. La pregunta correcta no es "¿por dónde empieza el curso?", sino <strong class="text-rose-400">"¿qué sabe ya este grupo y qué robot puede terminar?"</strong>. Un grupo de secundaria que nunca ha visto una resistencia empieza en la Ruta 1. Un grupo de ingeniería que ya programa Arduino puede ir directamente a visión computacional o a ROS 2.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t1-p1">Este curso no tiene un orden obligatorio ni una carga horaria. Tiene <strong class="text-neutral-100">cinco rutas que suben de nivel</strong>, cada una termina con un robot que funciona, y tú eliges el tramo que se ajusta a tu grupo. La pregunta correcta no es "¿por dónde empieza el curso?", sino <strong class="text-rose-400">"¿qué sabe ya este grupo y qué robot puede terminar?"</strong>. Un grupo de secundaria que nunca ha visto una resistencia empieza en la Ruta 1. Un grupo de ingeniería que ya programa Arduino puede ir directamente a visión computacional o a ROS 2.</p>
 <div class="bg-dark-800 border border-rose-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-rose-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m6-1-t1-p2"><strong>Un recorrido</strong> es la selección de rutas y módulos que hace un grupo, en el orden que tiene sentido para él. <strong>Ruta</strong> es un bloque del curso con seis módulos y un proyecto al final (T1 a T5). <strong>Módulo</strong> es una página con seis temas; cada tema tiene un botón para marcarlo como leído, lo que permite hacer seguimiento del progreso (tema 8).</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m6-1-t1-p2"><strong>Un recorrido</strong> es la selección de rutas y módulos que hace un grupo, en el orden que tiene sentido para él. <strong>Ruta</strong> es un bloque del curso con seis módulos y un proyecto al final (T1 a T5). <strong>Módulo</strong> es una página con seis temas; cada tema tiene un botón para marcarlo como leído, lo que permite hacer seguimiento del progreso (tema 8).</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Mapa de recorridos: la escuela primaria o secundaria empieza por la Ruta 1 y sigue con el seguidor de línea de la Ruta 2; el curso técnico hace T1, T2 y T3; la universidad empieza por T2 o T3 y llega hasta T4 y T5; el espacio maker comienza en T1 y hace demostraciones de T3 y T5; el club de robótica recorre T1 y T2 y apunta a las competencias." class="w-full h-auto" role="img" viewbox="0 0 640 360">
@@ -460,7 +460,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">Antes de elegir el recorrido, hazle al grupo tres preguntas rápidas: "¿alguien ya ha programado?", "¿alguien ya ha conectado un LED a una placa?", "¿alguien ya ha usado Linux?". Las respuestas indican si empiezas en T1, T2 o T3, y quién puede apoyar a quién.</p>
 </div>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t1-p3">El mayor riesgo de un curso de robótica es que el grupo se quede atascado a mitad de un proyecto demasiado grande para lo que sabe. Elegir el recorrido según el perfil garantiza que todos terminen un robot funcionando, y eso sostiene la motivación para el siguiente.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t1-p3">El mayor riesgo de un curso de robótica es que el grupo se quede atascado a mitad de un proyecto demasiado grande para lo que sabe. Elegir el recorrido según el perfil garantiza que todos terminen un robot funcionando, y eso sostiene la motivación para el siguiente.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Un recorrido</div><div class="text-xs text-neutral-400">recorte de las rutas del grupo</div></div>
@@ -468,19 +468,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Proyecto ancla</div><div class="text-xs text-neutral-400">el robot que cierra el recorrido</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Según lo que necesitas</div><div class="text-xs text-neutral-400">sin orden ni carga fija</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-2" id="topico-2" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold pt-1">🗓️ Formatos: del taller al club continuo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t2-p1">En vez de horas de clase, piensa en <strong class="text-rose-400">sesiones</strong>: cada sesión es una clase con principio, desarrollo y cierre, en la que el grupo se va con algo funcionando. Un grupo que avanza rápido completa un módulo por sesión; un grupo principiante puede necesitar dos o tres sesiones para el mismo módulo. Por eso el curso no fija la duración: cuentas las sesiones y ajustas el ritmo según cómo avance el grupo.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t2-p1">En vez de horas de clase, piensa en <strong class="text-rose-400">sesiones</strong>: cada sesión es una clase con principio, desarrollo y cierre, en la que el grupo se va con algo funcionando. Un grupo que avanza rápido completa un módulo por sesión; un grupo principiante puede necesitar dos o tres sesiones para el mismo módulo. Por eso el curso no fija la duración: cuentas las sesiones y ajustas el ritmo según cómo avance el grupo.</p>
 <figure class="fig mb-3">
 <svg aria-label="Matriz de formatos por ruta: un taller de un día cubre parte de la Ruta 1; un proyecto bimestral cubre la T1 completa o la T2; una asignatura semestral cubre T1 y T2 o T2 y T3; un club continuo puede cubrir todas las rutas, de T1 a T5." class="w-full h-auto" role="img" viewbox="0 0 640 330">
 <defs>
@@ -524,7 +524,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">En cualquier formato más largo que el taller, deja una sesión cada cuatro o cinco sin contenido nuevo: sirve para que quienes se atrasaron alcancen al grupo y para que quienes avanzaron hagan el desafío extra. Así evitas que el grupo que va más lento se rinda.</p>
 </div>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t2-p2">El mismo contenido cabe en calendarios muy distintos. Contar sesiones, en vez de prometer una cantidad de horas, hace que el plan sea realista: sabes cuántas sesiones tienes y decides hasta dónde llegará el grupo, sin cortar el proyecto a la mitad.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t2-p2">El mismo contenido cabe en calendarios muy distintos. Contar sesiones, en vez de prometer una cantidad de horas, hace que el plan sea realista: sabes cuántas sesiones tienes y decides hasta dónde llegará el grupo, sin cortar el proyecto a la mitad.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Sesión</div><div class="text-xs text-neutral-400">clase que se completa por sí sola</div></div>
@@ -532,19 +532,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Sesión de margen</div><div class="text-xs text-neutral-400">alcanzar al grupo o ir más allá</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Monitor</div><div class="text-xs text-neutral-400">estudiante con experiencia que ayuda</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-3" id="topico-3" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold pt-1">🧰 Kits por grupo, presupuesto y dónde comprar</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t3-p1">La unidad de compra es el <strong class="text-rose-400">grupo de 3 a 4 estudiantes</strong>, no cada estudiante. Con menos personas, el costo se multiplica; con más, algunos se quedan mirando. Compra una ruta a la vez, a medida que el grupo avanza: el kit de T1 es económico y sirve de base para T2; a partir de T3 (Raspberry Pi 5, cámara, LiDAR, brazo), el costo aumenta y conviene compartir el equipo entre grupos o entre cursos.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t3-p1">La unidad de compra es el <strong class="text-rose-400">grupo de 3 a 4 estudiantes</strong>, no cada estudiante. Con menos personas, el costo se multiplica; con más, algunos se quedan mirando. Compra una ruta a la vez, a medida que el grupo avanza: el kit de T1 es económico y sirve de base para T2; a partir de T3 (Raspberry Pi 5, cámara, LiDAR, brazo), el costo aumenta y conviene compartir el equipo entre grupos o entre cursos.</p>
 <div class="overflow-x-auto mb-3 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left" style="min-width:600px">
 <thead class="bg-dark-700 text-neutral-200"><tr><th class="p-3 font-semibold">Ruta</th><th class="p-3 font-semibold">Por grupo (3–4 estudiantes)</th><th class="p-3 font-semibold">Rango por grupo</th><th class="p-3 font-semibold">Sin kit</th></tr></thead>
@@ -587,7 +587,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-neutral-300 text-sm">Los kits no son consumibles (excepto los LED y los jumpers). Al terminar cada proyecto, pide al grupo que desarme todo, revise la lista de la tapa y devuelva la caja completa. Así, el mismo lote sirve para varios grupos y el presupuesto se destina solo a reposiciones.</p>
 </div>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t3-p2">Comprar mal es la forma más cara de empezar: piezas que no sirven, kits incompletos el día de la clase y placas diferentes que requieren tutoriales distintos. Un kit por grupo, estandarizado y revisado, te permite enseñar en lugar de buscar jumpers.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t3-p2">Comprar mal es la forma más cara de empezar: piezas que no sirven, kits incompletos el día de la clase y placas diferentes que requieren tutoriales distintos. Un kit por grupo, estandarizado y revisado, te permite enseñar en lugar de buscar jumpers.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Kit por grupo</div><div class="text-xs text-neutral-400">3 a 4 estudiantes por caja</div></div>
@@ -595,19 +595,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Estandarizar</div><div class="text-xs text-neutral-400">la misma placa para todos</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Rotación</div><div class="text-xs text-neutral-400">el kit sirve para varios grupos</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-4" id="topico-4" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold pt-1">📋 Plan de clase modelo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t4-p1">Todas las clases pueden seguir las mismas cinco etapas: <strong class="text-neutral-100">apertura</strong> (el problema del día), <strong class="text-neutral-100">demostración</strong> (muestras cómo funciona), <strong class="text-rose-400">manos a la obra</strong> (los grupos montan y programan), <strong class="text-neutral-100">desafío</strong> (una variante para quienes terminaron) y <strong class="text-neutral-100">registro</strong> (el diario de trabajo). El grupo aprende el ritmo y empieza a organizarse por su cuenta. La etapa más larga siempre es manos a la obra; las demás son breves.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t4-p1">Todas las clases pueden seguir las mismas cinco etapas: <strong class="text-neutral-100">apertura</strong> (el problema del día), <strong class="text-neutral-100">demostración</strong> (muestras cómo funciona), <strong class="text-rose-400">manos a la obra</strong> (los grupos montan y programan), <strong class="text-neutral-100">desafío</strong> (una variante para quienes terminaron) y <strong class="text-neutral-100">registro</strong> (el diario de trabajo). El grupo aprende el ritmo y empieza a organizarse por su cuenta. La etapa más larga siempre es manos a la obra; las demás son breves.</p>
 <figure class="fig mb-3">
 <svg aria-label="Secuencia del encuentro en cinco etapas: apertura y demostración breves, práctica durante la mayor parte del tiempo, desafío para quienes terminan y registro en la bitácora al final." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <defs>
@@ -638,7 +638,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Prepara lo que tarda</h4><p class="text-neutral-300 text-sm">Deja listas las instalaciones (Arduino IDE, paquete esp32, bibliotecas de Python) y las descargas grandes con anticipación. Instalar durante la clase consume todo el tiempo de manos a la obra.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Revisa los kits</h4><p class="text-neutral-300 text-sm">Abre cada caja, prueba una placa por kit y separa piezas de repuesto en tu mesa.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m6-1-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> tener una plantilla en blanco para planificar cualquier clase. Cópiala, pégala en tu editor de texto y completa los campos entre los signos menor que y mayor que.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m6-1-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> tener una plantilla en blanco para planificar cualquier clase. Cópiala, pégala en tu editor de texto y completa los campos entre los signos menor que y mayor que.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">plan-de-clase.txt</span></div>
 <pre><code>PLAN DE SESIÓN · Robótica del inicio al nivel experto
@@ -680,7 +680,7 @@ Material por grupo: &lt;lista&gt;</code></pre>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Ejemplo 1 · Ruta 1: hacer parpadear un LED y leer el HC-SR04</h3>
 <div class="bg-dark-800 border border-rose-500/30 rounded-xl p-4 mb-4">
 <p class="text-sm text-rose-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m6-1-t4-p3">O <strong>HC-SR04</strong> es el sensor de distancia ultrasónico: emite un sonido agudo que nadie oye y mide cuánto tarda en regresar el eco. Funciona con 5 V, mientras que el ESP32 funciona con 3,3 V; por eso, el pin de respuesta (Echo) pasa por un <strong>divisor de tensión</strong>, dos resistencias que reducen los 5 V a un nivel seguro. Wokwi <strong>Wokwi</strong> es el simulador gratuito en el navegador donde puedes armar todo esto sin un kit.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m6-1-t4-p3">O <strong>HC-SR04</strong> es el sensor de distancia ultrasónico: emite un sonido agudo que nadie oye y mide cuánto tarda en regresar el eco. Funciona con 5 V, mientras que el ESP32 funciona con 3,3 V; por eso, el pin de respuesta (Echo) pasa por un <strong>divisor de tensión</strong>, dos resistencias que reducen los 5 V a un nivel seguro. Wokwi <strong>Wokwi</strong> es el simulador gratuito en el navegador donde puedes armar todo esto sin un kit.</p>
 </div>
 <div class="code-box mb-6">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">clase-t1-led-y-distancia.txt</span></div>
@@ -718,7 +718,7 @@ desconecta el USB antes de cambiar los cables.</code></pre>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Ejemplo 2 · Ruta 3: detectar objetos con YOLO26</h3>
 <div class="bg-dark-800 border border-rose-500/30 rounded-xl p-4 mb-4">
 <p class="text-sm text-rose-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m6-1-t4-p4"><strong>YOLO26</strong> es la versión actual del detector de objetos de Ultralytics: recibe una imagen y devuelve cuadros alrededor de lo que reconoció (persona, botella, celular), cada uno con una <strong>confianza</strong> de 0 a 1. <strong>NCNN</strong> es un formato que hace que el modelo funcione más rápido en la CPU de Raspberry Pi 5. <strong>Falso positivo</strong> es cuando el modelo «ve» algo que no está ahí.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m6-1-t4-p4"><strong>YOLO26</strong> es la versión actual del detector de objetos de Ultralytics: recibe una imagen y devuelve cuadros alrededor de lo que reconoció (persona, botella, celular), cada uno con una <strong>confianza</strong> de 0 a 1. <strong>NCNN</strong> es un formato que hace que el modelo funcione más rápido en la CPU de Raspberry Pi 5. <strong>Falso positivo</strong> es cuando el modelo «ve» algo que no está ahí.</p>
 </div>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">encuentro-t3-yolo26.txt</span></div>
@@ -758,7 +758,7 @@ no conectar ni desconectar la cámara con el Pi energizado.</code></pre>
 </div>
 <p class="text-xs text-neutral-400 mb-6"><strong class="text-rose-400">Cómo verificar:</strong> al final, cada grupo sabe mencionar una condición en la que el detector funciona bien y otra en la que falla. Esa conclusión alimenta el proyecto 3.6, en el que el robot sigue un objeto. Guía oficial de Pi: docs.ultralytics.com/guides/raspberry-pi.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t4-p5">Un guion fijo ahorra tiempo de planificación y da previsibilidad al grupo, que llega sabiendo qué esperar. Además, protege la etapa que más enseña, las manos a la obra, para que no se la lleve una explicación demasiado larga.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t4-p5">Un guion fijo ahorra tiempo de planificación y da previsibilidad al grupo, que llega sabiendo qué esperar. Además, protege la etapa que más enseña, las manos a la obra, para que no se la lleve una explicación demasiado larga.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Meta del día</div><div class="text-xs text-neutral-400">algo que se vea funcionar</div></div>
@@ -766,22 +766,22 @@ no conectar ni desconectar la cámara con el Pi energizado.</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Manos a la obra</div><div class="text-xs text-neutral-400">la etapa más larga</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Desafío</div><div class="text-xs text-neutral-400">para quienes terminaron</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-5" id="topico-5" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold pt-1">🦺 Laboratorio seguro: baterías, soldadura y brazo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t5-p1">Los riesgos reales de un laboratorio escolar de robótica son pocos y conocidos: <strong class="text-neutral-100">batería de litio</strong> (fuego), <strong class="text-neutral-100">cautín</strong> (quemaduras y humo), <strong class="text-neutral-100">cúter</strong> (cortes), <strong class="text-neutral-100">motor y brazo</strong> (atrapamiento de dedos). Organiza el salón por zonas y acuerda las reglas en la primera sesión, antes de abrir cualquier kit.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t5-p1">Los riesgos reales de un laboratorio escolar de robótica son pocos y conocidos: <strong class="text-neutral-100">batería de litio</strong> (fuego), <strong class="text-neutral-100">cautín</strong> (quemaduras y humo), <strong class="text-neutral-100">cúter</strong> (cortes), <strong class="text-neutral-100">motor y brazo</strong> (atrapamiento de dedos). Organiza el salón por zonas y acuerda las reglas en la primera sesión, antes de abrir cualquier kit.</p>
 <div class="bg-dark-800 border border-rose-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-rose-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m6-1-t5-p2"><strong>LiPo</strong> (polímero de litio) es la batería ligera y potente de drones y robots; si se perfora, se hincha o se carga de forma incorrecta, puede incendiarse. <strong>18650</strong> es una batería de litio cilíndrica. <strong>BMS</strong> es la plaquita que protege la batería de litio contra la sobrecarga, la descarga excesiva y los cortocircuitos. <strong>NiMH</strong> son las pilas AA recargables comunes, mucho más seguras para empezar.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m6-1-t5-p2"><strong>LiPo</strong> (polímero de litio) es la batería ligera y potente de drones y robots; si se perfora, se hincha o se carga de forma incorrecta, puede incendiarse. <strong>18650</strong> es una batería de litio cilíndrica. <strong>BMS</strong> es la plaquita que protege la batería de litio contra la sobrecarga, la descarga excesiva y los cortocircuitos. <strong>NiMH</strong> son las pilas AA recargables comunes, mucho más seguras para empezar.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Plano de un laboratorio dividido en cuatro zonas: mesas de los grupos en el centro; estación de soldadura junto a la ventana, con ventilación; estación de carga de baterías de litio sobre una superficie no inflamable y a la vista del profesor; área de prueba del brazo robótico delimitada en el piso, con parada de emergencia." class="w-full h-auto" role="img" viewbox="0 0 640 320">
@@ -852,7 +852,7 @@ no conectar ni desconectar la cámara con el Pi energizado.</code></pre>
 <p class="text-neutral-300 text-sm">En T1 y T2, 4 pilas AA NiMH proporcionan la energía necesaria para el rover sin el riesgo de incendio del litio. Deja las LiPo y las 18650 para grupos que ya conozcan las reglas y para proyectos que necesiten más corriente.</p>
 </div>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t5-p3">Un accidente con una batería o con la soldadura puede poner fin al proyecto en toda la escuela. Las zonas bien delimitadas y las reglas breves, acordadas antes de abrir el kit, convierten la seguridad en un hábito, y ese hábito es lo que protege cuando el grupo está concentrado y tiene prisa por ver al robot en movimiento.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t5-p3">Un accidente con una batería o con la soldadura puede poner fin al proyecto en toda la escuela. Las zonas bien delimitadas y las reglas breves, acordadas antes de abrir el kit, convierten la seguridad en un hábito, y ese hábito es lo que protege cuando el grupo está concentrado y tiene prisa por ver al robot en movimiento.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Zonas</div><div class="text-xs text-neutral-400">cada riesgo en su lugar</div></div>
@@ -860,22 +860,22 @@ no conectar ni desconectar la cámara con el Pi energizado.</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Ruedas en el aire</div><div class="text-xs text-neutral-400">primera prueba del motor</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Área del brazo</div><div class="text-xs text-neutral-400">cinta en el piso, una persona operadora</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-6" id="topico-6" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold pt-1">📝 Evaluación por proyecto: rúbrica y diario de trabajo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t6-p1">En robótica, un examen escrito mide poco. Lo que demuestra el aprendizaje es el <strong class="text-neutral-100">proyecto en funcionamiento</strong> e o <strong class="text-rose-400">camino para llegar a él</strong>: los intentos, los errores y las correcciones. Para eso usas tres instrumentos: el diario de trabajo (registro de cada sesión), la rúbrica (criterios claros acordados de antemano) y la presentación final (el grupo muestra el robot y explica sus decisiones).</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t6-p1">En robótica, un examen escrito mide poco. Lo que demuestra el aprendizaje es el <strong class="text-neutral-100">proyecto en funcionamiento</strong> e o <strong class="text-rose-400">camino para llegar a él</strong>: los intentos, los errores y las correcciones. Para eso usas tres instrumentos: el diario de trabajo (registro de cada sesión), la rúbrica (criterios claros acordados de antemano) y la presentación final (el grupo muestra el robot y explica sus decisiones).</p>
 <div class="bg-dark-800 border border-rose-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-rose-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m6-1-t6-p2"><strong>Rúbrica</strong> es una tabla que describe, para cada criterio, cómo es el trabajo en cada nivel. El estudiante sabe desde el principio qué significa «competente» y tú evalúas comparando con la descripción, no con tu impresión. <strong>Bitácora</strong> es el cuaderno del grupo, en papel o digital, que se completa en cada sesión. <strong>Portafolio</strong> es la recopilación de diarios, fotos, videos y código del proyecto.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m6-1-t6-p2"><strong>Rúbrica</strong> es una tabla que describe, para cada criterio, cómo es el trabajo en cada nivel. El estudiante sabe desde el principio qué significa «competente» y tú evalúas comparando con la descripción, no con tu impresión. <strong>Bitácora</strong> es el cuaderno del grupo, en papel o digital, que se completa en cada sesión. <strong>Portafolio</strong> es la recopilación de diarios, fotos, videos y código del proyecto.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Flujo de evidencias: la bitácora de cada sesión, los videos de las pruebas y el código guardado alimentan el portafolio del grupo; el portafolio y la presentación final se evalúan con la rúbrica, que se usa como retroalimentación para el próximo proyecto." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -918,7 +918,7 @@ no conectar ni desconectar la cámara con el Pi energizado.</code></pre>
 </table>
 </div>
 <p class="text-xs text-neutral-400 mb-6 px-1">Suma los niveles (de 5 a 20 puntos) o usa cada fila como un criterio independiente. Entrega la rúbrica al grupo en la primera sesión del proyecto, no en la última.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m6-1-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> un modelo de diario de trabajo que el grupo completa al final de cada sesión (etapa 5 del plan). Funciona en papel, en un documento compartido o en un archivo de texto del repositorio del proyecto.</p>
+<p class="text-sm text-neutral-300 mb-3" data-ARCKHÉ-block="m6-1-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> un modelo de diario de trabajo que el grupo completa al final de cada sesión (etapa 5 del plan). Funciona en papel, en un documento compartido o en un archivo de texto del repositorio del proyecto.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">diario-de-bordo.md</span></div>
 <pre><code># Diario de bitácora · Grupo &lt;nombre del grupo&gt;
@@ -950,7 +950,7 @@ Pregunta para el docente: &lt;si la hay&gt;</code></pre>
 <p class="text-neutral-300 text-sm">Al final del proyecto, cada grupo hace funcionar el robot frente a todos y responde tres preguntas: «¿qué fue lo más difícil?», «¿qué cambiarían?» y «¿qué todavía no puede hacer el robot?». La tercera pregunta distingue a quienes entendieron de quienes memorizaron.</p>
 </div>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t6-p4">Evaluar solo el robot final premia al grupo que tuvo suerte con el kit. Evaluar el proceso, con una rúbrica acordada de antemano, premia a quienes investigaron, registraron y corrigieron, que son las habilidades que el curso busca desarrollar. Y la rúbrica te protege de las solicitudes de revisión: el criterio estaba escrito desde el principio.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t6-p4">Evaluar solo el robot final premia al grupo que tuvo suerte con el kit. Evaluar el proceso, con una rúbrica acordada de antemano, premia a quienes investigaron, registraron y corrigieron, que son las habilidades que el curso busca desarrollar. Y la rúbrica te protege de las solicitudes de revisión: el criterio estaba escrito desde el principio.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Rúbrica</div><div class="text-xs text-neutral-400">criterio × nivel, acordado de antemano</div></div>
@@ -958,22 +958,22 @@ Pregunta para el docente: &lt;si la hay&gt;</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Portafolio</div><div class="text-xs text-neutral-400">evidencias del proyecto</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Devolución</div><div class="text-xs text-neutral-400">se convierte en la meta del próximo</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 7 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-7" id="topico-7" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-7" id="topico-7" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">7</span>
 <h2 class="text-2xl font-bold pt-1">🤝 Inclusión y diferenciación: simulación, roles y desafíos</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t7-p1">En todo grupo hay diferencias de ritmo, experiencia y acceso a materiales. El curso contempla tres opciones: <strong class="text-neutral-100">simulación</strong> para quienes no tienen un kit (o todavía no les ha llegado), <strong class="text-rose-400">roles en el grupo</strong> para que todos participen, y <strong class="text-neutral-100">desafíos extra</strong> para quienes terminan antes.</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t7-p1">En todo grupo hay diferencias de ritmo, experiencia y acceso a materiales. El curso contempla tres opciones: <strong class="text-neutral-100">simulación</strong> para quienes no tienen un kit (o todavía no les ha llegado), <strong class="text-rose-400">roles en el grupo</strong> para que todos participen, y <strong class="text-neutral-100">desafíos extra</strong> para quienes terminan antes.</p>
 <div class="bg-dark-800 border border-rose-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-rose-400 font-semibold mb-1">🌱 ¿Eres nuevo aquí?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m6-1-t7-p2"><strong>Wokwi</strong> simula ESP32, LEDs, sensores y servos en el navegador, gratis; sirve para casi toda la T1 y buena parte de la T2. <strong>Gazebo</strong> es el simulador de robots que se usa con ROS 2: el robot, el LiDAR y el entorno existen solo en la computadora, y toda la T4 se puede hacer así. <strong>MuJoCo</strong> hace lo mismo para el brazo de la T5.</p>
+<p class="text-sm text-neutral-300" data-ARCKHÉ-block="m6-1-t7-p2"><strong>Wokwi</strong> simula ESP32, LEDs, sensores y servos en el navegador, gratis; sirve para casi toda la T1 y buena parte de la T2. <strong>Gazebo</strong> es el simulador de robots que se usa con ROS 2: el robot, el LiDAR y el entorno existen solo en la computadora, y toda la T4 se puede hacer así. <strong>MuJoCo</strong> hace lo mismo para el brazo de la T5.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Cuatro roles alrededor del robot del grupo: quien lo arma se ocupa de las piezas y los cables, quien programa se ocupa del código, quien documenta lleva la bitácora y quien prueba realiza las mediciones; una flecha circular indica que los roles cambian en cada sesión o proyecto." class="w-full h-auto" role="img" viewbox="0 0 640 320">
@@ -1022,7 +1022,7 @@ Pregunta para el docente: &lt;si la hay&gt;</code></pre>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t7-p3">La robótica suele quedar en manos de quienes ya tenían acceso a la electrónica en casa. La simulación gratuita, los roles rotativos y los desafíos por niveles permiten que el estudiante sin experiencia y sin kit termine el proyecto junto con los demás.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t7-p3">La robótica suele quedar en manos de quienes ya tenían acceso a la electrónica en casa. La simulación gratuita, los roles rotativos y los desafíos por niveles permiten que el estudiante sin experiencia y sin kit termine el proyecto junto con los demás.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Simulación</div><div class="text-xs text-neutral-400">Wokwi, Gazebo, MuJoCo</div></div>
@@ -1030,19 +1030,19 @@ Pregunta para el docente: &lt;si la hay&gt;</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Rotación</div><div class="text-xs text-neutral-400">todos pasan por todo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Niveles</div><div class="text-xs text-neutral-400">desafío para quien quiera avanzar</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- TÓPICO 8 -->
-<section class="mb-16" data-inema-topic="modulo-6-1#topico-8" id="topico-8" style="scroll-margin-top:5rem">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-6-1#topico-8" id="topico-8" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-rose-500/20 text-rose-400 font-bold text-xl">8</span>
 <h2 class="text-2xl font-bold pt-1">🏆 Competencias, BNCC y seguimiento de los estudiantes</h2>
 </div>
 <div class="ml-0 sm:ml-16">
-<div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t8-p1">Tres cosas dan sentido y continuidad al trabajo con el grupo: una <strong class="text-neutral-100">meta externa</strong> (competencia o muestra), la <strong class="text-neutral-100">integración en el currículo de la escuela</strong> (BNCC de Computación) y una manera sencilla de <strong class="text-rose-400">ver quién está avanzando</strong>, que el propio curso ofrece en «Mi recorrido».</p>
+<div class="flex justify-start mb-5"><button aria-pressed="false" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button></div>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t8-p1">Tres cosas dan sentido y continuidad al trabajo con el grupo: una <strong class="text-neutral-100">meta externa</strong> (competencia o muestra), la <strong class="text-neutral-100">integración en el currículo de la escuela</strong> (BNCC de Computación) y una manera sencilla de <strong class="text-rose-400">ver quién está avanzando</strong>, que el propio curso ofrece en «Mi recorrido».</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Competencias</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-5"><div class="font-semibold mb-1">🇧🇷 OBR</div><p class="text-sm text-neutral-400">Olimpiada Brasileña de Robótica: tiene una modalidad teórica y otra práctica con robots autónomos. El seguidor de línea de la 2.6 y el rover de la 1.6 son la base directa de la modalidad práctica.</p></div>
@@ -1052,14 +1052,14 @@ Pregunta para el docente: &lt;si la hay&gt;</code></pre>
 </div>
 <p class="text-xs text-neutral-400 mb-6 px-1">Las reglas, las categorías y el calendario cambian en cada edición: consulta siempre el sitio oficial de cada competencia antes de planificar el trabajo con el grupo.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">BNCC de Computación</h3>
-<p class="text-neutral-300 leading-relaxed mb-4" data-inema-block="m6-1-t8-p2">La BNCC de Computación, la norma que incorporó la computación a la educación básica, organiza el tema en tres ejes. El curso cubre los tres, lo que ayuda a justificar el proyecto en la planificación de la escuela:</p>
+<p class="text-neutral-300 leading-relaxed mb-4" data-ARCKHÉ-block="m6-1-t8-p2">La BNCC de Computación, la norma que incorporó la computación a la educación básica, organiza el tema en tres ejes. El curso cubre los tres, lo que ayuda a justificar el proyecto en la planificación de la escuela:</p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 border border-rose-500/30 rounded-xl p-5"><div class="text-rose-400 font-semibold mb-1">Pensamiento computacional</div><p class="text-sm text-neutral-400">Descomponer el problema, crear algoritmos, máquina de estados (1.6, 2.4), control PID (2.3).</p></div>
 <div class="bg-dark-800 border border-rose-500/30 rounded-xl p-5"><div class="text-rose-400 font-semibold mb-1">Mundo digital</div><p class="text-sm text-neutral-400">Cómo los sensores se convierten en datos, cómo el hardware ejecuta el código, redes y protocolos (1.4, 2.1, 3.5).</p></div>
 <div class="bg-dark-800 border border-rose-500/30 rounded-xl p-5"><div class="text-rose-400 font-semibold mb-1">Cultura digital</div><p class="text-sm text-neutral-400">IA con límites y seguridad, privacidad de la voz procesada en el propio robot, compartir y documentar (5.1, 5.2, 5.6).</p></div>
 </div>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Mi recorrido: seguimiento sin servidor</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t8-p3">Cada página del curso tiene botones para <strong class="text-neutral-100">marcar como leído</strong> e <strong class="text-neutral-100">tengo una duda</strong>, y el estudiante puede resaltar fragmentos y escribir notas. Todo esto aparece en el panel <strong class="text-rose-400">Mi recorrido</strong> (botón en la parte superior de la página), con el porcentaje de cada ruta, la lista de dudas y la opción «continuar desde donde me quedé». El detalle importante: <strong class="text-neutral-100">estos datos se guardan solo en el navegador del estudiante</strong>. No hay cuentas, inicio de sesión ni servidor; nadie, ni siquiera tú, ve nada que el estudiante no envíe.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t8-p3">Cada página del curso tiene botones para <strong class="text-neutral-100">marcar como leído</strong> e <strong class="text-neutral-100">tengo una duda</strong>, y el estudiante puede resaltar fragmentos y escribir notas. Todo esto aparece en el panel <strong class="text-rose-400">Mi recorrido</strong> (botón en la parte superior de la página), con el porcentaje de cada ruta, la lista de dudas y la opción «continuar desde donde me quedé». El detalle importante: <strong class="text-neutral-100">estos datos se guardan solo en el navegador del estudiante</strong>. No hay cuentas, inicio de sesión ni servidor; nadie, ni siquiera tú, ve nada que el estudiante no envíe.</p>
 <figure class="fig mb-3">
 <svg aria-label="Flujo de seguimiento: el navegador del estudiante guarda lo leído, las dudas y las notas; el estudiante hace clic en Exportar .json en Mi recorrido y envía el archivo al profesor por correo electrónico o por el entorno escolar; el profesor abre una ventana de incógnito, importa el archivo y ve el progreso de ese estudiante; al cerrar la ventana, los datos desaparecen." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs>
@@ -1088,7 +1088,7 @@ Pregunta para el docente: &lt;si la hay&gt;</code></pre>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-rose-400">Cómo leer:</strong> El progreso nace y permanece en el navegador del estudiante (rosa). Solo llega a ti cuando el estudiante exporta el archivo y te lo envía (pasos 1 y 2); abres ese archivo en una ventana de incógnito (cian) para ver el recorrido de ese estudiante. El recuadro punteado marca el límite: sin servidor, nada se envía por sí solo y nada queda guardado en otro lugar.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-4">Paso a paso para acompañar a un estudiante</h3>
 <div class="space-y-4 mb-6">
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">El estudiante exporta</h4><p class="text-neutral-300 text-sm">Abre Mi recorrido, hace clic en "Exportar .json" y recibe un archivo con un nombre como <span class="font-mono text-xs">inema-robot-2026-10-17.json</span>. Pídele que lo renombre con su nombre y grupo, porque el archivo no incluye el nombre de nadie.</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">El estudiante exporta</h4><p class="text-neutral-300 text-sm">Abre Mi recorrido, hace clic en "Exportar .json" y recibe un archivo con un nombre como <span class="font-mono text-xs">ARCKHÉ-robot-2026-10-17.json</span>. Pídele que lo renombre con su nombre y grupo, porque el archivo no incluye el nombre de nadie.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Te lo envía</h4><p class="text-neutral-300 text-sm">Por correo electrónico, a través del entorno virtual de la escuela o en una memoria USB. Acuerden un momento fijo, por ejemplo, al final de cada proyecto.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Lo importas en una ventana de incógnito</h4><p class="text-neutral-300 text-sm">Abre una ventana de incógnito (o un perfil de navegador solo para esto), entra al curso, abre Mi recorrido y haz clic en "Importar .json". Verás el porcentaje por ruta, los temas leídos, las dudas y las notas de ese estudiante.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-rose-500/20 flex items-center justify-center"><span class="text-rose-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Cierra y repite</h4><p class="text-neutral-300 text-sm">Al cerrar la ventana de incógnito, se borra todo. Abre otra para el siguiente estudiante.</p></div></div>
@@ -1122,7 +1122,7 @@ Pregunta para el docente: &lt;si la hay&gt;</code></pre>
 <p class="text-neutral-300 text-sm">Pide a los estudiantes que marquen "Tengo una duda" mientras estudian en casa y que abran Mi recorrido al comienzo del encuentro. Las dudas que se repitan entre los grupos pueden dar inicio a la sesión. Si usan una computadora compartida del laboratorio, indica a cada estudiante que exporte sus datos al final y que use su propio perfil de navegador; de lo contrario, los progresos también se mezclarán allí. Las notas son textos escritos por el estudiante: trata los archivos como datos personales y no los publiques.</p>
 </div>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Por qué aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m6-1-t8-p4">Una meta externa da un plazo y un motivo al grupo, la alineación con la BNCC respalda el proyecto en la escuela y Mi recorrido te da una imagen del estudio fuera del encuentro, sin una plataforma de pago ni registro. Conocer sus límites evita sacar conclusiones que el archivo no permite.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m6-1-t8-p4">Una meta externa da un plazo y un motivo al grupo, la alineación con la BNCC respalda el proyecto en la escuela y Mi recorrido te da una imagen del estudio fuera del encuentro, sin una plataforma de pago ni registro. Conocer sus límites evita sacar conclusiones que el archivo no permite.</p>
 <h3 class="text-lg font-semibold text-rose-400 mb-3">Conceptos clave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">OBR y FLL</div><div class="text-xs text-neutral-400">metas externas del grupo</div></div>
@@ -1130,8 +1130,8 @@ Pregunta para el docente: &lt;si la hay&gt;</code></pre>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Exportar .json</div><div class="text-xs text-neutral-400">el estudiante envía su progreso</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-rose-400 font-semibold text-sm">Sin servidor</div><div class="text-xs text-neutral-400">todo queda en el navegador</div></div>
 </div>
-<div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
-<span class="inema-label-todo">Marcar como leído</span><span class="inema-label-done">Leído</span></button></div>
+<div class="flex justify-start mt-6"><button aria-pressed="false" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-ico-todo">○</span><span aria-hidden="true" class="ARCKHÉ-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
+<span class="ARCKHÉ-label-todo">Marcar como leído</span><span class="ARCKHÉ-label-done">Leído</span></button></div>
 </div>
 </section>
 <!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
@@ -1171,7 +1171,7 @@ Pregunta para el docente: &lt;si la hay&gt;</code></pre>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://inema.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->
@@ -1192,15 +1192,15 @@ function copyCode(btn) {
   if (toggle) toggle.addEventListener('click', function () {
     html.classList.toggle('dark'); var nowDark = html.classList.contains('dark'); html.style.colorScheme = nowDark ? 'dark' : 'light';
     try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-    try { var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}'); p.theme = nowDark ? 'inema-dark' : 'claro'; localStorage.setItem('inema.prefs', JSON.stringify(p)); } catch (e) {}
+    try { var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}'); p.theme = nowDark ? 'ARCKHÉ-dark' : 'claro'; localStorage.setItem('ARCKHÉ.prefs', JSON.stringify(p)); } catch (e) {}
     sync();
   });
 })();
 </script>
-<!-- learn.js + INEMA.init() POR ÚLTIMO -->
+<!-- learn.js + ARCKHÉ.init() POR ÚLTIMO -->
 <script src="../../../assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init({ autoResume: true }); }
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init({ autoResume: true }); }
 </script>
 </body>
 </html>

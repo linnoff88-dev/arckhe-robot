@@ -12,4 +12,4 @@ Refazer o curso "Robótica do Zero ao Expert" (inematds.github.io/robot) no form
 7. portal: entrada id 29 atualizada + EN/ES registrados, push feito
 
 ## Fora do escopo
-Vídeo, capa nova paga, tradução de imagens raster (curso é SVG com texto).
+Vídeo, capa nova paga, traduçêo de imagens raster (curso é SVG com texto).

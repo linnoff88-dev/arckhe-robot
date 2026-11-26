@@ -2,13 +2,13 @@
 
 ## Bem-vindo ao Seu Primeiro Robô Autônomo!
 
-Este é um dos momentos mais emocionantes do curso! Você irá construir um **robô seguidor de linha**, um dos projetos mais clássicos e educacionais da robótica. Este robô consegue seguir de forma autônoma uma linha preta (ou branca) desenhada no chão, usando sensores infravermelhos para "ver" o caminho.
+Este é um dos momentos mais emocionantes do curso! Você irá construir um **robô seguidor de linha**, um dos projetos mais clássicos e educacionais da robótica. Este robô consegue seguir de forma autônoma uma linha preta (ou branca) desenhada no chêo, usando sensores infravermelhos para "ver" o caminho.
 
-Os robôs seguidores de linha são usados em:
+Os robôs seguidores de linha sêo usados em:
 
 - **Indústria**: Veículos guiados automaticamente (AGVs) em fábricas
 - **Competições**: Eventos de robótica como a RoboCore e OBR (Olimpíada Brasileira de Robótica)
-- **Educação**: Ensino de conceitos de sensores, controle e lógica
+- **Educaçêo**: Ensino de conceitos de sensores, controle e lógica
 
 ---
 
@@ -17,8 +17,8 @@ Os robôs seguidores de linha são usados em:
 1. **Design Mecânico**: Como projetar um chassi eficiente para um robô móvel
 2. **Sensores Infravermelhos**: Como funcionam e como usá-los para detectar linhas
 3. **Controle Diferencial**: Como fazer o robô se mover e girar usando dois motores
-4. **Algoritmos de Controle**: Lógica de decisão baseada em sensores
-5. **Calibração**: Como ajustar o robô para diferentes superfícies e iluminações
+4. **Algoritmos de Controle**: Lógica de decisêo baseada em sensores
+5. **Calibraçêo**: Como ajustar o robô para diferentes superfícies e iluminações
 
 ---
 
@@ -26,12 +26,12 @@ Os robôs seguidores de linha são usados em:
 
 ### Conceito do Robô Seguidor de Linha
 
-O robô seguidor de linha usa um array de sensores infravermelhos posicionados na parte frontal inferior do chassi. Esses sensores detectam o contraste entre a linha e o fundo, permitindo que o robô determine sua posição relativa à linha.
+O robô seguidor de linha usa um array de sensores infravermelhos posicionados na parte frontal inferior do chassi. Esses sensores detectam o contraste entre a linha e o fundo, permitindo que o robô determine sua posiçêo relativa à linha.
 
 **Princípio de Funcionamento:**
-- Sensores sobre a superfície clara (fundo) → Detectam reflexão alta
-- Sensores sobre a linha preta → Detectam reflexão baixa
-- O robô ajusta continuamente sua direção para manter os sensores centrais sobre a linha
+- Sensores sobre a superfície clara (fundo) → Detectam reflexêo alta
+- Sensores sobre a linha preta → Detectam reflexêo baixa
+- O robô ajusta continuamente sua direçêo para manter os sensores centrais sobre a linha
 
 ### Materiais Necessários
 
@@ -63,7 +63,7 @@ O robô seguidor de linha usa um array de sensores infravermelhos posicionados n
 </tr>
 <tr>
 <td class="border border-gray-300 px-4 py-2">2x</td>
-<td class="border border-gray-300 px-4 py-2"><strong>Motor DC com Caixa de Redução</strong></td>
+<td class="border border-gray-300 px-4 py-2"><strong>Motor DC com Caixa de Reduçêo</strong></td>
 <td class="border border-gray-300 px-4 py-2">3-6V, 100-200 RPM</td>
 <td class="border border-gray-300 px-4 py-2">R$ 20</td>
 </tr>
@@ -113,10 +113,10 @@ O chassi é a base estrutural do robô. Para um seguidor de linha eficiente, con
 - Largura: 12-15 cm
 - Altura: 5-8 cm (com componentes)
 
-**Distribuição de Peso:**
-- **Parte Traseira**: Baterias (mais pesadas) sobre as rodas motoras para melhor tração
-- **Parte Frontal**: Sensores próximos ao chão (2-5mm de altura)
-- **Centro**: ESP32 e ponte H em posição acessível
+**Distribuiçêo de Peso:**
+- **Parte Traseira**: Baterias (mais pesadas) sobre as rodas motoras para melhor traçêo
+- **Parte Frontal**: Sensores próximos ao chêo (2-5mm de altura)
+- **Centro**: ESP32 e ponte H em posiçêo acessível
 
 **Pontos de Montagem:**
 1. Suportes para motores (fixos nas laterais)
@@ -135,11 +135,11 @@ O TCRT5000 é um sensor óptico reflexivo que consiste em:
 1. **LED Infravermelho Emissor**: Emite luz infravermelha (invisível aos olhos humanos)
 2. **Fototransistor Receptor**: Detecta a luz infravermelha refletida
 
-**Princípio de Operação:**
+**Princípio de Operaçêo:**
 
 ```
 Superfície Clara (Branco):        Superfície Escura (Preto):
-LED IR → Alta Reflexão → Sensor   LED IR → Baixa Reflexão → Sensor
+LED IR → Alta Reflexêo → Sensor   LED IR → Baixa Reflexêo → Sensor
 Saída: HIGH (1)                   Saída: LOW (0)
 ```
 
@@ -158,22 +158,22 @@ Esq     Centro    Dir
 - Potenciômetros de ajuste permitem calibrar a sensibilidade
 
 **Distância Ideal:**
-- 2-5mm entre o sensor e o chão
+- 2-5mm entre o sensor e o chêo
 - Distância maior: perde sensibilidade
-- Distância menor: campo de visão muito estreito
+- Distância menor: campo de visêo muito estreito
 
 ### Pinagem do Módulo
 
 <table class="w-full border-collapse border border-gray-300">
 <thead class="bg-gray-100"><tr>
 <th class="border border-gray-300 px-4 py-2 text-left font-semibold">Pino</th>
-<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
-<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Conexão ESP32</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Funçêo</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Conexêo ESP32</th>
 </tr></thead>
 <tbody>
 <tr>
 <td class="border border-gray-300 px-4 py-2"><strong>VCC</strong></td>
-<td class="border border-gray-300 px-4 py-2">Alimentação (+5V)</td>
+<td class="border border-gray-300 px-4 py-2">Alimentaçêo (+5V)</td>
 <td class="border border-gray-300 px-4 py-2">5V ou 3.3V</td>
 </tr>
 <tr>
@@ -215,22 +215,22 @@ Esq     Centro    Dir
 
 ### O Que é uma Ponte H?
 
-Uma **Ponte H** (H-Bridge) é um circuito eletrônico que permite controlar a direção e velocidade de motores DC. O nome vem da configuração em forma de "H" dos transistores internos.
+Uma **Ponte H** (H-Bridge) é um circuito eletrônico que permite controlar a direçêo e velocidade de motores DC. O nome vem da configuraçêo em forma de "H" dos transistores internos.
 
 ### Módulo L298N
 
 O L298N é um driver de motor duplo muito popular que pode controlar:
 - 2 motores DC simultaneamente
 - Corrente: até 2A por canal
-- Tensão: 5-35V
+- Tensêo: 5-35V
 
 **Pinagem do L298N:**
 
 <table class="w-full border-collapse border border-gray-300">
 <thead class="bg-gray-100"><tr>
 <th class="border border-gray-300 px-4 py-2 text-left font-semibold">Pino</th>
-<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
-<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Conexão</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Funçêo</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Conexêo</th>
 </tr></thead>
 <tbody>
 <tr>
@@ -260,7 +260,7 @@ O L298N é um driver de motor duplo muito popular que pode controlar:
 </tr>
 <tr>
 <td class="border border-gray-300 px-4 py-2"><strong>+12V</strong></td>
-<td class="border border-gray-300 px-4 py-2">Alimentação dos motores</td>
+<td class="border border-gray-300 px-4 py-2">Alimentaçêo dos motores</td>
 <td class="border border-gray-300 px-4 py-2">Bateria 6V (4xAA)</td>
 </tr>
 <tr>
@@ -276,9 +276,9 @@ O L298N é um driver de motor duplo muito popular que pode controlar:
 </tbody>
 </table>
 
-### Controle de Direção
+### Controle de Direçêo
 
-A direção do motor é controlada pelos pinos IN1 e IN2:
+A direçêo do motor é controlada pelos pinos IN1 e IN2:
 
 <table class="w-full border-collapse border border-gray-300">
 <thead class="bg-gray-100"><tr>
@@ -347,7 +347,7 @@ Conecte o GND do ESP32, L298N e sensores juntos. Isto é crítico!
 Antes de implementar o seguidor de linha, vamos testar os motores.
 
 ```cpp
-// ===== Definição dos Pinos =====
+// ===== Definiçêo dos Pinos =====
 // Motor Esquerdo
 const int MOTOR_ESQ_IN1 = 18;
 const int MOTOR_ESQ_IN2 = 19;
@@ -358,7 +358,7 @@ const int MOTOR_DIR_IN3 = 22;
 const int MOTOR_DIR_IN4 = 23;
 const int MOTOR_DIR_EN = 12;
 
-// Configuração PWM
+// Configuraçêo PWM
 const int PWM_FREQ = 1000;  // 1 kHz
 const int PWM_RESOLUTION = 8; // 8 bits (0-255)
 const int PWM_CHANNEL_ESQ = 0;
@@ -558,48 +558,48 @@ void loop() {
   Serial.print(s4); Serial.print(" ");
   Serial.println(s5);
 
-  // ===== LÓGICA DE DECISÃO =====
+  // ===== LÓGICA DE DECISêO =====
 
   // Caso 1: Sensor central na linha - SEGUIR RETO
   if (s3 == 0) {
     frente(VELOCIDADE_BASE);
-    Serial.println("Ação: RETO");
+    Serial.println("Açêo: RETO");
   }
 
   // Caso 2: Sensores centrais e à direita na linha - LEVE CURVA À DIREITA
   else if (s3 == 0 && s4 == 0) {
     curvaLeveDireita();
-    Serial.println("Ação: CURVA LEVE DIREITA");
+    Serial.println("Açêo: CURVA LEVE DIREITA");
   }
 
   // Caso 3: Sensores centrais e à esquerda na linha - LEVE CURVA À ESQUERDA
   else if (s2 == 0 && s3 == 0) {
     curvaLeveEsquerda();
-    Serial.println("Ação: CURVA LEVE ESQUERDA");
+    Serial.println("Açêo: CURVA LEVE ESQUERDA");
   }
 
   // Caso 4: Apenas sensor direito na linha - CURVA FORTE DIREITA
   else if (s4 == 0 || s5 == 0) {
     curvaForteDireita();
-    Serial.println("Ação: CURVA FORTE DIREITA");
+    Serial.println("Açêo: CURVA FORTE DIREITA");
   }
 
   // Caso 5: Apenas sensor esquerdo na linha - CURVA FORTE ESQUERDA
   else if (s1 == 0 || s2 == 0) {
     curvaForteEsquerda();
-    Serial.println("Ação: CURVA FORTE ESQUERDA");
+    Serial.println("Açêo: CURVA FORTE ESQUERDA");
   }
 
   // Caso 6: Todos os sensores no branco - PERDEU A LINHA
   else if (s1 == 1 && s2 == 1 && s3 == 1 && s4 == 1 && s5 == 1) {
     frente(VELOCIDADE_CURVA);
-    Serial.println("Ação: PROCURANDO LINHA...");
+    Serial.println("Açêo: PROCURANDO LINHA...");
   }
 
   // Caso 7: Todos os sensores no preto - CRUZAMENTO OU LINHA GROSSA
   else if (s1 == 0 && s2 == 0 && s3 == 0 && s4 == 0 && s5 == 0) {
     frente(VELOCIDADE_BASE);
-    Serial.println("Ação: CRUZAMENTO - SEGUIR RETO");
+    Serial.println("Açêo: CRUZAMENTO - SEGUIR RETO");
   }
 
   // Pequeno delay para estabilidade
@@ -675,11 +675,11 @@ void parar() {
 
 ---
 
-## Módulo 7.7: Calibração e Ajustes
+## Módulo 7.7: Calibraçêo e Ajustes
 
-### Calibração dos Sensores
+### Calibraçêo dos Sensores
 
-1. **Ajuste de Altura**: Mantenha os sensores entre 2-5mm do chão
+1. **Ajuste de Altura**: Mantenha os sensores entre 2-5mm do chêo
 2. **Potenciômetros**: Gire os potenciômetros no módulo até que:
    - LED acenda quando sobre a linha preta
    - LED apague quando sobre o fundo branco
@@ -705,7 +705,7 @@ Se o robô estiver:
 Crie uma pista simples usando:
 - **Fita isolante preta** (18-25mm de largura) sobre fundo branco
 - **Cartolina branca** com linha desenhada com marcador preto
-- **Impressão** de uma pista em papel
+- **Impressêo** de uma pista em papel
 
 **Dicas de Design da Pista:**
 - Comece com linhas retas e curvas suaves
@@ -717,9 +717,9 @@ Crie uma pista simples usando:
 
 ## Módulo 7.8: Desafios e Melhorias
 
-### Desafio 1: Detecção de Marcações Especiais
+### Desafio 1: Detecçêo de Marcações Especiais
 
-Adicione detecção de quando todos os sensores detectam preto (cruzamento) e faça o robô:
+Adicione detecçêo de quando todos os sensores detectam preto (cruzamento) e faça o robô:
 - Piscar um LED
 - Enviar telemetria via Serial
 - Contar quantos cruzamentos passou
@@ -735,7 +735,7 @@ float kD = 15;  // Ganho derivativo
 int erroAnterior = 0;
 
 void seguirLinhaPID() {
-  // Calcula o erro de posição
+  // Calcula o erro de posiçêo
   int erro = calcularErro();
 
   // Termo Proporcional
@@ -765,11 +765,11 @@ int calcularErro() {
 }
 ```
 
-### Desafio 3: Interface de Calibração
+### Desafio 3: Interface de Calibraçêo
 
-Adicione um botão que permite alternar entre:
-- Modo de calibração (mostra valores dos sensores)
-- Modo de operação (segue a linha)
+Adicione um botêo que permite alternar entre:
+- Modo de calibraçêo (mostra valores dos sensores)
+- Modo de operaçêo (segue a linha)
 
 ### Desafio 4: Display de Status
 
@@ -780,7 +780,7 @@ Adicione um display OLED que mostra:
 
 ---
 
-## Conclusão do Módulo 7
+## Conclusêo do Módulo 7
 
 Parabéns! Você construiu um robô autônomo completo que:
 - Navega de forma independente seguindo uma linha
@@ -790,8 +790,8 @@ Parabéns! Você construiu um robô autônomo completo que:
 
 Este projeto ensinou conceitos fundamentais de:
 - Controle diferencial de motores
-- Lógica de decisão baseada em sensores
-- Calibração de hardware
+- Lógica de decisêo baseada em sensores
+- Calibraçêo de hardware
 - Debugging de sistemas robóticos
 
 No próximo módulo, vamos elevar o nível construindo um **Robô Desviador de Obstáculos** que navega livremente evitando colisões!

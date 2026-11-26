@@ -2,19 +2,19 @@
 
 ## Dando Ouvidos e Voz ao Robô
 
-Um robô que pode ver e entender o mundo é incrível, mas um robô com o qual podemos **conversar** atinge um novo patamar de interação. Neste módulo, vamos explorar como dar ao nosso robô a capacidade de ouvir comandos (Reconhecimento de Voz) e de responder com sua própria voz (Síntese de Voz).
+Um robô que pode ver e entender o mundo é incrível, mas um robô com o qual podemos **conversar** atinge um novo patamar de interaçêo. Neste módulo, vamos explorar como dar ao nosso robô a capacidade de ouvir comandos (Reconhecimento de Voz) e de responder com sua própria voz (Síntese de Voz).
 
 ---
 
 ## Captura de Áudio: O Microfone
 
-O primeiro passo para o processamento de voz é capturar o som do ambiente. Para isso, usamos um microfone. O ESP32 é particularmente bom para isso, pois possui ADCs (Conversores Analógico-Digitais) de boa qualidade e suporte para o protocolo **I2S (Inter-IC Sound)**, que é uma interface padrão para lidar com dados de áudio digital de alta qualidade.
+O primeiro passo para o processamento de voz é capturar o som do ambiente. Para isso, usamos um microfone. O ESP32 é particularmente bom para isso, pois possui ADCs (Conversores Analógico-Digitais) de boa qualidade e suporte para o protocolo **I2S (Inter-IC Sound)**, que é uma interface padrêo para lidar com dados de áudio digital de alta qualidade.
 
--   **Microfones Analógicos**: Módulos simples com um microfone de eletreto. Eles emitem um sinal de tensão analógico que varia com a amplitude do som. Podem ser lidos por um pino ADC do ESP32.
+-   **Microfones Analógicos**: Módulos simples com um microfone de eletreto. Eles emitem um sinal de tensêo analógico que varia com a amplitude do som. Podem ser lidos por um pino ADC do ESP32.
 -   **Microfones Digitais I2S**: Módulos mais avançados (como o INMP441 ou o SPH0645) que já digitalizam o som e o enviam via protocolo I2S. Eles oferecem uma qualidade de áudio muito superior e liberam os ADCs para outras tarefas.
 
 ![Diagrama de Voz](/home/ubuntu/curso_robotica/imagens/diagrama_voz.png)
-*Figura 1: Fluxo de um sistema de interação por voz: o microfone captura o áudio, que é processado para reconhecimento de fala. A resposta é gerada como texto e convertida em áudio por um sintetizador de voz.*
+*Figura 1: Fluxo de um sistema de interaçêo por voz: o microfone captura o áudio, que é processado para reconhecimento de fala. A resposta é gerada como texto e convertida em áudio por um sintetizador de voz.*
 
 ---
 
@@ -24,11 +24,11 @@ Converter o áudio capturado em texto é uma tarefa complexa de IA. Existem duas
 
 ### 1. Reconhecimento Baseado em Nuvem
 
-Serviços como **Google Cloud Speech-to-Text** ou **Azure Cognitive Services** oferecem APIs extremamente precisas para transcrição de áudio. 
+Serviços como **Google Cloud Speech-to-Text** ou **Azure Cognitive Services** oferecem APIs extremamente precisas para transcriçêo de áudio. 
 
 -   **Como funciona**: O ESP32 captura um trecho de áudio, envia-o para o servidor da API via internet e recebe de volta o texto transcrito.
--   **Vantagens**: Altíssima precisão, suporte a múltiplos idiomas, não exige poder de processamento local.
--   **Desvantagens**: Requer conexão constante com a internet, pode ter custos associados e introduz latência (atraso).
+-   **Vantagens**: Altíssima precisêo, suporte a múltiplos idiomas, nêo exige poder de processamento local.
+-   **Desvantagens**: Requer conexêo constante com a internet, pode ter custos associados e introduz latência (atraso).
 
 ### 2. Reconhecimento Offline (Edge)
 
@@ -47,7 +47,7 @@ Depois que o robô entende um comando e decide uma resposta, ele pode comunicá-
 -   **Abordagens**:
     -   **APIs na Nuvem**: Serviços como Google Text-to-Speech ou Amazon Polly geram áudio de altíssima qualidade. O robô envia o texto e recebe o arquivo de áudio para tocar.
     -   **TTS Local**: Em um Raspberry Pi, podemos usar softwares como o `espeak` ou o `pico2wave` para gerar uma voz sintetizada localmente. A qualidade é mais robótica, mas funciona offline.
-    -   **ESP32**: Embora mais limitado, o ESP32 pode tocar arquivos de áudio pré-gravados de um cartão SD ou até mesmo usar bibliotecas mais simples de TTS para gerar uma fala básica.
+    -   **ESP32**: Embora mais limitado, o ESP32 pode tocar arquivos de áudio pré-gravados de um cartêo SD ou até mesmo usar bibliotecas mais simples de TTS para gerar uma fala básica.
 
 ---
 
@@ -58,20 +58,20 @@ Vamos criar um projeto que usa serviços na nuvem para um resultado impressionan
 **Como vai funcionar:**
 1.  Você diz: "Ok Google, ligar o LED do robô".
 2.  O Google Assistente reconhece o comando.
-3.  O IFTTT detecta a frase e faz uma requisição web (um *webhook*) para um serviço chamado **Adafruit IO**.
+3.  O IFTTT detecta a frase e faz uma requisiçêo web (um *webhook*) para um serviço chamado **Adafruit IO**.
 4.  O Adafruit IO (uma plataforma de IoT gratuita) atualiza o estado de um "feed" (uma variável na nuvem).
-5.  Nosso ESP32 estará constantemente monitorando esse feed. Quando ele vê a mudança, ele executa a ação correspondente (ligar o LED).
+5.  Nosso ESP32 estará constantemente monitorando esse feed. Quando ele vê a mudança, ele executa a açêo correspondente (ligar o LED).
 
 **Materiais:**
 - 1x ESP32 DevKit
 - 1x LED e 1x Resistor de 220Ω
 
-**Configuração dos Serviços (Passos Resumidos):**
+**Configuraçêo dos Serviços (Passos Resumidos):**
 
 1.  **Crie uma conta no Adafruit IO**: Vá para [io.adafruit.com](https://io.adafruit.com), crie uma conta e um novo "Feed" chamado `led-status`.
 2.  **Crie uma conta no IFTTT**: Vá para [ifttt.com](https://ifttt.com) e crie uma nova "Applet".
-    -   **If This (Se Isso)**: Escolha o serviço "Google Assistant" e a opção "Say a simple phrase". Configure a frase, como "Ligar o LED do robô".
-    -   **Then That (Então Aquilo)**: Escolha o serviço "Adafruit" e a opção "Send data to Adafruit IO". Selecione o feed `led-status` e o dado a ser enviado (ex: a palavra `ON`).
+    -   **If This (Se Isso)**: Escolha o serviço "Google Assistant" e a opçêo "Say a simple phrase". Configure a frase, como "Ligar o LED do robô".
+    -   **Then That (Entêo Aquilo)**: Escolha o serviço "Adafruit" e a opçêo "Send data to Adafruit IO". Selecione o feed `led-status` e o dado a ser enviado (ex: a palavra `ON`).
     -   Crie uma segunda applet para o comando de desligar, enviando a palavra `OFF`.
 
 **Código do Projeto:**
@@ -83,11 +83,11 @@ Você precisará instalar a biblioteca **"Adafruit MQTT Library"** no Arduino ID
 #include "Adafruit_MQTT.h"
 #include "Adafruit_MQTT_Client.h"
 
-// --- Configuração Wi-Fi ---
+// --- Configuraçêo Wi-Fi ---
 #define WLAN_SSID       "SEU_WIFI"
 #define WLAN_PASS       "SUA_SENHA"
 
-// --- Configuração Adafruit IO ---
+// --- Configuraçêo Adafruit IO ---
 #define AIO_SERVER      "io.adafruit.com"
 #define AIO_SERVERPORT  1883
 #define AIO_USERNAME    "SEU_USUARIO_ADAFRUIT"
@@ -114,7 +114,7 @@ void setup() {
 }
 
 void loop() {
-  // Conecta/mantém conexão com o servidor MQTT
+  // Conecta/mantém conexêo com o servidor MQTT
   MQTT_connect();
 
   // Espera por novas mensagens

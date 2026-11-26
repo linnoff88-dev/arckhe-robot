@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
 <title>Módulo 2.2 · IMU e encoders: saber onde está | Robótica do Zero ao Expert</title>
-<meta content="IMU MPU-6050 por I2C, ângulo com filtro complementar, encoders em quadratura com interrupção e odometria (x, y, θ) no ESP32 (pacote 3.x), com calibração e os erros que se acumulam." name="description"/>
+<meta content="IMU MPU-6050 por I2C, ângulo com filtro complementar, encoders em quadratura com interrupçêo e odometria (x, y, θ) no ESP32 (pacote 3.x), com calibraçêo e os erros que se acumulam." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha2/modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T2 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a aria-current="page" class="nav-trail text-blue-400 bg-blue-500/10" href="index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a class="nav-trail text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -184,7 +184,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </nav>
 <main data-inema-module="2-2" data-inema-track="2" id="conteudo">
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
 <a class="hover:text-blue-400" href="index.html">Trilha 2</a><span aria-hidden="true">/</span>
@@ -196,7 +196,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.2 · FUNDAMENTO</span>
 <h1 class="text-2xl sm:text-4xl font-bold mb-4">🧭 IMU e encoders: saber onde está</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Um robô autônomo precisa responder a duas perguntas sem ajuda de ninguém: <strong class="text-neutral-100">"para onde estou virado?"</strong> e <strong class="text-neutral-100">"quanto andei?"</strong>. A IMU responde a primeira; os encoders das rodas, a segunda. Juntos dão a <strong class="text-blue-400">odometria</strong>, a posição estimada do robô, com erros que você vai aprender a medir e reduzir.</p>
+<p class="text-lg text-neutral-400 max-w-3xl">Um robô autônomo precisa responder a duas perguntas sem ajuda de ninguém: <strong class="text-neutral-100">"para onde estou virado?"</strong> e <strong class="text-neutral-100">"quanto andei?"</strong>. A IMU responde a primeira; os encoders das rodas, a segunda. Juntos dêo a <strong class="text-blue-400">odometria</strong>, a posiçêo estimada do robô, com erros que você vai aprender a medir e reduzir.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Intermediário</div><div class="text-xs text-neutral-400">Nível</div></div>
@@ -205,7 +205,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 2.2" class="inema-ring" data-inema-meter="modulo:2-2"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:2-2"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:2-2"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -235,23 +235,23 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t1-p1">A <strong class="text-blue-400">IMU</strong> (unidade de medida inercial) é um chip que sente movimento sem olhar para fora. A MPU-6050 tem dois sensores de três eixos cada. O <strong class="text-neutral-100">acelerômetro</strong> mede aceleração, incluindo a gravidade: parado e reto, ele mostra 1 g apontando para baixo, e por isso serve para saber a inclinação. O <strong class="text-neutral-100">giroscópio</strong> mede a velocidade de giro em cada eixo, em graus por segundo; somando essa velocidade ao longo do tempo, você sabe quanto o robô virou.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t1-p1">A <strong class="text-blue-400">IMU</strong> (unidade de medida inercial) é um chip que sente movimento sem olhar para fora. A MPU-6050 tem dois sensores de três eixos cada. O <strong class="text-neutral-100">acelerômetro</strong> mede aceleraçêo, incluindo a gravidade: parado e reto, ele mostra 1 g apontando para baixo, e por isso serve para saber a inclinaçêo. O <strong class="text-neutral-100">giroscópio</strong> mede a velocidade de giro em cada eixo, em graus por segundo; somando essa velocidade ao longo do tempo, você sabe quanto o robô virou.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-2-t1-p2"><strong>g</strong> é a aceleração da gravidade (cerca de 9,8 m/s²); 1 g é o que você sente parado. <strong>°/s</strong> (graus por segundo) é velocidade de giro: 90 °/s é um quarto de volta por segundo. <strong>Integrar</strong> é somar uma velocidade, pedacinho por pedacinho de tempo, para obter o total (ângulo ou distância). <strong>Deriva</strong> (drift) é o erro pequeno que, somado muitas vezes, cresce sem parar.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-2-t1-p2"><strong>g</strong> é a aceleraçêo da gravidade (cerca de 9,8 m/s²); 1 g é o que você sente parado. <strong>°/s</strong> (graus por segundo) é velocidade de giro: 90 °/s é um quarto de volta por segundo. <strong>Integrar</strong> é somar uma velocidade, pedacinho por pedacinho de tempo, para obter o total (ângulo ou distância). <strong>Deriva</strong> (drift) é o erro pequeno que, somado muitas vezes, cresce sem parar.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Os três eixos da IMU sobre o robô: X aponta para a frente, Y para a esquerda, Z para cima. O acelerômetro sente a gravidade no eixo Z quando o robô está reto; o giroscópio mede a rotação em torno de Z quando o robô vira." class="w-full h-auto" role="img" viewbox="0 0 640 290">
+<svg aria-label="Os três eixos da IMU sobre o robô: X aponta para a frente, Y para a esquerda, Z para cima. O acelerômetro sente a gravidade no eixo Z quando o robô está reto; o giroscópio mede a rotaçêo em torno de Z quando o robô vira." class="w-full h-auto" role="img" viewbox="0 0 640 290">
 <defs><pattern height="32" id="m22-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.12" r="1.3"></circle></pattern><marker id="m22-ah1" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker><marker id="m22-ah1c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker><filter height="180%" id="m22-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
 <rect fill="url(#m22-grid1)" height="290" width="640"></rect><g filter="url(#m22-glow1)"><rect fill="#0e1622" height="70" rx="10" stroke="#3b82f6" stroke-width="2.5" width="120" x="110" y="140"></rect></g><text fill="#dbeafe" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="170" y="181">IMU</text>
 <g fill="none" stroke="#60a5fa" stroke-width="2.5"><path d="M230,175 L320,175" marker-end="url(#m22-ah1)"></path><path d="M170,140 L170,50" marker-end="url(#m22-ah1)"></path><path d="M130,150 L80,110" marker-end="url(#m22-ah1)"></path></g><path d="M140,60 A40,14 0 1,0 200,60" fill="none" marker-end="url(#m22-ah1c)" stroke="#38bdf8" stroke-width="2"></path>
 <path d="M170,214 L170,268" fill="none" marker-end="url(#m22-ah1)" stroke="#fbbf24" stroke-dasharray="5 4" stroke-width="2"></path>
 <g font-family="Inter,sans-serif" font-size="15"><text fill="#dbeafe" x="330" y="180">X frente</text><text fill="#dbeafe" x="182" y="46">Z cima</text><text fill="#dbeafe" x="20" y="104">Y esquerda</text><text fill="#bfe6ff" x="210" y="84">giro em Z = virar</text><text fill="#fde68a" x="182" y="262">gravidade (1 g)</text></g>
-<g font-family="Inter,sans-serif"><rect fill="#0e1622" height="96" rx="12" stroke="#60a5fa" stroke-width="2" width="200" x="420" y="40"></rect><text fill="#60a5fa" font-size="16" font-weight="600" text-anchor="middle" x="520" y="72">acelerômetro</text><text fill="#dbeafe" font-size="14" text-anchor="middle" x="520" y="96">inclinação: bom</text><text fill="#dbeafe" font-size="14" text-anchor="middle" x="520" y="118">com tranco: ruidoso</text>
+<g font-family="Inter,sans-serif"><rect fill="#0e1622" height="96" rx="12" stroke="#60a5fa" stroke-width="2" width="200" x="420" y="40"></rect><text fill="#60a5fa" font-size="16" font-weight="600" text-anchor="middle" x="520" y="72">acelerômetro</text><text fill="#dbeafe" font-size="14" text-anchor="middle" x="520" y="96">inclinaçêo: bom</text><text fill="#dbeafe" font-size="14" text-anchor="middle" x="520" y="118">com tranco: ruidoso</text>
 <rect fill="#0e1b26" height="96" rx="12" stroke="#38bdf8" stroke-width="2" width="200" x="420" y="160"></rect><text fill="#7dd3fc" font-size="16" font-weight="600" text-anchor="middle" x="520" y="192">giroscópio</text><text fill="#bfe6ff" font-size="14" text-anchor="middle" x="520" y="216">giro rápido: ótimo</text><text fill="#bfe6ff" font-size="14" text-anchor="middle" x="520" y="238">com o tempo: deriva</text></g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> as setas azuis são os três eixos, sempre presos ao chip. A seta âmbar é a gravidade que o acelerômetro sente; a curva ciano é o giro em torno de Z, que o giroscópio mede quando o robô vira. Os dois quadros resumem o ponto forte e o fraco de cada sensor: um completa o outro, e é isso que o tópico 3 usa.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> as setas azuis sêo os três eixos, sempre presos ao chip. A seta âmbar é a gravidade que o acelerômetro sente; a curva ciano é o giro em torno de Z, que o giroscópio mede quando o robô vira. Os dois quadros resumem o ponto forte e o fraco de cada sensor: um completa o outro, e é isso que o tópico 3 usa.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
 <thead class="bg-dark-700 text-neutral-200"><tr><th class="p-3 font-semibold">IMU</th><th class="p-3 font-semibold">O que tem</th><th class="p-3 font-semibold">Quando escolher</th></tr></thead>
@@ -259,10 +259,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </table>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t1-p3">Girar exatamente 90°, perceber que subiu numa rampa ou detectar que tombou são tarefas da IMU. Sem ela, o robô só sabe quanto as rodas giraram, e roda escorrega.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t1-p3">Girar exatamente 90°, perceber que subiu numa rampa ou detectar que tombou sêo tarefas da IMU. Sem ela, o robô só sabe quanto as rodas giraram, e roda escorrega.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Acelerômetro</div><div class="text-xs text-neutral-400">aceleração + gravidade</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Giroscópio</div><div class="text-xs text-neutral-400">velocidade de giro</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Acelerômetro</div><div class="text-xs text-neutral-400">aceleraçêo + gravidade</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Giroscópio</div><div class="text-xs text-neutral-400">velocidade de giro</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">6 / 9 eixos</div><div class="text-xs text-neutral-400">com ou sem bússola</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Deriva</div><div class="text-xs text-neutral-400">erro que acumula</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
@@ -277,13 +277,13 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t2-p1">A MPU-6050 fala I2C, o barramento de dois fios que você conheceu no 1.4. São quatro ligações: VCC no 3V3, GND no GND, SDA no GPIO 21 e SCL no GPIO 22. Em vez de uma biblioteca pronta, você vai conversar direto com o chip: escrever num <strong class="text-neutral-100">registrador</strong> para acordá-lo e ler 14 bytes de uma vez, com aceleração, temperatura e giro.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t2-p1">A MPU-6050 fala I2C, o barramento de dois fios que você conheceu no 1.4. Sêo quatro ligações: VCC no 3V3, GND no GND, SDA no GPIO 21 e SCL no GPIO 22. Em vez de uma biblioteca pronta, você vai conversar direto com o chip: escrever num <strong class="text-neutral-100">registrador</strong> para acordá-lo e ler 14 bytes de uma vez, com aceleraçêo, temperatura e giro.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-2-t2-p2">Um <strong>registrador</strong> é uma posição de memória dentro do sensor, com um número (ex.: 0x6B). Escrever nele muda a configuração; ler dele traz a medida. O <strong>0x</strong> indica número em hexadecimal. Cada medida vem em 2 bytes, um número inteiro de −32768 a 32767; dividir por <strong>16384</strong> dá a aceleração em g, e por <strong>131</strong>, o giro em °/s (faixas padrão de ±2 g e ±250 °/s).</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-2-t2-p2">Um <strong>registrador</strong> é uma posiçêo de memória dentro do sensor, com um número (ex.: 0x6B). Escrever nele muda a configuraçêo; ler dele traz a medida. O <strong>0x</strong> indica número em hexadecimal. Cada medida vem em 2 bytes, um número inteiro de −32768 a 32767; dividir por <strong>16384</strong> dá a aceleraçêo em g, e por <strong>131</strong>, o giro em °/s (faixas padrêo de ±2 g e ±250 °/s).</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Ligação da MPU-6050 ao ESP32: VCC no 3V3, GND no GND, SDA no GPIO 21 e SCL no GPIO 22. Os dados saem dos registradores a partir do 0x3B: aceleração X, Y, Z, temperatura e giro X, Y, Z." class="w-full h-auto" role="img" viewbox="0 0 640 260">
+<svg aria-label="Ligaçêo da MPU-6050 ao ESP32: VCC no 3V3, GND no GND, SDA no GPIO 21 e SCL no GPIO 22. Os dados saem dos registradores a partir do 0x3B: aceleraçêo X, Y, Z, temperatura e giro X, Y, Z." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs><pattern height="32" id="m22-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m22-grid2)" height="260" width="640"></rect>
 <rect fill="#0e1622" height="170" rx="12" stroke="#60a5fa" stroke-width="2" width="150" x="20" y="40"></rect><rect fill="#0e1b26" height="170" rx="12" stroke="#38bdf8" stroke-width="2" width="130" x="290" y="40"></rect>
 <g font-family="Inter,sans-serif" font-size="15"><text fill="#60a5fa" font-size="16" font-weight="600" text-anchor="middle" x="95" y="66">ESP32</text><text fill="#7dd3fc" font-size="16" font-weight="600" text-anchor="middle" x="355" y="66">MPU-6050</text>
@@ -294,8 +294,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <text fill="#a8a8b3" font-family="Inter,sans-serif" font-size="14" text-anchor="middle" x="320" y="244">módulo GY-521: AD0 no GND = endereço 0x68</text>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> à esquerda, os quatro fios; vermelho é alimentação, cinza é terra, azul e ciano são os dados do I2C. À direita, a ordem em que os 14 bytes chegam quando você pede a leitura a partir do registrador 0x3B. O código lê nessa mesma ordem.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> acordar a MPU-6050 e mostrar aceleração (g) e giro (°/s) dez vezes por segundo. Funciona no Wokwi, que tem a MPU-6050 na lista de peças.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> à esquerda, os quatro fios; vermelho é alimentaçêo, cinza é terra, azul e ciano sêo os dados do I2C. À direita, a ordem em que os 14 bytes chegam quando você pede a leitura a partir do registrador 0x3B. O código lê nessa mesma ordem.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> acordar a MPU-6050 e mostrar aceleraçêo (g) e giro (°/s) dez vezes por segundo. Funciona no Wokwi, que tem a MPU-6050 na lista de peças.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">mpu6050-leitura.ino</span></div>
 <pre><code><span class="c">// MPU-6050 por I2C, sem biblioteca extra (pacote esp32 3.x)</span>
@@ -322,7 +322,7 @@ int16_t ler16() {                          <span class="c">// junta dois bytes: 
 
 <span class="k">void</span> loop() {
   Wire.beginTransmission(MPU);
-  Wire.write(0x3B);                        <span class="c">// começa na aceleração X</span>
+  Wire.write(0x3B);                        <span class="c">// começa na aceleraçêo X</span>
   Wire.endTransmission(<span class="k">false</span>);
   Wire.requestFrom(MPU, 14);
   <span class="k">float</span> ax = ler16() / 16384.0;
@@ -354,13 +354,13 @@ int16_t ler16() {                          <span class="c">// junta dois bytes: 
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Fonte de leitura maluca</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>IMU solta na protoboard, balançando a cada tranco.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>IMU colada no motor: a vibração vira ruído.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>IMU solta na protoboard, balançando a cada tranco.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>IMU colada no motor: a vibraçêo vira ruído.</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Alimentar com 5 V um módulo sem regulador.</span></li>
 </ul>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t2-p4">Ler registradores direto mostra o que as bibliotecas escondem e funciona igual para quase todo sensor I2C: endereço, registrador, quantidade de bytes, conversão de unidade. Quando trocar de IMU, você saberá onde procurar na folha de dados.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t2-p4">Ler registradores direto mostra o que as bibliotecas escondem e funciona igual para quase todo sensor I2C: endereço, registrador, quantidade de bytes, conversêo de unidade. Quando trocar de IMU, você saberá onde procurar na folha de dados.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Registrador</div><div class="text-xs text-neutral-400">endereço interno</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">0x68</div><div class="text-xs text-neutral-400">endereço I2C</div></div>
@@ -378,9 +378,9 @@ int16_t ler16() {                          <span class="c">// junta dois bytes: 
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t3-p1">Dá para calcular a inclinação de dois jeitos. Pelo acelerômetro, com trigonometria sobre a gravidade: certo na média, mas pula a cada tranco. Pelo giroscópio, somando o giro: liso e rápido, mas a deriva empurra o resultado para longe. O <strong class="text-blue-400">filtro complementar</strong> mistura os dois: confia 98% no giroscópio a cada passo e usa 2% do acelerômetro para puxar o ângulo de volta à verdade.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t3-p1">Dá para calcular a inclinaçêo de dois jeitos. Pelo acelerômetro, com trigonometria sobre a gravidade: certo na média, mas pula a cada tranco. Pelo giroscópio, somando o giro: liso e rápido, mas a deriva empurra o resultado para longe. O <strong class="text-blue-400">filtro complementar</strong> mistura os dois: confia 98% no giroscópio a cada passo e usa 2% do acelerômetro para puxar o ângulo de volta à verdade.</p>
 <figure class="fig mb-3">
-<svg aria-label="Diagrama do filtro complementar: o giroscópio é integrado e entra com peso 0,98; o ângulo do acelerômetro entra com peso 0,02; a soma é o ângulo filtrado, que volta para a próxima integração." class="w-full h-auto" role="img" viewbox="0 0 640 240">
+<svg aria-label="Diagrama do filtro complementar: o giroscópio é integrado e entra com peso 0,98; o ângulo do acelerômetro entra com peso 0,02; a soma é o ângulo filtrado, que volta para a próxima integraçêo." class="w-full h-auto" role="img" viewbox="0 0 640 240">
 <defs><pattern height="32" id="m22-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern><marker id="m22-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker><filter height="180%" id="m22-glow3" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
 <rect fill="url(#m22-grid3)" height="240" width="640"></rect><g font-family="Inter,sans-serif" text-anchor="middle"><rect fill="#0e1b26" height="56" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="10" y="30"></rect><text fill="#7dd3fc" font-size="15" font-weight="600" x="85" y="55">giroscópio</text><text fill="#bfe6ff" font-size="13" x="85" y="75">°/s, rápido</text>
 <rect fill="#0e1622" height="56" rx="10" stroke="#60a5fa" stroke-width="2" width="150" x="10" y="140"></rect><text fill="#60a5fa" font-size="15" font-weight="600" x="85" y="165">acelerômetro</text><text fill="#dbeafe" font-size="13" x="85" y="185">atan2, ruidoso</text>
@@ -392,10 +392,10 @@ int16_t ler16() {                          <span class="c">// junta dois bytes: 
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> o caminho de cima (ciano) segue o movimento rápido; o de baixo (azul) corrige devagar a deriva. Os pesos somam 1. A seta tracejada mostra que o filtro tem memória: cada novo ângulo parte do anterior. Mais peso no giroscópio deixa o ângulo mais liso; mais peso no acelerômetro corrige mais rápido, com mais ruído.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> calcular a inclinação para a frente (arfagem) de três jeitos e ver os três no Serial Plotter: só acelerômetro, só giroscópio e filtrado. O laço roda em tempo fixo de 10 ms.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> calcular a inclinaçêo para a frente (arfagem) de três jeitos e ver os três no Serial Plotter: só acelerômetro, só giroscópio e filtrado. O laço roda em tempo fixo de 10 ms.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">filtro-complementar.ino</span></div>
-<pre><code><span class="c">// Inclinação com filtro complementar (MPU-6050, pacote esp32 3.x)</span>
+<pre><code><span class="c">// Inclinaçêo com filtro complementar (MPU-6050, pacote esp32 3.x)</span>
 <span class="k">#include</span> &lt;Wire.h&gt;
 <span class="k">const int</span> MPU = 0x68;
 <span class="k">const float</span> ALFA = 0.98;                  <span class="c">// confiança no giroscópio</span>
@@ -440,12 +440,12 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Abra Ferramentas → Serial Plotter. Incline a placa uns 30°: as três linhas sobem juntas.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Bata de leve na mesa: "acel" dá picos, "filtro" quase não mexe.</span></li>
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Deixe parado alguns minutos: "giro" se afasta devagar do valor real; "filtro" não.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Abra Ferramentas → Serial Plotter. Incline a placa uns 30°: as três linhas sobem juntas.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Bata de leve na mesa: "acel" dá picos, "filtro" quase nêo mexe.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Deixe parado alguns minutos: "giro" se afasta devagar do valor real; "filtro" nêo.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t3-p3">Cinco linhas de conta resolvem o problema que derruba robôs equilibristas e drones caseiros. O filtro de Kalman, que você vai encontrar em projetos maiores, segue a mesma ideia de juntar um sensor rápido com um sensor que não deriva, com pesos que se ajustam sozinhos.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t3-p3">Cinco linhas de conta resolvem o problema que derruba robôs equilibristas e drones caseiros. O filtro de Kalman, que você vai encontrar em projetos maiores, segue a mesma ideia de juntar um sensor rápido com um sensor que nêo deriva, com pesos que se ajustam sozinhos.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">atan2</div><div class="text-xs text-neutral-400">ângulo pela gravidade</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Offset</div><div class="text-xs text-neutral-400">zero do giroscópio</div></div>
@@ -463,23 +463,23 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t4-p1">Um <strong class="text-blue-400">encoder</strong> transforma giro em pulsos. No motor TT, um disco com 20 furos passa entre um LED e um sensor de luz: cada furo é um pulso. No motor N20 com encoder, um ímã no eixo passa por dois sensores Hall. Os dois sensores, chamados <strong class="text-neutral-100">canais A e B</strong>, ficam defasados: quem pulsa primeiro diz o sentido do giro. Isso se chama <strong class="text-neutral-100">quadratura</strong>.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t4-p1">Um <strong class="text-blue-400">encoder</strong> transforma giro em pulsos. No motor TT, um disco com 20 furos passa entre um LED e um sensor de luz: cada furo é um pulso. No motor N20 com encoder, um ímê no eixo passa por dois sensores Hall. Os dois sensores, chamados <strong class="text-neutral-100">canais A e B</strong>, ficam defasados: quem pulsa primeiro diz o sentido do giro. Isso se chama <strong class="text-neutral-100">quadratura</strong>.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-2-t4-p2">Uma <strong>interrupção</strong> é um aviso do hardware que pausa o programa por um instante para rodar uma função curta, a <strong>ISR</strong>, e depois continua de onde parou. Assim nenhum pulso se perde, mesmo com o loop ocupado. Variáveis mudadas dentro da ISR levam <span class="font-mono text-xs">volatile</span>, e a ISR leva <span class="font-mono text-xs">IRAM_ATTR</span> para rodar da memória rápida do ESP32.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-2-t4-p2">Uma <strong>interrupçêo</strong> é um aviso do hardware que pausa o programa por um instante para rodar uma funçêo curta, a <strong>ISR</strong>, e depois continua de onde parou. Assim nenhum pulso se perde, mesmo com o loop ocupado. Variáveis mudadas dentro da ISR levam <span class="font-mono text-xs">volatile</span>, e a ISR leva <span class="font-mono text-xs">IRAM_ATTR</span> para rodar da memória rápida do ESP32.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Sinais de um encoder em quadratura: o canal A e o canal B são ondas quadradas defasadas de um quarto de período. Girando para a frente, A muda antes de B; girando para trás, B muda antes de A. Cada borda conta um pulso." class="w-full h-auto" role="img" viewbox="0 0 640 230">
+<svg aria-label="Sinais de um encoder em quadratura: o canal A e o canal B sêo ondas quadradas defasadas de um quarto de período. Girando para a frente, A muda antes de B; girando para trás, B muda antes de A. Cada borda conta um pulso." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <defs><pattern height="32" id="m22-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m22-grid4)" height="230" width="640"></rect><g font-family="Inter,sans-serif" font-size="16" font-weight="600"><text fill="#60a5fa" x="20" y="62">A</text><text fill="#38bdf8" x="20" y="142">B</text></g>
 <path d="M50,80 L90,80 L90,40 L170,40 L170,80 L250,80 L250,40 L330,40 L330,80 L410,80 L410,40 L490,40 L490,80 L570,80 L570,40 L620,40" fill="none" stroke="#60a5fa" stroke-width="3"></path><path d="M50,160 L130,160 L130,120 L210,120 L210,160 L290,160 L290,120 L370,120 L370,160 L450,160 L450,120 L530,120 L530,160 L610,160 L610,120 L620,120" fill="none" stroke="#38bdf8" stroke-width="3"></path>
 <g stroke="#fbbf24" stroke-dasharray="3 4" stroke-width="1.5"><line x1="90" x2="90" y1="30" y2="170"></line><line x1="130" x2="130" y1="30" y2="170"></line></g><g font-family="Inter,sans-serif" font-size="14"><text fill="#fde68a" text-anchor="middle" x="110" y="192">A sobe antes de B</text><text fill="#a8a8b3" text-anchor="middle" x="320" y="214">frente: A na frente de B · ré: B na frente de A</text></g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> as duas ondas têm o mesmo ritmo, mas B está atrasada um quarto de ciclo. Nas linhas âmbar, A subiu primeiro: a roda gira para a frente. Se a roda inverter, B passa a mudar primeiro. Contar cada borda de A (subida e descida) dobra a resolução sem custo.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> contar os pulsos das duas rodas com interrupção e mostrar a rotação em RPM a cada 200 ms. Encoders: esquerdo A 18 / B 19, direito A 34 / B 35 (34 e 35 não têm pull-up interno; os módulos Hall do N20 costumam ter).</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> as duas ondas têm o mesmo ritmo, mas B está atrasada um quarto de ciclo. Nas linhas âmbar, A subiu primeiro: a roda gira para a frente. Se a roda inverter, B passa a mudar primeiro. Contar cada borda de A (subida e descida) dobra a resoluçêo sem custo.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> contar os pulsos das duas rodas com interrupçêo e mostrar a rotaçêo em RPM a cada 200 ms. Encoders: esquerdo A 18 / B 19, direito A 34 / B 35 (34 e 35 nêo têm pull-up interno; os módulos Hall do N20 costumam ter).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">encoders-rpm.ino</span></div>
-<pre><code><span class="c">// Dois encoders em quadratura com interrupção (pacote esp32 3.x)</span>
+<pre><code><span class="c">// Dois encoders em quadratura com interrupçêo (pacote esp32 3.x)</span>
 <span class="k">const int</span> ENC_E_A = 18, ENC_E_B = 19;      <span class="c">// roda esquerda</span>
 <span class="k">const int</span> ENC_D_A = 34, ENC_D_B = 35;      <span class="c">// roda direita</span>
 <span class="k">const float</span> PULSOS_VOLTA = 1400;          <span class="c">// N20 1:100 contando as 2 bordas de A. Meça o seu (tópico 6)</span>
@@ -510,16 +510,16 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Girando a roda esquerda para a frente com a mão, pulsosE sobe; para trás, desce.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Rodas paradas: rpm em 0 e contadores parados.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Um lado conta ao contrário? Troque o ++ e o −− da ISR daquele lado. Conta e não muda o sinal? O canal B não está ligado.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Girando a roda esquerda para a frente com a mêo, pulsosE sobe; para trás, desce.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Rodas paradas: rpm em 0 e contadores parados.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Um lado conta ao contrário? Troque o ++ e o −− da ISR daquele lado. Conta e nêo muda o sinal? O canal B nêo está ligado.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t4-p4">Sem encoder, "andar 1 metro" vira "ligar o motor por 2 segundos e torcer". Com ele, você mede velocidade real (a entrada do PID do 2.3) e distância percorrida (a base da odometria do próximo tópico).</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Pulsos por volta</div><div class="text-xs text-neutral-400">resolução da roda</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Quadratura</div><div class="text-xs text-neutral-400">A e B dão o sentido</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">ISR</div><div class="text-xs text-neutral-400">curta, IRAM_ATTR</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">volatile</div><div class="text-xs text-neutral-400">muda por interrupção</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Pulsos por volta</div><div class="text-xs text-neutral-400">resoluçêo da roda</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Quadratura</div><div class="text-xs text-neutral-400">A e B dêo o sentido</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">ISR</div><div class="text-xs text-neutral-400">curta, IRAM_ATTR</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">volatile</div><div class="text-xs text-neutral-400">muda por interrupçêo</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
@@ -529,11 +529,11 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 <section class="mb-16" data-inema-topic="modulo-2-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold pt-1">🗺️ Odometria: de pulsos a posição (x, y, θ)</h2>
+<h2 class="text-2xl font-bold pt-1">🗺️ Odometria: de pulsos a posiçêo (x, y, θ)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t5-p1"><strong class="text-blue-400">Odometria</strong> é estimar a posição somando pequenos deslocamentos. A cada 50 ms você pega quanto cada roda andou (pulsos ÷ pulsos por volta × perímetro da roda). A média das duas é quanto o centro do robô avançou; a diferença entre elas, dividida pela distância entre as rodas, é quanto ele girou. Com isso você atualiza x, y e θ (a direção, em radianos).</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t5-p1"><strong class="text-blue-400">Odometria</strong> é estimar a posiçêo somando pequenos deslocamentos. A cada 50 ms você pega quanto cada roda andou (pulsos ÷ pulsos por volta × perímetro da roda). A média das duas é quanto o centro do robô avançou; a diferença entre elas, dividida pela distância entre as rodas, é quanto ele girou. Com isso você atualiza x, y e θ (a direçêo, em radianos).</p>
 <figure class="fig mb-3">
 <svg aria-label="Robô de duas rodas visto de cima, numa grade com eixos x e y: a roda esquerda andou dE, a direita dD, a distância entre rodas é L. O centro avança d igual à média de dE e dD e gira delta theta igual a dD menos dE dividido por L." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs><pattern height="32" id="m22-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern><marker id="m22-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker><filter height="180%" id="m22-glow5" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
@@ -544,8 +544,8 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 <text fill="#bfe6ff" font-size="15" x="380" y="184">y += d · sin(θ + Δθ/2)</text><text fill="#bfe6ff" font-size="15" x="380" y="214">θ += Δθ</text><text fill="#a8a8b3" font-size="13" x="380" y="238">dE, dD em metros; θ em radianos</text></g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a seta azul é a frente do robô, que aponta na direção θ medida a partir do eixo x. A régua âmbar L é a distância entre as rodas. As cinco linhas do quadro são o algoritmo inteiro: se a direita andou mais que a esquerda, Δθ é positivo e o robô virou para a esquerda.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> estimar x, y (em centímetros) e θ (em graus) empurrando o robô com a mão. Mesmos pinos do tópico 4. Ajuste o raio da roda e a distância entre rodas do seu chassi.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a seta azul é a frente do robô, que aponta na direçêo θ medida a partir do eixo x. A régua âmbar L é a distância entre as rodas. As cinco linhas do quadro sêo o algoritmo inteiro: se a direita andou mais que a esquerda, Δθ é positivo e o robô virou para a esquerda.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-2-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> estimar x, y (em centímetros) e θ (em graus) empurrando o robô com a mêo. Mesmos pinos do tópico 4. Ajuste o raio da roda e a distância entre rodas do seu chassi.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">odometria.ino</span></div>
 <pre><code><span class="c">// Odometria de robô diferencial com dois encoders (pacote esp32 3.x)</span>
@@ -591,15 +591,15 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Empurre o robô 50 cm em linha reta sobre uma trena: x perto de 50, y e theta perto de 0.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Gire o robô no lugar um quarto de volta para a esquerda: theta perto de 90.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>x sai negativo andando para a frente? Os dois encoders estão contando ao contrário (tópico 4).</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>x sai negativo andando para a frente? Os dois encoders estêo contando ao contrário (tópico 4).</span></li>
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Giro pela IMU, distância pelas rodas</h3>
-<p class="text-neutral-300 text-sm">Roda escorrega mais nas curvas do que em linha reta. Uma melhoria simples: use o encoder para a distância e o giro Z da IMU (integrado, com offset descontado) para o θ. É o começo da fusão de sensores que o ROS 2 faz na Trilha 4.</p>
+<p class="text-neutral-300 text-sm">Roda escorrega mais nas curvas do que em linha reta. Uma melhoria simples: use o encoder para a distância e o giro Z da IMU (integrado, com offset descontado) para o θ. É o começo da fusêo de sensores que o ROS 2 faz na Trilha 4.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t5-p3">Voltar à base, andar até um ponto, desenhar um quadrado no chão: tudo isso precisa de x, y e θ. É exatamente o que o micro-ROS do 4.3 publica como odometria para o ROS 2 montar mapas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t5-p3">Voltar à base, andar até um ponto, desenhar um quadrado no chêo: tudo isso precisa de x, y e θ. É exatamente o que o micro-ROS do 4.3 publica como odometria para o ROS 2 montar mapas.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Pose</div><div class="text-xs text-neutral-400">x, y e θ juntos</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Metros por pulso</div><div class="text-xs text-neutral-400">2πr ÷ pulsos/volta</div></div>
@@ -617,18 +617,18 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t6-p1">A odometria nunca está certa, só "quase certa". Cada passo carrega um erro pequeno: a roda escorregou, o diâmetro real é 1 mm maior, um pulso se perdeu. Como a posição é a soma de todos os passos, esses erros <strong class="text-neutral-100">se acumulam</strong>, e o erro de direção é o pior: 2° errados no começo viram 3,5 cm de desvio a cada metro andado. O jeito de conviver é calibrar bem e corrigir de vez em quando com algo que não deriva.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t6-p1">A odometria nunca está certa, só "quase certa". Cada passo carrega um erro pequeno: a roda escorregou, o diâmetro real é 1 mm maior, um pulso se perdeu. Como a posiçêo é a soma de todos os passos, esses erros <strong class="text-neutral-100">se acumulam</strong>, e o erro de direçêo é o pior: 2° errados no começo viram 3,5 cm de desvio a cada metro andado. O jeito de conviver é calibrar bem e corrigir de vez em quando com algo que nêo deriva.</p>
 <figure class="fig mb-3">
 <svg aria-label="Caminho real e caminho estimado de um robô que tenta percorrer um quadrado: o real fecha o quadrado; o estimado pela odometria começa junto e vai se abrindo a cada canto, terminando longe do ponto de partida." class="w-full h-auto" role="img" viewbox="0 0 640 270">
 <defs><pattern height="32" id="m22-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m22-grid6)" height="270" width="640"></rect><rect fill="none" height="190" stroke="#60a5fa" stroke-width="3" width="190" x="60" y="40"></rect>
 <path d="M60,230 L250,226 L262,40 L66,22 L40,212" fill="none" stroke="#38bdf8" stroke-dasharray="7 5" stroke-width="2.5"></path><circle cx="60" cy="230" fill="#60a5fa" r="7"></circle><circle cx="40" cy="212" fill="#f87171" r="7"></circle>
-<g font-family="Inter,sans-serif" font-size="15"><text fill="#60a5fa" font-weight="600" x="300" y="70">— caminho real</text><text fill="#38bdf8" font-weight="600" x="300" y="100">- - odometria</text><text fill="#dbeafe" x="300" y="140">começa igual, abre a cada canto</text><text fill="#dbeafe" x="300" y="166">o erro de ângulo vira erro de posição</text><text fill="#fecaca" x="300" y="206">ponto vermelho: onde o robô</text><text fill="#fecaca" x="300" y="228">"acha" que terminou</text></g>
+<g font-family="Inter,sans-serif" font-size="15"><text fill="#60a5fa" font-weight="600" x="300" y="70">— caminho real</text><text fill="#38bdf8" font-weight="600" x="300" y="100">- - odometria</text><text fill="#dbeafe" x="300" y="140">começa igual, abre a cada canto</text><text fill="#dbeafe" x="300" y="166">o erro de ângulo vira erro de posiçêo</text><text fill="#fecaca" x="300" y="206">ponto vermelho: onde o robô</text><text fill="#fecaca" x="300" y="228">"acha" que terminou</text></g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> o quadrado azul é o que o robô fez de verdade; a linha ciano é o que a odometria somou. No primeiro lado quase não há diferença. A cada curva, um erro pequeno de ângulo entorta todos os lados seguintes. Por isso o teste de calibração usa voltas completas: o erro aparece grande e fácil de medir.</p>
-<h3 class="text-lg font-semibold text-blue-400 mb-4">Calibração em 4 passos</h3>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> o quadrado azul é o que o robô fez de verdade; a linha ciano é o que a odometria somou. No primeiro lado quase nêo há diferença. A cada curva, um erro pequeno de ângulo entorta todos os lados seguintes. Por isso o teste de calibraçêo usa voltas completas: o erro aparece grande e fácil de medir.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-4">Calibraçêo em 4 passos</h3>
 <div class="space-y-4 mb-6">
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Pulsos por volta</h4><p class="text-neutral-300 text-sm">Marque a roda com fita, gire 10 voltas com a mão e divida a contagem por 10. Use esse número, não o do anúncio.</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Pulsos por volta</h4><p class="text-neutral-300 text-sm">Marque a roda com fita, gire 10 voltas com a mêo e divida a contagem por 10. Use esse número, nêo o do anúncio.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Raio da roda</h4><p class="text-neutral-300 text-sm">Empurre o robô 2 m em linha reta. Se x mostrar 196 cm, multiplique o RAIO por 200/196.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Base entre rodas</h4><p class="text-neutral-300 text-sm">Gire o robô 5 voltas completas no lugar (1800°). Se theta somado mostrar 1750°, multiplique a BASE por 1750/1800.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Teste do quadrado</h4><p class="text-neutral-300 text-sm">Faça um quadrado de 1 m nos dois sentidos e meça quanto o robô parou longe do início. Anote: é o seu número de referência.</p></div></div>
@@ -637,30 +637,30 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
 <h4 class="font-bold text-blue-400 mb-3">✓ Reduz o erro</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Rodas de borracha firme e aceleração suave (sem patinar).</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>θ pelo giroscópio, distância pelos encoders.</span></li>
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Zerar a pose em pontos conhecidos (base, marca no chão, parede).</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Rodas de borracha firme e aceleraçêo suave (sem patinar).</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>θ pelo giroscópio, distância pelos encoders.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Zerar a pose em pontos conhecidos (base, marca no chêo, parede).</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Aumenta o erro</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Arrancadas bruscas e freadas secas.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Tapete fofo, rodas de plástico liso, chão com junta.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Confiar na odometria por minutos sem nenhuma correção.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Arrancadas bruscas e freadas secas.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Tapete fofo, rodas de plástico liso, chêo com junta.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Confiar na odometria por minutos sem nenhuma correçêo.</span></li>
 </ul>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t6-p2">Saber que a posição "escorrega" muda o jeito de projetar: tarefas curtas confiam na odometria; tarefas longas precisam de referência externa, como a linha no chão do 2.6, a câmera da Trilha 3 ou o LiDAR com SLAM da Trilha 4, que existe justamente para corrigir esse erro.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-2-t6-p2">Saber que a posiçêo "escorrega" muda o jeito de projetar: tarefas curtas confiam na odometria; tarefas longas precisam de referência externa, como a linha no chêo do 2.6, a câmera da Trilha 3 ou o LiDAR com SLAM da Trilha 4, que existe justamente para corrigir esse erro.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro acumulado</div><div class="text-xs text-neutral-400">cresce com a distância</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro sistemático</div><div class="text-xs text-neutral-400">calibração resolve</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro acumulado</div><div class="text-xs text-neutral-400">cresce com a distância</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro sistemático</div><div class="text-xs text-neutral-400">calibraçêo resolve</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Escorregamento</div><div class="text-xs text-neutral-400">aleatório, só reduz</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Referência externa</div><div class="text-xs text-neutral-400">zera a deriva</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo</h2>
@@ -668,7 +668,7 @@ int16_t ler16() { uint8_t a = Wire.read(); uint8_t b = Wire.read(); <span class=
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">IMU = acelerômetro + giroscópio</strong><span class="text-neutral-400">: um acerta na média, o outro no movimento rápido.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">I2C direto nos registradores</strong><span class="text-neutral-400">: acordar em 0x6B, ler 14 bytes a partir de 0x3B.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Filtro complementar</strong><span class="text-neutral-400">: 0,98 do giroscópio + 0,02 do acelerômetro, em laço de tempo fixo.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Encoders com interrupção</strong><span class="text-neutral-400">: quadratura dá o sentido; ISR curta com IRAM_ATTR e volatile.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Encoders com interrupçêo</strong><span class="text-neutral-400">: quadratura dá o sentido; ISR curta com IRAM_ATTR e volatile.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Odometria e seus limites</strong><span class="text-neutral-400">: x, y, θ por soma de passos; calibre e corrija com referência externa.</span></div></div>
 </div>
 <h3 class="font-semibold text-blue-400 mb-3">Para ir além</h3>

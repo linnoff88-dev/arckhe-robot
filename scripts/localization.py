@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Catálogo PT (docs/) → i18n/source.json (offline). Chave = sha256(texto normalizado)[:16].
-Código: <code> em linha não traduz; <pre> traduz só comentários/strings (translate.py confere).
+Código: <code> em linha nêo traduz; <pre> traduz só comentários/strings (translate.py confere).
 Uso: python3 scripts/localization.py"""
 from pathlib import Path
 from bs4 import BeautifulSoup, Comment, Doctype
@@ -44,7 +44,7 @@ def pre_has_human_text(s):
         return True
     if re.search(r'["\'][^"\'\n]*[A-Za-zÀ-ÿ]{3}[^"\'\n]*\s[^"\'\n]*["\']', s):
         return True
-    if re.search(r'[áàâãéêíóôõúçÁÉÍÓÚÇ]', s):
+    if re.search(r'[áàâêéêíóôõúçÁÉÍÓÚÇ]', s):
         return True
     code = len(re.findall(r'[;(){}=<>\[\]_]', s))
     words = len(re.findall(r'[A-Za-zÀ-ÿ]{3,}', s))

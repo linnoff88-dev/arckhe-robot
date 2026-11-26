@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
 <title>Módulo 4.3 · micro-ROS no ESP32 | Robótica do Zero ao Expert</title>
-<meta content="micro-ROS no ESP32: o agente em Docker, firmware que publica os encoders e obedece a /cmd_vel com watchdog, odometria em Python no ROS 2 e solução dos problemas comuns (serial, Wi-Fi, tempo)." name="description"/>
+<meta content="micro-ROS no ESP32: o agente em Docker, firmware que publica os encoders e obedece a /cmd_vel com watchdog, odometria em Python no ROS 2 e soluçêo dos problemas comuns (serial, Wi-Fi, tempo)." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha4/modulo-4-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha4/modulo-4-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T4 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a class="nav-trail text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a aria-current="page" class="nav-trail text-amber-400 bg-amber-500/10" href="index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -184,7 +184,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </nav>
 <main data-inema-module="4-3" data-inema-track="4" id="conteudo">
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-amber-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
 <a class="hover:text-amber-400" href="index.html">Trilha 4</a><span aria-hidden="true">/</span>
@@ -196,7 +196,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MÓDULO 4.3 · PRÁTICA</span>
 <h1 class="text-2xl sm:text-4xl font-bold mb-4">🔌 micro-ROS no ESP32</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Até aqui o robô vivia no Gazebo. Agora o ESP32 das trilhas anteriores vira <strong class="text-neutral-100">um nó ROS 2 de verdade</strong>: publica os pulsos dos encoders, obedece ao mesmo <span class="font-mono">/cmd_vel</span> do teleop e para sozinho se a conexão cair. Um nó Python no PC fecha o ciclo com a <strong class="text-amber-400">odometria do robô real</strong>.</p>
+<p class="text-lg text-neutral-400 max-w-3xl">Até aqui o robô vivia no Gazebo. Agora o ESP32 das trilhas anteriores vira <strong class="text-neutral-100">um nó ROS 2 de verdade</strong>: publica os pulsos dos encoders, obedece ao mesmo <span class="font-mono">/cmd_vel</span> do teleop e para sozinho se a conexêo cair. Um nó Python no PC fecha o ciclo com a <strong class="text-amber-400">odometria do robô real</strong>.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Intermediário</div><div class="text-xs text-neutral-400">Nível</div></div>
@@ -205,7 +205,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 4.3" class="inema-ring" data-inema-meter="modulo:4-3"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:4-3"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:4-3"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -235,13 +235,13 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t1-p1">O ESP32 tem pouca memória e não roda Linux, então não cabe o ROS 2 inteiro nele. O <strong class="text-amber-400">micro-ROS</strong> é uma versão enxuta, feita para microcontroladores: o ESP32 cria nós, publishers e subscribers com a biblioteca <strong class="text-neutral-100">rclc</strong> (a API em C), e um programa no PC ou no Pi, o <strong class="text-amber-400">micro-ROS Agent</strong>, faz a ponte com o resto do grafo. Para os outros nós, o ESP32 aparece como mais um nó ROS 2, com tópicos que você lê com <span class="font-mono text-sm">ros2 topic echo</span>.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t1-p1">O ESP32 tem pouca memória e nêo roda Linux, entêo nêo cabe o ROS 2 inteiro nele. O <strong class="text-amber-400">micro-ROS</strong> é uma versêo enxuta, feita para microcontroladores: o ESP32 cria nós, publishers e subscribers com a biblioteca <strong class="text-neutral-100">rclc</strong> (a API em C), e um programa no PC ou no Pi, o <strong class="text-amber-400">micro-ROS Agent</strong>, faz a ponte com o resto do grafo. Para os outros nós, o ESP32 aparece como mais um nó ROS 2, com tópicos que você lê com <span class="font-mono text-sm">ros2 topic echo</span>.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-3-t1-p2">O ESP32 não fala DDS direto: fala <strong>XRCE-DDS</strong> (DDS para recursos extremamente limitados), um protocolo leve em que ele é o <strong>cliente</strong> e o agente é o <strong>servidor</strong> que traduz tudo para DDS. Por isso o agente precisa estar rodando antes: sem ele, o ESP32 não tem com quem conversar. O <strong>executor</strong> é o laço do firmware que chama os seus callbacks quando chega mensagem ou o timer vence.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m4-3-t1-p2">O ESP32 nêo fala DDS direto: fala <strong>XRCE-DDS</strong> (DDS para recursos extremamente limitados), um protocolo leve em que ele é o <strong>cliente</strong> e o agente é o <strong>servidor</strong> que traduz tudo para DDS. Por isso o agente precisa estar rodando antes: sem ele, o ESP32 nêo tem com quem conversar. O <strong>executor</strong> é o laço do firmware que chama os seus callbacks quando chega mensagem ou o timer vence.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Fluxo micro-ROS: o ESP32 com rclc e cliente XRCE-DDS conversa por cabo USB serial ou por Wi-Fi UDP com o micro-ROS Agent no PC ou Pi, que traduz para DDS; do outro lado do DDS estão os nós ROS 2 comuns como teleop, odometria e RViz." class="w-full h-auto" role="img" viewbox="0 0 640 260">
+<svg aria-label="Fluxo micro-ROS: o ESP32 com rclc e cliente XRCE-DDS conversa por cabo USB serial ou por Wi-Fi UDP com o micro-ROS Agent no PC ou Pi, que traduz para DDS; do outro lado do DDS estêo os nós ROS 2 comuns como teleop, odometria e RViz." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs>
 <pattern height="32" id="m43-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
 <filter height="180%" id="m43-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -264,10 +264,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> o caminho tem dois trechos. À esquerda, ESP32 e agente conversam pelo protocolo leve (cabo ou Wi-Fi). À direita, o agente entrega tudo ao DDS, e os nós comuns nem sabem que existe um microcontrolador. Se o agente (caixa com brilho) cair, o ESP32 fica isolado.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5"><h4 class="font-bold text-amber-400 mb-3">✓ Deixe no ESP32</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>PWM dos motores e leitura dos encoders.</span></li><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>A parada de segurança quando o comando some.</span></li><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Leitura rápida de IMU e sensores simples.</span></li></ul></div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-3">✗ Não ponha no ESP32</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>SLAM, mapa ou planejamento de rota.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Mensagens grandes (imagem, nuvem de pontos).</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Dezenas de tópicos: cada um gasta memória.</span></li></ul></div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-3">✗ Nêo ponha no ESP32</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>SLAM, mapa ou planejamento de rota.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Mensagens grandes (imagem, nuvem de pontos).</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Dezenas de tópicos: cada um gasta memória.</span></li></ul></div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t1-p3">É a mesma divisão da Trilha 3 (o Pi pensa, o ESP32 age), só que agora sem inventar protocolo: o ESP32 fala ROS. O que funciona com o robô do Gazebo (teleop, SLAM, Nav2) passa a funcionar com o robô real trocando só quem publica e assina os tópicos.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t1-p3">É a mesma divisêo da Trilha 3 (o Pi pensa, o ESP32 age), só que agora sem inventar protocolo: o ESP32 fala ROS. O que funciona com o robô do Gazebo (teleop, SLAM, Nav2) passa a funcionar com o robô real trocando só quem publica e assina os tópicos.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">micro-ROS</div><div class="text-xs text-neutral-400">ROS 2 para microcontrolador</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Agent</div><div class="text-xs text-neutral-400">ponte para o DDS</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">rclc</div><div class="text-xs text-neutral-400">API em C do firmware</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Executor</div><div class="text-xs text-neutral-400">chama os callbacks</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
@@ -282,7 +282,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t2-p1">O jeito mais simples de rodar o agente é a imagem Docker oficial <span class="font-mono text-sm">microros/micro-ros-agent:&lt;distro&gt;</span>: nada para compilar. A distro do agente, a da biblioteca no ESP32 e a do seu ROS 2 precisam ser a mesma. O agente escuta em um <strong class="text-neutral-100">transporte</strong>: <strong class="text-amber-400">serial</strong> (o cabo USB do ESP32) ou <strong class="text-amber-400">UDP</strong> (Wi-Fi, na porta que você escolher, por convenção 8888). Comece pelo cabo: é mais fácil de diagnosticar.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t2-p1">O jeito mais simples de rodar o agente é a imagem Docker oficial <span class="font-mono text-sm">microros/micro-ros-agent:&lt;distro&gt;</span>: nada para compilar. A distro do agente, a da biblioteca no ESP32 e a do seu ROS 2 precisam ser a mesma. O agente escuta em um <strong class="text-neutral-100">transporte</strong>: <strong class="text-amber-400">serial</strong> (o cabo USB do ESP32) ou <strong class="text-amber-400">UDP</strong> (Wi-Fi, na porta que você escolher, por convençêo 8888). Comece pelo cabo: é mais fácil de diagnosticar.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal (PC ou Pi)</span></div>
 <pre><code><span class="c"># descubra a porta do ESP32 (DevKit: ttyUSB0; S3 com USB nativo: ttyACM0)</span>
@@ -298,11 +298,11 @@ docker run -it --rm --net=host microros/micro-ros-agent:&lt;distro&gt; udp4 --po
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>O agente imprime "TermiosAgentLinux.cpp | init | running..." (serial) ou "UDPv4AgentLinux.cpp | init | running..." (UDP) e fica esperando.</span></li>
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Quando o ESP32 conectar, aparecem linhas "create_client", "create_topic", "create_publisher".</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"Unable to find image"? A tag da sua distro ainda não foi publicada: confira no Docker Hub.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"Unable to find image"? A tag da sua distro ainda nêo foi publicada: confira no Docker Hub.</span></li>
 </ul>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Comparação de transportes: pelo cabo USB serial, a conexão é estável e o ESP32 recebe energia, mas o robô fica preso ao computador; pelo Wi-Fi UDP, o robô anda livre, mas depende da rede e de saber o IP do agente." class="w-full h-auto" role="img" viewbox="0 0 640 240">
+<svg aria-label="Comparaçêo de transportes: pelo cabo USB serial, a conexêo é estável e o ESP32 recebe energia, mas o robô fica preso ao computador; pelo Wi-Fi UDP, o robô anda livre, mas depende da rede e de saber o IP do agente." class="w-full h-auto" role="img" viewbox="0 0 640 240">
 <defs><pattern height="32" id="m43-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs>
 <rect fill="url(#m43-grid2)" height="240" width="640"></rect>
 <g font-family="Inter,sans-serif">
@@ -315,9 +315,9 @@ docker run -it --rm --net=host microros/micro-ros-agent:&lt;distro&gt; udp4 --po
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> a coluna âmbar é o cabo; a ciano, o Wi-Fi. No robô da Trilha 3 o melhor dos dois mundos é o cabo USB entre ESP32 e Raspberry Pi, com o agente rodando no Pi: estável e o robô continua livre. O Wi-Fi faz sentido quando não há Pi a bordo.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> a coluna âmbar é o cabo; a ciano, o Wi-Fi. No robô da Trilha 3 o melhor dos dois mundos é o cabo USB entre ESP32 e Raspberry Pi, com o agente rodando no Pi: estável e o robô continua livre. O Wi-Fi faz sentido quando nêo há Pi a bordo.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t2-p2">Quase todo "o ESP32 não aparece no ROS" é agente desligado, porta errada ou distro diferente. Saber subir o agente e ler as mensagens dele resolve a maior parte dos problemas antes de abrir o firmware.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t2-p2">Quase todo "o ESP32 nêo aparece no ROS" é agente desligado, porta errada ou distro diferente. Saber subir o agente e ler as mensagens dele resolve a maior parte dos problemas antes de abrir o firmware.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Transporte</div><div class="text-xs text-neutral-400">serial ou UDP</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">/dev/ttyUSB0</div><div class="text-xs text-neutral-400">a porta do cabo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">udp4 8888</div><div class="text-xs text-neutral-400">agente na rede</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Mesma distro</div><div class="text-xs text-neutral-400">agente, ESP32 e ROS</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
@@ -332,12 +332,12 @@ docker run -it --rm --net=host microros/micro-ros-agent:&lt;distro&gt; udp4 --po
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t3-p1">O firmware abaixo é o do robô inteiro: este tópico explica a parte que <strong class="text-neutral-100">publica</strong>, o próximo explica a que <strong class="text-neutral-100">assina</strong>. A cada 50 ms um timer copia a contagem dos dois encoders para uma mensagem <span class="font-mono text-sm">std_msgs/msg/Int32MultiArray</span> e publica em <span class="font-mono text-sm">/ticks</span>. A conta da posição fica no PC (tópico 5): o ESP32 só mede, rápido e sem errar pulso.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t3-p1">O firmware abaixo é o do robô inteiro: este tópico explica a parte que <strong class="text-neutral-100">publica</strong>, o próximo explica a que <strong class="text-neutral-100">assina</strong>. A cada 50 ms um timer copia a contagem dos dois encoders para uma mensagem <span class="font-mono text-sm">std_msgs/msg/Int32MultiArray</span> e publica em <span class="font-mono text-sm">/ticks</span>. A conta da posiçêo fica no PC (tópico 5): o ESP32 só mede, rápido e sem errar pulso.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-4">Passo a passo da biblioteca</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Baixe a release da sua distro</h4><p class="text-neutral-300 text-sm">Na página de releases do repositório <span class="font-mono text-xs">micro-ROS/micro_ros_arduino</span> no GitHub, baixe o .zip marcado com a sua distro (há releases para Jazzy; para Lyrical, confira se já saiu).</p></div></div>
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Instale na Arduino IDE 2.x</h4><p class="text-neutral-300 text-sm">Sketch → Incluir Biblioteca → Adicionar biblioteca .ZIP. O README da release diz quais versões do pacote esp32 ela suporta; se não compilar com o pacote 3.x instalado, siga o que ele indicar ou use o componente ESP-IDF <span class="font-mono text-xs">micro_ros_espidf_component</span> (Jazzy = 24.x, Lyrical = 26.x).</p></div></div>
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Ligue e grave</h4><p class="text-neutral-300 text-sm">Fiação do TB6612FNG como na Trilha 1 (pinos no topo do código), encoders nos GPIO 18 e 19, GND comum. Grave com o agente DESLIGADO (ele ocupa a porta), depois ligue o agente.</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Instale na Arduino IDE 2.x</h4><p class="text-neutral-300 text-sm">Sketch → Incluir Biblioteca → Adicionar biblioteca .ZIP. O README da release diz quais versões do pacote esp32 ela suporta; se nêo compilar com o pacote 3.x instalado, siga o que ele indicar ou use o componente ESP-IDF <span class="font-mono text-xs">micro_ros_espidf_component</span> (Jazzy = 24.x, Lyrical = 26.x).</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Ligue e grave</h4><p class="text-neutral-300 text-sm">Fiaçêo do TB6612FNG como na Trilha 1 (pinos no topo do código), encoders nos GPIO 18 e 19, GND comum. Grave com o agente DESLIGADO (ele ocupa a porta), depois ligue o agente.</p></div></div>
 </div>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-3-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> ESP32 como nó <span class="font-mono text-xs">/esp32_base</span>, publicando <span class="font-mono text-xs">/ticks</span> e obedecendo <span class="font-mono text-xs">/cmd_vel</span>, com parada automática. PWM na API 3.x (<span class="font-mono text-xs">ledcAttach</span> e <span class="font-mono text-xs">ledcWrite</span> recebem o pino).</p>
 <div class="code-box mb-3">
@@ -414,7 +414,7 @@ rcl_timer_t timer;
 
 <span class="k">void</span> setup() {
   pinMode(PINO_LED, OUTPUT);
-  set_microros_transports();                <span class="c">// serial USB a 115200 (não use Serial.print!)</span>
+  set_microros_transports();                <span class="c">// serial USB a 115200 (nêo use Serial.print!)</span>
   <span class="k">int</span> saidas[] = {AIN1, AIN2, BIN1, BIN2, STBY};
   <span class="k">for</span> (<span class="k">int</span> p : saidas) pinMode(p, OUTPUT);
   digitalWrite(STBY, HIGH);                 <span class="c">// tira o driver do modo espera</span>
@@ -432,7 +432,7 @@ rcl_timer_t timer;
           ROSIDL_GET_MSG_TYPE_SUPPORT(std_msgs, msg, Int32MultiArray), <span class="s">"ticks"</span>));
   RCCHECK(rclc_subscription_init_default(&amp;subCmd, &amp;node,
           ROSIDL_GET_MSG_TYPE_SUPPORT(geometry_msgs, msg, Twist), <span class="s">"cmd_vel"</span>));
-  <span class="c">// Jazzy e Lyrical usam a versão "2" do timer (distros antigas: rclc_timer_init_default)</span>
+  <span class="c">// Jazzy e Lyrical usam a versêo "2" do timer (distros antigas: rclc_timer_init_default)</span>
   RCCHECK(rclc_timer_init_default2(&amp;timer, &amp;support, RCL_MS_TO_NS(50), aoTimer, <span class="k">true</span>));
   RCCHECK(rclc_executor_init(&amp;executor, &amp;support.context, 2, &amp;allocator));
   RCCHECK(rclc_executor_add_subscription(&amp;executor, &amp;subCmd, &amp;msgCmd, &amp;aoReceberCmd, ON_NEW_DATA));
@@ -453,18 +453,18 @@ rcl_timer_t timer;
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>LED do GPIO 2 aceso fixo e o agente mostra "create_publisher" e "create_subscriber".</span></li>
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span><span class="font-mono text-xs">ros2 node list</span> mostra <span class="font-mono text-xs">/esp32_base</span>; <span class="font-mono text-xs">ros2 topic hz /ticks</span> mostra cerca de 20 Hz.</span></li>
-<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span><span class="font-mono text-xs">ros2 topic echo /ticks</span>: gire uma roda com a mão e o número correspondente em <span class="font-mono text-xs">data</span> muda.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>LED piscando rápido: o ESP32 não achou o agente. Ligue o agente e aperte EN (reset) no ESP32.</span></li>
+<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span><span class="font-mono text-xs">ros2 topic echo /ticks</span>: gire uma roda com a mêo e o número correspondente em <span class="font-mono text-xs">data</span> muda.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>LED piscando rápido: o ESP32 nêo achou o agente. Ligue o agente e aperte EN (reset) no ESP32.</span></li>
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 E a IMU?</h3>
-<p class="text-neutral-300 text-sm">Para publicar a MPU-6050 da Trilha 2, use o tipo <span class="font-mono text-xs">sensor_msgs/msg/Imu</span> (aceleração linear em m/s², velocidade angular em rad/s) num segundo publisher no mesmo timer, com <span class="font-mono text-xs">header.frame_id</span> apontando para um link <span class="font-mono text-xs">imu_link</span> que você acrescenta ao URDF. Comece só com os encoders: eles bastam para mapear.</p>
+<p class="text-neutral-300 text-sm">Para publicar a MPU-6050 da Trilha 2, use o tipo <span class="font-mono text-xs">sensor_msgs/msg/Imu</span> (aceleraçêo linear em m/s², velocidade angular em rad/s) num segundo publisher no mesmo timer, com <span class="font-mono text-xs">header.frame_id</span> apontando para um link <span class="font-mono text-xs">imu_link</span> que você acrescenta ao URDF. Comece só com os encoders: eles bastam para mapear.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t3-p3">O padrão "timer copia o dado, executor publica" serve para qualquer sensor: distância, bateria, botão de emergência. E contar pulso no ESP32, por interrupção, é o que garante que nenhum giro da roda se perde enquanto o Pi está ocupado com o mapa.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t3-p3">O padrêo "timer copia o dado, executor publica" serve para qualquer sensor: distância, bateria, botêo de emergência. E contar pulso no ESP32, por interrupçêo, é o que garante que nenhum giro da roda se perde enquanto o Pi está ocupado com o mapa.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">/ticks</div><div class="text-xs text-neutral-400">contagem dos encoders</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Timer 50 ms</div><div class="text-xs text-neutral-400">publica a 20 Hz</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Interrupção</div><div class="text-xs text-neutral-400">não perde pulso</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Int32MultiArray</div><div class="text-xs text-neutral-400">vetor com memória fixa</div></div></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">/ticks</div><div class="text-xs text-neutral-400">contagem dos encoders</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Timer 50 ms</div><div class="text-xs text-neutral-400">publica a 20 Hz</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Interrupçêo</div><div class="text-xs text-neutral-400">nêo perde pulso</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Int32MultiArray</div><div class="text-xs text-neutral-400">vetor com memória fixa</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -477,7 +477,7 @@ rcl_timer_t timer;
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t4-p1">O <span class="font-mono text-sm">/cmd_vel</span> diz como o robô inteiro deve se mover: <span class="font-mono text-sm">v</span> (metros por segundo para a frente) e <span class="font-mono text-sm">ω</span> (radianos por segundo de giro). O ESP32 precisa converter isso em velocidade de cada roda. É a <strong class="text-amber-400">cinemática diferencial</strong>: para girar à esquerda, a roda direita anda mais que a esquerda. Na função <span class="font-mono text-sm">aoReceberCmd</span> do firmware isso são duas linhas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t4-p1">O <span class="font-mono text-sm">/cmd_vel</span> diz como o robô inteiro deve se mover: <span class="font-mono text-sm">v</span> (metros por segundo para a frente) e <span class="font-mono text-sm">ω</span> (radianos por segundo de giro). O ESP32 precisa converter isso em velocidade de cada roda. É a <strong class="text-amber-400">cinemática diferencial</strong>: para girar à esquerda, a roda direita anda mais que a esquerda. Na funçêo <span class="font-mono text-sm">aoReceberCmd</span> do firmware isso sêo duas linhas.</p>
 <figure class="fig mb-3">
 <svg aria-label="Cinemática diferencial: o comando v e ômega vira duas velocidades de roda. Roda esquerda igual a v menos ômega vezes L sobre 2; roda direita igual a v mais ômega vezes L sobre 2, onde L é a distância entre as rodas. Com ômega positivo, a roda direita é mais rápida e o robô curva para a esquerda." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs>
@@ -502,10 +502,10 @@ rcl_timer_t timer;
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> visto de cima, com a frente para a direita; a roda de cima é a esquerda do robô. As setas ciano têm tamanho proporcional à velocidade de cada roda: a de baixo (roda direita) é maior, então ele curva para a esquerda, para cima na figura (seta âmbar). L é a distância entre as rodas, a constante <span class="font-mono">SEPARACAO</span> do firmware.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> visto de cima, com a frente para a direita; a roda de cima é a esquerda do robô. As setas ciano têm tamanho proporcional à velocidade de cada roda: a de baixo (roda direita) é maior, entêo ele curva para a esquerda, para cima na figura (seta âmbar). L é a distância entre as rodas, a constante <span class="font-mono">SEPARACAO</span> do firmware.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-3-t4-p2"><strong>Watchdog de comando</strong> é a regra "se não chegar ordem nova em 0,5 s, pare". Teleop e Nav2 publicam várias vezes por segundo; se o Wi-Fi cair ou o PC travar, as mensagens param, e sem watchdog o robô seguiria com a última velocidade até bater. No firmware, ele está no fim de <span class="font-mono text-xs">aoTimer</span>.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m4-3-t4-p2"><strong>Watchdog de comando</strong> é a regra "se nêo chegar ordem nova em 0,5 s, pare". Teleop e Nav2 publicam várias vezes por segundo; se o Wi-Fi cair ou o PC travar, as mensagens param, e sem watchdog o robô seguiria com a última velocidade até bater. No firmware, ele está no fim de <span class="font-mono text-xs">aoTimer</span>.</p>
 </div>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-3-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> testar a assinatura com o robô SUSPENSO (rodas no ar), primeiro com um comando fixo e depois com o teclado.</p>
 <div class="code-box mb-3">
@@ -526,8 +526,8 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard</code></pre>
 </ul>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-<div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5"><h4 class="font-bold text-amber-400 mb-3">✓ Segurança no primeiro teste</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Robô sobre um suporte, rodas sem tocar a mesa.</span></li><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Velocidades baixas (0,1 a 0,2 m/s) até confiar.</span></li><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Mão perto da chave da bateria dos motores.</span></li></ul></div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-3">✗ Nunca</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Remover o watchdog "porque atrapalha".</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Testar no chão, perto da escada, na primeira vez.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Alimentar motores pela USB do ESP32.</span></li></ul></div>
+<div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5"><h4 class="font-bold text-amber-400 mb-3">✓ Segurança no primeiro teste</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Robô sobre um suporte, rodas sem tocar a mesa.</span></li><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Velocidades baixas (0,1 a 0,2 m/s) até confiar.</span></li><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Mêo perto da chave da bateria dos motores.</span></li></ul></div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-3">✗ Nunca</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Remover o watchdog "porque atrapalha".</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Testar no chêo, perto da escada, na primeira vez.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Alimentar motores pela USB do ESP32.</span></li></ul></div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t4-p4">Este é o momento em que o robô real passa a obedecer ao ROS 2. Daqui em diante, qualquer nó que publique em <span class="font-mono text-sm">/cmd_vel</span>, do teclado ao Nav2, dirige o seu robô sem nenhuma linha nova no firmware.</p>
@@ -545,9 +545,9 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard</code></pre>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t5-p1">No Gazebo, o plugin DiffDrive entregava <span class="font-mono text-sm">/odom</span> e a TF <span class="font-mono text-sm">odom → base_link</span> de graça. No robô real, quem faz isso é você: um nó Python no Pi ou no PC assina <span class="font-mono text-sm">/ticks</span>, converte pulsos em metros e acumula a posição (x, y, θ), exatamente a odometria da Trilha 2, agora publicada no formato que o SLAM e o Nav2 esperam.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t5-p1">No Gazebo, o plugin DiffDrive entregava <span class="font-mono text-sm">/odom</span> e a TF <span class="font-mono text-sm">odom → base_link</span> de graça. No robô real, quem faz isso é você: um nó Python no Pi ou no PC assina <span class="font-mono text-sm">/ticks</span>, converte pulsos em metros e acumula a posiçêo (x, y, θ), exatamente a odometria da Trilha 2, agora publicada no formato que o SLAM e o Nav2 esperam.</p>
 <figure class="fig mb-3">
-<svg aria-label="Pipeline da odometria: o ESP32 publica /ticks; o nó odometria no PC calcula a diferença de pulsos, converte em metros, integra x, y e theta e publica duas saídas: o tópico /odom do tipo nav_msgs/Odometry e a transformação TF de odom para base_link." class="w-full h-auto" role="img" viewbox="0 0 640 230">
+<svg aria-label="Pipeline da odometria: o ESP32 publica /ticks; o nó odometria no PC calcula a diferença de pulsos, converte em metros, integra x, y e theta e publica duas saídas: o tópico /odom do tipo nav_msgs/Odometry e a transformaçêo TF de odom para base_link." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <defs>
 <pattern height="32" id="m43-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
 <filter height="180%" id="m43-glow5" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -561,13 +561,13 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard</code></pre>
 <g fill="#fde68a" font-size="14"><text x="293" y="96">Δticks × 2πr / ticks_por_volta</text><text x="293" y="122">d = média; Δθ = diferença / L</text><text x="293" y="148">x += d·cos θ · y += d·sin θ</text></g>
 <rect fill="#0e1b26" height="54" rx="27" stroke="#38bdf8" stroke-width="2" width="164" x="462" y="44"></rect><text fill="#7dd3fc" font-size="16" x="544" y="76">/odom</text>
 <rect fill="#0e1b26" height="54" rx="27" stroke="#38bdf8" stroke-width="2" width="164" x="462" y="124"></rect><text fill="#7dd3fc" font-size="15" x="544" y="156">TF odom→base</text>
-<text fill="#a8a8b3" font-size="14" x="320" y="214">mesmas saídas do Gazebo: o resto do robô não percebe a troca</text>
+<text fill="#a8a8b3" font-size="14" x="320" y="214">mesmas saídas do Gazebo: o resto do robô nêo percebe a troca</text>
 </g>
 <g fill="none" stroke="#38bdf8" stroke-width="1.8"><path d="M124,110 L160,110" marker-end="url(#m43-ah5)"></path><path d="M418,90 L454,74" marker-end="url(#m43-ah5)"></path><path d="M418,130 L454,148" marker-end="url(#m43-ah5)"></path></g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> pulsos entram à esquerda; no meio, três contas transformam pulsos em deslocamento e o deslocamento em posição acumulada; à direita saem as duas coisas que o Gazebo fornecia. É por isso que o slam_toolbox do 4.4 funciona igual no simulado e no real.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-3-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> acrescentar o nó <span class="font-mono text-xs">odometria</span> ao pacote <span class="font-mono text-xs">meu_robo</span> do 4.1. Os três parâmetros vêm do seu robô: pulsos por volta da roda (veja o datasheet do motor, ou conte girando uma volta à mão), raio da roda e distância entre rodas.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> pulsos entram à esquerda; no meio, três contas transformam pulsos em deslocamento e o deslocamento em posiçêo acumulada; à direita saem as duas coisas que o Gazebo fornecia. É por isso que o slam_toolbox do 4.4 funciona igual no simulado e no real.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-3-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> acrescentar o nó <span class="font-mono text-xs">odometria</span> ao pacote <span class="font-mono text-xs">meu_robo</span> do 4.1. Os três parâmetros vêm do seu robô: pulsos por volta da roda (veja o datasheet do motor, ou conte girando uma volta à mêo), raio da roda e distância entre rodas.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">meu_robo/meu_robo/odometria.py</span></div>
 <pre><code><span class="c"># Converte /ticks (ESP32) em /odom e na TF odom -&gt; base_link</span>
@@ -652,15 +652,15 @@ ros2 run meu_robo odometria --ros-args -p ticks_por_volta:=&lt;pulsos&gt; -p rai
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Empurre o robô 1 m em linha reta no chão: <span class="font-mono text-xs">ros2 topic echo /odom --field pose.pose.position</span> deve mostrar x perto de 1,0. Se der 0,9 ou 1,1, ajuste <span class="font-mono text-xs">raio</span>.</span></li>
-<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Gire o robô uma volta no lugar: θ deve voltar perto do início. Se não, ajuste <span class="font-mono text-xs">separacao</span>.</span></li>
+<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Empurre o robô 1 m em linha reta no chêo: <span class="font-mono text-xs">ros2 topic echo /odom --field pose.pose.position</span> deve mostrar x perto de 1,0. Se der 0,9 ou 1,1, ajuste <span class="font-mono text-xs">raio</span>.</span></li>
+<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Gire o robô uma volta no lugar: θ deve voltar perto do início. Se nêo, ajuste <span class="font-mono text-xs">separacao</span>.</span></li>
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>No RViz, Fixed Frame <span class="font-mono text-xs">odom</span> e um display TF: o quadro base_link anda junto com o robô.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t5-p3">Odometria calibrada é metade de um bom mapa. O SLAM do 4.4 corrige o erro aos poucos, mas parte de onde a odometria diz que o robô está: se ela erra 10% a cada metro, o mapa entorta antes de qualquer correção.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t5-p3">Odometria calibrada é metade de um bom mapa. O SLAM do 4.4 corrige o erro aos poucos, mas parte de onde a odometria diz que o robô está: se ela erra 10% a cada metro, o mapa entorta antes de qualquer correçêo.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">nav_msgs/Odometry</div><div class="text-xs text-neutral-400">pose + velocidade</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">TransformBroadcaster</div><div class="text-xs text-neutral-400">publica na TF</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Quaternion</div><div class="text-xs text-neutral-400">ângulo no formato ROS</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Calibração</div><div class="text-xs text-neutral-400">1 m reto, 1 volta</div></div></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">nav_msgs/Odometry</div><div class="text-xs text-neutral-400">pose + velocidade</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">TransformBroadcaster</div><div class="text-xs text-neutral-400">publica na TF</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Quaternion</div><div class="text-xs text-neutral-400">ângulo no formato ROS</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Calibraçêo</div><div class="text-xs text-neutral-400">1 m reto, 1 volta</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -673,15 +673,15 @@ ros2 run meu_robo odometria --ros-args -p ticks_por_volta:=&lt;pulsos&gt; -p rai
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t6-p1">Quase todo defeito de micro-ROS cai em quatro grupos: <strong class="text-neutral-100">conexão</strong> (agente, porta, Wi-Fi), <strong class="text-neutral-100">versão</strong> (distro diferente entre as três pontas), <strong class="text-neutral-100">memória</strong> (tópicos demais no ESP32) e <strong class="text-neutral-100">tempo</strong> (relógio do ESP32 diferente do PC). Siga a tabela de cima para baixo antes de mexer no código.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t6-p1">Quase todo defeito de micro-ROS cai em quatro grupos: <strong class="text-neutral-100">conexêo</strong> (agente, porta, Wi-Fi), <strong class="text-neutral-100">versêo</strong> (distro diferente entre as três pontas), <strong class="text-neutral-100">memória</strong> (tópicos demais no ESP32) e <strong class="text-neutral-100">tempo</strong> (relógio do ESP32 diferente do PC). Siga a tabela de cima para baixo antes de mexer no código.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm">
 <thead class="bg-dark-700"><tr><th class="text-left p-3 text-neutral-200">Sintoma</th><th class="text-left p-3 text-neutral-200">Causa provável e conserto</th></tr></thead>
 <tbody class="divide-y divide-dark-600 text-neutral-300">
 <tr><td class="p-3">Upload falha: "port busy"</td><td class="p-3">O agente está segurando a porta. Pare o agente, grave, ligue de novo.</td></tr>
 <tr><td class="p-3">LED piscando rápido</td><td class="p-3">Agente desligado, porta errada ou baud diferente de 115200. Depois de ligar o agente, aperte EN.</td></tr>
-<tr><td class="p-3">Nó aparece, tópicos não</td><td class="p-3">Distro da biblioteca diferente da do agente e do ROS. Use as três iguais.</td></tr>
-<tr><td class="p-3">Para de responder depois de reiniciar o agente</td><td class="p-3">O firmware não reconecta sozinho. Aperte EN, ou implemente a reconexão (abaixo).</td></tr>
+<tr><td class="p-3">Nó aparece, tópicos nêo</td><td class="p-3">Distro da biblioteca diferente da do agente e do ROS. Use as três iguais.</td></tr>
+<tr><td class="p-3">Para de responder depois de reiniciar o agente</td><td class="p-3">O firmware nêo reconecta sozinho. Aperte EN, ou implemente a reconexêo (abaixo).</td></tr>
 <tr><td class="p-3">"create_publisher" falha no 5º tópico</td><td class="p-3">Limite de memória da biblioteca pré-compilada. Junte dados numa mensagem só (como o /ticks).</td></tr>
 <tr><td class="p-3">Wi-Fi: comandos chegam aos trancos</td><td class="p-3">Sinal fraco ou rede cheia. Teste com o cabo; prefira o agente no Pi a bordo.</td></tr>
 </tbody>
@@ -698,25 +698,25 @@ set_microros_wifi_transports(rede, senha, ip_agente, 8888);   <span class="c">//
 <p class="text-xs text-neutral-400 mb-6"><strong class="text-amber-400">Como verificar:</strong> o agente UDP mostra "create_client" com o IP do ESP32; <span class="font-mono">ros2 topic hz /ticks</span> continua perto de 20 Hz com o robô longe do PC.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-3-t6-p3"><strong>Sincronizar o tempo</strong>: o ESP32 liga com o relógio em zero, e o PC usa a hora real. Se o ESP32 carimbar mensagens com o próprio relógio, o ROS acha que elas são de 1970 e a TF as descarta. Por isso, neste módulo, quem carimba é o nó de odometria no PC, na chegada. Se precisar carimbar no ESP32 (IMU rápida, por exemplo), chame <span class="font-mono text-xs">rmw_uros_sync_session(1000)</span> depois de conectar e use <span class="font-mono text-xs">rmw_uros_epoch_nanos()</span> como hora, com <span class="font-mono text-xs">#include &lt;rmw_microros/rmw_microros.h&gt;</span>.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m4-3-t6-p3"><strong>Sincronizar o tempo</strong>: o ESP32 liga com o relógio em zero, e o PC usa a hora real. Se o ESP32 carimbar mensagens com o próprio relógio, o ROS acha que elas sêo de 1970 e a TF as descarta. Por isso, neste módulo, quem carimba é o nó de odometria no PC, na chegada. Se precisar carimbar no ESP32 (IMU rápida, por exemplo), chame <span class="font-mono text-xs">rmw_uros_sync_session(1000)</span> depois de conectar e use <span class="font-mono text-xs">rmw_uros_epoch_nanos()</span> como hora, com <span class="font-mono text-xs">#include &lt;rmw_microros/rmw_microros.h&gt;</span>.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2">💡 Reconexão automática</h3>
-<p class="text-neutral-300 text-sm">Para o robô sobreviver a um agente que reinicia, o padrão é uma máquina de estados: <em>esperando agente</em> (testa com <span class="font-mono text-xs">rmw_uros_ping_agent(100, 1)</span> a cada meio segundo), <em>criar entidades</em>, <em>conectado</em> (spin; se o ping falhar, motores em zero) e <em>destruir entidades</em>, voltando ao início. O exemplo "micro-ros_reconnection_example" da biblioteca mostra o esqueleto completo; acrescente nele as partes deste firmware.</p>
+<h3 class="text-lg font-semibold text-primary mb-2">💡 Reconexêo automática</h3>
+<p class="text-neutral-300 text-sm">Para o robô sobreviver a um agente que reinicia, o padrêo é uma máquina de estados: <em>esperando agente</em> (testa com <span class="font-mono text-xs">rmw_uros_ping_agent(100, 1)</span> a cada meio segundo), <em>criar entidades</em>, <em>conectado</em> (spin; se o ping falhar, motores em zero) e <em>destruir entidades</em>, voltando ao início. O exemplo "micro-ros_reconnection_example" da biblioteca mostra o esqueleto completo; acrescente nele as partes deste firmware.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5"><h4 class="font-bold text-amber-400 mb-3">✓ Ordem de diagnóstico</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>1. O agente está rodando e mostra "running"?</span></li><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>2. <span class="font-mono text-xs">ros2 node list</span> mostra /esp32_base?</span></li><li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>3. <span class="font-mono text-xs">ros2 topic hz</span> nos tópicos do ESP32?</span></li></ul></div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-3">✗ Perda de tempo</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Mudar o firmware antes de conferir o agente.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Depurar com Serial.print: a serial é do micro-ROS.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Começar pelo Wi-Fi sem ter funcionado no cabo.</span></li></ul></div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t6-p4">No projeto 4.6 o robô vai rodar longe do PC, ligado por horas. Saber diagnosticar conexão, versão e tempo é o que separa um robô que funciona na bancada de um que funciona na sala.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-3-t6-p4">No projeto 4.6 o robô vai rodar longe do PC, ligado por horas. Saber diagnosticar conexêo, versêo e tempo é o que separa um robô que funciona na bancada de um que funciona na sala.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Porta ocupada</div><div class="text-xs text-neutral-400">agente x upload</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Ping do agente</div><div class="text-xs text-neutral-400">base da reconexão</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Sync de tempo</div><div class="text-xs text-neutral-400">carimbo confiável</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Wi-Fi UDP</div><div class="text-xs text-neutral-400">depois do cabo</div></div></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Porta ocupada</div><div class="text-xs text-neutral-400">agente x upload</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Ping do agente</div><div class="text-xs text-neutral-400">base da reconexêo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Sync de tempo</div><div class="text-xs text-neutral-400">carimbo confiável</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Wi-Fi UDP</div><div class="text-xs text-neutral-400">depois do cabo</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo</h2>
@@ -729,8 +729,8 @@ set_microros_wifi_transports(rede, senha, ip_agente, 8888);   <span class="c">//
 </div>
 <h3 class="font-semibold text-amber-400 mb-3">Para ir além</h3>
 <ul class="space-y-2 text-sm mb-8">
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://micro.ros.org/docs/overview/features/" rel="noopener" target="_blank">micro.ros.org</a> <span class="text-neutral-500">— visão geral, conceitos e tutoriais oficiais</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/micro-ROS/micro_ros_arduino" rel="noopener" target="_blank">micro_ros_arduino</a> <span class="text-neutral-500">— releases por distro e exemplos (inclusive reconexão)</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://micro.ros.org/docs/overview/features/" rel="noopener" target="_blank">micro.ros.org</a> <span class="text-neutral-500">— visêo geral, conceitos e tutoriais oficiais</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/micro-ROS/micro_ros_arduino" rel="noopener" target="_blank">micro_ros_arduino</a> <span class="text-neutral-500">— releases por distro e exemplos (inclusive reconexêo)</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/micro-ROS/micro_ros_espidf_component" rel="noopener" target="_blank">micro_ros_espidf_component</a> <span class="text-neutral-500">— caminho pelo ESP-IDF</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://hub.docker.com/r/microros/micro-ros-agent" rel="noopener" target="_blank">Imagem do agente no Docker Hub</a> <span class="text-neutral-500">— confira a tag da sua distro</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.ros.org/en/lyrical/" rel="noopener" target="_blank">docs.ros.org</a> <span class="text-neutral-500">— mensagens nav_msgs, geometry_msgs e tf2</span></li>

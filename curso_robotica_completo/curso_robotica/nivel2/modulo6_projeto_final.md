@@ -2,14 +2,14 @@
 
 ## O Desafio da Autonomia
 
-Bem-vindo ao projeto final do Nível Intermediário! É hora de combinar o poder do ESP32, a precisão dos sensores avançados, a inteligência dos algoritmos de controle e um sistema de energia dedicado para construir um **robô autônomo multi-sensor**.
+Bem-vindo ao projeto final do Nível Intermediário! É hora de combinar o poder do ESP32, a precisêo dos sensores avançados, a inteligência dos algoritmos de controle e um sistema de energia dedicado para construir um **robô autônomo multi-sensor**.
 
 Nosso objetivo é construir um robô que possa navegar em um ambiente simples, realizando duas tarefas principais:
 
-1.  **Seguir uma linha preta** no chão.
+1.  **Seguir uma linha preta** no chêo.
 2.  **Parar automaticamente** se um obstáculo aparecer em seu caminho.
 
-Este projeto representa um salto significativo em complexidade e capacidade em relação ao robô do Nível 1, transformando-o de um veículo teleoperado para um agente autônomo.
+Este projeto representa um salto significativo em complexidade e capacidade em relaçêo ao robô do Nível 1, transformando-o de um veículo teleoperado para um agente autônomo.
 
 ![Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
 *Figura 1: Nosso objetivo é um robô que integra múltiplos sensores para navegar de forma inteligente.*
@@ -22,24 +22,24 @@ Vamos partir do nosso Rover de Papel e adicionar os novos componentes.
 
 **Materiais Adicionais:**
 - 1x Módulo com 3 ou mais sensores de linha (TCRT5000)
-- 1x Sensor Ultrassônico HC-SR04 (com divisor de tensão)
-- 1x Sistema de alimentação com bateria (como o projetado no Módulo 2.5)
-- Um chassi mais robusto (acrílico ou MDF é uma boa opção, mas o de papelão ainda funciona para prototipagem)
+- 1x Sensor Ultrassônico HC-SR04 (com divisor de tensêo)
+- 1x Sistema de alimentaçêo com bateria (como o projetado no Módulo 2.5)
+- Um chassi mais robusto (acrílico ou MDF é uma boa opçêo, mas o de papelêo ainda funciona para prototipagem)
 
 **Montagem:**
 
 1.  **Chassi**: Monte o novo chassi, garantindo espaço para todos os componentes.
-2.  **Motores e Rodas**: Fixe os servos de rotação contínua e as rodas, como no projeto anterior.
-3.  **Sistema de Alimentação**: Instale a bateria e o módulo de gerenciamento de energia, garantindo que a saída de 5V esteja acessível.
+2.  **Motores e Rodas**: Fixe os servos de rotaçêo contínua e as rodas, como no projeto anterior.
+3.  **Sistema de Alimentaçêo**: Instale a bateria e o módulo de gerenciamento de energia, garantindo que a saída de 5V esteja acessível.
 4.  **Montagem dos Sensores**:
-    -   **Sensores de Linha**: Monte o módulo de sensores de linha na frente do robô, o mais próximo possível do chão (cerca de 3-5 mm de altura é o ideal).
+    -   **Sensores de Linha**: Monte o módulo de sensores de linha na frente do robô, o mais próximo possível do chêo (cerca de 3-5 mm de altura é o ideal).
     -   **Sensor Ultrassônico**: Monte o HC-SR04 na frente do robô, apontado para frente, a uma altura que possa detectar obstáculos comuns.
 5.  **Eletrônica**: Posicione o ESP32 e a protoboard no chassi e faça todas as conexões.
 
 **Esquema de Conexões Sugerido:**
 
 -   **Motores**: Esquerdo no **GPIO 18**, Direito no **GPIO 19**.
--   **Sensor Ultrassônico**: `Trig` no **GPIO 12**, `Echo` no **GPIO 13** (com divisor de tensão).
+-   **Sensor Ultrassônico**: `Trig` no **GPIO 12**, `Echo` no **GPIO 13** (com divisor de tensêo).
 -   **Sensores de Linha** (exemplo para 3 sensores):
     -   Sensor Esquerdo: **GPIO 32**
     -   Sensor Central: **GPIO 33**
@@ -59,10 +59,10 @@ stateDiagram-v2
     EVITANDO_OBSTACULO: Parar e esperar
 ```
 
--   O estado padrão é `SEGUINDO_LINHA`.
+-   O estado padrêo é `SEGUINDO_LINHA`.
 -   A cada ciclo do `loop()`, o robô primeiro verifica a distância com o sensor ultrassônico.
--   Se a distância for menor que um limiar (ex: 15 cm), ele transita para o estado `EVITANDO_OBSTACULO`, onde a ação principal é **parar**.
--   Se não houver obstáculo, ele executa a lógica do estado `SEGUINDO_LINHA`, usando os sensores de linha para ajustar a direção.
+-   Se a distância for menor que um limiar (ex: 15 cm), ele transita para o estado `EVITANDO_OBSTACULO`, onde a açêo principal é **parar**.
+-   Se nêo houver obstáculo, ele executa a lógica do estado `SEGUINDO_LINHA`, usando os sensores de linha para ajustar a direçêo.
 
 ---
 
@@ -73,7 +73,7 @@ Este código integra a leitura de todos os sensores e implementa a máquina de e
 ```cpp
 #include <ESP32Servo.h>
 
-// --- Configuração dos Pinos ---
+// --- Configuraçêo dos Pinos ---
 const int pinoServoEsquerdo = 18;
 const int pinoServoDireito = 19;
 
@@ -128,7 +128,7 @@ int lerDistancia() {
 }
 
 void loop() {
-  // 1. Verificação de Obstáculos (maior prioridade)
+  // 1. Verificaçêo de Obstáculos (maior prioridade)
   int distancia = lerDistancia();
   if (distancia < DISTANCIA_OBSTACulo && distancia > 0) {
     estadoAtual = EVITANDO_OBSTACULO;
@@ -172,8 +172,8 @@ void loop() {
 
 1.  **Crie uma Pista**: Desenhe uma pista simples em uma cartolina branca grande usando fita isolante preta. Comece com retas e curvas suaves.
 2.  **Calibre os Motores**: Certifique-se de que os valores de `1500` em `parar()` realmente param seus motores. Ajuste se necessário.
-3.  **Teste os Sensores**: Antes de colocar o robô na pista, verifique se os sensores de linha e o sensor ultrassônico estão fornecendo leituras corretas via Monitor Serial.
-4.  **Execute o Robô**: Coloque o robô na pista e ligue-o. Ele deve começar a seguir a linha. Teste a função de evitar obstáculos colocando sua mão na frente dele.
+3.  **Teste os Sensores**: Antes de colocar o robô na pista, verifique se os sensores de linha e o sensor ultrassônico estêo fornecendo leituras corretas via Monitor Serial.
+4.  **Execute o Robô**: Coloque o robô na pista e ligue-o. Ele deve começar a seguir a linha. Teste a funçêo de evitar obstáculos colocando sua mêo na frente dele.
 
 **Desafios para Evoluir:**
 
@@ -181,4 +181,4 @@ void loop() {
 -   **Intersecções**: Melhore o código para que o robô possa lidar com intersecções em "T" ou em cruz.
 -   **Interface de Status**: Use o que aprendeu no Módulo 2.2 para criar um web server que mostre o estado atual do robô (seguindo linha, parado, etc.) e as leituras dos sensores em tempo real.
 
-**Parabéns por concluir o Nível 2!** Você agora tem um robô autônomo e inteligente, e possui as habilidades necessárias para enfrentar os desafios do Nível 3, onde exploraremos o excitante mundo da Inteligência Artificial, Visão Computacional e Reconhecimento de Voz.
+**Parabéns por concluir o Nível 2!** Você agora tem um robô autônomo e inteligente, e possui as habilidades necessárias para enfrentar os desafios do Nível 3, onde exploraremos o excitante mundo da Inteligência Artificial, Visêo Computacional e Reconhecimento de Voz.

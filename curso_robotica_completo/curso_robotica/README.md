@@ -2,7 +2,7 @@
 
 ## Sobre o Curso
 
-Este é um curso abrangente de robótica projetado para levar estudantes desde os fundamentos básicos de eletrônica até a construção de robôs autônomos com inteligência artificial. O material foi desenvolvido com foco em aprendizagem prática, com projetos hands-on em cada módulo.
+Este é um curso abrangente de robótica projetado para levar estudantes desde os fundamentos básicos de eletrônica até a construçêo de robôs autônomos com inteligência artificial. O material foi desenvolvido com foco em aprendizagem prática, com projetos hands-on em cada módulo.
 
 ---
 
@@ -12,17 +12,17 @@ Este é um curso abrangente de robótica projetado para levar estudantes desde o
 **Público**: Iniciantes sem experiência prévia
 
 **Módulos**:
-1. Introdução à Robótica e Eletrônica Básica
-2. Introdução ao Arduino e Programação
+1. Introduçêo à Robótica e Eletrônica Básica
+2. Introduçêo ao Arduino e Programaçêo
 3. Sensores Básicos (Ultrassônico)
 4. Atuadores - Servomotores
 5. **Projeto Final**: Robô Rover de Papel Controlado por Wi-Fi
 
 **Habilidades Adquiridas**:
 - Montagem de circuitos básicos
-- Programação em C++ para microcontroladores
+- Programaçêo em C++ para microcontroladores
 - Controle de motores e leitura de sensores
-- Criação de interfaces web para controle remoto
+- Criaçêo de interfaces web para controle remoto
 
 ---
 
@@ -31,17 +31,17 @@ Este é um curso abrangente de robótica projetado para levar estudantes desde o
 
 **Módulos**:
 1. Aprofundando no ESP32
-2. Comunicação Sem Fio e Interfaces Web
+2. Comunicaçêo Sem Fio e Interfaces Web
 3. Sensores Avançados (IMU, Sensores de Linha)
 4. Algoritmos de Controle (PID)
-5. Alimentação e Gestão de Energia
+5. Alimentaçêo e Gestêo de Energia
 6. **Projeto Final**: Robô Autônomo Multi-Sensor
 
 **Habilidades Adquiridas**:
 - Desenvolvimento de sistemas embarcados avançados
-- Implementação de algoritmos de controle
-- Navegação autônoma
-- Gestão de energia para robôs móveis
+- Implementaçêo de algoritmos de controle
+- Navegaçêo autônoma
+- Gestêo de energia para robôs móveis
 
 ---
 
@@ -49,21 +49,21 @@ Este é um curso abrangente de robótica projetado para levar estudantes desde o
 **Público**: Alunos que completaram o Nível 2
 
 **Módulos**:
-1. Introdução à Visão Computacional
+1. Introduçêo à Visêo Computacional
 2. Reconhecimento de Objetos com IA
 3. Processamento de Voz e Áudio
-4. Integração Raspberry Pi + ESP32
-5. SLAM e Navegação Avançada
+4. Integraçêo Raspberry Pi + ESP32
+5. SLAM e Navegaçêo Avançada
 6. Machine Learning para Robótica
-7. Braço Robótico com Visão
+7. Braço Robótico com Visêo
 8. **Projeto Final**: Robô Assistente com IA
 
 **Habilidades Adquiridas**:
-- Visão computacional com OpenCV
-- Implementação de modelos de deep learning
+- Visêo computacional com OpenCV
+- Implementaçêo de modelos de deep learning
 - Reconhecimento de voz e síntese de fala
 - Arquiteturas de sistemas complexos
-- SLAM e navegação autônoma
+- SLAM e navegaçêo autônoma
 
 ---
 
@@ -93,7 +93,7 @@ curso_robotica/
 ### Nível 1 (Custo aproximado: R$ 150-200 por aluno)
 - ESP32 DevKit
 - Protoboard e jumpers
-- Servos de rotação contínua
+- Servos de rotaçêo contínua
 - Sensor ultrassônico
 - LEDs e resistores
 - Power bank
@@ -115,14 +115,14 @@ curso_robotica/
 
 ## 🎯 Objetivos de Aprendizagem
 
-Ao completar este curso, os alunos serão capazes de:
+Ao completar este curso, os alunos serêo capazes de:
 
 ✅ Projetar e montar circuitos eletrônicos para robótica  
 ✅ Programar microcontroladores (ESP32, Arduino) em C++  
 ✅ Implementar algoritmos de controle (PID)  
-✅ Desenvolver sistemas de navegação autônoma  
+✅ Desenvolver sistemas de navegaçêo autônoma  
 ✅ Integrar sensores avançados (câmeras, LIDAR, IMU)  
-✅ Aplicar técnicas de visão computacional e IA  
+✅ Aplicar técnicas de visêo computacional e IA  
 ✅ Criar interfaces de controle (web, voz)  
 ✅ Construir robôs completos do zero  
 
@@ -140,7 +140,7 @@ Ao completar este curso, os alunos serão capazes de:
 ### Para Estudantes Autodidatas
 
 1. Comece pelo **Nível 1**, mesmo que tenha alguma experiência prévia.
-2. Não pule os projetos práticos - eles são essenciais para o aprendizado.
+2. Nêo pule os projetos práticos - eles sêo essenciais para o aprendizado.
 3. Documente seu progresso (fotos, vídeos, código).
 4. Participe de comunidades online para tirar dúvidas e compartilhar projetos.
 
@@ -150,7 +150,7 @@ Ao completar este curso, os alunos serão capazes de:
 
 - **Simuladores**: Tinkercad, Wokwi
 - **Fóruns**: Arduino Forum, ESP32 Forum
-- **Documentação**: docs.espressif.com, arduino.cc
+- **Documentaçêo**: docs.espressif.com, arduino.cc
 - **Vídeos**: YouTube (canais de robótica educacional)
 
 ---
@@ -173,7 +173,7 @@ Este curso é um documento vivo. Se você é um instrutor que usou este material
 ---
 
 **Desenvolvido por**: Manus AI  
-**Versão**: 1.0  
+**Versêo**: 1.0  
 **Data**: Novembro de 2025
 
-**Bons estudos e boa construção! 🚀**
+**Bons estudos e boa construçêo! 🚀**

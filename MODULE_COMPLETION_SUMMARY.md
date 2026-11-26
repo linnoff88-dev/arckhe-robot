@@ -4,7 +4,7 @@
 
 ### Created Markdown Files:
 
-1. **Module 6: Comunicação Serial**
+1. **Module 6: Comunicaçêo Serial**
    - File: `curso_robotica_completo/nivel1/modulo6_comunicacao_serial.md`
    - Topics: UART/Serial, I2C, SPI, Data Logging
    - Projects: 5 practical projects including Serial Monitor, OLED display, SD card logger
@@ -29,7 +29,7 @@
 
 ### Content Quality:
 
-**Module 6 (Comunicação Serial) - 6 hours:**
+**Module 6 (Comunicaçêo Serial) - 6 hours:**
 - Comprehensive explanation of UART, I2C, and SPI protocols
 - 5 practical projects with complete code
 - Detailed comparison tables

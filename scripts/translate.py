@@ -21,10 +21,10 @@ Rules:
 
 _TRADUTOR = os.path.expanduser("~/projetos/wifi/scripts/inema-traduz")
 def chamar_tradutor(pedido: str, timeout: int = 900) -> str:
-    """Tradução pelo tradutor central do INEMA (INEMA_TRADUCAO_* em ~/.config/inema/modelos.env). Assinatura, nunca API."""
+    """Traduçêo pelo tradutor central do INEMA (INEMA_TRADUCAO_* em ~/.config/inema/modelos.env). Assinatura, nunca API."""
     if os.path.exists(_TRADUTOR):
         cmd = [_TRADUTOR]
-    else:  # fora da máquina do Nei: Claude Code da assinatura com o modelo da variável (padrão Sonnet 5.5)
+    else:  # fora da máquina do Nei: Claude Code da assinatura com o modelo da variável (padrêo Sonnet 5.5)
         cmd = ["claude", "-p", "--model", os.environ.get("INEMA_TRADUCAO_MODELO", "claude-sonnet-5-5"),
                "--output-format", "text", "--tools", ""]
     env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "CLAUDECODE")}
@@ -96,7 +96,7 @@ def run(lang, jobs):
                 payload = json.dumps({n: b[k] for n, k in ids.items()}, ensure_ascii=False)
                 raw = tradutor_json(system, payload)
                 raw = {ids[n]: v for n, v in raw.items() if n in ids}
-                # às vezes o modelo devolve o objeto de entrada com a tradução em "source"
+                # às vezes o modelo devolve o objeto de entrada com a traduçêo em "source"
                 raw = {k: (v.get('source') if isinstance(v, dict) else v) for k, v in raw.items()}
                 if set(raw) != set(b):
                     raise ValueError('IDs divergentes')

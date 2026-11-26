@@ -1,65 +1,65 @@
-# Módulo 3.1: Introdução à Visão Computacional
+# Módulo 3.1: Introduçêo à Visêo Computacional
 
 ## Bem-vindo ao Nível Expert: Dando Olhos aos Robôs
 
-Você chegou ao nível final e mais emocionante do curso! Nos níveis anteriores, construímos robôs que podiam navegar usando sensores de toque e de proximidade. Agora, vamos dar um salto quântico e equipar nossos robôs com o sentido mais poderoso de todos: a **visão**. 
+Você chegou ao nível final e mais emocionante do curso! Nos níveis anteriores, construímos robôs que podiam navegar usando sensores de toque e de proximidade. Agora, vamos dar um salto quântico e equipar nossos robôs com o sentido mais poderoso de todos: a **visêo**. 
 
-A **Visão Computacional** é um campo da Inteligência Artificial que treina computadores para interpretar e entender o mundo visual. Usando imagens digitais de câmeras e vídeos, os robôs podem identificar objetos, navegar em ambientes complexos e interagir com o mundo de uma forma muito mais humana.
+A **Visêo Computacional** é um campo da Inteligência Artificial que treina computadores para interpretar e entender o mundo visual. Usando imagens digitais de câmeras e vídeos, os robôs podem identificar objetos, navegar em ambientes complexos e interagir com o mundo de uma forma muito mais humana.
 
-![Ilustração de Visão Computacional](/home/ubuntu/curso_robotica/imagens/ilustracao_visao_computacional.png)
-*Figura 1: Um robô usando visão computacional para identificar e categorizar objetos em seu ambiente.*
+![Ilustraçêo de Visêo Computacional](/home/ubuntu/curso_robotica/imagens/ilustracao_visao_computacional.png)
+*Figura 1: Um robô usando visêo computacional para identificar e categorizar objetos em seu ambiente.*
 
 ---
 
-## Hardware para Visão Robótica
+## Hardware para Visêo Robótica
 
 Para que um robô possa "ver", ele precisa de uma câmera. A escolha da câmera depende do poder de processamento disponível e da complexidade da tarefa.
 
 ### ESP32-CAM
 
-O **ESP32-CAM** é uma placa de desenvolvimento incrivelmente barata e compacta que combina um microcontrolador ESP32-S com uma câmera (geralmente o modelo OV2640). É a porta de entrada perfeita para projetos de visão computacional em robótica.
+O **ESP32-CAM** é uma placa de desenvolvimento incrivelmente barata e compacta que combina um microcontrolador ESP32-S com uma câmera (geralmente o modelo OV2640). É a porta de entrada perfeita para projetos de visêo computacional em robótica.
 
 -   **Vantagens**: Baixo custo, tamanho reduzido, baixo consumo de energia, Wi-Fi integrado para streaming de vídeo.
--   **Limitações**: Poder de processamento limitado, não é ideal para algoritmos de IA complexos diretamente na placa (embora possa executar modelos mais simples).
+-   **Limitações**: Poder de processamento limitado, nêo é ideal para algoritmos de IA complexos diretamente na placa (embora possa executar modelos mais simples).
 
 ### Câmera para Raspberry Pi
 
-O **Raspberry Pi** é um computador de placa única muito mais poderoso que o ESP32. Quando combinado com seu módulo de câmera oficial, ele se torna uma plataforma de visão computacional formidável, capaz de executar análises de vídeo em tempo real e rodar bibliotecas como o OpenCV com muito mais fluidez.
+O **Raspberry Pi** é um computador de placa única muito mais poderoso que o ESP32. Quando combinado com seu módulo de câmera oficial, ele se torna uma plataforma de visêo computacional formidável, capaz de executar análises de vídeo em tempo real e rodar bibliotecas como o OpenCV com muito mais fluidez.
 
 -   **Vantagens**: Alto poder de processamento, suporte completo a sistemas operacionais (Linux), grande comunidade e compatibilidade com frameworks de IA avançados.
--   **Limitações**: Maior custo, maior consumo de energia e tamanho maior em comparação com o ESP32-CAM.
+-   **Limitações**: Maior custo, maior consumo de energia e tamanho maior em comparaçêo com o ESP32-CAM.
 
 ![Robô com Câmera](/home/ubuntu/curso_robotica/imagens/raspberry_robot.jpg)
-*Figura 2: Um robô mais avançado utilizando um Raspberry Pi e uma câmera para tarefas de visão computacional.*
+*Figura 2: Um robô mais avançado utilizando um Raspberry Pi e uma câmera para tarefas de visêo computacional.*
 
 ---
 
-## Conceitos Fundamentais de Visão Computacional
+## Conceitos Fundamentais de Visêo Computacional
 
-Uma imagem, para um computador, é apenas uma grande matriz de números. Cada número representa um **pixel** (o menor ponto de uma imagem). O trabalho da visão computacional é encontrar padrões significativos nesses números.
+Uma imagem, para um computador, é apenas uma grande matriz de números. Cada número representa um **pixel** (o menor ponto de uma imagem). O trabalho da visêo computacional é encontrar padrões significativos nesses números.
 
--   **Espaços de Cor**: A forma como a cor de um pixel é representada. O mais comum é o **RGB** (Vermelho, Verde, Azul). Para muitas tarefas de processamento, as imagens são convertidas para **escala de cinza (Grayscale)**, pois isso simplifica os cálculos (usando apenas um valor de intensidade por pixel em vez de três).
+-   **Espaços de Cor**: A forma como a cor de um pixel é representada. O mais comum é o **RGB** (Vermelho, Verde, Azul). Para muitas tarefas de processamento, as imagens sêo convertidas para **escala de cinza (Grayscale)**, pois isso simplifica os cálculos (usando apenas um valor de intensidade por pixel em vez de três).
 -   **Processamento de Imagem**: Antes de qualquer análise complexa, as imagens geralmente passam por um pré-processamento para realçar características importantes. Isso inclui técnicas como:
-    -   **Thresholding (Limiarização)**: Converter uma imagem em escala de cinza para uma imagem puramente preta e branca, separando o objeto de interesse do fundo.
-    -   **Filtros (Blur/Suavização)**: Reduzir o ruído e os detalhes irrelevantes da imagem.
-    -   **Detecção de Bordas**: Identificar os contornos dos objetos na imagem.
+    -   **Thresholding (Limiarizaçêo)**: Converter uma imagem em escala de cinza para uma imagem puramente preta e branca, separando o objeto de interesse do fundo.
+    -   **Filtros (Blur/Suavizaçêo)**: Reduzir o ruído e os detalhes irrelevantes da imagem.
+    -   **Detecçêo de Bordas**: Identificar os contornos dos objetos na imagem.
 
-### OpenCV: A Biblioteca Padrão
+### OpenCV: A Biblioteca Padrêo
 
-**OpenCV (Open Source Computer Vision Library)** é a biblioteca mais popular e poderosa para visão computacional. Ela fornece milhares de algoritmos otimizados para análise de imagem e vídeo em tempo real. É a ferramenta que usaremos para implementar a maioria das nossas funcionalidades de visão.
+**OpenCV (Open Source Computer Vision Library)** é a biblioteca mais popular e poderosa para visêo computacional. Ela fornece milhares de algoritmos otimizados para análise de imagem e vídeo em tempo real. É a ferramenta que usaremos para implementar a maioria das nossas funcionalidades de visêo.
 
 ---
 
-## Projeto Prático: "Olá, Mundo!" da Visão - Streaming de Vídeo com ESP32-CAM
+## Projeto Prático: "Olá, Mundo!" da Visêo - Streaming de Vídeo com ESP32-CAM
 
-Nosso primeiro projeto será configurar um ESP32-CAM para capturar vídeo e transmiti-lo (fazer *streaming*) via Wi-Fi para um navegador web. Este é o passo fundamental para qualquer projeto de visão remota.
+Nosso primeiro projeto será configurar um ESP32-CAM para capturar vídeo e transmiti-lo (fazer *streaming*) via Wi-Fi para um navegador web. Este é o passo fundamental para qualquer projeto de visêo remota.
 
 **Materiais Necessários:**
 - 1x Placa ESP32-CAM com câmera OV2640
-- 1x Conversor FTDI (ou um Arduino UNO) para programar o ESP32-CAM, pois ele não tem uma porta USB nativa para programação.
+- 1x Conversor FTDI (ou um Arduino UNO) para programar o ESP32-CAM, pois ele nêo tem uma porta USB nativa para programaçêo.
 - Fios Jumper
 
-**Montagem para Programação:**
+**Montagem para Programaçêo:**
 
 1.  **Conecte o Conversor FTDI ao ESP32-CAM**: 
     -   `5V` do FTDI -> `5V` do ESP32-CAM
@@ -74,48 +74,48 @@ Nosso primeiro projeto será configurar um ESP32-CAM para capturar vídeo e tran
 2.  **Selecione o Modelo da Placa**: No código, descomente a linha `#define CAMERA_MODEL_AI_THINKER` (ou o modelo correspondente à sua placa).
 3.  **Insira suas Credenciais de Wi-Fi**: Preencha os campos `ssid` e `password` com os dados da sua rede.
 4.  **Carregue o Código**: Selecione a placa "AI Thinker ESP32-CAM" em `Ferramentas > Placa`. Compile e carregue o código.
-5.  **Remova o Jumper**: Após o carregamento, **remova o jumper entre GPIO 0 e GND** e pressione o botão de reset na placa.
+5.  **Remova o Jumper**: Após o carregamento, **remova o jumper entre GPIO 0 e GND** e pressione o botêo de reset na placa.
 
 **Resultado Esperado:**
 
 1.  Abra o Monitor Serial na velocidade `115200`.
 2.  O ESP32-CAM se conectará à sua rede Wi-Fi e imprimirá o endereço de IP onde o servidor de vídeo está rodando.
 3.  Digite esse endereço de IP no seu navegador web.
-4.  Você verá uma página com várias configurações da câmera. Clique no botão **"Start Stream"**.
+4.  Você verá uma página com várias configurações da câmera. Clique no botêo **"Start Stream"**.
 
 Pronto! Você estará vendo o vídeo ao vivo da sua câmera ESP32-CAM diretamente no seu navegador. Você agora tem um robô com um olho funcional. No próximo módulo, vamos ensinar esse olho a reconhecer objetos usando Inteligência Artificial.
 # Módulo 3.2: Reconhecimento de Objetos com Inteligência Artificial
 
 ## Ensinando o Robô a Entender o que Vê
 
-No módulo anterior, demos ao nosso robô o sentido da visão. Agora, vamos dar-lhe um cérebro capaz de **interpretar** essa visão. Não basta ver uma coleção de pixels; um robô inteligente precisa saber que aqueles pixels formam um "gato", uma "pessoa" ou um "obstáculo". É aqui que a **Inteligência Artificial (IA)**, e mais especificamente as **Redes Neurais Convolucionais (CNNs)**, entram em jogo.
+No módulo anterior, demos ao nosso robô o sentido da visêo. Agora, vamos dar-lhe um cérebro capaz de **interpretar** essa visêo. Nêo basta ver uma coleçêo de pixels; um robô inteligente precisa saber que aqueles pixels formam um "gato", uma "pessoa" ou um "obstáculo". É aqui que a **Inteligência Artificial (IA)**, e mais especificamente as **Redes Neurais Convolucionais (CNNs)**, entram em jogo.
 
 ---
 
 ## O que é uma Rede Neural Convolucional (CNN)?
 
-Inspiradas no córtex visual humano, as CNNs são um tipo especializado de rede neural projetado para processar dados que têm uma topologia de grade, como uma imagem. Em vez de olhar para cada pixel individualmente, uma CNN aprende a reconhecer **características (features)** em diferentes níveis de complexidade.
+Inspiradas no córtex visual humano, as CNNs sêo um tipo especializado de rede neural projetado para processar dados que têm uma topologia de grade, como uma imagem. Em vez de olhar para cada pixel individualmente, uma CNN aprende a reconhecer **características (features)** em diferentes níveis de complexidade.
 
 1.  **Camadas Iniciais**: Aprendem a detectar características simples, como bordas, cantos e cores.
 2.  **Camadas Intermediárias**: Combinam essas características simples para reconhecer padrões mais complexos, como olhos, narizes ou texturas.
 3.  **Camadas Finais**: Juntam esses padrões para identificar objetos completos, como o rosto de uma pessoa ou um carro.
 
-Esse processo de aprendizado hierárquico torna as CNNs extremamente poderosas para tarefas de visão computacional, como **classificação de imagens** (dizer o que está na imagem) e **detecção de objetos** (encontrar onde os objetos estão na imagem e desenhar uma caixa ao redor deles).
+Esse processo de aprendizado hierárquico torna as CNNs extremamente poderosas para tarefas de visêo computacional, como **classificaçêo de imagens** (dizer o que está na imagem) e **detecçêo de objetos** (encontrar onde os objetos estêo na imagem e desenhar uma caixa ao redor deles).
 
 ![Robô com IA](/home/ubuntu/curso_robotica/imagens/ai_robot.jpg)
-*Figura 1: Um robô com IA não apenas vê, mas entende o conteúdo da imagem, permitindo interações muito mais complexas.*
+*Figura 1: Um robô com IA nêo apenas vê, mas entende o conteúdo da imagem, permitindo interações muito mais complexas.*
 
 ---
 
 ## Edge AI: IA na Ponta dos Dedos do Robô
 
-Tradicionalmente, o processamento de IA exigia servidores poderosos na nuvem. No entanto, para um robô móvel, enviar um fluxo de vídeo para a internet, processá-lo e esperar a resposta é muito lento e depende de uma conexão constante. A solução é o **Edge AI**, ou IA na Borda.
+Tradicionalmente, o processamento de IA exigia servidores poderosos na nuvem. No entanto, para um robô móvel, enviar um fluxo de vídeo para a internet, processá-lo e esperar a resposta é muito lento e depende de uma conexêo constante. A soluçêo é o **Edge AI**, ou IA na Borda.
 
-Edge AI envolve a execução de modelos de IA diretamente no dispositivo (na "borda" da rede), como no nosso ESP32 ou Raspberry Pi. Isso proporciona respostas em tempo real e independência da internet.
+Edge AI envolve a execuçêo de modelos de IA diretamente no dispositivo (na "borda" da rede), como no nosso ESP32 ou Raspberry Pi. Isso proporciona respostas em tempo real e independência da internet.
 
 ### TensorFlow Lite para Microcontroladores
 
-**TensorFlow Lite** é uma versão otimizada do popular framework de machine learning do Google, projetada para rodar em dispositivos com recursos limitados. A variante **TensorFlow Lite for Microcontrollers** é ainda mais leve, permitindo que modelos de IA sejam executados em hardware com apenas alguns kilobytes de memória, como o ESP32.
+**TensorFlow Lite** é uma versêo otimizada do popular framework de machine learning do Google, projetada para rodar em dispositivos com recursos limitados. A variante **TensorFlow Lite for Microcontrollers** é ainda mais leve, permitindo que modelos de IA sejam executados em hardware com apenas alguns kilobytes de memória, como o ESP32.
 
 Ele converte um modelo treinado do TensorFlow em um formato compacto e eficiente, que pode ser integrado diretamente ao nosso código C++ no Arduino IDE.
 
@@ -123,22 +123,22 @@ Ele converte um modelo treinado do TensorFlow em um formato compacto e eficiente
 
 ## Modelos Pré-treinados: O Conhecimento do Mundo ao seu Alcance
 
-Treinar uma CNN do zero exige milhões de imagens e um poder computacional imenso. Felizmente, não precisamos fazer isso. Podemos usar **modelos pré-treinados**, que são modelos de IA que já foram treinados por grandes empresas (como Google e Facebook) em conjuntos de dados massivos (como o ImageNet).
+Treinar uma CNN do zero exige milhões de imagens e um poder computacional imenso. Felizmente, nêo precisamos fazer isso. Podemos usar **modelos pré-treinados**, que sêo modelos de IA que já foram treinados por grandes empresas (como Google e Facebook) em conjuntos de dados massivos (como o ImageNet).
 
--   **MobileNet**: Uma família de modelos de visão extremamente eficientes, projetados especificamente para dispositivos móveis e embarcados. São ótimos para classificação de imagens (ex: "Esta imagem contém um cachorro").
--   **YOLO (You Only Look Once)**: Um modelo de detecção de objetos incrivelmente rápido e popular. Ele consegue identificar múltiplos objetos em uma imagem e desenhar caixas delimitadoras ao redor deles em uma única passagem.
+-   **MobileNet**: Uma família de modelos de visêo extremamente eficientes, projetados especificamente para dispositivos móveis e embarcados. Sêo ótimos para classificaçêo de imagens (ex: "Esta imagem contém um cachorro").
+-   **YOLO (You Only Look Once)**: Um modelo de detecçêo de objetos incrivelmente rápido e popular. Ele consegue identificar múltiplos objetos em uma imagem e desenhar caixas delimitadoras ao redor deles em uma única passagem.
 
-Usar um modelo pré-treinado nos permite ter um sistema de visão de alta performance com muito pouco esforço. Também podemos usar uma técnica chamada **Transfer Learning (Aprendizado por Transferência)**, onde pegamos um modelo pré-treinado e o re-treinamos com nossas próprias imagens para reconhecer objetos específicos do nosso interesse.
+Usar um modelo pré-treinado nos permite ter um sistema de visêo de alta performance com muito pouco esforço. Também podemos usar uma técnica chamada **Transfer Learning (Aprendizado por Transferência)**, onde pegamos um modelo pré-treinado e o re-treinamos com nossas próprias imagens para reconhecer objetos específicos do nosso interesse.
 
 ---
 
 ## Projeto Prático: Detector de Pessoas com ESP32-CAM
 
-Vamos criar um projeto incrível que demonstra o poder do Edge AI. Usaremos um ESP32-CAM com um modelo pré-treinado para detectar a presença de uma pessoa em seu campo de visão e acender um LED como alerta.
+Vamos criar um projeto incrível que demonstra o poder do Edge AI. Usaremos um ESP32-CAM com um modelo pré-treinado para detectar a presença de uma pessoa em seu campo de visêo e acender um LED como alerta.
 
 **Materiais:**
 - 1x ESP32-CAM
-- 1x Conversor FTDI para programação
+- 1x Conversor FTDI para programaçêo
 - 1x LED e 1x Resistor de 220Ω (opcional, para um indicador externo)
 
 **Montagem:**
@@ -149,8 +149,8 @@ Vamos criar um projeto incrível que demonstra o poder do Edge AI. Usaremos um E
 O Arduino IDE para ESP32 já vem com um exemplo perfeito para isso.
 
 1.  **Abra o Exemplo**: Vá em `Arquivo > Exemplos > ESP32 > Camera` e abra o exemplo `CameraWebServer`. Este é o mesmo código base do módulo anterior.
-2.  **Habilite a Detecção de Rosto**: Dentro do código, procure por uma linha comentada que diz `// #define CONFIG_ESP_FACE_DETECT_ENABLED`. **Descomente** essa linha (remova o `//` do início).
-    -   Este recurso, embora chamado de "detecção de rosto", usa um modelo que é eficaz para detectar a silhueta de uma pessoa em geral.
+2.  **Habilite a Detecçêo de Rosto**: Dentro do código, procure por uma linha comentada que diz `// #define CONFIG_ESP_FACE_DETECT_ENABLED`. **Descomente** essa linha (remova o `//` do início).
+    -   Este recurso, embora chamado de "detecçêo de rosto", usa um modelo que é eficaz para detectar a silhueta de uma pessoa em geral.
 3.  **Configure a Placa e o Wi-Fi**: Assim como no projeto anterior, certifique-se de que o modelo da sua câmera (`CAMERA_MODEL_AI_THINKER`) está selecionado e insira suas credenciais de Wi-Fi (`ssid` e `password`).
 4.  **Carregue o Código**: Coloque o ESP32-CAM em modo de flash (jumper entre GPIO 0 e GND), carregue o código, remova o jumper e resete a placa.
 
@@ -158,22 +158,22 @@ O Arduino IDE para ESP32 já vem com um exemplo perfeito para isso.
 
 1.  Acesse o endereço de IP do seu ESP32-CAM no navegador.
 2.  Inicie o streaming de vídeo clicando em **"Start Stream"**.
-3.  Na interface web, você verá novas opções relacionadas à detecção de rosto. **Habilite a opção "Face Detection"**.
+3.  Na interface web, você verá novas opções relacionadas à detecçêo de rosto. **Habilite a opçêo "Face Detection"**.
 
 Agora, aponte a câmera para uma pessoa. Quando o modelo de IA detectar um rosto/pessoa, uma **caixa delimitadora vermelha** será desenhada ao redor dela diretamente no fluxo de vídeo! O ESP32 está executando um modelo de rede neural em tempo real para encontrar uma pessoa na imagem.
 
 **Para ir além:**
 
-O código de exemplo já cria uma estrutura (`box_t`) com as coordenadas da caixa detectada. Você pode usar essa informação no seu `loop()` para tomar decisões. Por exemplo:
+O código de exemplo já cria uma estrutura (`box_t`) com as coordenadas da caixa detectada. Você pode usar essa informaçêo no seu `loop()` para tomar decisões. Por exemplo:
 
 ```cpp
 // Dentro do loop, após a captura do frame
 if (detection_enabled) {
   // fb é o frame buffer (a imagem)
   dl_matrix3du_t *image_matrix = dl_matrix3du_alloc(1, fb->width, fb->height, 3);
-  // ... (código de conversão de formato)
+  // ... (código de conversêo de formato)
 
-  // A função face_detect retorna uma lista de caixas
+  // A funçêo face_detect retorna uma lista de caixas
   box_list_t *boxes = face_detect(image_matrix, &mtmn_config);
 
   if (boxes) {
@@ -186,24 +186,24 @@ if (detection_enabled) {
 }
 ```
 
-Você acabou de implementar um sistema de vigilância inteligente em um dispositivo que custa poucos dólares. Este é o poder da IA embarcada. No próximo módulo, vamos explorar outro sentido humano fundamental para a interação: a audição e a fala.
+Você acabou de implementar um sistema de vigilância inteligente em um dispositivo que custa poucos dólares. Este é o poder da IA embarcada. No próximo módulo, vamos explorar outro sentido humano fundamental para a interaçêo: a audiçêo e a fala.
 # Módulo 3.3: Processamento de Voz e Áudio
 
 ## Dando Ouvidos e Voz ao Robô
 
-Um robô que pode ver e entender o mundo é incrível, mas um robô com o qual podemos **conversar** atinge um novo patamar de interação. Neste módulo, vamos explorar como dar ao nosso robô a capacidade de ouvir comandos (Reconhecimento de Voz) e de responder com sua própria voz (Síntese de Voz).
+Um robô que pode ver e entender o mundo é incrível, mas um robô com o qual podemos **conversar** atinge um novo patamar de interaçêo. Neste módulo, vamos explorar como dar ao nosso robô a capacidade de ouvir comandos (Reconhecimento de Voz) e de responder com sua própria voz (Síntese de Voz).
 
 ---
 
 ## Captura de Áudio: O Microfone
 
-O primeiro passo para o processamento de voz é capturar o som do ambiente. Para isso, usamos um microfone. O ESP32 é particularmente bom para isso, pois possui ADCs (Conversores Analógico-Digitais) de boa qualidade e suporte para o protocolo **I2S (Inter-IC Sound)**, que é uma interface padrão para lidar com dados de áudio digital de alta qualidade.
+O primeiro passo para o processamento de voz é capturar o som do ambiente. Para isso, usamos um microfone. O ESP32 é particularmente bom para isso, pois possui ADCs (Conversores Analógico-Digitais) de boa qualidade e suporte para o protocolo **I2S (Inter-IC Sound)**, que é uma interface padrêo para lidar com dados de áudio digital de alta qualidade.
 
--   **Microfones Analógicos**: Módulos simples com um microfone de eletreto. Eles emitem um sinal de tensão analógico que varia com a amplitude do som. Podem ser lidos por um pino ADC do ESP32.
+-   **Microfones Analógicos**: Módulos simples com um microfone de eletreto. Eles emitem um sinal de tensêo analógico que varia com a amplitude do som. Podem ser lidos por um pino ADC do ESP32.
 -   **Microfones Digitais I2S**: Módulos mais avançados (como o INMP441 ou o SPH0645) que já digitalizam o som e o enviam via protocolo I2S. Eles oferecem uma qualidade de áudio muito superior e liberam os ADCs para outras tarefas.
 
 ![Diagrama de Voz](/home/ubuntu/curso_robotica/imagens/diagrama_voz.png)
-*Figura 1: Fluxo de um sistema de interação por voz: o microfone captura o áudio, que é processado para reconhecimento de fala. A resposta é gerada como texto e convertida em áudio por um sintetizador de voz.*
+*Figura 1: Fluxo de um sistema de interaçêo por voz: o microfone captura o áudio, que é processado para reconhecimento de fala. A resposta é gerada como texto e convertida em áudio por um sintetizador de voz.*
 
 ---
 
@@ -213,11 +213,11 @@ Converter o áudio capturado em texto é uma tarefa complexa de IA. Existem duas
 
 ### 1. Reconhecimento Baseado em Nuvem
 
-Serviços como **Google Cloud Speech-to-Text** ou **Azure Cognitive Services** oferecem APIs extremamente precisas para transcrição de áudio. 
+Serviços como **Google Cloud Speech-to-Text** ou **Azure Cognitive Services** oferecem APIs extremamente precisas para transcriçêo de áudio. 
 
 -   **Como funciona**: O ESP32 captura um trecho de áudio, envia-o para o servidor da API via internet e recebe de volta o texto transcrito.
--   **Vantagens**: Altíssima precisão, suporte a múltiplos idiomas, não exige poder de processamento local.
--   **Desvantagens**: Requer conexão constante com a internet, pode ter custos associados e introduz latência (atraso).
+-   **Vantagens**: Altíssima precisêo, suporte a múltiplos idiomas, nêo exige poder de processamento local.
+-   **Desvantagens**: Requer conexêo constante com a internet, pode ter custos associados e introduz latência (atraso).
 
 ### 2. Reconhecimento Offline (Edge)
 
@@ -236,7 +236,7 @@ Depois que o robô entende um comando e decide uma resposta, ele pode comunicá-
 -   **Abordagens**:
     -   **APIs na Nuvem**: Serviços como Google Text-to-Speech ou Amazon Polly geram áudio de altíssima qualidade. O robô envia o texto e recebe o arquivo de áudio para tocar.
     -   **TTS Local**: Em um Raspberry Pi, podemos usar softwares como o `espeak` ou o `pico2wave` para gerar uma voz sintetizada localmente. A qualidade é mais robótica, mas funciona offline.
-    -   **ESP32**: Embora mais limitado, o ESP32 pode tocar arquivos de áudio pré-gravados de um cartão SD ou até mesmo usar bibliotecas mais simples de TTS para gerar uma fala básica.
+    -   **ESP32**: Embora mais limitado, o ESP32 pode tocar arquivos de áudio pré-gravados de um cartêo SD ou até mesmo usar bibliotecas mais simples de TTS para gerar uma fala básica.
 
 ---
 
@@ -247,20 +247,20 @@ Vamos criar um projeto que usa serviços na nuvem para um resultado impressionan
 **Como vai funcionar:**
 1.  Você diz: "Ok Google, ligar o LED do robô".
 2.  O Google Assistente reconhece o comando.
-3.  O IFTTT detecta a frase e faz uma requisição web (um *webhook*) para um serviço chamado **Adafruit IO**.
+3.  O IFTTT detecta a frase e faz uma requisiçêo web (um *webhook*) para um serviço chamado **Adafruit IO**.
 4.  O Adafruit IO (uma plataforma de IoT gratuita) atualiza o estado de um "feed" (uma variável na nuvem).
-5.  Nosso ESP32 estará constantemente monitorando esse feed. Quando ele vê a mudança, ele executa a ação correspondente (ligar o LED).
+5.  Nosso ESP32 estará constantemente monitorando esse feed. Quando ele vê a mudança, ele executa a açêo correspondente (ligar o LED).
 
 **Materiais:**
 - 1x ESP32 DevKit
 - 1x LED e 1x Resistor de 220Ω
 
-**Configuração dos Serviços (Passos Resumidos):**
+**Configuraçêo dos Serviços (Passos Resumidos):**
 
 1.  **Crie uma conta no Adafruit IO**: Vá para [io.adafruit.com](https://io.adafruit.com), crie uma conta e um novo "Feed" chamado `led-status`.
 2.  **Crie uma conta no IFTTT**: Vá para [ifttt.com](https://ifttt.com) e crie uma nova "Applet".
-    -   **If This (Se Isso)**: Escolha o serviço "Google Assistant" e a opção "Say a simple phrase". Configure a frase, como "Ligar o LED do robô".
-    -   **Then That (Então Aquilo)**: Escolha o serviço "Adafruit" e a opção "Send data to Adafruit IO". Selecione o feed `led-status` e o dado a ser enviado (ex: a palavra `ON`).
+    -   **If This (Se Isso)**: Escolha o serviço "Google Assistant" e a opçêo "Say a simple phrase". Configure a frase, como "Ligar o LED do robô".
+    -   **Then That (Entêo Aquilo)**: Escolha o serviço "Adafruit" e a opçêo "Send data to Adafruit IO". Selecione o feed `led-status` e o dado a ser enviado (ex: a palavra `ON`).
     -   Crie uma segunda applet para o comando de desligar, enviando a palavra `OFF`.
 
 **Código do Projeto:**
@@ -272,11 +272,11 @@ Você precisará instalar a biblioteca **"Adafruit MQTT Library"** no Arduino ID
 #include "Adafruit_MQTT.h"
 #include "Adafruit_MQTT_Client.h"
 
-// --- Configuração Wi-Fi ---
+// --- Configuraçêo Wi-Fi ---
 #define WLAN_SSID       "SEU_WIFI"
 #define WLAN_PASS       "SUA_SENHA"
 
-// --- Configuração Adafruit IO ---
+// --- Configuraçêo Adafruit IO ---
 #define AIO_SERVER      "io.adafruit.com"
 #define AIO_SERVERPORT  1883
 #define AIO_USERNAME    "SEU_USUARIO_ADAFRUIT"
@@ -303,7 +303,7 @@ void setup() {
 }
 
 void loop() {
-  // Conecta/mantém conexão com o servidor MQTT
+  // Conecta/mantém conexêo com o servidor MQTT
   MQTT_connect();
 
   // Espera por novas mensagens
@@ -338,37 +338,37 @@ void MQTT_connect() {
 Após carregar o código (com suas credenciais de Wi-Fi e Adafruit IO), o ESP32 se conectará à internet. Agora, pegue seu celular e diga: **"Ok Google, ligar o LED do robô"**. Após alguns segundos, o LED conectado ao seu ESP32 deverá acender! Diga o comando de desligar, e ele apagará.
 
 Você acabou de controlar um hardware no mundo físico usando sua voz, através de uma cadeia de serviços na nuvem. Este é um exemplo poderoso de como a IoT e a IA se unem na robótica moderna. No próximo módulo, veremos como combinar plataformas para tarefas ainda mais complexas.
-# Módulo 3.4: Integração Raspberry Pi + Arduino/ESP32
+# Módulo 3.4: Integraçêo Raspberry Pi + Arduino/ESP32
 
 ## O Cérebro Dividido: A Arquitetura Híbrida
 
 Até agora, tentamos fazer tudo em uma única placa, seja um ESP32 ou um Raspberry Pi. No entanto, na robótica avançada, uma das arquiteturas mais poderosas e eficientes é a **arquitetura híbrida** ou de **processamento distribuído**. A ideia é simples: usar o melhor de cada plataforma para a tarefa em que ela se destaca.
 
--   **Raspberry Pi (O Cérebro de Alto Nível)**: Como um computador Linux completo, o Raspberry Pi é perfeito para tarefas que exigem grande poder de processamento, como visão computacional com OpenCV, execução de modelos de IA complexos, planejamento de trajetória, tomada de decisões estratégicas e hospedagem de interfaces web avançadas.
+-   **Raspberry Pi (O Cérebro de Alto Nível)**: Como um computador Linux completo, o Raspberry Pi é perfeito para tarefas que exigem grande poder de processamento, como visêo computacional com OpenCV, execuçêo de modelos de IA complexos, planejamento de trajetória, tomada de decisões estratégicas e hospedagem de interfaces web avançadas.
 
--   **Arduino/ESP32 (O Cérebro de Baixo Nível ou Controlador de Tempo Real)**: Microcontroladores como o Arduino e o ESP32 são mestres no controle de hardware em **tempo real**. Eles são extremamente confiáveis para gerar sinais PWM precisos para motores, ler sensores com timing exato e garantir que as ações físicas do robô aconteçam sem atrasos ou falhas, tarefas nas quais um sistema operacional como o Linux pode ter dificuldades devido à sua natureza multitarefa.
+-   **Arduino/ESP32 (O Cérebro de Baixo Nível ou Controlador de Tempo Real)**: Microcontroladores como o Arduino e o ESP32 sêo mestres no controle de hardware em **tempo real**. Eles sêo extremamente confiáveis para gerar sinais PWM precisos para motores, ler sensores com timing exato e garantir que as ações físicas do robô aconteçam sem atrasos ou falhas, tarefas nas quais um sistema operacional como o Linux pode ter dificuldades devido à sua natureza multitarefa.
 
 Ao combinar os dois, criamos um robô onde o Raspberry Pi "pensa" e o ESP32 "age". O Pi analisa a imagem da câmera, decide "precisamos virar à direita" e envia um comando simples para o ESP32, que se encarrega de traduzir esse comando em sinais elétricos precisos para os motores das rodas.
 
 ![Arquitetura Híbrida](/home/ubuntu/curso_robotica/imagens/arquitetura_hibrida.png)
-*Figura 1: Diagrama de uma arquitetura híbrida. O Raspberry Pi lida com a IA e a visão, enquanto o ESP32 controla diretamente os motores e sensores de baixo nível.*
+*Figura 1: Diagrama de uma arquitetura híbrida. O Raspberry Pi lida com a IA e a visêo, enquanto o ESP32 controla diretamente os motores e sensores de baixo nível.*
 
 ---
 
-## Comunicação Entre Placas: A Ponte Serial
+## Comunicaçêo Entre Placas: A Ponte Serial
 
-A forma mais simples e robusta de fazer as duas placas conversarem é através da **comunicação serial (UART)**. Ambos os dispositivos possuem pinos de Transmissão (TX) e Recepção (RX).
+A forma mais simples e robusta de fazer as duas placas conversarem é através da **comunicaçêo serial (UART)**. Ambos os dispositivos possuem pinos de Transmissêo (TX) e Recepçêo (RX).
 
-**Conexão Física:**
+**Conexêo Física:**
 -   O pino **TX** (Transmit) do Raspberry Pi é conectado ao pino **RX** (Receive) do ESP32.
 -   O pino **RX** do Raspberry Pi é conectado ao pino **TX** do ESP32.
--   **GND Comum**: É **obrigatório** conectar um pino `GND` do Raspberry Pi a um pino `GND` do ESP32 para que ambos tenham uma referência de tensão comum.
+-   **GND Comum**: É **obrigatório** conectar um pino `GND` do Raspberry Pi a um pino `GND` do ESP32 para que ambos tenham uma referência de tensêo comum.
 
-**Atenção à Tensão:** O Raspberry Pi usa lógica de 3.3V em seus pinos GPIO, assim como o ESP32. Portanto, a conexão entre eles é direta e segura. Se você estivesse conectando um Raspberry Pi a um Arduino UNO (que usa lógica de 5V), seria necessário um conversor de nível lógico para evitar danificar o Pi.
+**Atençêo à Tensêo:** O Raspberry Pi usa lógica de 3.3V em seus pinos GPIO, assim como o ESP32. Portanto, a conexêo entre eles é direta e segura. Se você estivesse conectando um Raspberry Pi a um Arduino UNO (que usa lógica de 5V), seria necessário um conversor de nível lógico para evitar danificar o Pi.
 
-### Protocolo de Comunicação
+### Protocolo de Comunicaçêo
 
-Simplesmente conectar os fios não é suficiente. Precisamos definir um **protocolo**, ou seja, um conjunto de regras para as mensagens. Um protocolo simples pode ser baseado em caracteres ou strings:
+Simplesmente conectar os fios nêo é suficiente. Precisamos definir um **protocolo**, ou seja, um conjunto de regras para as mensagens. Um protocolo simples pode ser baseado em caracteres ou strings:
 
 -   O Pi envia a string `"frente\n"` para o ESP32 se mover para frente.
 -   O Pi envia `"parar\n"` para o robô parar.
@@ -391,11 +391,11 @@ Vamos criar um sistema onde um script Python rodando no Raspberry Pi envia coman
 
 **Montagem:**
 
-1.  **Conexão Serial**: 
+1.  **Conexêo Serial**: 
     -   Conecte o `GND` do Pi ao `GND` do ESP32.
     -   Conecte o **TXD** do Pi (GPIO 14) ao **RX2** do ESP32 (GPIO 16).
     -   Conecte o **RXD** do Pi (GPIO 15) ao **TX2** do ESP32 (GPIO 17).
-    *(Usamos a `Serial2` no ESP32 para deixar a `Serial` principal livre para depuração no computador.)*
+    *(Usamos a `Serial2` no ESP32 para deixar a `Serial` principal livre para depuraçêo no computador.)*
 2.  **Hardware no ESP32**:
     -   Conecte o LED (com resistor) ao **GPIO 26**.
     -   Conecte o servo ao **GPIO 18** (lembre-se de alimentá-lo com uma fonte de 5V externa, compartilhando o GND).
@@ -413,9 +413,9 @@ Servo meuServo;
 const int pinoServo = 18;
 
 void setup() {
-  // Serial para depuração no PC
+  // Serial para depuraçêo no PC
   Serial.begin(115200);
-  // Serial2 para comunicação com o Raspberry Pi
+  // Serial2 para comunicaçêo com o Raspberry Pi
   Serial2.begin(9600, SERIAL_8N1, 16, 17); // RX, TX
 
   pinMode(pinoLed, OUTPUT);
@@ -459,7 +459,7 @@ import time
 # Configura a porta serial. No Raspberry Pi 3/4, geralmente é /dev/ttyS0 ou /dev/serial0
 # É preciso habilitar a porta serial em raspi-config e desabilitar o console serial
 ser = serial.Serial("/dev/ttyS0", 9600, timeout=1)
-time.sleep(2) # Espera a conexão serial estabilizar
+time.sleep(2) # Espera a conexêo serial estabilizar
 
 def enviar_comando(comando):
     print(f"Enviando comando: {comando}")
@@ -505,24 +505,24 @@ if __name__ == "__main__":
 4.  O ESP32 receberá o comando, o imprimirá em seu Monitor Serial (se conectado ao PC) e acenderá o LED.
 5.  Teste os outros comandos para controlar o servo em diferentes ângulos.
 
-Você acabou de criar uma ponte de comando entre um cérebro de alto nível e um controlador de baixo nível. Esta arquitetura é a base para os robôs mais avançados, onde o script Python no Pi poderia estar executando um complexo algoritmo de visão computacional e enviando comandos de movimento para o ESP32. No próximo módulo, vamos explorar o SLAM, a tecnologia que permite a um robô mapear seu ambiente.
-# Módulo 3.5: SLAM e Navegação Avançada
+Você acabou de criar uma ponte de comando entre um cérebro de alto nível e um controlador de baixo nível. Esta arquitetura é a base para os robôs mais avançados, onde o script Python no Pi poderia estar executando um complexo algoritmo de visêo computacional e enviando comandos de movimento para o ESP32. No próximo módulo, vamos explorar o SLAM, a tecnologia que permite a um robô mapear seu ambiente.
+# Módulo 3.5: SLAM e Navegaçêo Avançada
 
 ## Onde Estou? Para Onde Vou? O Santo Graal da Robótica Autônoma
 
-Até agora, nossos robôs navegavam de forma reativa, seguindo uma linha ou evitando um obstáculo imediato. Eles não tinham memória de onde estiveram nem um mapa do ambiente. Para alcançar o nível mais alto de autonomia, um robô precisa responder a duas perguntas fundamentais: "Onde estou?" e "Como chego ao meu destino?". A tecnologia que resolve a primeira pergunta é o **SLAM**.
+Até agora, nossos robôs navegavam de forma reativa, seguindo uma linha ou evitando um obstáculo imediato. Eles nêo tinham memória de onde estiveram nem um mapa do ambiente. Para alcançar o nível mais alto de autonomia, um robô precisa responder a duas perguntas fundamentais: "Onde estou?" e "Como chego ao meu destino?". A tecnologia que resolve a primeira pergunta é o **SLAM**.
 
-### SLAM: Mapeamento e Localização Simultâneos
+### SLAM: Mapeamento e Localizaçêo Simultâneos
 
 **SLAM (Simultaneous Localization and Mapping)** é um dos problemas mais desafiadores e importantes da robótica. É um algoritmo computacional que permite a um robô, em um ambiente desconhecido, fazer duas coisas ao mesmo tempo:
 
 1.  **Mapeamento (Mapping)**: Construir um mapa do ambiente ao seu redor.
-2.  **Localização (Localization)**: Usar esse mapa para descobrir sua própria posição e orientação dentro dele.
+2.  **Localizaçêo (Localization)**: Usar esse mapa para descobrir sua própria posiçêo e orientaçêo dentro dele.
 
-É um problema de "ovo e galinha": para construir um mapa preciso, o robô precisa saber onde ele está. Mas para saber onde ele está, ele precisa de um mapa. O SLAM resolve esse ciclo de dependência usando técnicas estatísticas complexas (como Filtros de Kalman e Filtros de Partículas) para estimar simultaneamente tanto o mapa quanto a pose (posição e orientação) do robô.
+É um problema de "ovo e galinha": para construir um mapa preciso, o robô precisa saber onde ele está. Mas para saber onde ele está, ele precisa de um mapa. O SLAM resolve esse ciclo de dependência usando técnicas estatísticas complexas (como Filtros de Kalman e Filtros de Partículas) para estimar simultaneamente tanto o mapa quanto a pose (posiçêo e orientaçêo) do robô.
 
-![Ilustração de SLAM](/home/ubuntu/curso_robotica/imagens/slam_illustration.png)
-*Figura 1: Visualização do processo de SLAM. O robô (centro) usa um sensor (como um LIDAR) para detectar pontos do ambiente (paredes) e, ao mesmo tempo, calcula sua trajetória e posição dentro do mapa que está construindo.*
+![Ilustraçêo de SLAM](/home/ubuntu/curso_robotica/imagens/slam_illustration.png)
+*Figura 1: Visualizaçêo do processo de SLAM. O robô (centro) usa um sensor (como um LIDAR) para detectar pontos do ambiente (paredes) e, ao mesmo tempo, calcula sua trajetória e posiçêo dentro do mapa que está construindo.*
 
 ---
 
@@ -530,7 +530,7 @@ Até agora, nossos robôs navegavam de forma reativa, seguindo uma linha ou evit
 
 Embora seja teoricamente possível fazer SLAM com uma câmera (Visual SLAM ou V-SLAM), o método mais comum e robusto usa um sensor **LIDAR (Light Detection and Ranging)**.
 
-Um LIDAR funciona de forma semelhante a um radar, mas usa pulsos de luz laser em vez de ondas de rádio. Ele gira rapidamente (geralmente 360 graus) e mede a distância até os objetos em centenas ou milhares de pontos ao seu redor, criando uma "nuvem de pontos" 2D ou 3D do ambiente em tempo real. A precisão e a densidade de dados de um LIDAR são ideais para algoritmos de SLAM.
+Um LIDAR funciona de forma semelhante a um radar, mas usa pulsos de luz laser em vez de ondas de rádio. Ele gira rapidamente (geralmente 360 graus) e mede a distância até os objetos em centenas ou milhares de pontos ao seu redor, criando uma "nuvem de pontos" 2D ou 3D do ambiente em tempo real. A precisêo e a densidade de dados de um LIDAR sêo ideais para algoritmos de SLAM.
 
 -   **RPLIDAR A1**: Um dos LIDARs 2D de baixo custo mais populares para hobbistas e pesquisadores. Ele fornece 360 graus de medições de distância, várias vezes por segundo, e é perfeito para mapear um andar de uma casa.
 
@@ -538,15 +538,15 @@ Um LIDAR funciona de forma semelhante a um radar, mas usa pulsos de luz laser em
 
 ## ROS: O Sistema Operacional para Robôs
 
-Implementar SLAM do zero é uma tarefa monumental. Felizmente, a comunidade de robótica tem uma ferramenta padrão para isso: **ROS (Robot Operating System)**.
+Implementar SLAM do zero é uma tarefa monumental. Felizmente, a comunidade de robótica tem uma ferramenta padrêo para isso: **ROS (Robot Operating System)**.
 
-ROS não é um sistema operacional no sentido tradicional (como Windows ou Linux), mas sim um **framework de software** ou um *middleware*. Ele fornece um conjunto de bibliotecas, ferramentas e convenções para ajudar a construir software de robô complexo de forma modular.
+ROS nêo é um sistema operacional no sentido tradicional (como Windows ou Linux), mas sim um **framework de software** ou um *middleware*. Ele fornece um conjunto de bibliotecas, ferramentas e convenções para ajudar a construir software de robô complexo de forma modular.
 
 **Conceitos Chave do ROS:**
 
 -   **Nós (Nodes)**: Um nó é um programa executável que realiza uma tarefa específica (ex: um nó para ler os dados do LIDAR, um nó para controlar os motores, um nó para executar o algoritmo de SLAM).
 -   **Tópicos (Topics)**: Os nós se comunicam publicando e assinando mensagens em "tópicos". Por exemplo, o nó do LIDAR publica as leituras da nuvem de pontos em um tópico chamado `/scan`. O nó de SLAM assina esse tópico para receber os dados e construir o mapa.
--   **Mensagens (Messages)**: Estruturas de dados com um formato definido para a comunicação entre os nós (ex: a mensagem do tipo `sensor_msgs/LaserScan`).
+-   **Mensagens (Messages)**: Estruturas de dados com um formato definido para a comunicaçêo entre os nós (ex: a mensagem do tipo `sensor_msgs/LaserScan`).
 
 O ROS já possui pacotes de SLAM incrivelmente poderosos e prontos para usar, como o **GMapping**, **Cartographer** e **Hector SLAM**. Nós podemos simplesmente configurar nosso robô para publicar os dados do LIDAR e a odometria (estimativa de movimento a partir dos motores) nos tópicos corretos, e o pacote de SLAM cuidará de todo o trabalho pesado de construir o mapa.
 
@@ -558,7 +558,7 @@ Construir e configurar um robô com ROS e SLAM é um curso inteiro por si só. P
 
 **Arquitetura do Robô:**
 
-1.  **Base Móvel**: Um chassi com motores e encoders nas rodas. Os encoders são cruciais para fornecer a **odometria** – uma estimativa de quanto o robô se moveu com base na rotação das rodas.
+1.  **Base Móvel**: Um chassi com motores e encoders nas rodas. Os encoders sêo cruciais para fornecer a **odometria** – uma estimativa de quanto o robô se moveu com base na rotaçêo das rodas.
 2.  **Controlador de Baixo Nível (ESP32)**: Conectado ao Raspberry Pi via serial. Ele recebe comandos de velocidade (ex: `velocidade_linear, velocidade_angular`) do Pi e os traduz em sinais PWM para os motores. Ele também lê os encoders das rodas e publica os dados de odometria de volta para o Pi.
 3.  **Sensor Principal (LIDAR)**: Conectado a uma porta USB do Raspberry Pi.
 4.  **Cérebro Principal (Raspberry Pi)**: Executa o Ubuntu e o ROS.
@@ -567,21 +567,21 @@ Construir e configurar um robô com ROS e SLAM é um curso inteiro por si só. P
 
 1.  **Nó do Driver do Robô**: Um nó Python ou C++ no Pi se comunica com o ESP32. Ele assina um tópico de comando de velocidade (chamado `/cmd_vel`) e envia os comandos recebidos para o ESP32. Ele também recebe os dados dos encoders do ESP32 e os publica como mensagens de odometria no tópico `/odom`.
 2.  **Nó do Driver do LIDAR**: O ROS possui um nó pronto para o RPLIDAR que publica as varreduras do laser no tópico `/scan`.
-3.  **Nó de SLAM (ex: GMapping)**: Este nó assina os tópicos `/scan` e `/odom`. Usando esses dois fluxos de informação, ele gera o mapa e o publica em um tópico chamado `/map`. Ele também calcula a pose mais provável do robô no mapa.
-4.  **Nó de Navegação (Move Base)**: Uma vez que o mapa está pronto, podemos usar outro pacote do ROS, o `move_base`. Ele permite que você clique em um ponto no mapa (usando uma ferramenta de visualização chamada **RViz**), e o `move_base` planejará uma trajetória livre de obstáculos e publicará os comandos de velocidade necessários no tópico `/cmd_vel` para levar o robô até lá.
+3.  **Nó de SLAM (ex: GMapping)**: Este nó assina os tópicos `/scan` e `/odom`. Usando esses dois fluxos de informaçêo, ele gera o mapa e o publica em um tópico chamado `/map`. Ele também calcula a pose mais provável do robô no mapa.
+4.  **Nó de Navegaçêo (Move Base)**: Uma vez que o mapa está pronto, podemos usar outro pacote do ROS, o `move_base`. Ele permite que você clique em um ponto no mapa (usando uma ferramenta de visualizaçêo chamada **RViz**), e o `move_base` planejará uma trajetória livre de obstáculos e publicará os comandos de velocidade necessários no tópico `/cmd_vel` para levar o robô até lá.
 
 **Resultado:**
 
-O resultado é um robô verdadeiramente autônomo. Você pode teleoperá-lo por um ambiente para que ele construa um mapa. Depois, você pode simplesmente dar a ele um objetivo no mapa, e ele navegará de forma inteligente até o destino, desviando de obstáculos que não estavam no mapa original. Este é o estado da arte em navegação de robôs móveis internos, usado em tudo, desde aspiradores de pó robóticos a robôs de armazém.
+O resultado é um robô verdadeiramente autônomo. Você pode teleoperá-lo por um ambiente para que ele construa um mapa. Depois, você pode simplesmente dar a ele um objetivo no mapa, e ele navegará de forma inteligente até o destino, desviando de obstáculos que nêo estavam no mapa original. Este é o estado da arte em navegaçêo de robôs móveis internos, usado em tudo, desde aspiradores de pó robóticos a robôs de armazém.
 
 No próximo módulo, vamos explorar como o Machine Learning pode ser usado para ensinar um robô a aprender comportamentos em vez de programá-los explicitamente.
 # Módulo 3.6: Machine Learning para Robótica
 
-## Além da Programação Explícita: Ensinando o Robô a Aprender
+## Além da Programaçêo Explícita: Ensinando o Robô a Aprender
 
-Nos módulos anteriores, nós, como programadores, definimos explicitamente o comportamento do robô. Criamos regras "SE-ENTÃO" para seguir uma linha e implementamos equações matemáticas (PID) para controlar o movimento. E se, em vez disso, pudéssemos apenas **mostrar** ao robô o que fazer e deixá-lo **aprender** a tarefa sozinho? Bem-vindo ao mundo do **Machine Learning (Aprendizado de Máquina)** aplicado à robótica.
+Nos módulos anteriores, nós, como programadores, definimos explicitamente o comportamento do robô. Criamos regras "SE-ENTêO" para seguir uma linha e implementamos equações matemáticas (PID) para controlar o movimento. E se, em vez disso, pudéssemos apenas **mostrar** ao robô o que fazer e deixá-lo **aprender** a tarefa sozinho? Bem-vindo ao mundo do **Machine Learning (Aprendizado de Máquina)** aplicado à robótica.
 
-O Machine Learning é um subcampo da IA onde os algoritmos não são explicitamente programados, mas aprendem padrões a partir de dados. Já vimos um exemplo disso com as Redes Neurais Convolucionais (CNNs) para visão computacional. Agora, vamos explorar como o ML pode ser usado para ensinar comportamentos de controle e navegação.
+O Machine Learning é um subcampo da IA onde os algoritmos nêo sêo explicitamente programados, mas aprendem padrões a partir de dados. Já vimos um exemplo disso com as Redes Neurais Convolucionais (CNNs) para visêo computacional. Agora, vamos explorar como o ML pode ser usado para ensinar comportamentos de controle e navegaçêo.
 
 ---
 
@@ -593,9 +593,9 @@ O sistema de RL é composto por:
 
 1.  **Agente**: O nosso robô, que toma decisões.
 2.  **Ambiente**: O mundo em que o robô opera.
-3.  **Estado (State)**: Uma descrição da situação atual do robô e do ambiente (ex: leituras dos sensores, posição do robô).
-4.  **Ação (Action)**: Uma das possíveis ações que o robô pode tomar (ex: virar à esquerda, acelerar).
-5.  **Recompensa (Reward)**: Um sinal numérico que o ambiente dá ao agente após cada ação. A recompensa indica se a ação foi "boa" ou "ruim".
+3.  **Estado (State)**: Uma descriçêo da situaçêo atual do robô e do ambiente (ex: leituras dos sensores, posiçêo do robô).
+4.  **Açêo (Action)**: Uma das possíveis ações que o robô pode tomar (ex: virar à esquerda, acelerar).
+5.  **Recompensa (Reward)**: Um sinal numérico que o ambiente dá ao agente após cada açêo. A recompensa indica se a açêo foi "boa" ou "ruim".
 
 O **objetivo** do agente (robô) é aprender uma **política (policy)** – uma estratégia que mapeia estados a ações – de modo a **maximizar a recompensa total acumulada** ao longo do tempo.
 
@@ -607,28 +607,28 @@ O **objetivo** do agente (robô) é aprender uma **política (policy)** – uma 
     -   Recompensa positiva (+1) por cada segundo que se move para frente sem bater.
     -   Recompensa negativa grande (-100) se colidir com uma parede.
 
-No início, o robô não sabe nada e suas ações são aleatórias. Ele pode virar à direita e bater, recebendo uma grande penalidade. Ele pode ir para frente e não bater, recebendo uma pequena recompensa. Ao longo de milhares de tentativas (episódios), o algoritmo de RL (como o Q-Learning ou o PPO) gradualmente ajusta a política do robô, que aprende que a ação de "virar" quando as leituras do sensor de distância são baixas leva a uma recompensa acumulada maior no futuro do que a ação de "ir para frente". Eventualmente, ele aprende um comportamento robusto de desvio de obstáculos.
+No início, o robô nêo sabe nada e suas ações sêo aleatórias. Ele pode virar à direita e bater, recebendo uma grande penalidade. Ele pode ir para frente e nêo bater, recebendo uma pequena recompensa. Ao longo de milhares de tentativas (episódios), o algoritmo de RL (como o Q-Learning ou o PPO) gradualmente ajusta a política do robô, que aprende que a açêo de "virar" quando as leituras do sensor de distância sêo baixas leva a uma recompensa acumulada maior no futuro do que a açêo de "ir para frente". Eventualmente, ele aprende um comportamento robusto de desvio de obstáculos.
 
 ![Aprendizado por Reforço](/home/ubuntu/curso_robotica/imagens/reinforcement_learning.png)
-*Figura 1: O ciclo do Aprendizado por Reforço. O agente executa uma ação, o ambiente muda de estado e fornece uma recompensa, e o agente usa essa informação para aprender e tomar uma ação melhor na próxima vez.*
+*Figura 1: O ciclo do Aprendizado por Reforço. O agente executa uma açêo, o ambiente muda de estado e fornece uma recompensa, e o agente usa essa informaçêo para aprender e tomar uma açêo melhor na próxima vez.*
 
 ---
 
-## Aprendizado por Imitação (Imitation Learning)
+## Aprendizado por Imitaçêo (Imitation Learning)
 
-O RL pode ser muito lento e exigir muitas falhas antes de aprender algo útil. Uma abordagem mais direta é o **Aprendizado por Imitação**, também conhecido como **Clonagem de Comportamento (Behavioral Cloning)**.
+O RL pode ser muito lento e exigir muitas falhas antes de aprender algo útil. Uma abordagem mais direta é o **Aprendizado por Imitaçêo**, também conhecido como **Clonagem de Comportamento (Behavioral Cloning)**.
 
 A ideia é simples: em vez de deixar o robô descobrir o comportamento correto por tentativa e erro, nós **demonstramos** o comportamento correto e treinamos um modelo de machine learning para imitar nossas ações.
 
 **Exemplo: Robô Aprendendo a Seguir uma Linha**
 
-1.  **Coleta de Dados**: Nós teleoperamos (controlamos manualmente) o robô seguidor de linha pela pista por vários minutos. Durante esse tempo, um script no robô salva pares de dados: `(leituras_dos_sensores, ação_do_motor)` a cada instante. Por exemplo:
-    -   `( [0, 1, 0], [frente] )`  *(Sensor central vê a linha -> Ação foi ir para frente)*
-    -   `( [0, 0, 1], [direita] )` *(Sensor direito vê a linha -> Ação foi virar à direita)*
+1.  **Coleta de Dados**: Nós teleoperamos (controlamos manualmente) o robô seguidor de linha pela pista por vários minutos. Durante esse tempo, um script no robô salva pares de dados: `(leituras_dos_sensores, açêo_do_motor)` a cada instante. Por exemplo:
+    -   `( [0, 1, 0], [frente] )`  *(Sensor central vê a linha -> Açêo foi ir para frente)*
+    -   `( [0, 0, 1], [direita] )` *(Sensor direito vê a linha -> Açêo foi virar à direita)*
 2.  **Treinamento do Modelo**: Coletamos milhares desses exemplos. Em seguida, usamos esses dados para treinar um modelo de aprendizado de máquina (como uma rede neural simples). O modelo aprende a mapear os padrões de entrada dos sensores para a saída de controle do motor correspondente.
     -   **Entrada do Modelo**: Um array com as leituras dos sensores de linha.
     -   **Saída do Modelo**: Um comando de motor (ex: velocidade para o motor esquerdo e direito).
-3.  **Implantação (Inferência)**: Carregamos o modelo treinado de volta para o robô. Agora, em modo autônomo, o robô alimenta as leituras atuais dos sensores no modelo, e o modelo prevê a ação correta do motor a ser tomada, "clonando" o comportamento que demonstramos.
+3.  **Implantaçêo (Inferência)**: Carregamos o modelo treinado de volta para o robô. Agora, em modo autônomo, o robô alimenta as leituras atuais dos sensores no modelo, e o modelo prevê a açêo correta do motor a ser tomada, "clonando" o comportamento que demonstramos.
 
 Esta técnica é muito poderosa e é usada em aplicações do mundo real, como em carros autônomos, onde os modelos aprendem a dirigir observando motoristas humanos.
 
@@ -636,28 +636,28 @@ Esta técnica é muito poderosa e é usada em aplicações do mundo real, como e
 
 ## Projeto Prático (Conceitual): Treinando um Carro Autônomo em um Simulador
 
-Treinar um robô físico com RL ou imitação pode ser demorado e arriscado. Por isso, grande parte do desenvolvimento de ML para robótica é feito em **simuladores**, como o Gazebo, o Webots ou o Donkey Car Simulator.
+Treinar um robô físico com RL ou imitaçêo pode ser demorado e arriscado. Por isso, grande parte do desenvolvimento de ML para robótica é feito em **simuladores**, como o Gazebo, o Webots ou o Donkey Car Simulator.
 
 **Passos do Projeto:**
 
-1.  **Configurar o Simulador**: Usar um simulador como o [Donkey Car](https://www.donkeycar.com/), que fornece um ambiente de simulação de uma pista de corrida e um modelo de carro virtual com uma câmera.
-2.  **Coletar Dados de Treinamento**: Dirigir o carro manualmente ao redor da pista usando o teclado ou um joystick. Um script coleta e salva cada quadro da câmera e o comando de direção e aceleração correspondente.
-3.  **Treinar o Modelo**: Usar um framework de ML (como TensorFlow ou PyTorch) para treinar uma CNN. A rede neural aprende a prever o ângulo de direção correto com base na imagem da pista à sua frente.
-4.  **Testar o Modelo (Modo Autônomo)**: Colocar o simulador no modo autônomo. Agora, o script alimenta a imagem da câmera do carro para o modelo treinado, e o modelo prevê o ângulo de direção, dirigindo o carro pela pista de forma autônoma.
+1.  **Configurar o Simulador**: Usar um simulador como o [Donkey Car](https://www.donkeycar.com/), que fornece um ambiente de simulaçêo de uma pista de corrida e um modelo de carro virtual com uma câmera.
+2.  **Coletar Dados de Treinamento**: Dirigir o carro manualmente ao redor da pista usando o teclado ou um joystick. Um script coleta e salva cada quadro da câmera e o comando de direçêo e aceleraçêo correspondente.
+3.  **Treinar o Modelo**: Usar um framework de ML (como TensorFlow ou PyTorch) para treinar uma CNN. A rede neural aprende a prever o ângulo de direçêo correto com base na imagem da pista à sua frente.
+4.  **Testar o Modelo (Modo Autônomo)**: Colocar o simulador no modo autônomo. Agora, o script alimenta a imagem da câmera do carro para o modelo treinado, e o modelo prevê o ângulo de direçêo, dirigindo o carro pela pista de forma autônoma.
 
 Este projeto demonstra todo o pipeline de um sistema de aprendizado de máquina para controle robótico. A mesma técnica pode ser transferida para um carro físico (como um Donkey Car baseado em Raspberry Pi), permitindo que ele dirija em uma pista real após ser treinado no simulador ou com dados coletados no mundo real.
 
 O Machine Learning abre uma nova fronteira na robótica, permitindo que os robôs se adaptem a novos ambientes e aprendam tarefas complexas que seriam quase impossíveis de programar manualmente. No próximo módulo, vamos aplicar esses conceitos de IA a um tipo diferente de robô: um braço robótico.
-# Módulo 3.7: Braço Robótico com Visão
+# Módulo 3.7: Braço Robótico com Visêo
 
-## Manipulação Inteligente: A Coordenação Olho-Mão
+## Manipulaçêo Inteligente: A Coordenaçêo Olho-Mêo
 
-Até agora, nosso foco tem sido em robôs móveis. Agora, vamos mudar para um dos pilares da automação industrial e da robótica de serviços: os **braços robóticos** (ou manipuladores). Um braço robótico que pode **ver** o que está fazendo e tomar decisões com base nisso é uma ferramenta incrivelmente poderosa, capaz de realizar tarefas de *pick-and-place* (pegar e colocar), montagem e interação com objetos.
+Até agora, nosso foco tem sido em robôs móveis. Agora, vamos mudar para um dos pilares da automaçêo industrial e da robótica de serviços: os **braços robóticos** (ou manipuladores). Um braço robótico que pode **ver** o que está fazendo e tomar decisões com base nisso é uma ferramenta incrivelmente poderosa, capaz de realizar tarefas de *pick-and-place* (pegar e colocar), montagem e interaçêo com objetos.
 
-O desafio central aqui é a **coordenação olho-mão**: como traduzir a posição de um objeto detectado por uma câmera em uma série de ângulos de junta que o braço robótico precisa para alcançar esse objeto.
+O desafio central aqui é a **coordenaçêo olho-mêo**: como traduzir a posiçêo de um objeto detectado por uma câmera em uma série de ângulos de junta que o braço robótico precisa para alcançar esse objeto.
 
-![Braço Robótico com Visão](/home/ubuntu/curso_robotica/imagens/robotic_arm_vision.png)
-*Figura 1: Um braço robótico industrial usando um sistema de visão para pegar objetos em uma esteira. Este é um exemplo clássico de coordenação olho-mão.*
+![Braço Robótico com Visêo](/home/ubuntu/curso_robotica/imagens/robotic_arm_vision.png)
+*Figura 1: Um braço robótico industrial usando um sistema de visêo para pegar objetos em uma esteira. Este é um exemplo clássico de coordenaçêo olho-mêo.*
 
 ---
 
@@ -668,30 +668,30 @@ A cinemática é o estudo do movimento sem considerar as forças que o causam. P
 ### 1. Cinemática Direta (Forward Kinematics - FK)
 
 -   **A Pergunta**: Se eu sei os ângulos de todas as juntas do meu braço robótico, onde no espaço estará a sua ponta (o efetuador final ou garra)?
--   **A Solução**: Este é o problema "fácil". Usando trigonometria (senos e cossenos), podemos calcular a posição (X, Y, Z) do efetuador final a partir dos ângulos das juntas e dos comprimentos dos elos do braço. Cada junta adiciona uma transformação (rotação e translação) à cadeia cinemática.
+-   **A Soluçêo**: Este é o problema "fácil". Usando trigonometria (senos e cossenos), podemos calcular a posiçêo (X, Y, Z) do efetuador final a partir dos ângulos das juntas e dos comprimentos dos elos do braço. Cada junta adiciona uma transformaçêo (rotaçêo e translaçêo) à cadeia cinemática.
 
 ### 2. Cinemática Inversa (Inverse Kinematics - IK)
 
--   **A Pergunta**: Se eu quero que a ponta do meu braço robótico vá para uma posição específica (X, Y, Z) no espaço, quais são os ângulos que cada uma das juntas precisa ter?
--   **A Solução**: Este é o problema "difícil" e o mais importante para a automação. A solução matemática para a IK pode ser muito complexa, muitas vezes não tendo uma solução única (o braço pode alcançar o mesmo ponto de várias maneiras) ou, às vezes, nenhuma solução (o ponto está fora do alcance). Para braços robóticos simples (como um braço 2D com 2 ou 3 juntas), a solução pode ser encontrada com geometria. Para braços mais complexos, são usados métodos numéricos iterativos (o computador "chuta" uma solução e a refina até encontrar uma que funcione).
+-   **A Pergunta**: Se eu quero que a ponta do meu braço robótico vá para uma posiçêo específica (X, Y, Z) no espaço, quais sêo os ângulos que cada uma das juntas precisa ter?
+-   **A Soluçêo**: Este é o problema "difícil" e o mais importante para a automaçêo. A soluçêo matemática para a IK pode ser muito complexa, muitas vezes nêo tendo uma soluçêo única (o braço pode alcançar o mesmo ponto de várias maneiras) ou, às vezes, nenhuma soluçêo (o ponto está fora do alcance). Para braços robóticos simples (como um braço 2D com 2 ou 3 juntas), a soluçêo pode ser encontrada com geometria. Para braços mais complexos, sêo usados métodos numéricos iterativos (o computador "chuta" uma soluçêo e a refina até encontrar uma que funcione).
 
 ---
 
 ## O Pipeline de um Sistema Pick-and-Place
 
-Vamos detalhar os passos que um braço robótico com visão executa para pegar um objeto:
+Vamos detalhar os passos que um braço robótico com visêo executa para pegar um objeto:
 
-1.  **Calibração Câmera-Robô**: Este é um passo crucial, feito uma única vez. Precisamos estabelecer uma relação matemática entre o sistema de coordenadas da câmera (em pixels) e o sistema de coordenadas do robô (em milímetros ou centímetros). Isso geralmente é feito mostrando ao robô um padrão conhecido (como um tabuleiro de xadrez) em várias posições e calculando a matriz de transformação que mapeia um sistema ao outro.
+1.  **Calibraçêo Câmera-Robô**: Este é um passo crucial, feito uma única vez. Precisamos estabelecer uma relaçêo matemática entre o sistema de coordenadas da câmera (em pixels) e o sistema de coordenadas do robô (em milímetros ou centímetros). Isso geralmente é feito mostrando ao robô um padrêo conhecido (como um tabuleiro de xadrez) em várias posições e calculando a matriz de transformaçêo que mapeia um sistema ao outro.
 
-2.  **Detecção de Objetos**: O sistema de visão (rodando em um Raspberry Pi, por exemplo) captura uma imagem do espaço de trabalho. Ele usa um algoritmo de visão computacional (como detecção de cor, forma ou um modelo de IA) para encontrar o objeto de interesse. O resultado é a posição do objeto em **coordenadas de pixel** (ex: pixel 250, 480).
+2.  **Detecçêo de Objetos**: O sistema de visêo (rodando em um Raspberry Pi, por exemplo) captura uma imagem do espaço de trabalho. Ele usa um algoritmo de visêo computacional (como detecçêo de cor, forma ou um modelo de IA) para encontrar o objeto de interesse. O resultado é a posiçêo do objeto em **coordenadas de pixel** (ex: pixel 250, 480).
 
-3.  **Transformação de Coordenadas**: Usando a matriz de calibração do passo 1, o sistema converte as coordenadas de pixel do objeto em **coordenadas do mundo real** no sistema de referência do robô (ex: X=15.2 cm, Y=22.5 cm).
+3.  **Transformaçêo de Coordenadas**: Usando a matriz de calibraçêo do passo 1, o sistema converte as coordenadas de pixel do objeto em **coordenadas do mundo real** no sistema de referência do robô (ex: X=15.2 cm, Y=22.5 cm).
 
 4.  **Cálculo da Cinemática Inversa**: O cérebro do robô (o Raspberry Pi) agora tem um ponto de destino (X, Y, Z). Ele alimenta essas coordenadas em seu solucionador de IK. O solucionador calcula o conjunto de ângulos necessários para cada junta do braço (ex: Junta 1 = 45°, Junta 2 = 30°, Junta 3 = 75°) para que a garra chegue ao local do objeto.
 
-5.  **Execução do Movimento**: O Raspberry Pi envia os ângulos calculados para o controlador de baixo nível (um Arduino ou ESP32), que gera os sinais PWM precisos para mover cada servo para sua posição de destino.
+5.  **Execuçêo do Movimento**: O Raspberry Pi envia os ângulos calculados para o controlador de baixo nível (um Arduino ou ESP32), que gera os sinais PWM precisos para mover cada servo para sua posiçêo de destino.
 
-6.  **Ação da Garra**: Uma vez que o braço está posicionado, um comando é enviado para fechar a garra e pegar o objeto.
+6.  **Açêo da Garra**: Uma vez que o braço está posicionado, um comando é enviado para fechar a garra e pegar o objeto.
 
 7.  **Movimento para o Destino**: O processo é repetido para o local de entrega. O robô calcula a IK para o ponto de destino, move o braço e, finalmente, abre a garra.
 
@@ -699,11 +699,11 @@ Vamos detalhar os passos que um braço robótico com visão executa para pegar u
 
 ## Projeto Prático: Braço Robótico 2-DOF que Segue um Objeto
 
-Vamos construir um projeto que implementa a parte central da coordenação olho-mão. Usaremos um ESP32-CAM para detectar um objeto colorido e controlar um braço robótico simples de 2 juntas (pan/tilt) para que a câmera siga o objeto.
+Vamos construir um projeto que implementa a parte central da coordenaçêo olho-mêo. Usaremos um ESP32-CAM para detectar um objeto colorido e controlar um braço robótico simples de 2 juntas (pan/tilt) para que a câmera siga o objeto.
 
 **Materiais:**
 - 1x ESP32-CAM
-- 2x Servos Padrão (SG90)
+- 2x Servos Padrêo (SG90)
 - 1x Kit de montagem Pan/Tilt para servos
 - 1x Objeto de cor viva (ex: uma bola de tênis ou um post-it vermelho)
 
@@ -720,51 +720,51 @@ Vamos construir um projeto que implementa a parte central da coordenação olho-
 O código rodará inteiramente no ESP32-CAM.
 
 1.  **Captura de Imagem**: O loop principal captura um quadro da câmera.
-2.  **Detecção de Cor**: O código converte a imagem do espaço de cor RGB para **HSV (Hue, Saturation, Value)**. O espaço de cor HSV é muito melhor para detecção de cor, pois o componente **Hue (Matiz)** representa a cor pura, independentemente da iluminação (Value) ou da intensidade da cor (Saturation).
-3.  **Limiarização (Thresholding)**: Nós definimos uma faixa de valores de Hue, Saturation e Value que correspondem à cor do nosso objeto. O código cria uma imagem binária (preta e branca) onde os pixels brancos representam as áreas da imagem que correspondem à cor do objeto.
+2.  **Detecçêo de Cor**: O código converte a imagem do espaço de cor RGB para **HSV (Hue, Saturation, Value)**. O espaço de cor HSV é muito melhor para detecçêo de cor, pois o componente **Hue (Matiz)** representa a cor pura, independentemente da iluminaçêo (Value) ou da intensidade da cor (Saturation).
+3.  **Limiarizaçêo (Thresholding)**: Nós definimos uma faixa de valores de Hue, Saturation e Value que correspondem à cor do nosso objeto. O código cria uma imagem binária (preta e branca) onde os pixels brancos representam as áreas da imagem que correspondem à cor do objeto.
 4.  **Encontrar o Centroide**: O algoritmo calcula o "centro de massa" (centroide) de todos os pixels brancos. Isso nos dá a coordenada (X, Y) do centro do objeto na imagem.
-5.  **Cálculo do Erro**: O código calcula o erro entre a posição do centroide do objeto e o centro da imagem. 
+5.  **Cálculo do Erro**: O código calcula o erro entre a posiçêo do centroide do objeto e o centro da imagem. 
     -   `erro_X = centroide_X - (largura_imagem / 2)`
     -   `erro_Y = centroide_Y - (altura_imagem / 2)`
 6.  **Controle Proporcional (PID Simplificado)**: Usamos um simples controle proporcional para ajustar os ângulos dos servos. 
     -   `novo_angulo_pan = angulo_pan_atual - Kp * erro_X`
     -   `novo_angulo_tilt = angulo_tilt_atual + Kp * erro_Y`
     O objetivo é mover os servos de forma a zerar o erro, ou seja, trazer o centroide do objeto para o centro da imagem.
-7.  **Comando dos Servos**: Os novos ângulos são enviados para os servos pan e tilt.
+7.  **Comando dos Servos**: Os novos ângulos sêo enviados para os servos pan e tilt.
 
 **Resultado Esperado:**
 
-Ao ligar o sistema, aponte a câmera para o objeto colorido. O mecanismo pan/tilt se moverá automaticamente para centralizar o objeto na visão da câmera. Se você mover o objeto, o braço o seguirá, mantendo-o sempre no centro do seu campo de visão. 
+Ao ligar o sistema, aponte a câmera para o objeto colorido. O mecanismo pan/tilt se moverá automaticamente para centralizar o objeto na visêo da câmera. Se você mover o objeto, o braço o seguirá, mantendo-o sempre no centro do seu campo de visêo. 
 
-Você acabou de criar um sistema de rastreamento ativo, a base para qualquer tarefa de manipulação robótica com visão. No projeto final do curso, vamos integrar todos esses conceitos de IA para criar um robô assistente completo.
+Você acabou de criar um sistema de rastreamento ativo, a base para qualquer tarefa de manipulaçêo robótica com visêo. No projeto final do curso, vamos integrar todos esses conceitos de IA para criar um robô assistente completo.
 # Módulo 3.8: Projeto Final Nível 3 - Robô Assistente com IA
 
 ## A Grande Final: Unindo Todas as Peças
 
-Parabéns por chegar ao projeto final de toda a sua jornada na robótica! Este é o momento de sintetizar o conhecimento dos três níveis – os fundamentos da eletrônica, a navegação autônoma e a inteligência artificial – para construir o projeto mais ambicioso de todos: um **robô assistente autônomo**.
+Parabéns por chegar ao projeto final de toda a sua jornada na robótica! Este é o momento de sintetizar o conhecimento dos três níveis – os fundamentos da eletrônica, a navegaçêo autônoma e a inteligência artificial – para construir o projeto mais ambicioso de todos: um **robô assistente autônomo**.
 
 **O Conceito:**
 
-Nosso objetivo é criar um robô móvel que possa navegar de forma autônoma em um ambiente doméstico, responder a comandos de voz e usar sua visão para encontrar e interagir com objetos ou pessoas. Ele será a culminação de tudo o que aprendemos, desde o controle de um simples LED até a implementação de redes neurais.
+Nosso objetivo é criar um robô móvel que possa navegar de forma autônoma em um ambiente doméstico, responder a comandos de voz e usar sua visêo para encontrar e interagir com objetos ou pessoas. Ele será a culminaçêo de tudo o que aprendemos, desde o controle de um simples LED até a implementaçêo de redes neurais.
 
 ![Robô Assistente](/home/ubuntu/curso_robotica/imagens/assistant_robot.png)
-*Figura 1: Concepção artística do nosso robô assistente final – um agente inteligente que combina mobilidade, visão e interação por voz.*
+*Figura 1: Concepçêo artística do nosso robô assistente final – um agente inteligente que combina mobilidade, visêo e interaçêo por voz.*
 
 ---
 
-## Arquitetura do Sistema: O Cérebro Híbrido em Ação
+## Arquitetura do Sistema: O Cérebro Híbrido em Açêo
 
-Para este projeto, a arquitetura híbrida (Módulo 3.4) não é apenas uma opção, é uma necessidade. Dividiremos as tarefas entre um Raspberry Pi e um ESP32 para máxima eficiência.
+Para este projeto, a arquitetura híbrida (Módulo 3.4) nêo é apenas uma opçêo, é uma necessidade. Dividiremos as tarefas entre um Raspberry Pi e um ESP32 para máxima eficiência.
 
 **Componentes do Robô:**
 
 -   **Cérebro de Alto Nível**: **Raspberry Pi 4** (ou superior).
-    -   **Responsabilidades**: Executar o ROS, processamento de visão computacional (OpenCV), reconhecimento de objetos (modelo TensorFlow Lite/YOLO), reconhecimento de voz (Vosk), tomada de decisões e navegação de alto nível (SLAM/Move Base).
+    -   **Responsabilidades**: Executar o ROS, processamento de visêo computacional (OpenCV), reconhecimento de objetos (modelo TensorFlow Lite/YOLO), reconhecimento de voz (Vosk), tomada de decisões e navegaçêo de alto nível (SLAM/Move Base).
 -   **Controlador de Baixo Nível**: **ESP32**.
     -   **Responsabilidades**: Controle preciso dos motores das rodas (com PID), leitura de encoders para odometria, leitura de sensores de baixo nível (IMU, sensores de linha), e controle de atuadores secundários (LEDs, garras, etc.).
 -   **Sensores Principais**:
-    -   **Câmera**: Conectada ao Raspberry Pi para visão.
-    -   **LIDAR (Opcional, mas recomendado)**: Conectado ao Raspberry Pi para SLAM e navegação robusta.
+    -   **Câmera**: Conectada ao Raspberry Pi para visêo.
+    -   **LIDAR (Opcional, mas recomendado)**: Conectado ao Raspberry Pi para SLAM e navegaçêo robusta.
     -   **Microfone USB**: Conectado ao Raspberry Pi para captura de áudio.
 -   **Base Móvel**: Um chassi robusto com motores DC e **encoders** nas rodas.
 
@@ -778,16 +778,16 @@ graph TD
 
     subgraph "Cérebro de Alto Nível (Raspberry Pi)"
         Microfone -->|Áudio| ReconhecimentoVoz[Nó de Reconhecimento de Voz (Vosk)]
-        ReconhecimentoVoz -->|Texto do Comando| CerebroPrincipal[Nó Principal de Decisão]
-        CerebroPrincipal -->|Meta: "bola vermelha"| Navegacao[Nó de Navegação (Move Base)]
+        ReconhecimentoVoz -->|Texto do Comando| CerebroPrincipal[Nó Principal de Decisêo]
+        CerebroPrincipal -->|Meta: "bola vermelha"| Navegacao[Nó de Navegaçêo (Move Base)]
         
-        Camera -->|Stream de Vídeo| DetectorObjetos[Nó de Detecção de Objetos (YOLO)]
-        DetectorObjetos -->|Posição do Objeto| CerebroPrincipal
+        Camera -->|Stream de Vídeo| DetectorObjetos[Nó de Detecçêo de Objetos (YOLO)]
+        DetectorObjetos -->|Posiçêo do Objeto| CerebroPrincipal
         
         LIDAR -->|Scan| SLAM[Nó de SLAM]
         SLAM -->|Mapa| Navegacao
         
-        Navegacao -->|Comandos de Velocidade<br/>(/cmd_vel)| ComunicacaoSerial[Nó de Comunicação Serial]
+        Navegacao -->|Comandos de Velocidade<br/>(/cmd_vel)| ComunicacaoSerial[Nó de Comunicaçêo Serial]
     end
 
     subgraph "Controlador de Baixo Nível (ESP32)"
@@ -807,9 +807,9 @@ graph TD
 
 ## Fases do Projeto
 
-A construção deste robô é um projeto de integração em larga escala. Deve ser abordado em fases.
+A construçêo deste robô é um projeto de integraçêo em larga escala. Deve ser abordado em fases.
 
-### Fase 1: Construção da Base e Controle de Baixo Nível
+### Fase 1: Construçêo da Base e Controle de Baixo Nível
 
 1.  **Montagem Física**: Construa o chassi, monte os motores com encoders, o sistema de bateria, o ESP32 e o Raspberry Pi.
 2.  **Controlador do ESP32**: Programe o ESP32 para:
@@ -818,40 +818,40 @@ A construção deste robô é um projeto de integração em larga escala. Deve s
     -   Ler os pulsos dos encoders.
     -   Calcular a odometria (quanto o robô se moveu) e enviá-la de volta para o Pi via serial.
 
-### Fase 2: Configuração do ROS e Navegação Básica
+### Fase 2: Configuraçêo do ROS e Navegaçêo Básica
 
-1.  **Instalação**: Instale o Ubuntu e o ROS no Raspberry Pi.
-2.  **Nó de Comunicação**: Crie o nó ROS no Pi que conversa com o ESP32, traduzindo mensagens do tópico `/cmd_vel` para comandos seriais e publicando os dados de odometria do ESP32 no tópico `/odom`.
-3.  **Teleoperação**: Use um nó de teleoperação do ROS (`teleop_twist_keyboard`) para controlar o robô manualmente usando o teclado do seu computador. Isso confirma que toda a cadeia de controle (ROS -> Serial -> ESP32 -> Motores) está funcionando.
+1.  **Instalaçêo**: Instale o Ubuntu e o ROS no Raspberry Pi.
+2.  **Nó de Comunicaçêo**: Crie o nó ROS no Pi que conversa com o ESP32, traduzindo mensagens do tópico `/cmd_vel` para comandos seriais e publicando os dados de odometria do ESP32 no tópico `/odom`.
+3.  **Teleoperaçêo**: Use um nó de teleoperaçêo do ROS (`teleop_twist_keyboard`) para controlar o robô manualmente usando o teclado do seu computador. Isso confirma que toda a cadeia de controle (ROS -> Serial -> ESP32 -> Motores) está funcionando.
 
-### Fase 3: Mapeamento e Navegação Autônoma (SLAM)
+### Fase 3: Mapeamento e Navegaçêo Autônoma (SLAM)
 
-1.  **Integração do LIDAR**: Configure o driver do LIDAR no ROS para publicar os dados de varredura.
+1.  **Integraçêo do LIDAR**: Configure o driver do LIDAR no ROS para publicar os dados de varredura.
 2.  **Executar o SLAM**: Lance um pacote de SLAM como o `gmapping`. Teleopere o robô pelo seu quarto ou casa para construir um mapa 2D do ambiente.
 3.  **Salvar o Mapa**: Salve o mapa gerado.
-4.  **Navegação (Move Base)**: Lance o pacote de navegação `move_base`, carregando o mapa salvo. Agora, usando a ferramenta RViz, você pode dar ao robô um destino no mapa, e ele navegará autonomamente até lá, desviando de obstáculos.
+4.  **Navegaçêo (Move Base)**: Lance o pacote de navegaçêo `move_base`, carregando o mapa salvo. Agora, usando a ferramenta RViz, você pode dar ao robô um destino no mapa, e ele navegará autonomamente até lá, desviando de obstáculos.
 
-### Fase 4: Integração da IA (Visão e Voz)
+### Fase 4: Integraçêo da IA (Visêo e Voz)
 
-1.  **Nó de Visão**: Crie um nó ROS que captura imagens da câmera e usa um modelo de detecção de objetos (como YOLOv5) para encontrar e publicar a localização de objetos de interesse (ex: "bola", "pessoa") em um tópico.
+1.  **Nó de Visêo**: Crie um nó ROS que captura imagens da câmera e usa um modelo de detecçêo de objetos (como YOLOv5) para encontrar e publicar a localizaçêo de objetos de interesse (ex: "bola", "pessoa") em um tópico.
 2.  **Nó de Voz**: Crie um nó que usa o microfone e o framework Vosk para ouvir continuamente. Quando ele transcreve um comando, ele o publica em um tópico de texto.
-3.  **Nó de Decisão Principal**: Este é o cérebro que une tudo. Ele assina os tópicos de comando de voz e de detecção de objetos. Ele mantém o estado do robô (ex: "procurando", "indo até o objeto", "esperando comando").
+3.  **Nó de Decisêo Principal**: Este é o cérebro que une tudo. Ele assina os tópicos de comando de voz e de detecçêo de objetos. Ele mantém o estado do robô (ex: "procurando", "indo até o objeto", "esperando comando").
 
 **Exemplo de Lógica do Nó Principal:**
 -   Ouve o tópico de voz. Recebe o comando: "encontre a bola".
 -   Muda o estado para "procurando a bola".
--   Começa a girar lentamente no lugar, enquanto monitora o tópico de detecção de objetos.
--   O nó de visão publica: "Objeto 'bola' detectado na coordenada X, Y".
--   O nó principal recebe essa informação, para de girar e envia a coordenada (X, Y) como um novo objetivo para o nó de navegação `move_base`.
+-   Começa a girar lentamente no lugar, enquanto monitora o tópico de detecçêo de objetos.
+-   O nó de visêo publica: "Objeto 'bola' detectado na coordenada X, Y".
+-   O nó principal recebe essa informaçêo, para de girar e envia a coordenada (X, Y) como um novo objetivo para o nó de navegaçêo `move_base`.
 -   O `move_base` assume, planejando uma rota e movendo o robô até a bola.
 -   Ao chegar, o nó principal pode usar a síntese de voz para anunciar: "Encontrei a bola".
 
 ---
 
-## Conclusão da Sua Jornada
+## Conclusêo da Sua Jornada
 
 Construir este robô assistente é um projeto desafiador que pode levar semanas ou meses. No entanto, ao completá-lo, você terá dominado uma vasta gama de habilidades que definem a robótica moderna. Você terá construído um sistema complexo, integrado hardware e software, e implementado algoritmos de ponta em inteligência artificial.
 
-O campo da robótica está em constante evolução. As ferramentas e técnicas que você aprendeu neste curso são a base sobre a qual as próximas gerações de robôs serão construídas. Continue explorando, continue aprendendo e, acima de tudo, continue construindo.
+O campo da robótica está em constante evoluçêo. As ferramentas e técnicas que você aprendeu neste curso sêo a base sobre a qual as próximas gerações de robôs serêo construídas. Continue explorando, continue aprendendo e, acima de tudo, continue construindo.
 
 **Parabéns, Engenheiro(a) de Robótica!**

@@ -2,7 +2,7 @@ _# Módulo 2.3: Sensores Avançados
 
 ## Dando Mais Sentidos ao Robô
 
-No Nível 1, usamos o sensor ultrassônico para dar ao nosso robô uma percepção básica de distância. Agora, vamos equipá-lo com sentidos mais aguçados que permitem tarefas de navegação complexas, como seguir uma linha ou saber sua própria orientação no espaço.
+No Nível 1, usamos o sensor ultrassônico para dar ao nosso robô uma percepçêo básica de distância. Agora, vamos equipá-lo com sentidos mais aguçados que permitem tarefas de navegaçêo complexas, como seguir uma linha ou saber sua própria orientaçêo no espaço.
 
 ### Sensor de Linha Infravermelho (TCRT5000)
 
@@ -16,14 +16,14 @@ Ao ler a intensidade do sinal refletido, o robô pode distinguir entre uma linha
 ![Sensor de Linha](/home/ubuntu/curso_robotica/imagens/tcrt5000_module.jpg)
 *Figura 1: Um módulo com o sensor TCRT5000. Ele já inclui o circuito necessário e um pino de saída digital e/ou analógico.*
 
-### Unidade de Medição Inercial (IMU) - MPU-6050
+### Unidade de Mediçêo Inercial (IMU) - MPU-6050
 
 A IMU é um dos sensores mais poderosos para robótica. O MPU-6050 é um chip que combina dois sensores em um:
 
-1.  **Acelerômetro**: Mede a aceleração linear em três eixos (X, Y, Z). Pode ser usado para detectar inclinação e movimento.
-2.  **Giroscópio**: Mede a velocidade angular (rotação) em três eixos (X, Y, Z). É essencial para saber o quão rápido o robô está virando.
+1.  **Acelerômetro**: Mede a aceleraçêo linear em três eixos (X, Y, Z). Pode ser usado para detectar inclinaçêo e movimento.
+2.  **Giroscópio**: Mede a velocidade angular (rotaçêo) em três eixos (X, Y, Z). É essencial para saber o quêo rápido o robô está virando.
 
-Combinando os dados desses dois sensores (um processo chamado de **fusão de sensores**), podemos obter uma estimativa muito precisa da orientação do robô no espaço (seu *roll*, *pitch* e *yaw*). Isso é crucial para realizar curvas precisas (ex: virar exatamente 90 graus) ou para manter o robô equilibrado.
+Combinando os dados desses dois sensores (um processo chamado de **fusêo de sensores**), podemos obter uma estimativa muito precisa da orientaçêo do robô no espaço (seu *roll*, *pitch* e *yaw*). Isso é crucial para realizar curvas precisas (ex: virar exatamente 90 graus) ou para manter o robô equilibrado.
 
 ![Sensor IMU MPU-6050](/home/ubuntu/curso_robotica/imagens/mpu6050_wiring.png)
 *Figura 2: Um módulo MPU-6050 conectado a um Arduino via protocolo I2C, que usa apenas dois fios de dados (SDA e SCL).*
@@ -32,7 +32,7 @@ Combinando os dados desses dois sensores (um processo chamado de **fusão de sen
 
 ## Projeto Prático: Navegador com IMU
 
-Vamos construir um programa que lê os dados do MPU-6050 e os exibe no Monitor Serial. Este é o primeiro passo para usar a IMU em um sistema de navegação.
+Vamos construir um programa que lê os dados do MPU-6050 e os exibe no Monitor Serial. Este é o primeiro passo para usar a IMU em um sistema de navegaçêo.
 
 **Materiais Necessários:**
 - 1x ESP32 DevKit
@@ -43,10 +43,10 @@ Vamos construir um programa que lê os dados do MPU-6050 e os exibe no Monitor S
 
 O MPU-6050 se comunica usando o protocolo I2C, que é muito conveniente pois usa apenas dois pinos de dados.
 
-1.  **Alimentação**: Conecte o pino `VCC` do MPU-6050 ao pino `3.3V` do ESP32. Conecte o `GND` do MPU-6050 ao `GND` do ESP32.
+1.  **Alimentaçêo**: Conecte o pino `VCC` do MPU-6050 ao pino `3.3V` do ESP32. Conecte o `GND` do MPU-6050 ao `GND` do ESP32.
 2.  **Dados I2C**:
-    -   Conecte o pino `SCL` (Serial Clock) do MPU-6050 ao pino **GPIO 22** do ESP32 (pino SCL padrão).
-    -   Conecte o pino `SDA` (Serial Data) do MPU-6050 ao pino **GPIO 21** do ESP32 (pino SDA padrão).
+    -   Conecte o pino `SCL` (Serial Clock) do MPU-6050 ao pino **GPIO 22** do ESP32 (pino SCL padrêo).
+    -   Conecte o pino `SDA` (Serial Data) do MPU-6050 ao pino **GPIO 21** do ESP32 (pino SDA padrêo).
 
 **Código do Projeto:**
 
@@ -72,7 +72,7 @@ void setup() {
   }
   Serial.println(\"MPU6050 Encontrado!\");
 
-  // Configura as faixas de medição (opcional)
+  // Configura as faixas de mediçêo (opcional)
   mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
   mpu.setGyroRange(MPU6050_RANGE_500_DPS);
   mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
@@ -84,7 +84,7 @@ void loop() {
   mpu.getEvent(&a, &g, &temp);
 
   // Imprime os dados do Acelerômetro (em m/s^2)
-  Serial.print(\"Aceleração X: \");
+  Serial.print(\"Aceleraçêo X: \");
   Serial.print(a.acceleration.x);
   Serial.print(\", Y: \");
   Serial.print(a.acceleration.y);
@@ -93,7 +93,7 @@ void loop() {
   Serial.println(\" m/s^2\");
 
   // Imprime os dados do Giroscópio (em rad/s)
-  Serial.print(\"Rotação X: \");
+  Serial.print(\"Rotaçêo X: \");
   Serial.print(g.gyro.x);
   Serial.print(\", Y: \");
   Serial.print(g.gyro.y);
@@ -111,7 +111,7 @@ void loop() {
 
 Abra o Monitor Serial. Você verá um fluxo contínuo de dados do acelerômetro e do giroscópio. Tente mover e girar o sensor MPU-6050. Observe como os valores nos eixos X, Y e Z mudam de acordo com o movimento.
 
--   **Acelerômetro**: Com o sensor parado e nivelado, o eixo Z deve mostrar um valor próximo a 9.8 m/s², que é a aceleração da gravidade. Ao inclinar o sensor, a gravidade será distribuída entre os eixos X e Y.
+-   **Acelerômetro**: Com o sensor parado e nivelado, o eixo Z deve mostrar um valor próximo a 9.8 m/s², que é a aceleraçêo da gravidade. Ao inclinar o sensor, a gravidade será distribuída entre os eixos X e Y.
 -   **Giroscópio**: Com o sensor parado, os valores devem ser próximos de zero. Ao girá-lo, você verá picos de velocidade angular no eixo correspondente.
 
 Entender e interpretar esses dados é o primeiro passo para criar algoritmos de controle sofisticados, que é exatamente o que faremos no próximo módulo.

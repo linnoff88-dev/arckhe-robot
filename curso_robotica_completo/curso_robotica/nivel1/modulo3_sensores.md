@@ -1,8 +1,8 @@
 _# Módulo 1.3: Sensores Básicos
 
-## O Que São Sensores?
+## O Que Sêo Sensores?
 
-Se os atuadores são as "mãos" de um robô, os **sensores** são seus "sentidos". Sensores são componentes eletrônicos que permitem a um robô perceber o ambiente ao seu redor. Eles convertem uma propriedade física (como luz, distância ou temperatura) em um sinal elétrico que o microcontrolador pode ler e interpretar.
+Se os atuadores sêo as "mêos" de um robô, os **sensores** sêo seus "sentidos". Sensores sêo componentes eletrônicos que permitem a um robô perceber o ambiente ao seu redor. Eles convertem uma propriedade física (como luz, distância ou temperatura) em um sinal elétrico que o microcontrolador pode ler e interpretar.
 
 Neste módulo, vamos explorar um dos sensores mais populares e úteis para robôs iniciantes: o sensor de distância ultrassônico.
 
@@ -19,7 +19,7 @@ O HC-SR04 é um sensor que mede distâncias usando ondas sonoras de alta frequê
 1.  O pino **Trig** (Trigger/Gatilho) recebe um pulso do microcontrolador.
 2.  Em resposta, o sensor emite um breve pulso de som ultrassônico.
 3.  O som viaja, bate em um objeto e retorna como um eco.
-4.  O pino **Echo** (Eco) detecta o eco e envia um sinal de volta ao microcontrolador. A duração desse sinal é proporcional ao tempo que o som levou para ir e voltar.
+4.  O pino **Echo** (Eco) detecta o eco e envia um sinal de volta ao microcontrolador. A duraçêo desse sinal é proporcional ao tempo que o som levou para ir e voltar.
 
 Conhecendo a velocidade do som no ar (aproximadamente 343 metros por segundo), podemos calcular a distância até o objeto.
 
@@ -28,12 +28,12 @@ Conhecendo a velocidade do som no ar (aproximadamente 343 metros por segundo), p
 ![Pinagem do HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_pinout.png)
 *Figura 2: Diagrama de pinagem do sensor HC-SR04.*
 
--   **VCC**: Alimentação de 5V.
+-   **VCC**: Alimentaçêo de 5V.
 -   **Trig**: Pino de entrada do gatilho.
 -   **Echo**: Pino de saída do eco.
 -   **GND**: Terra (0V).
 
-**Atenção com o ESP32:** O ESP32 opera com 3.3V em seus pinos de GPIO. O pino Echo do HC-SR04 envia um sinal de 5V. Para conectar o Echo a um pino do ESP32 de forma segura, precisamos de um **divisor de tensão** para reduzir o sinal de 5V para aproximadamente 3.3V. Um divisor de tensão simples pode ser feito com dois resistores (ex: 1kΩ e 2kΩ).
+**Atençêo com o ESP32:** O ESP32 opera com 3.3V em seus pinos de GPIO. O pino Echo do HC-SR04 envia um sinal de 5V. Para conectar o Echo a um pino do ESP32 de forma segura, precisamos de um **divisor de tensêo** para reduzir o sinal de 5V para aproximadamente 3.3V. Um divisor de tensêo simples pode ser feito com dois resistores (ex: 1kΩ e 2kΩ).
 
 ---
 
@@ -51,12 +51,12 @@ Vamos construir um "alarme de ré" que acende um LED e emite um som (usando o LE
 
 **Montagem do Circuito:**
 
-![Esquema de Ligação do HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_wiring.jpg)
-*Figura 3: Exemplo de como conectar o sensor HC-SR04 a uma placa Arduino. A lógica para o ESP32 é similar, mas requer o divisor de tensão.*
+![Esquema de Ligaçêo do HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_wiring.jpg)
+*Figura 3: Exemplo de como conectar o sensor HC-SR04 a uma placa Arduino. A lógica para o ESP32 é similar, mas requer o divisor de tensêo.*
 
 1.  Conecte os pinos `VCC` e `GND` do sensor às saídas `5V` e `GND` do ESP32, respectivamente.
 2.  Conecte o pino `Trig` do sensor ao **GPIO 12** do ESP32.
-3.  **Crie o Divisor de Tensão:**
+3.  **Crie o Divisor de Tensêo:**
     -   Conecte o pino `Echo` do sensor a um ponto na protoboard.
     -   Nesse mesmo ponto, conecte o resistor de 1kΩ.
     -   Conecte a outra ponta do resistor de 1kΩ ao **GPIO 13** do ESP32.
@@ -72,12 +72,12 @@ const int pinoEcho = 13;
 // Define o pino do LED embutido na placa (geralmente é o 2)
 const int ledEmbutido = 2;
 
-// Variáveis para armazenar a duração do pulso e a distância
+// Variáveis para armazenar a duraçêo do pulso e a distância
 long duracao;
 int distanciaCm;
 
 void setup() {
-  Serial.begin(115200); // Inicia a comunicação serial para vermos os resultados
+  Serial.begin(115200); // Inicia a comunicaçêo serial para vermos os resultados
   pinMode(pinoTrig, OUTPUT);
   pinMode(pinoEcho, INPUT);
   pinMode(ledEmbutido, OUTPUT);
@@ -121,6 +121,6 @@ void loop() {
 
 **Resultado Esperado:**
 
-Abra o **Monitor Serial** (`Ferramentas > Monitor Serial`) com a velocidade de `115200`. Você verá as leituras de distância sendo impressas. Aproxime sua mão do sensor. Quando a distância for menor que 10 cm, o LED azul embutido na sua placa ESP32 deverá acender.
+Abra o **Monitor Serial** (`Ferramentas > Monitor Serial`) com a velocidade de `115200`. Você verá as leituras de distância sendo impressas. Aproxime sua mêo do sensor. Quando a distância for menor que 10 cm, o LED azul embutido na sua placa ESP32 deverá acender.
 
 Você acabou de dar "olhos" ao seu projeto! No próximo módulo, vamos aprender a fazer nosso robô se mover usando servomotores.

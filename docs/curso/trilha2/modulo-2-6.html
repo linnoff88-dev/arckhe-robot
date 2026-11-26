@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
 <title>Módulo 2.6 · Projeto: seguidor de linha com PID | Robótica do Zero ao Expert</title>
-<meta content="Projeto da Trilha 2: seguidor de linha com ESP32, barra de 5 sensores IR, erro por média ponderada, PID de direção, calibração automática, ajuste por telemetria e desafios de pista." name="description"/>
+<meta content="Projeto da Trilha 2: seguidor de linha com ESP32, barra de 5 sensores IR, erro por média ponderada, PID de direçêo, calibraçêo automática, ajuste por telemetria e desafios de pista." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha2/modulo-2-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha2/modulo-2-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a aria-current="page" class="nav-trail text-blue-400 bg-blue-500/10" href="index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a class="nav-trail text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -183,7 +183,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </nav>
 <main data-inema-module="2-6" data-inema-track="2" id="conteudo">
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
 <a class="hover:text-blue-400" href="index.html">Trilha 2</a><span aria-hidden="true">/</span>
@@ -194,7 +194,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.6 · PROJETO</span>
 <h1 class="text-2xl sm:text-4xl font-bold mb-4">🏁 Projeto: seguidor de linha com PID</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">O projeto que fecha a Trilha 2 junta tudo: uma <strong class="text-neutral-100">barra de 5 sensores IR</strong> calcula onde está a linha, um <strong class="text-blue-400">PID de direção</strong> corrige as rodas 200 vezes por segundo, a calibração se ajusta à sua pista e a <strong class="text-blue-400">telemetria no microSD</strong> mostra, em números, se o ajuste melhorou.</p>
+<p class="text-lg text-neutral-400 max-w-3xl">O projeto que fecha a Trilha 2 junta tudo: uma <strong class="text-neutral-100">barra de 5 sensores IR</strong> calcula onde está a linha, um <strong class="text-blue-400">PID de direçêo</strong> corrige as rodas 200 vezes por segundo, a calibraçêo se ajusta à sua pista e a <strong class="text-blue-400">telemetria no microSD</strong> mostra, em números, se o ajuste melhorou.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Intermediário</div><div class="text-xs text-neutral-400">Nível</div></div>
@@ -203,7 +203,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 2.6" class="inema-ring" data-inema-meter="modulo:2-6"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:2-6"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:2-6"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -215,8 +215,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <ol class="space-y-1 text-sm">
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Pista e barra de sensores</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. Erro por média ponderada</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. PID de direção</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. Calibração e sketch</a></li>
+<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. PID de direçêo</a></li>
+<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. Calibraçêo e sketch</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Ajuste por telemetria</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Desafios</a></li>
 </ol>
@@ -232,10 +232,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t1-p1">A pista mais simples é <strong class="text-neutral-100">fita isolante preta de 19 mm sobre fundo branco fosco</strong> (cartolina, lona ou piso claro), com curvas de raio de pelo menos 10 cm no começo. Na frente do rover vai uma barra com <strong class="text-blue-400">5 sensores infravermelhos</strong> em linha, a 3 a 8 mm do chão, com espaço de 12 a 20 mm entre eles. Com cinco sensores o robô não sabe só "estou na linha": sabe <strong class="text-neutral-100">o quanto</strong> está fora dela, e é isso que alimenta o PID.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t1-p1">A pista mais simples é <strong class="text-neutral-100">fita isolante preta de 19 mm sobre fundo branco fosco</strong> (cartolina, lona ou piso claro), com curvas de raio de pelo menos 10 cm no começo. Na frente do rover vai uma barra com <strong class="text-blue-400">5 sensores infravermelhos</strong> em linha, a 3 a 8 mm do chêo, com espaço de 12 a 20 mm entre eles. Com cinco sensores o robô nêo sabe só "estou na linha": sabe <strong class="text-neutral-100">o quanto</strong> está fora dela, e é isso que alimenta o PID.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-6-t1-p2">Cada sensor (TCRT5000 ou o par de uma barra QTR) tem um <strong>LED infravermelho</strong> que ilumina o chão e um <strong>fototransistor</strong> que mede quanto voltou. O branco reflete muito, o preto absorve. A saída <strong>analógica</strong> dá um número entre esses extremos, o que permite saber que a linha está "meio" embaixo de um sensor. Use a saída analógica (A0), não a digital (D0).</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-6-t1-p2">Cada sensor (TCRT5000 ou o par de uma barra QTR) tem um <strong>LED infravermelho</strong> que ilumina o chêo e um <strong>fototransistor</strong> que mede quanto voltou. O branco reflete muito, o preto absorve. A saída <strong>analógica</strong> dá um número entre esses extremos, o que permite saber que a linha está "meio" embaixo de um sensor. Use a saída analógica (A0), nêo a digital (D0).</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Vista de cima do rover sobre a pista: cinco sensores S0 a S4 na frente, espaçados igualmente; a linha preta passa sob S2 e S3, ou seja, um pouco à direita do centro." class="w-full h-auto" role="img" viewbox="0 0 640 290">
@@ -249,22 +249,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <g fill="#0b2233" stroke="#7dd3fc" stroke-width="2"><circle cx="220" cy="85" r="10"></circle><circle cx="270" cy="85" r="10"></circle><circle cx="320" cy="85" r="10"></circle></g>
 <g fill="#3b82f6" stroke="#dbeafe" stroke-width="2"><circle cx="370" cy="85" r="10"></circle><circle cx="420" cy="85" r="10"></circle></g>
 <g fill="#bfdbfe"><text x="220" y="58">S0</text><text x="270" y="58">S1</text><text x="320" y="58">S2</text><text x="370" y="58">S3</text><text x="420" y="58">S4</text></g>
-<path d="M320,100 L320,120" stroke="#60a5fa" stroke-width="2"></path><text fill="#7dd3fc" font-size="14" x="120" y="90">barra a 3–8 mm</text><text fill="#7dd3fc" font-size="14" x="120" y="110">do chão</text>
+<path d="M320,100 L320,120" stroke="#60a5fa" stroke-width="2"></path><text fill="#7dd3fc" font-size="14" x="120" y="90">barra a 3–8 mm</text><text fill="#7dd3fc" font-size="14" x="120" y="110">do chêo</text>
 <text fill="#e6e6e6" font-size="14" x="540" y="150">fita preta</text><text fill="#e6e6e6" font-size="14" x="540" y="170">19 mm</text>
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a faixa preta é a linha; os círculos azuis cheios são os sensores que a enxergam (S3 forte, S4 parcial), os vazados veem branco. Como a linha está à direita do centro (S2), o robô precisa virar um pouco para a direita. As barras ciano nas laterais são as rodas.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a faixa preta é a linha; os círculos azuis cheios sêo os sensores que a enxergam (S3 forte, S4 parcial), os vazados veem branco. Como a linha está à direita do centro (S2), o robô precisa virar um pouco para a direita. As barras ciano nas laterais sêo as rodas.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
-<table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-3">Peça</th><th class="text-left p-3">Pino do ESP32</th><th class="text-left p-3">Observação</th></tr></thead>
+<table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-3">Peça</th><th class="text-left p-3">Pino do ESP32</th><th class="text-left p-3">Observaçêo</th></tr></thead>
 <tbody class="divide-y divide-dark-600 text-neutral-300">
-<tr><td class="p-3">Sensores S0…S4 (A0)</td><td class="p-3 font-mono text-xs">36, 39, 34, 35, 32</td><td class="p-3">só ADC1: o ADC2 não funciona com Wi-Fi ligado</td></tr><tr><td class="p-3">Motor esquerdo (TB6612FNG)</td><td class="p-3 font-mono text-xs">PWMA 25, AIN1 26, AIN2 27</td><td class="p-3">STBY no 3V3, VM na bateria</td></tr><tr><td class="p-3">Motor direito</td><td class="p-3 font-mono text-xs">PWMB 14, BIN1 16, BIN2 17</td><td class="p-3">GND comum com o ESP32</td></tr><tr><td class="p-3">Módulo microSD</td><td class="p-3 font-mono text-xs">CS 5, SCK 18, MISO 19, MOSI 23</td><td class="p-3">igual ao módulo 2.5</td></tr><tr><td class="p-3">Botão e LED</td><td class="p-3 font-mono text-xs">BOOT (0), LED (2)</td><td class="p-3">já vêm na placa</td></tr>
+<tr><td class="p-3">Sensores S0…S4 (A0)</td><td class="p-3 font-mono text-xs">36, 39, 34, 35, 32</td><td class="p-3">só ADC1: o ADC2 nêo funciona com Wi-Fi ligado</td></tr><tr><td class="p-3">Motor esquerdo (TB6612FNG)</td><td class="p-3 font-mono text-xs">PWMA 25, AIN1 26, AIN2 27</td><td class="p-3">STBY no 3V3, VM na bateria</td></tr><tr><td class="p-3">Motor direito</td><td class="p-3 font-mono text-xs">PWMB 14, BIN1 16, BIN2 17</td><td class="p-3">GND comum com o ESP32</td></tr><tr><td class="p-3">Módulo microSD</td><td class="p-3 font-mono text-xs">CS 5, SCK 18, MISO 19, MOSI 23</td><td class="p-3">igual ao módulo 2.5</td></tr><tr><td class="p-3">Botêo e LED</td><td class="p-3 font-mono text-xs">BOOT (0), LED (2)</td><td class="p-3">já vêm na placa</td></tr>
 </tbody></table>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
 <h4 class="font-bold text-blue-400 mb-3">✓ Pista que ajuda</h4>
-<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Fundo fosco e uniforme; fita bem esticada, sem bolhas.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Uma reta longa para medir velocidade e um trecho de curvas.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Barra alimentada em 3,3 V, para a saída não passar do limite do ADC.</span></li></ul>
+<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Fundo fosco e uniforme; fita bem esticada, sem bolhas.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Uma reta longa para medir velocidade e um trecho de curvas.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Barra alimentada em 3,3 V, para a saída nêo passar do limite do ADC.</span></li></ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Pista que atrapalha</h4>
@@ -272,10 +272,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t1-p3">Metade dos problemas de seguidor de linha é mecânica e óptica, não código. Altura da barra, espaçamento e fundo definem o que o software consegue fazer; vale acertar isso antes da primeira linha de PID.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t1-p3">Metade dos problemas de seguidor de linha é mecânica e óptica, nêo código. Altura da barra, espaçamento e fundo definem o que o software consegue fazer; vale acertar isso antes da primeira linha de PID.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Refletância</div><div class="text-xs text-neutral-400">branco volta, preto some</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Saída analógica</div><div class="text-xs text-neutral-400">quanto, não só sim/não</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">ADC1</div><div class="text-xs text-neutral-400">GPIO 32 a 39</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Altura da barra</div><div class="text-xs text-neutral-400">3 a 8 mm</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Refletância</div><div class="text-xs text-neutral-400">branco volta, preto some</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Saída analógica</div><div class="text-xs text-neutral-400">quanto, nêo só sim/nêo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">ADC1</div><div class="text-xs text-neutral-400">GPIO 32 a 39</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Altura da barra</div><div class="text-xs text-neutral-400">3 a 8 mm</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -288,13 +288,13 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t2-p1">Dê a cada sensor um "endereço": S0 vale 0, S1 vale 1000, S2 vale 2000, S3 vale 3000, S4 vale 4000. Depois da calibração, cada leitura vira um número de 0 (branco) a 1000 (em cima da linha). A <strong class="text-blue-400">posição</strong> da linha é a média dos endereços, pesada pelas leituras: sensores que veem mais preto puxam a média para perto de si. O centro é 2000, então <strong class="text-neutral-100">erro = posição − 2000</strong>. Erro negativo: linha à esquerda. Positivo: à direita.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t2-p1">Dê a cada sensor um "endereço": S0 vale 0, S1 vale 1000, S2 vale 2000, S3 vale 3000, S4 vale 4000. Depois da calibraçêo, cada leitura vira um número de 0 (branco) a 1000 (em cima da linha). A <strong class="text-blue-400">posiçêo</strong> da linha é a média dos endereços, pesada pelas leituras: sensores que veem mais preto puxam a média para perto de si. O centro é 2000, entêo <strong class="text-neutral-100">erro = posiçêo − 2000</strong>. Erro negativo: linha à esquerda. Positivo: à direita.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-6-t2-p2">Uma <strong>média ponderada</strong> soma cada valor multiplicado pelo seu peso e divide pela soma dos pesos. Aqui o "valor" é o endereço do sensor e o "peso" é quanto preto ele vê. Fórmula: posição = Σ(leitura × endereço) ÷ Σ(leitura).</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-6-t2-p2">Uma <strong>média ponderada</strong> soma cada valor multiplicado pelo seu peso e divide pela soma dos pesos. Aqui o "valor" é o endereço do sensor e o "peso" é quanto preto ele vê. Fórmula: posiçêo = Σ(leitura × endereço) ÷ Σ(leitura).</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Exemplo numérico: leituras normalizadas 0, 0, 500, 1000 e 0 nos sensores S0 a S4; a média ponderada dá posição 2667, que fica à direita do centro 2000, com erro de mais 667." class="w-full h-auto" role="img" viewbox="0 0 640 280">
+<svg aria-label="Exemplo numérico: leituras normalizadas 0, 0, 500, 1000 e 0 nos sensores S0 a S4; a média ponderada dá posiçêo 2667, que fica à direita do centro 2000, com erro de mais 667." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <rect fill="url(#m26-grid1)" height="280" width="640"></rect>
 <g font-family="Inter,sans-serif" font-size="15" text-anchor="middle">
 <line stroke="#a8a8b3" stroke-width="1.5" x1="60" x2="600" y1="200" y2="200"></line>
@@ -308,13 +308,13 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a altura de cada barra é o quanto o sensor vê de preto; embaixo, o endereço de cada um. A linha tracejada é o centro (S2); a linha laranja é a posição calculada, puxada para S3, que vê mais preto. A distância entre as duas é o erro que o PID vai corrigir.</p>
-<p class="text-sm text-neutral-300 mb-6" data-inema-block="m2-6-t2-p3"><strong class="text-neutral-100">E se nenhum sensor vê a linha?</strong> A soma das leituras fica quase zero e a divisão não faz sentido. O sketch guarda para que lado a linha estava por último e devolve o extremo (0 ou 4000): o robô gira forte para aquele lado até reencontrá-la. Se passar de 0,4 s sem linha, ele para.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a altura de cada barra é o quanto o sensor vê de preto; embaixo, o endereço de cada um. A linha tracejada é o centro (S2); a linha laranja é a posiçêo calculada, puxada para S3, que vê mais preto. A distância entre as duas é o erro que o PID vai corrigir.</p>
+<p class="text-sm text-neutral-300 mb-6" data-inema-block="m2-6-t2-p3"><strong class="text-neutral-100">E se nenhum sensor vê a linha?</strong> A soma das leituras fica quase zero e a divisêo nêo faz sentido. O sketch guarda para que lado a linha estava por último e devolve o extremo (0 ou 4000): o robô gira forte para aquele lado até reencontrá-la. Se passar de 0,4 s sem linha, ele para.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t2-p4">A média ponderada transforma cinco sensores liga/desliga em uma régua contínua de 4001 pontos. Com ela o PID corrige pouco quando o desvio é pequeno e muito quando é grande, e o robô anda liso em vez de ziguezaguear.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Posição</div><div class="text-xs text-neutral-400">0 a 4000</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro</div><div class="text-xs text-neutral-400">posição − 2000</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Peso</div><div class="text-xs text-neutral-400">quanto preto o sensor vê</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Último lado</div><div class="text-xs text-neutral-400">para reencontrar a linha</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Posiçêo</div><div class="text-xs text-neutral-400">0 a 4000</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro</div><div class="text-xs text-neutral-400">posiçêo − 2000</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Peso</div><div class="text-xs text-neutral-400">quanto preto o sensor vê</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Último lado</div><div class="text-xs text-neutral-400">para reencontrar a linha</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -323,17 +323,17 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <section class="mb-16" data-inema-topic="modulo-2-6#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold pt-1">🎯 PID de direção somado à velocidade base</h2>
+<h2 class="text-2xl font-bold pt-1">🎯 PID de direçêo somado à velocidade base</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t3-p1">O PID do módulo 2.3 entra aqui com uma tarefa só: decidir <strong class="text-neutral-100">quanto virar</strong>. Ele recebe o erro e devolve uma <strong class="text-blue-400">correção</strong>. As duas rodas andam na velocidade base, e a correção é somada a uma e subtraída da outra: <span class="font-mono text-sm">esq = base + corr</span>, <span class="font-mono text-sm">dir = base − corr</span>. Linha à direita (erro positivo) acelera a roda esquerda e freia a direita, e o robô vira para a direita.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t3-p1">O PID do módulo 2.3 entra aqui com uma tarefa só: decidir <strong class="text-neutral-100">quanto virar</strong>. Ele recebe o erro e devolve uma <strong class="text-blue-400">correçêo</strong>. As duas rodas andam na velocidade base, e a correçêo é somada a uma e subtraída da outra: <span class="font-mono text-sm">esq = base + corr</span>, <span class="font-mono text-sm">dir = base − corr</span>. Linha à direita (erro positivo) acelera a roda esquerda e freia a direita, e o robô vira para a direita.</p>
 <figure class="fig mb-3">
-<svg aria-label="Malha do seguidor: a barra IR gera a posição, que vira erro ao subtrair 2000; o PID calcula a correção; a correção é somada à base na roda esquerda e subtraída na direita; o movimento do robô muda o que a barra vê." class="w-full h-auto" role="img" viewbox="0 0 640 290">
+<svg aria-label="Malha do seguidor: a barra IR gera a posiçêo, que vira erro ao subtrair 2000; o PID calcula a correçêo; a correçêo é somada à base na roda esquerda e subtraída na direita; o movimento do robô muda o que a barra vê." class="w-full h-auto" role="img" viewbox="0 0 640 290">
 <defs><marker id="m26-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker><marker id="m26-ah3c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker></defs>
 <rect fill="url(#m26-grid1)" height="290" width="640"></rect>
 <g font-family="Inter,sans-serif" font-size="15" text-anchor="middle">
-<rect fill="#0e1a2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="110" x="20" y="60"></rect><text fill="#bfe6ff" font-weight="600" x="75" y="88">barra IR</text><text fill="#7dd3fc" font-size="14" x="75" y="108">posição</text>
+<rect fill="#0e1a2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="110" x="20" y="60"></rect><text fill="#bfe6ff" font-weight="600" x="75" y="88">barra IR</text><text fill="#7dd3fc" font-size="14" x="75" y="108">posiçêo</text>
 <circle cx="180" cy="90" fill="#122240" r="22" stroke="#60a5fa" stroke-width="2"></circle><text fill="#dbeafe" font-size="17" x="180" y="96">−</text><text fill="#bfdbfe" font-size="14" x="180" y="140">2000</text>
 <rect fill="#122240" height="60" rx="12" stroke="#3b82f6" stroke-width="2.5" width="110" x="240" y="60"></rect><text fill="#dbeafe" font-weight="600" x="295" y="88">PID</text><text fill="#bfdbfe" font-size="14" x="295" y="108">Kp, Ki, Kd</text>
 <rect fill="#122240" height="56" rx="12" stroke="#60a5fa" stroke-width="2" width="200" x="420" y="20"></rect><text fill="#dbeafe" x="520" y="54">esq = base + corr</text>
@@ -345,7 +345,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> siga da esquerda para a direita: a barra mede, o círculo subtrai o centro, o PID decide a correção, e ela se divide em dois sentidos (mais numa roda, menos na outra). A seta ciano fecha a malha: a curva do robô muda a próxima leitura.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> siga da esquerda para a direita: a barra mede, o círculo subtrai o centro, o PID decide a correçêo, e ela se divide em dois sentidos (mais numa roda, menos na outra). A seta ciano fecha a malha: a curva do robô muda a próxima leitura.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-3">Conta, com o exemplo do tópico 2</th><th class="text-left p-3">Resultado</th></tr></thead>
 <tbody class="divide-y divide-dark-600 text-neutral-300">
@@ -354,13 +354,13 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 O robô foge da linha em vez de seguir?</h3>
-<p class="text-neutral-300 text-sm">O sinal está invertido em algum lugar: sensores numerados da direita para a esquerda, motor ligado ao contrário ou linha clara sobre fundo escuro. Não "conserte" com Kp negativo; teste cada parte isolada (Serial Plotter com o robô parado, uma roda de cada vez) e corrija na origem.</p>
+<p class="text-neutral-300 text-sm">O sinal está invertido em algum lugar: sensores numerados da direita para a esquerda, motor ligado ao contrário ou linha clara sobre fundo escuro. Nêo "conserte" com Kp negativo; teste cada parte isolada (Serial Plotter com o robô parado, uma roda de cada vez) e corrija na origem.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t3-p2">Separar "quão rápido" (base) de "quanto virar" (correção) é o padrão de todo robô com tração diferencial, inclusive o que segue objetos com câmera na Trilha 3 e o que recebe comandos de velocidade no ROS 2.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t3-p2">Separar "quêo rápido" (base) de "quanto virar" (correçêo) é o padrêo de todo robô com traçêo diferencial, inclusive o que segue objetos com câmera na Trilha 3 e o que recebe comandos de velocidade no ROS 2.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Base</div><div class="text-xs text-neutral-400">velocidade em linha reta</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Correção</div><div class="text-xs text-neutral-400">saída do PID</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tração diferencial</div><div class="text-xs text-neutral-400">vira pela diferença</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Saturação</div><div class="text-xs text-neutral-400">PWM limitado a ±255</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Base</div><div class="text-xs text-neutral-400">velocidade em linha reta</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Correçêo</div><div class="text-xs text-neutral-400">saída do PID</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Traçêo diferencial</div><div class="text-xs text-neutral-400">vira pela diferença</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Saturaçêo</div><div class="text-xs text-neutral-400">PWM limitado a ±255</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -369,13 +369,13 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <section class="mb-16" data-inema-topic="modulo-2-6#topico-4" id="topico-4" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold pt-1">🧭 Calibração automática dos sensores</h2>
+<h2 class="text-2xl font-bold pt-1">🧭 Calibraçêo automática dos sensores</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t4-p1">Nenhum par de sensores é igual, e a luz da sala muda tudo. Por isso o robô <strong class="text-neutral-100">aprende a pista</strong> antes de correr: gira no lugar por 2,5 s, passando a barra sobre a linha e o fundo, e guarda o menor e o maior valor de cada sensor. Depois, cada leitura vira <span class="font-mono text-sm">(leitura − mínimo) × 1000 ÷ (máximo − mínimo)</span>, limitada entre 0 e 1000. Assim os cinco falam a mesma língua.</p>
 <figure class="fig mb-3">
-<svg aria-label="Faixas medidas na calibração: cada sensor tem mínimo e máximo diferentes, como S0 de 300 a 2900 e S3 de 600 a 3600; depois da normalização todos vão de 0 a 1000." class="w-full h-auto" role="img" viewbox="0 0 640 260">
+<svg aria-label="Faixas medidas na calibraçêo: cada sensor tem mínimo e máximo diferentes, como S0 de 300 a 2900 e S3 de 600 a 3600; depois da normalizaçêo todos vêo de 0 a 1000." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <rect fill="url(#m26-grid1)" height="260" width="640"></rect>
 <g font-family="Inter,sans-serif" font-size="15">
 <text fill="#dbeafe" font-weight="600" x="20" y="30">leitura crua (0 a 4095)</text>
@@ -390,15 +390,15 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> à esquerda, cada barra vai do mínimo (fundo) ao máximo (linha) que aquele sensor mediu: começam e terminam em lugares diferentes. À direita, depois da conta, todos ocupam a mesma faixa de 0 a 1000. Uma barra muito curta à esquerda indica sensor alto demais ou sujo.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-6-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> o sketch completo do projeto. BOOT uma vez: calibra. Ponha o robô na linha e aperte de novo: segue. Mais uma vez: para e fecha o log. Se o cartão faltar, ele segue sem log. Se a sua barra der valores <em>menores</em> sobre o preto (veja o Serial Monitor na calibração), troque <span class="font-mono text-xs">LINHA_ESCURA_ALTA</span> para <span class="font-mono text-xs">false</span>.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-6-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> o sketch completo do projeto. BOOT uma vez: calibra. Ponha o robô na linha e aperte de novo: segue. Mais uma vez: para e fecha o log. Se o cartêo faltar, ele segue sem log. Se a sua barra der valores <em>menores</em> sobre o preto (veja o Serial Monitor na calibraçêo), troque <span class="font-mono text-xs">LINHA_ESCURA_ALTA</span> para <span class="font-mono text-xs">false</span>.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">seguidor-pid.ino</span></div>
-<pre><code><span class="c">// Seguidor de linha com PID, calibração automática e log no microSD</span>
+<pre><code><span class="c">// Seguidor de linha com PID, calibraçêo automática e log no microSD</span>
 <span class="c">// ESP32 (pacote esp32 3.x) + barra de 5 sensores IR analógicos + TB6612FNG + módulo microSD</span>
 #include &lt;SPI.h&gt;
 #include &lt;SD.h&gt;
 <span class="c">// ---------- ajuste aqui ----------</span>
-float KP = 0.08, KI = 0.0, KD = 0.6;     <span class="c">// ganhos do PID de direção (ponto de partida)</span>
+float KP = 0.08, KI = 0.0, KD = 0.6;     <span class="c">// ganhos do PID de direçêo (ponto de partida)</span>
 int BASE = 150;                           <span class="c">// velocidade base (0 a 255)</span>
 const bool LINHA_ESCURA_ALTA = true;      <span class="c">// a barra lê MAIS alto sobre o preto?</span>
 <span class="c">// ---------- pinos ----------</span>
@@ -522,10 +522,10 @@ void loop() {
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
-<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Na calibração, o Serial Monitor mostra 5 linhas como "S3: min 612 max 3580", com distância de pelo menos 1000 entre mínimo e máximo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Com o robô suspenso e a linha sob S3, o Plotter mostra erro positivo, esq maior que dir.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Depois de uma corrida, o cartão tem <span class="font-mono text-xs">/pid001.csv</span> com a linha <span class="font-mono text-xs"># KP=...</span> no topo.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Mínimo e máximo quase iguais: barra alta demais, sensor no pino errado ou LED IR desligado (olhe pela câmera do celular: o LED aparece roxo).</span></li></ul>
+<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Na calibraçêo, o Serial Monitor mostra 5 linhas como "S3: min 612 max 3580", com distância de pelo menos 1000 entre mínimo e máximo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Com o robô suspenso e a linha sob S3, o Plotter mostra erro positivo, esq maior que dir.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Depois de uma corrida, o cartêo tem <span class="font-mono text-xs">/pid001.csv</span> com a linha <span class="font-mono text-xs"># KP=...</span> no topo.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Mínimo e máximo quase iguais: barra alta demais, sensor no pino errado ou LED IR desligado (olhe pela câmera do celular: o LED aparece roxo).</span></li></ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t4-p3">Calibrar no início de cada corrida deixa o mesmo código funcionar em pistas, luzes e sensores diferentes. Em competição, é o que separa o robô que funcionou "na oficina" do que funciona no dia.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t4-p3">Calibrar no início de cada corrida deixa o mesmo código funcionar em pistas, luzes e sensores diferentes. Em competiçêo, é o que separa o robô que funcionou "na oficina" do que funciona no dia.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Mínimo/máximo</div><div class="text-xs text-neutral-400">fundo e linha, por sensor</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Normalizar</div><div class="text-xs text-neutral-400">todos de 0 a 1000</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">200 Hz</div><div class="text-xs text-neutral-400">ciclo fixo de 5 ms</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Log em outra tarefa</div><div class="text-xs text-neutral-400">fila do módulo 2.4</div></div>
@@ -588,13 +588,13 @@ plt.show()</code></pre>
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
-<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Uma linha por arquivo, com os ganhos e o RMS: o ajuste bom tem RMS menor e a curva fica mais perto de zero no <span class="font-mono text-xs">comparacao.png</span>.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>"saturado" acima de 20% indica BASE alta demais: as rodas já estão no limite e não sobra margem para corrigir.</span></li></ul>
+<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Uma linha por arquivo, com os ganhos e o RMS: o ajuste bom tem RMS menor e a curva fica mais perto de zero no <span class="font-mono text-xs">comparacao.png</span>.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>"saturado" acima de 20% indica BASE alta demais: as rodas já estêo no limite e nêo sobra margem para corrigir.</span></li></ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t5-p3">Medir antes e depois é o método de engenharia em miniatura: hipótese, uma mudança, dados, conclusão. Os mesmos dois números servem para ajustar o robô com câmera da Trilha 3 e para defender o projeto numa feira ou competição.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t5-p3">Medir antes e depois é o método de engenharia em miniatura: hipótese, uma mudança, dados, conclusêo. Os mesmos dois números servem para ajustar o robô com câmera da Trilha 3 e para defender o projeto numa feira ou competiçêo.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro RMS</div><div class="text-xs text-neutral-400">desvio típico</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro máximo</div><div class="text-xs text-neutral-400">o pior momento</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Um parâmetro por vez</div><div class="text-xs text-neutral-400">para saber o que ajudou</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Saturação</div><div class="text-xs text-neutral-400">PWM preso no limite</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro RMS</div><div class="text-xs text-neutral-400">desvio típico</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Erro máximo</div><div class="text-xs text-neutral-400">o pior momento</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Um parâmetro por vez</div><div class="text-xs text-neutral-400">para saber o que ajudou</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Saturaçêo</div><div class="text-xs text-neutral-400">PWM preso no limite</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -616,19 +616,19 @@ plt.show()</code></pre>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
 <h4 class="font-bold text-blue-400 mb-3">✓ Segurança e método</h4>
-<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Primeiro teste de cada mudança com o robô suspenso, depois na pista.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Mão perto do BOOT nas primeiras voltas; a parada por linha perdida é a segunda proteção.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Anote no diário de bordo cada arquivo de log e o que mudou.</span></li></ul>
+<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Primeiro teste de cada mudança com o robô suspenso, depois na pista.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Mêo perto do BOOT nas primeiras voltas; a parada por linha perdida é a segunda proteçêo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Anote no diário de bordo cada arquivo de log e o que mudou.</span></li></ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Armadilhas de prova</h4>
-<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Ajustar com bateria cheia e competir com ela pela metade (ou o contrário).</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Pular a calibração "porque ontem funcionou": a luz do ginásio é outra.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Deixar LiPo carregando sozinha na bancada durante os testes.</span></li></ul>
+<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Ajustar com bateria cheia e competir com ela pela metade (ou o contrário).</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Pular a calibraçêo "porque ontem funcionou": a luz do ginásio é outra.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Deixar LiPo carregando sozinha na bancada durante os testes.</span></li></ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Fechando a Trilha 2</h3>
-<p class="text-neutral-300 text-sm">Você tem agora um robô que se controla pelo celular, sabe medir o próprio movimento, roda PID em ritmo fixo, divide o trabalho em tarefas e registra tudo. O limite que sobra é o sensor: cinco pontos de luz no chão. Na Trilha 3 o robô ganha uma câmera e um Raspberry Pi 5, e o mesmo PID passa a seguir objetos e pessoas.</p>
+<p class="text-neutral-300 text-sm">Você tem agora um robô que se controla pelo celular, sabe medir o próprio movimento, roda PID em ritmo fixo, divide o trabalho em tarefas e registra tudo. O limite que sobra é o sensor: cinco pontos de luz no chêo. Na Trilha 3 o robô ganha uma câmera e um Raspberry Pi 5, e o mesmo PID passa a seguir objetos e pessoas.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t6-p2">Desafios pequenos e medidos são a ponte entre "funciona" e "funciona bem". O hábito de mudar uma coisa, gravar e comparar é o que você vai levar para todos os projetos das próximas trilhas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-6-t6-p2">Desafios pequenos e medidos sêo a ponte entre "funciona" e "funciona bem". O hábito de mudar uma coisa, gravar e comparar é o que você vai levar para todos os projetos das próximas trilhas.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Base variável</div><div class="text-xs text-neutral-400">freia na curva</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Cruzamento</div><div class="text-xs text-neutral-400">todos veem preto</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tempo de volta</div><div class="text-xs text-neutral-400">millis() entre marcas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Diário de bordo</div><div class="text-xs text-neutral-400">log + o que mudou</div></div>
@@ -636,33 +636,33 @@ plt.show()</code></pre>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo e da Trilha 2</h2>
 <div class="space-y-3 mb-8">
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Pista e barra</strong><span class="text-neutral-400">: fundo fosco, barra a 3–8 mm, cinco sensores analógicos no ADC1.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Posição por média ponderada</strong><span class="text-neutral-400"> de 0 a 4000; erro = posição − 2000; último lado para reencontrar a linha.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Posiçêo por média ponderada</strong><span class="text-neutral-400"> de 0 a 4000; erro = posiçêo − 2000; último lado para reencontrar a linha.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">esq = base + corr, dir = base − corr</strong><span class="text-neutral-400">, com o PID a 200 Hz e saída limitada.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Calibração a cada corrida</strong><span class="text-neutral-400">: mínimo e máximo por sensor, tudo normalizado de 0 a 1000.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Calibraçêo a cada corrida</strong><span class="text-neutral-400">: mínimo e máximo por sensor, tudo normalizado de 0 a 1000.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Ajuste com números</strong><span class="text-neutral-400">: um parâmetro por vez, RMS e máximo do erro, antes e depois.</span></div></div>
 </div>
 <h3 class="font-semibold text-blue-400 mb-3">Para ir além</h3>
 <ul class="space-y-2 text-sm mb-8">
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://www.pololu.com/docs/0J19" rel="noopener" target="_blank">Biblioteca QTR (Pololu)</a> <span class="text-neutral-500">— a referência clássica de barra de sensores e da média ponderada</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html" rel="noopener" target="_blank">ADC no Arduino-ESP32</a> <span class="text-neutral-500">— pinos, atenuação e limites</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html" rel="noopener" target="_blank">ADC no Arduino-ESP32</a> <span class="text-neutral-500">— pinos, atenuaçêo e limites</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/arduino-esp32/en/latest/api/ledc.html" rel="noopener" target="_blank">LEDC (PWM) na API 3.x</a> <span class="text-neutral-500">— ledcAttach e ledcWrite</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://www.obr.org.br/" rel="noopener" target="_blank">Olimpíada Brasileira de Robótica</a> <span class="text-neutral-500">— regras e pistas da modalidade prática</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.wokwi.com/" rel="noopener" target="_blank">Wokwi</a> <span class="text-neutral-500">— teste a lógica de estados e o PID com potenciômetros no lugar dos sensores</span></li>
 </ul>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6 border border-dark-600">
 <h3 class="font-semibold text-blue-400 mb-1">Próxima trilha</h3>
-<p class="text-neutral-300">Trilha 3 · Visão e IA embarcada. Começa pelo módulo 3.1: preparar o Raspberry Pi 5 com Linux, o "computador que pensa" ao lado do ESP32 que você já domina.</p>
+<p class="text-neutral-300">Trilha 3 · Visêo e IA embarcada. Começa pelo módulo 3.1: preparar o Raspberry Pi 5 com Linux, o "computador que pensa" ao lado do ESP32 que você já domina.</p>
 </div>
 <div class="flex flex-wrap justify-start gap-3">
 <a class="inline-flex items-center px-5 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-2-5.html">← Anterior: 2.5 Telemetria</a>
 <a class="inline-flex items-center px-5 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">Índice da Trilha 2</a>
-<a class="inline-flex items-center px-5 py-3 bg-blue-700 text-white rounded-lg font-semibold hover:bg-blue-600 transition-colors" href="../trilha3/index.html">Próximo: Trilha 3 · Visão e IA →</a>
+<a class="inline-flex items-center px-5 py-3 bg-blue-700 text-white rounded-lg font-semibold hover:bg-blue-600 transition-colors" href="../trilha3/index.html">Próximo: Trilha 3 · Visêo e IA →</a>
 </div>
 </div>
 </section>

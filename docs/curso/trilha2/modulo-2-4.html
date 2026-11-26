@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
 <title>Módulo 2.4 · Várias tarefas ao mesmo tempo | Robótica do Zero ao Expert</title>
-<meta content="Robô que não trava: por que delay() atrapalha, millis() e tarefas sem bloqueio, máquina de estados, FreeRTOS no ESP32 (tarefas, núcleos, filas e semáforos) e código organizado em arquivos e classes." name="description"/>
+<meta content="Robô que nêo trava: por que delay() atrapalha, millis() e tarefas sem bloqueio, máquina de estados, FreeRTOS no ESP32 (tarefas, núcleos, filas e semáforos) e código organizado em arquivos e classes." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a aria-current="page" class="nav-trail text-blue-400 bg-blue-500/10" href="index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a class="nav-trail text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -183,7 +183,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </nav>
 <main data-inema-module="2-4" data-inema-track="2" id="conteudo">
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
 <a class="hover:text-blue-400" href="index.html">Trilha 2</a><span aria-hidden="true">/</span>
@@ -203,7 +203,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 2.4" class="inema-ring" data-inema-meter="modulo:2-4"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:2-4"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:2-4"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -232,10 +232,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t1-p1">Na Trilha 1, <span class="font-mono text-sm">delay(500)</span> parecia inofensivo: pisca o LED e pronto. Mas, durante esses 500 ms, o processador <strong class="text-neutral-100">não faz mais nada</strong>. Não lê o sensor de distância, não corrige o motor, não percebe o botão de parada. Um rover a 0,5 m/s anda 25 cm "de olhos fechados" a cada meio segundo de espera. Com um sensor e um LED isso passa despercebido; com Wi-Fi, PID e telemetria juntos, o robô começa a bater, oscilar e perder comandos.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t1-p1">Na Trilha 1, <span class="font-mono text-sm">delay(500)</span> parecia inofensivo: pisca o LED e pronto. Mas, durante esses 500 ms, o processador <strong class="text-neutral-100">nêo faz mais nada</strong>. Nêo lê o sensor de distância, nêo corrige o motor, nêo percebe o botêo de parada. Um rover a 0,5 m/s anda 25 cm "de olhos fechados" a cada meio segundo de espera. Com um sensor e um LED isso passa despercebido; com Wi-Fi, PID e telemetria juntos, o robô começa a bater, oscilar e perder comandos.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-4-t1-p2">Uma função <strong>bloqueante</strong> só devolve o controle ao programa quando termina. <span class="font-mono text-xs">delay()</span>, <span class="font-mono text-xs">while</span> esperando um botão e <span class="font-mono text-xs">pulseIn()</span> sem tempo limite são bloqueantes. Uma função <strong>não bloqueante</strong> faz um pedaço pequeno do trabalho e sai logo, deixando o resto do código rodar.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-4-t1-p2">Uma funçêo <strong>bloqueante</strong> só devolve o controle ao programa quando termina. <span class="font-mono text-xs">delay()</span>, <span class="font-mono text-xs">while</span> esperando um botêo e <span class="font-mono text-xs">pulseIn()</span> sem tempo limite sêo bloqueantes. Uma funçêo <strong>nêo bloqueante</strong> faz um pedaço pequeno do trabalho e sai logo, deixando o resto do código rodar.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Linha do tempo de um segundo: com delay o processador passa quase todo o tempo parado e lê o sensor só duas vezes; com millis ele faz dezenas de fatias curtas e lê o sensor o tempo todo." class="w-full h-auto" role="img" viewbox="0 0 640 250">
@@ -246,7 +246,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <text fill="#f87171" font-weight="600" x="20" y="40">com delay()</text>
 <rect fill="#3b82f6" height="44" width="16" x="20" y="52"></rect><rect fill="url(#m24-hatch)" height="44" stroke="#f87171" width="284" x="36" y="52"></rect>
 <rect fill="#3b82f6" height="44" width="16" x="320" y="52"></rect><rect fill="url(#m24-hatch)" height="44" stroke="#f87171" width="284" x="336" y="52"></rect>
-<text fill="#fecaca" text-anchor="middle" x="178" y="80">parado: não vê nada</text><text fill="#fecaca" text-anchor="middle" x="478" y="80">parado: não vê nada</text>
+<text fill="#fecaca" text-anchor="middle" x="178" y="80">parado: nêo vê nada</text><text fill="#fecaca" text-anchor="middle" x="478" y="80">parado: nêo vê nada</text>
 <text fill="#60a5fa" font-weight="600" x="20" y="140">com millis()</text>
 <g fill="#3b82f6"><rect height="44" width="8" x="20" y="152"></rect><rect height="44" width="8" x="40" y="152"></rect><rect height="44" width="8" x="60" y="152"></rect><rect height="44" width="8" x="80" y="152"></rect><rect height="44" width="8" x="100" y="152"></rect><rect height="44" width="8" x="120" y="152"></rect><rect height="44" width="8" x="140" y="152"></rect><rect height="44" width="8" x="160" y="152"></rect><rect height="44" width="8" x="180" y="152"></rect><rect height="44" width="8" x="200" y="152"></rect><rect height="44" width="8" x="220" y="152"></rect><rect height="44" width="8" x="240" y="152"></rect><rect height="44" width="8" x="260" y="152"></rect><rect height="44" width="8" x="280" y="152"></rect><rect height="44" width="8" x="300" y="152"></rect></g>
 <g fill="#38bdf8"><rect height="44" width="8" x="320" y="152"></rect><rect height="44" width="8" x="340" y="152"></rect><rect height="44" width="8" x="360" y="152"></rect><rect height="44" width="8" x="380" y="152"></rect><rect height="44" width="8" x="400" y="152"></rect><rect height="44" width="8" x="420" y="152"></rect><rect height="44" width="8" x="440" y="152"></rect><rect height="44" width="8" x="460" y="152"></rect><rect height="44" width="8" x="480" y="152"></rect><rect height="44" width="8" x="500" y="152"></rect><rect height="44" width="8" x="520" y="152"></rect><rect height="44" width="8" x="540" y="152"></rect><rect height="44" width="8" x="560" y="152"></rect><rect height="44" width="8" x="580" y="152"></rect><rect height="44" width="8" x="600" y="152"></rect></g>
@@ -259,7 +259,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
 <h4 class="font-bold text-blue-400 mb-3">✓ Sinais de código saudável</h4>
-<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O <span class="font-mono text-xs">loop()</span> dá milhares de voltas por segundo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O botão de parada responde na hora, em qualquer momento.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Esperas com tempo limite (<span class="font-mono text-xs">pulseIn(pino, HIGH, 25000)</span>).</span></li>
+<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O <span class="font-mono text-xs">loop()</span> dá milhares de voltas por segundo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O botêo de parada responde na hora, em qualquer momento.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Esperas com tempo limite (<span class="font-mono text-xs">pulseIn(pino, HIGH, 25000)</span>).</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
@@ -285,7 +285,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t2-p1"><span class="font-mono text-sm">millis()</span> devolve quantos milissegundos se passaram desde que a placa ligou. Em vez de esperar, você <strong class="text-neutral-100">olha o relógio</strong>: "já passaram 500 ms desde a última vez que pisquei? Então pisco e anoto a hora". Cada tarefa ganha a própria anotação de tempo e o próprio período. O <span class="font-mono text-sm">loop()</span> passa por todas, faz só o que está na hora e segue em frente.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t2-p1"><span class="font-mono text-sm">millis()</span> devolve quantos milissegundos se passaram desde que a placa ligou. Em vez de esperar, você <strong class="text-neutral-100">olha o relógio</strong>: "já passaram 500 ms desde a última vez que pisquei? Entêo pisco e anoto a hora". Cada tarefa ganha a própria anotaçêo de tempo e o próprio período. O <span class="font-mono text-sm">loop()</span> passa por todas, faz só o que está na hora e segue em frente.</p>
 <figure class="fig mb-3">
 <svg aria-label="Agenda de três tarefas em um segundo: o LED age a cada 500 ms, o potenciômetro é lido a cada 20 ms e o relatório sai a cada 1000 ms; o loop passa por todas o tempo todo." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <rect fill="url(#m24-grid1)" height="230" width="640"></rect>
@@ -305,7 +305,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">multitarefa-millis.ino</span></div>
 <pre><code><span class="c">// Quatro tarefas no mesmo loop, sem delay() (ESP32, pacote esp32 3.x)</span>
 const int PINO_LED = 2;      <span class="c">// LED pisca a cada 500 ms</span>
-const int PINO_BOTAO = 0;    <span class="c">// botão BOOT da placa (LOW = apertado)</span>
+const int PINO_BOTAO = 0;    <span class="c">// botêo BOOT da placa (LOW = apertado)</span>
 const int PINO_POT = 34;     <span class="c">// potenciômetro (pino só de entrada, ADC1)</span>
 unsigned long tLed = 0, tPot = 0, tSerial = 0, voltas = 0;   <span class="c">// voltas: desde o último relatório</span>
 bool ledLigado = false;
@@ -329,19 +329,19 @@ void loop() {
     Serial.printf(<span class="s">"pot=%d | voltas do loop no ultimo segundo=%lu\n"</span>, leituraPot, voltas);
     voltas = 0;
   }
-  int botao = digitalRead(PINO_BOTAO); <span class="c">// tarefa 4: botão, a qualquer momento</span>
+  int botao = digitalRead(PINO_BOTAO); <span class="c">// tarefa 4: botêo, a qualquer momento</span>
   if (botaoAntes == HIGH &amp;&amp; botao == LOW) Serial.println(<span class="s">"Botao apertado"</span>);
   botaoAntes = botao;
 }</code></pre>
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
-<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O LED pisca uma vez por segundo, sempre no mesmo ritmo, enquanto você gira o potenciômetro.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O relatório mostra centenas de milhares de voltas por segundo e o "Botao apertado" aparece na hora.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Coloque um <span class="font-mono text-xs">delay(500)</span> no fim do loop: as voltas caem para 2 e o botão passa a falhar.</span></li>
+<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O LED pisca uma vez por segundo, sempre no mesmo ritmo, enquanto você gira o potenciômetro.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O relatório mostra centenas de milhares de voltas por segundo e o "Botao apertado" aparece na hora.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Coloque um <span class="font-mono text-xs">delay(500)</span> no fim do loop: as voltas caem para 2 e o botêo passa a falhar.</span></li>
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 E quando o millis() "virar"?</h3>
-<p class="text-neutral-300 text-sm">O contador volta a zero depois de cerca de 49 dias. Se você sempre comparar com <strong class="text-neutral-100">subtração</strong> (<span class="font-mono text-xs">agora - tLed &gt;= 500</span>) e variáveis <span class="font-mono text-xs">unsigned long</span>, a conta continua certa mesmo na virada. Evite <span class="font-mono text-xs">agora &gt;= tLed + 500</span>: essa forma quebra.</p>
+<p class="text-neutral-300 text-sm">O contador volta a zero depois de cerca de 49 dias. Se você sempre comparar com <strong class="text-neutral-100">subtraçêo</strong> (<span class="font-mono text-xs">agora - tLed &gt;= 500</span>) e variáveis <span class="font-mono text-xs">unsigned long</span>, a conta continua certa mesmo na virada. Evite <span class="font-mono text-xs">agora &gt;= tLed + 500</span>: essa forma quebra.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t2-p3">É a técnica mais simples e funciona em qualquer placa, inclusive ESP32-C3 e C6, que têm um núcleo só. Para a maioria dos robôs da Trilha 2, um loop com millis() bem organizado já resolve.</p>
@@ -360,9 +360,9 @@ void loop() {
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t3-p1">Quando o comportamento cresce, os <span class="font-mono text-sm">if</span> se misturam: "se está andando e viu parede, mas não se já está girando, a não ser que...". A <strong class="text-blue-400">máquina de estados</strong> põe ordem: o robô está sempre em <strong class="text-neutral-100">um</strong> estado com nome (ESPERANDO, ANDANDO, RECUANDO, GIRANDO), cada estado sabe o que fazer com os motores e quais eventos o levam ao próximo. O tempo dentro do estado vem do millis(), então nada bloqueia.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t3-p1">Quando o comportamento cresce, os <span class="font-mono text-sm">if</span> se misturam: "se está andando e viu parede, mas nêo se já está girando, a nêo ser que...". A <strong class="text-blue-400">máquina de estados</strong> põe ordem: o robô está sempre em <strong class="text-neutral-100">um</strong> estado com nome (ESPERANDO, ANDANDO, RECUANDO, GIRANDO), cada estado sabe o que fazer com os motores e quais eventos o levam ao próximo. O tempo dentro do estado vem do millis(), entêo nada bloqueia.</p>
 <figure class="fig mb-3">
-<svg aria-label="Diagrama de estados do rover: ESPERANDO vai para ANDANDO ao apertar o botão; ANDANDO vai para RECUANDO quando a distância fica menor que 20 cm; RECUANDO vai para GIRANDO depois de 400 ms; GIRANDO volta para ANDANDO depois de 350 ms; o botão leva qualquer estado de volta a ESPERANDO." class="w-full h-auto" role="img" viewbox="0 0 640 300">
+<svg aria-label="Diagrama de estados do rover: ESPERANDO vai para ANDANDO ao apertar o botêo; ANDANDO vai para RECUANDO quando a distância fica menor que 20 cm; RECUANDO vai para GIRANDO depois de 400 ms; GIRANDO volta para ANDANDO depois de 350 ms; o botêo leva qualquer estado de volta a ESPERANDO." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><marker id="m24-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker>
 <marker id="m24-ah3r" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#f87171"></path></marker></defs>
 <rect fill="url(#m24-grid1)" height="300" width="640"></rect>
@@ -371,16 +371,16 @@ void loop() {
 <rect fill="#122240" height="56" rx="28" stroke="#3b82f6" stroke-width="2.5" width="160" x="400" y="40"></rect><text fill="#dbeafe" font-size="16" font-weight="600" x="480" y="74">ANDANDO</text>
 <rect fill="#0e1a2e" height="56" rx="28" stroke="#38bdf8" stroke-width="2" width="160" x="400" y="200"></rect><text fill="#bfe6ff" font-size="16" font-weight="600" x="480" y="234">RECUANDO</text>
 <rect fill="#0e1a2e" height="56" rx="28" stroke="#38bdf8" stroke-width="2" width="160" x="150" y="200"></rect><text fill="#bfe6ff" font-size="16" font-weight="600" x="230" y="234">GIRANDO</text>
-<path d="M180,68 L393,68" fill="none" marker-end="url(#m24-ah3)" stroke="#60a5fa" stroke-width="2"></path><text fill="#bfdbfe" font-size="15" x="290" y="58">botão</text>
+<path d="M180,68 L393,68" fill="none" marker-end="url(#m24-ah3)" stroke="#60a5fa" stroke-width="2"></path><text fill="#bfdbfe" font-size="15" x="290" y="58">botêo</text>
 <path d="M480,96 L480,193" fill="none" marker-end="url(#m24-ah3)" stroke="#60a5fa" stroke-width="2"></path><text fill="#bfdbfe" font-size="15" x="545" y="152">dist &lt; 20 cm</text>
 <path d="M400,228 L317,228" fill="none" marker-end="url(#m24-ah3)" stroke="#60a5fa" stroke-width="2"></path><text fill="#bfdbfe" font-size="14" x="356" y="218">400 ms</text>
 <path d="M260,200 C300,130 360,110 398,92" fill="none" marker-end="url(#m24-ah3)" stroke="#60a5fa" stroke-width="2"></path><text fill="#bfdbfe" font-size="14" x="292" y="140">350 ms</text>
-<path d="M150,228 C80,228 70,150 90,103" fill="none" marker-end="url(#m24-ah3r)" stroke="#f87171" stroke-dasharray="6 5" stroke-width="2"></path><text fill="#fecaca" font-size="14" x="150" y="150">botão</text><text fill="#fecaca" font-size="14" x="150" y="168">(qualquer estado)</text>
+<path d="M150,228 C80,228 70,150 90,103" fill="none" marker-end="url(#m24-ah3r)" stroke="#f87171" stroke-dasharray="6 5" stroke-width="2"></path><text fill="#fecaca" font-size="14" x="150" y="150">botêo</text><text fill="#fecaca" font-size="14" x="150" y="168">(qualquer estado)</text>
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> cada cápsula é um estado e cada seta azul é uma transição com a sua condição escrita ao lado. A seta vermelha tracejada vale para todos: o botão é a parada que funciona em qualquer estado. Desenhe isto no papel antes de escrever o <span class="font-mono">switch</span>.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-4-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> o rover da Trilha 1 com a lógica de desvio reescrita como máquina de estados. Ligações: TB6612FNG (PWMA 25, AIN1 26, AIN2 27, PWMB 14, BIN1 16, BIN2 17, STBY no 3V3), HC-SR04 (TRIG 13, ECHO 4 por divisor de tensão para 3,3 V), botão BOOT.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> cada cápsula é um estado e cada seta azul é uma transiçêo com a sua condiçêo escrita ao lado. A seta vermelha tracejada vale para todos: o botêo é a parada que funciona em qualquer estado. Desenhe isto no papel antes de escrever o <span class="font-mono">switch</span>.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-4-t3-p2"><strong class="text-neutral-100">Objetivo:</strong> o rover da Trilha 1 com a lógica de desvio reescrita como máquina de estados. Ligações: TB6612FNG (PWMA 25, AIN1 26, AIN2 27, PWMB 14, BIN1 16, BIN2 17, STBY no 3V3), HC-SR04 (TRIG 13, ECHO 4 por divisor de tensêo para 3,3 V), botêo BOOT.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">rover-estados.ino</span></div>
 <pre><code><span class="c">// Rover com máquina de estados (ESP32 3.x + TB6612FNG + HC-SR04)</span>
@@ -434,15 +434,15 @@ void loop() {
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar (rodas no ar primeiro)</p>
-<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O Serial Monitor mostra cada troca: <span class="font-mono text-xs">[5123 ms] -&gt; ANDANDO</span>, depois RECUANDO e GIRANDO ao aproximar a mão.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Apertar BOOT para os motores na hora, em qualquer estado.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Rodas girando ao contrário? Troque os fios daquele motor ou inverta o sinal de <span class="font-mono text-xs">v</span>.</span></li>
+<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O Serial Monitor mostra cada troca: <span class="font-mono text-xs">[5123 ms] -&gt; ANDANDO</span>, depois RECUANDO e GIRANDO ao aproximar a mêo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Apertar BOOT para os motores na hora, em qualquer estado.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Rodas girando ao contrário? Troque os fios daquele motor ou inverta o sinal de <span class="font-mono text-xs">v</span>.</span></li>
 </ul>
 </div>
 <p class="text-sm text-neutral-300 mb-6" data-inema-block="m2-4-t3-p4"><strong class="text-neutral-100">Dois erros comuns:</strong> um <span class="font-mono text-xs">delay(400)</span> dentro de RECUANDO (volta o tempo cego) e estados sem nome (<span class="font-mono text-xs">modo = 3</span>), que ninguém lembra o que significam um mês depois.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t3-p3">Robôs de competição, aspiradores e o Nav2 da Trilha 4 pensam em estados. O log de trocas vira um diário do robô: quando algo der errado, você lê em que estado ele estava e o que o fez mudar.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t3-p3">Robôs de competiçêo, aspiradores e o Nav2 da Trilha 4 pensam em estados. O log de trocas vira um diário do robô: quando algo der errado, você lê em que estado ele estava e o que o fez mudar.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Estado</div><div class="text-xs text-neutral-400">o que o robô está fazendo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Transição</div><div class="text-xs text-neutral-400">evento que muda o estado</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">enum + switch</div><div class="text-xs text-neutral-400">estados com nome</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tempo no estado</div><div class="text-xs text-neutral-400">millis() − início</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Estado</div><div class="text-xs text-neutral-400">o que o robô está fazendo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Transiçêo</div><div class="text-xs text-neutral-400">evento que muda o estado</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">enum + switch</div><div class="text-xs text-neutral-400">estados com nome</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tempo no estado</div><div class="text-xs text-neutral-400">millis() − início</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -455,10 +455,10 @@ void loop() {
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t4-p1">O ESP32 já roda um pequeno sistema operacional por baixo do Arduino: o <strong class="text-blue-400">FreeRTOS</strong>. O seu <span class="font-mono text-sm">loop()</span> é uma tarefa dele, no núcleo 1; o Wi-Fi e o Bluetooth moram no núcleo 0. Você pode criar suas próprias tarefas, cada uma com um <span class="font-mono text-sm">for (;;)</span> infinito, prioridade e núcleo. Quando uma tarefa chama <span class="font-mono text-sm">vTaskDelay()</span>, ela dorme e o escalonador entrega o processador a outra. Aqui a espera <strong class="text-neutral-100">não</strong> é tempo cego.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t4-p1">O ESP32 já roda um pequeno sistema operacional por baixo do Arduino: o <strong class="text-blue-400">FreeRTOS</strong>. O seu <span class="font-mono text-sm">loop()</span> é uma tarefa dele, no núcleo 1; o Wi-Fi e o Bluetooth moram no núcleo 0. Você pode criar suas próprias tarefas, cada uma com um <span class="font-mono text-sm">for (;;)</span> infinito, prioridade e núcleo. Quando uma tarefa chama <span class="font-mono text-sm">vTaskDelay()</span>, ela dorme e o escalonador entrega o processador a outra. Aqui a espera <strong class="text-neutral-100">nêo</strong> é tempo cego.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-4-t4-p2">Um <strong>RTOS</strong> (sistema operacional de tempo real) garante que a tarefa mais importante rode quando precisa. Uma <strong>tarefa</strong> é uma função que roda "em paralelo" com as outras. O <strong>escalonador</strong> decide quem usa cada núcleo a cada instante, pela <strong>prioridade</strong>: número maior passa na frente.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-4-t4-p2">Um <strong>RTOS</strong> (sistema operacional de tempo real) garante que a tarefa mais importante rode quando precisa. Uma <strong>tarefa</strong> é uma funçêo que roda "em paralelo" com as outras. O <strong>escalonador</strong> decide quem usa cada núcleo a cada instante, pela <strong>prioridade</strong>: número maior passa na frente.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Os dois núcleos do ESP32: no núcleo 0 rodam Wi-Fi, Bluetooth e a tarefa de telemetria; no núcleo 1 rodam a tarefa de controle a cada 10 ms e o loop do Arduino; cada tarefa dorme entre execuções." class="w-full h-auto" role="img" viewbox="0 0 640 260">
@@ -483,7 +483,7 @@ void loop() {
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-3">Parâmetro de xTaskCreatePinnedToCore</th><th class="text-left p-3">O que é</th></tr></thead>
 <tbody class="divide-y divide-dark-600 text-neutral-300">
-<tr><td class="p-3 font-mono text-xs">tarefaControle</td><td class="p-3">a função com o <span class="font-mono text-xs">for (;;)</span></td></tr><tr><td class="p-3 font-mono text-xs">"controle"</td><td class="p-3">nome, aparece nas mensagens de erro</td></tr><tr><td class="p-3 font-mono text-xs">4096</td><td class="p-3">pilha em <strong>bytes</strong> no ESP32 (no FreeRTOS padrão é em palavras)</td></tr><tr><td class="p-3 font-mono text-xs">NULL</td><td class="p-3">parâmetro entregue à função</td></tr><tr><td class="p-3 font-mono text-xs">2</td><td class="p-3">prioridade (o <span class="font-mono text-xs">loop()</span> tem 1)</td></tr><tr><td class="p-3 font-mono text-xs">&amp;hControle</td><td class="p-3">"alça" para pausar ou apagar a tarefa depois</td></tr><tr><td class="p-3 font-mono text-xs">1</td><td class="p-3">núcleo: 0 ou 1 (C3 e C6 só têm o 0)</td></tr>
+<tr><td class="p-3 font-mono text-xs">tarefaControle</td><td class="p-3">a funçêo com o <span class="font-mono text-xs">for (;;)</span></td></tr><tr><td class="p-3 font-mono text-xs">"controle"</td><td class="p-3">nome, aparece nas mensagens de erro</td></tr><tr><td class="p-3 font-mono text-xs">4096</td><td class="p-3">pilha em <strong>bytes</strong> no ESP32 (no FreeRTOS padrêo é em palavras)</td></tr><tr><td class="p-3 font-mono text-xs">NULL</td><td class="p-3">parâmetro entregue à funçêo</td></tr><tr><td class="p-3 font-mono text-xs">2</td><td class="p-3">prioridade (o <span class="font-mono text-xs">loop()</span> tem 1)</td></tr><tr><td class="p-3 font-mono text-xs">&amp;hControle</td><td class="p-3">"alça" para pausar ou apagar a tarefa depois</td></tr><tr><td class="p-3 font-mono text-xs">1</td><td class="p-3">núcleo: 0 ou 1 (C3 e C6 só têm o 0)</td></tr>
 </tbody></table>
 </div>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-4-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> uma tarefa de controle a 100 Hz exatos no núcleo 1 (lê o potenciômetro e ajusta o brilho do LED) e uma de telemetria no núcleo 0. Mesmo circuito do tópico 2.</p>
@@ -512,7 +512,7 @@ void tarefaTelemetria(void *param) {
 void setup() {
   Serial.begin(115200);
   ledcAttach(PINO_LED, 5000, 8);
-  <span class="c">// função, nome, pilha (bytes), parâmetro, prioridade, alça, núcleo</span>
+  <span class="c">// funçêo, nome, pilha (bytes), parâmetro, prioridade, alça, núcleo</span>
   xTaskCreatePinnedToCore(tarefaControle,   <span class="s">"controle"</span>,   4096, NULL, 2, &amp;hControle,   1);
   xTaskCreatePinnedToCore(tarefaTelemetria, <span class="s">"telemetria"</span>, 4096, NULL, 1, &amp;hTelemetria, 0);
   Serial.printf(<span class="s">"setup rodou no nucleo %d\n"</span>, xPortGetCoreID());
@@ -526,13 +526,13 @@ void loop() { vTaskDelay(pdMS_TO_TICKS(1000)); }   <span class="c">// o loop() t
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 "Task watchdog got triggered"</h3>
-<p class="text-neutral-300 text-sm">Se uma tarefa entra num <span class="font-mono text-xs">for (;;)</span> que nunca chama <span class="font-mono text-xs">vTaskDelay</span> (nem espera fila ou semáforo), ela não larga o núcleo, a tarefa ociosa não roda e o cão de guarda reinicia a placa. Toda tarefa precisa dormir ou esperar em algum ponto do laço.</p>
+<p class="text-neutral-300 text-sm">Se uma tarefa entra num <span class="font-mono text-xs">for (;;)</span> que nunca chama <span class="font-mono text-xs">vTaskDelay</span> (nem espera fila ou semáforo), ela nêo larga o núcleo, a tarefa ociosa nêo roda e o cêo de guarda reinicia a placa. Toda tarefa precisa dormir ou esperar em algum ponto do laço.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t4-p4">Com Wi-Fi, MQTT e PID juntos, o controle precisa de um relógio que a rede não atrapalhe. <span class="font-mono text-sm">vTaskDelayUntil</span> dá exatamente isso: o mesmo dt a cada ciclo, que é o que o PID do módulo 2.3 assume.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t4-p4">Com Wi-Fi, MQTT e PID juntos, o controle precisa de um relógio que a rede nêo atrapalhe. <span class="font-mono text-sm">vTaskDelayUntil</span> dá exatamente isso: o mesmo dt a cada ciclo, que é o que o PID do módulo 2.3 assume.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tarefa</div><div class="text-xs text-neutral-400">função com laço próprio</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Prioridade</div><div class="text-xs text-neutral-400">maior passa na frente</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">vTaskDelayUntil</div><div class="text-xs text-neutral-400">período fixo, sem deriva</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Watchdog</div><div class="text-xs text-neutral-400">reinicia tarefa presa</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Tarefa</div><div class="text-xs text-neutral-400">funçêo com laço próprio</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Prioridade</div><div class="text-xs text-neutral-400">maior passa na frente</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">vTaskDelayUntil</div><div class="text-xs text-neutral-400">período fixo, sem deriva</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Watchdog</div><div class="text-xs text-neutral-400">reinicia tarefa presa</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -545,7 +545,7 @@ void loop() { vTaskDelay(pdMS_TO_TICKS(1000)); }   <span class="c">// o loop() t
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t5-p1">Duas tarefas mexendo na mesma variável ao mesmo tempo podem ler um dado pela metade. O FreeRTOS oferece dois correios seguros. A <strong class="text-blue-400">fila</strong> (queue) entrega mensagens em ordem: a tarefa do sensor coloca uma leitura, a do motor retira; se a fila está vazia, quem espera dorme sem gastar processador. O <strong class="text-blue-400">mutex</strong> é uma chave única: só quem está com ela usa o recurso (a Serial, o cartão SD, o barramento I2C) e depois devolve.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t5-p1">Duas tarefas mexendo na mesma variável ao mesmo tempo podem ler um dado pela metade. O FreeRTOS oferece dois correios seguros. A <strong class="text-blue-400">fila</strong> (queue) entrega mensagens em ordem: a tarefa do sensor coloca uma leitura, a do motor retira; se a fila está vazia, quem espera dorme sem gastar processador. O <strong class="text-blue-400">mutex</strong> é uma chave única: só quem está com ela usa o recurso (a Serial, o cartêo SD, o barramento I2C) e depois devolve.</p>
 <figure class="fig mb-3">
 <svg aria-label="A tarefa sensor coloca leituras numa fila de dez lugares e a tarefa atuador retira na mesma ordem; acima, as duas tarefas disputam uma única chave (mutex) para escrever na Serial." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><marker id="m24-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker></defs>
@@ -562,7 +562,7 @@ void loop() { vTaskDelay(pdMS_TO_TICKS(1000)); }   <span class="c">// o loop() t
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> embaixo, os dados andam da esquerda para a direita pela fila (os quadrados mais claros já estão ocupados). Em cima, as linhas tracejadas mostram que as duas tarefas querem a Serial, mas só quem segura a chave escreve; a outra espera a sua vez.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> embaixo, os dados andam da esquerda para a direita pela fila (os quadrados mais claros já estêo ocupados). Em cima, as linhas tracejadas mostram que as duas tarefas querem a Serial, mas só quem segura a chave escreve; a outra espera a sua vez.</p>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-4-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> a tarefa do sensor manda leituras por uma fila; a do atuador ajusta o LED e, se ficar 100 ms sem dado, desliga tudo (parada segura). As duas escrevem na Serial protegidas por mutex.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">fila-e-mutex.ino</span></div>
@@ -624,15 +624,15 @@ void loop() { vTaskDelay(pdMS_TO_TICKS(1000)); }</code></pre>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Armadilhas</h4>
-<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Pegar o mutex e esquecer de devolver: as outras tarefas travam para sempre.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Struct grande compartilhada sem proteção: dado lido pela metade.</span></li>
+<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Pegar o mutex e esquecer de devolver: as outras tarefas travam para sempre.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Struct grande compartilhada sem proteçêo: dado lido pela metade.</span></li>
 </ul>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t5-p3">É assim que a telemetria do módulo 2.5 vai funcionar sem atrasar o controle: o laço de controle só coloca um pacote na fila, e outra tarefa, sem pressa, grava no cartão ou manda pela rede.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t5-p3">É assim que a telemetria do módulo 2.5 vai funcionar sem atrasar o controle: o laço de controle só coloca um pacote na fila, e outra tarefa, sem pressa, grava no cartêo ou manda pela rede.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Fila</div><div class="text-xs text-neutral-400">mensagens em ordem</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Mutex</div><div class="text-xs text-neutral-400">uma chave por recurso</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Condição de corrida</div><div class="text-xs text-neutral-400">dois mexem ao mesmo tempo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Prazo de espera</div><div class="text-xs text-neutral-400">detecta silêncio</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Fila</div><div class="text-xs text-neutral-400">mensagens em ordem</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Mutex</div><div class="text-xs text-neutral-400">uma chave por recurso</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Condiçêo de corrida</div><div class="text-xs text-neutral-400">dois mexem ao mesmo tempo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Prazo de espera</div><div class="text-xs text-neutral-400">detecta silêncio</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -645,7 +645,7 @@ void loop() { vTaskDelay(pdMS_TO_TICKS(1000)); }</code></pre>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t6-p1">Um sketch de 600 linhas num arquivo só vira um labirinto. A Arduino IDE 2.x aceita várias abas na mesma pasta: o <span class="font-mono text-sm">.h</span> diz <strong class="text-neutral-100">o que</strong> uma peça sabe fazer, o <span class="font-mono text-sm">.cpp</span> diz <strong class="text-neutral-100">como</strong>. Uma <strong class="text-blue-400">classe</strong> junta dados (os pinos do motor) e funções (girar, frear). Criar dois objetos da mesma classe, um para cada roda, elimina a repetição.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-4-t6-p1">Um sketch de 600 linhas num arquivo só vira um labirinto. A Arduino IDE 2.x aceita várias abas na mesma pasta: o <span class="font-mono text-sm">.h</span> diz <strong class="text-neutral-100">o que</strong> uma peça sabe fazer, o <span class="font-mono text-sm">.cpp</span> diz <strong class="text-neutral-100">como</strong>. Uma <strong class="text-blue-400">classe</strong> junta dados (os pinos do motor) e funções (girar, frear). Criar dois objetos da mesma classe, um para cada roda, elimina a repetiçêo.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-4">Passo a passo na Arduino IDE 2.x</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Salve o sketch</h4><p class="text-neutral-300 text-sm">Salve como <span class="font-mono text-xs">robo-organizado</span>. A IDE cria a pasta com o mesmo nome e o <span class="font-mono text-xs">.ino</span> dentro.</p></div></div>
@@ -655,7 +655,7 @@ void loop() { vTaskDelay(pdMS_TO_TICKS(1000)); }</code></pre>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">Motor.h</span></div>
 <pre><code><span class="c">// Motor.h: um motor DC num canal da ponte H TB6612FNG</span>
-<span class="c">// (o DRV8833 não tem pino PWM separado: adapte velocidade() para PWM nos IN1/IN2)</span>
+<span class="c">// (o DRV8833 nêo tem pino PWM separado: adapte velocidade() para PWM nos IN1/IN2)</span>
 #pragma once
 #include &lt;Arduino.h&gt;
 class Motor {
@@ -712,13 +712,13 @@ void loop() {
     esquerdo.velocidade(v);
     direito.velocidade(v);
     Serial.printf(<span class="s">"esq=%d dir=%d\n"</span>, esquerdo.atual(), direito.atual());
-    delay(1000);   <span class="c">// aqui pode: é um teste de bancada, não o robô andando</span>
+    delay(1000);   <span class="c">// aqui pode: é um teste de bancada, nêo o robô andando</span>
   }
 }</code></pre>
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
-<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>As duas rodas giram para frente, param, giram para trás e param, a cada segundo, na mesma direção.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Uma roda ao contrário? Troque o <span class="font-mono text-xs">true</span> de lado no construtor, sem mexer em fio.</span></li>
+<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>As duas rodas giram para frente, param, giram para trás e param, a cada segundo, na mesma direçêo.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Uma roda ao contrário? Troque o <span class="font-mono text-xs">true</span> de lado no construtor, sem mexer em fio.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
@@ -730,24 +730,24 @@ void loop() {
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo</h2>
 <div class="space-y-3 mb-8">
-<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">delay() cria tempo cego</strong><span class="text-neutral-400">: enquanto espera, o robô não sente nem reage.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">millis() com subtração</strong><span class="text-neutral-400"> encaixa várias tarefas no mesmo loop, cada uma no seu ritmo.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">delay() cria tempo cego</strong><span class="text-neutral-400">: enquanto espera, o robô nêo sente nem reage.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">millis() com subtraçêo</strong><span class="text-neutral-400"> encaixa várias tarefas no mesmo loop, cada uma no seu ritmo.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Máquina de estados</strong><span class="text-neutral-400">: enum + switch + tempo no estado + uma parada que vale sempre.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">FreeRTOS</strong><span class="text-neutral-400">: controle no núcleo 1 com vTaskDelayUntil; rede e telemetria no núcleo 0.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Fila e mutex</strong><span class="text-neutral-400"> passam dados entre tarefas sem corrida; prazo na fila vira parada segura.</span></div></div>
 </div>
 <h3 class="font-semibold text-blue-400 mb-3">Para ir além</h3>
 <ul class="space-y-2 text-sm mb-8">
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos.html" rel="noopener" target="_blank">FreeRTOS no ESP-IDF (Espressif)</a> <span class="text-neutral-500">— tarefas, núcleos e diferenças do FreeRTOS padrão</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://www.freertos.org/Documentation/02-Kernel/02-Kernel-features/02-Queues-mutexes-and-semaphores/01-Queues" rel="noopener" target="_blank">Filas no FreeRTOS</a> <span class="text-neutral-500">— documentação oficial do kernel</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos.html" rel="noopener" target="_blank">FreeRTOS no ESP-IDF (Espressif)</a> <span class="text-neutral-500">— tarefas, núcleos e diferenças do FreeRTOS padrêo</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://www.freertos.org/Documentation/02-Kernel/02-Kernel-features/02-Queues-mutexes-and-semaphores/01-Queues" rel="noopener" target="_blank">Filas no FreeRTOS</a> <span class="text-neutral-500">— documentaçêo oficial do kernel</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/arduino-esp32/en/latest/" rel="noopener" target="_blank">Arduino-ESP32 (Espressif)</a> <span class="text-neutral-500">— referência do pacote 3.x</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.arduino.cc/language-reference/en/functions/time/millis/" rel="noopener" target="_blank">millis() na referência Arduino</a></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.wokwi.com/" rel="noopener" target="_blank">Documentação do Wokwi</a> <span class="text-neutral-500">— todos os exemplos deste módulo rodam lá</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.wokwi.com/" rel="noopener" target="_blank">Documentaçêo do Wokwi</a> <span class="text-neutral-500">— todos os exemplos deste módulo rodam lá</span></li>
 </ul>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6 border border-dark-600">
 <h3 class="font-semibold text-blue-400 mb-1">Próximo módulo</h3>

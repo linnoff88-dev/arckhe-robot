@@ -446,7 +446,7 @@ sudo apt install ros-&lt;distro&gt;-navigation2 ros-&lt;distro&gt;-nav2-bringup 
 source /opt/ros/&lt;distro&gt;/setup.bash
 
 <span class="c"># Gazebo + RViz2 + Nav2 completo, já com um mapa de exemplo</span>
-<span class="c"># (se não existir, liste a pasta launch do nav2_bringup e use o tb3_simulation_launch.py)</span>
+<span class="c"># (se nêo existir, liste a pasta launch do nav2_bringup e use o tb3_simulation_launch.py)</span>
 ros2 launch nav2_bringup tb4_simulation_launch.py headless:=False
 
 <span class="c"># em outro terminal: os servidores que subiram</span>
@@ -501,7 +501,7 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml
 <span class="c"># terminal 2: RViz2 with the Nav2 configuration</span>
 ros2 launch nav2_bringup rviz_launch.py
 
-<span class="c"># alternativa ao botão "2D Pose Estimate": robô na origem do mapa, virado para x</span>
+<span class="c"># alternativa ao botêo "2D Pose Estimate": robô na origem do mapa, virado para x</span>
 ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
   "{header: {frame_id: map}, pose: {pose: {position: {x: 0.0, y: 0.0}, orientation: {w: 1.0}}}}"</code></pre>
 </div>
@@ -888,7 +888,7 @@ rclpy.shutdown()</code></pre>
 <span class="inema-label-todo">Mark as read</span><span class="inema-label-done">Read</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Module summary</h2>

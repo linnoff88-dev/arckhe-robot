@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
 <title>Módulo 3.2 · Câmera e OpenCV | Robótica do Zero ao Expert</title>
-<meta content="Visão no Raspberry Pi 5: pixels e canais, Camera Module 3 com picamera2, OpenCV com HSV e máscaras, contorno e centro do objeto, medir FPS e transmitir o vídeo para o navegador." name="description"/>
+<meta content="Visêo no Raspberry Pi 5: pixels e canais, Camera Module 3 com picamera2, OpenCV com HSV e máscaras, contorno e centro do objeto, medir FPS e transmitir o vídeo para o navegador." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T3 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a class="nav-trail text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a aria-current="page" class="nav-trail text-purple-400 bg-purple-500/10" href="index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a aria-current="page" class="nav-trail text-purple-400 bg-purple-500/10" href="index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a class="nav-trail text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -184,7 +184,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </nav>
 <main data-inema-module="3-2" data-inema-track="3" id="conteudo">
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400"><a class="hover:text-purple-400" href="../../index.html">Início</a><span aria-hidden="true">/</span><a class="hover:text-purple-400" href="index.html">Trilha 3</a><span aria-hidden="true">/</span><span class="text-purple-400">Módulo 3.2</span></div>
 </nav>
 <!-- HEADER do módulo -->
@@ -201,7 +201,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 3.2" class="inema-ring" data-inema-meter="modulo:3-2"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:3-2"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:3-2"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -216,7 +216,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-2">2. Câmera com picamera2</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-3">3. Cores, HSV e máscaras</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-4">4. Contornos e centro</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-5">5. FPS e resolução</a></li>
+<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-5">5. FPS e resoluçêo</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-purple-400" href="#topico-6">6. Vídeo no navegador</a></li>
 </ol>
 </nav>
@@ -231,10 +231,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t1-p1">Para o programa, uma foto não é uma cena: é uma <strong class="text-purple-400">tabela de números</strong>. Cada quadradinho, o pixel, guarda três valores de 0 a 255, um para cada cor básica. Uma imagem de 640 × 480 é uma tabela com 480 linhas, 640 colunas e 3 camadas. Em Python ela vira um array do NumPy com formato <span class="font-mono text-xs">(480, 640, 3)</span>. Achar "a bola vermelha" é, no fundo, procurar uma região da tabela onde os números têm um certo padrão.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t1-p1">Para o programa, uma foto nêo é uma cena: é uma <strong class="text-purple-400">tabela de números</strong>. Cada quadradinho, o pixel, guarda três valores de 0 a 255, um para cada cor básica. Uma imagem de 640 × 480 é uma tabela com 480 linhas, 640 colunas e 3 camadas. Em Python ela vira um array do NumPy com formato <span class="font-mono text-xs">(480, 640, 3)</span>. Achar "a bola vermelha" é, no fundo, procurar uma regiêo da tabela onde os números têm um certo padrêo.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-2-t1-p2">Um <strong>canal</strong> é uma das camadas de cor da imagem. O OpenCV guarda as cores na ordem <strong>BGR</strong> (azul, verde, vermelho), ao contrário do RGB que você vê em editores. O <strong>NumPy</strong> é a biblioteca Python de tabelas de números; o <strong>OpenCV</strong> é a biblioteca de visão computacional que trabalha em cima dessas tabelas. A coordenada (0, 0) é o canto <strong>superior</strong> esquerdo: x cresce para a direita e y cresce para baixo.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-2-t1-p2">Um <strong>canal</strong> é uma das camadas de cor da imagem. O OpenCV guarda as cores na ordem <strong>BGR</strong> (azul, verde, vermelho), ao contrário do RGB que você vê em editores. O <strong>NumPy</strong> é a biblioteca Python de tabelas de números; o <strong>OpenCV</strong> é a biblioteca de visêo computacional que trabalha em cima dessas tabelas. A coordenada (0, 0) é o canto <strong>superior</strong> esquerdo: x cresce para a direita e y cresce para baixo.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Uma imagem ampliada até os pixels: cada pixel tem três números, azul, verde e vermelho; um pixel vermelho vale 30, 40, 220. Ao lado, os eixos: x cresce para a direita e y para baixo, a partir do canto superior esquerdo." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -263,14 +263,14 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <path d="M24,50 L24,212" marker-end="url(#m32-ah1)" stroke="#38bdf8" stroke-width="2"></path>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> à esquerda, um pedaço de imagem ampliado até aparecerem os quadradinhos. O pixel destacado em roxo é "vermelho" porque o número do canal R é alto e os outros são baixos. Repare na ordem B, G, R: é a do OpenCV. As setas ciano mostram que o y conta de cima para baixo.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> à esquerda, um pedaço de imagem ampliado até aparecerem os quadradinhos. O pixel destacado em roxo é "vermelho" porque o número do canal R é alto e os outros sêo baixos. Repare na ordem B, G, R: é a do OpenCV. As setas ciano mostram que o y conta de cima para baixo.</p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-5"><div class="font-semibold mb-1">⬛ Tons de cinza</div><p class="text-sm text-neutral-400">Um canal só, de 0 (preto) a 255 (branco). Três vezes menos dados; ótimo para bordas e formas.</p></div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-5"><div class="font-semibold mb-1">🌈 BGR</div><p class="text-sm text-neutral-400">Três canais, como a câmera entrega. Bom para exibir e salvar, ruim para separar cor quando a luz muda.</p></div>
-<div class="bg-dark-800 border border-dark-600 rounded-xl p-5"><div class="font-semibold mb-1">🎨 HSV</div><p class="text-sm text-neutral-400">Matiz, saturação e brilho. Separa "qual cor" de "quanta luz": o formato certo para achar objeto colorido (tópico 3).</p></div>
+<div class="bg-dark-800 border border-dark-600 rounded-xl p-5"><div class="font-semibold mb-1">🎨 HSV</div><p class="text-sm text-neutral-400">Matiz, saturaçêo e brilho. Separa "qual cor" de "quanta luz": o formato certo para achar objeto colorido (tópico 3).</p></div>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t1-p3">Quando a máscara não pega o objeto ou o centro aparece no lugar errado, o defeito quase sempre está aqui: cores trocadas (RGB tratado como BGR), eixo y invertido na cabeça ou imagem grande demais para o Pi processar a tempo.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t1-p3">Quando a máscara nêo pega o objeto ou o centro aparece no lugar errado, o defeito quase sempre está aqui: cores trocadas (RGB tratado como BGR), eixo y invertido na cabeça ou imagem grande demais para o Pi processar a tempo.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Pixel</div><div class="text-xs text-neutral-400">menor ponto da imagem</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Canal</div><div class="text-xs text-neutral-400">uma camada de cor</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">BGR</div><div class="text-xs text-neutral-400">a ordem do OpenCV</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">shape</div><div class="text-xs text-neutral-400">(altura, largura, canais)</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
@@ -285,18 +285,18 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t2-p1">A <strong class="text-neutral-100">Camera Module 3</strong> liga no conector de câmera do Pi 5 por um cabo flat (fita). No terminal, as ferramentas <strong class="text-neutral-100">rpicam-apps</strong> (<span class="font-mono text-xs">rpicam-hello</span>, <span class="font-mono text-xs">rpicam-still</span>) testam a câmera em segundos. No seu código Python, quem entrega as imagens é a <strong class="text-purple-400">picamera2</strong>, que já vem no Raspberry Pi OS. Tutoriais antigos usam ferramentas de linha de comando que não existem mais no sistema atual; se o comando não começa com <span class="font-mono text-xs">rpicam-</span>, desconfie.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t2-p1">A <strong class="text-neutral-100">Camera Module 3</strong> liga no conector de câmera do Pi 5 por um cabo flat (fita). No terminal, as ferramentas <strong class="text-neutral-100">rpicam-apps</strong> (<span class="font-mono text-xs">rpicam-hello</span>, <span class="font-mono text-xs">rpicam-still</span>) testam a câmera em segundos. No seu código Python, quem entrega as imagens é a <strong class="text-purple-400">picamera2</strong>, que já vem no Raspberry Pi OS. Tutoriais antigos usam ferramentas de linha de comando que nêo existem mais no sistema atual; se o comando nêo começa com <span class="font-mono text-xs">rpicam-</span>, desconfie.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-2-t2-p2">O conector do Pi 5 é <strong>menor</strong> (22 vias) que o das câmeras (15 vias): use o cabo próprio para Pi 5, que tem uma ponta de cada tamanho. O lado com os contatos metálicos segue a orientação indicada no conector; abra a trava com a unha, encaixe reto e feche. Faça isso com o Pi <strong>desligado</strong>.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-2-t2-p2">O conector do Pi 5 é <strong>menor</strong> (22 vias) que o das câmeras (15 vias): use o cabo próprio para Pi 5, que tem uma ponta de cada tamanho. O lado com os contatos metálicos segue a orientaçêo indicada no conector; abra a trava com a unha, encaixe reto e feche. Faça isso com o Pi <strong>desligado</strong>.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Caminho da imagem: o sensor da Camera Module 3 manda dados pelo cabo flat; o processador de imagem do Pi ajusta cor e exposição; a picamera2 entrega um array NumPy ao seu código; o OpenCV processa e salva." class="w-full h-auto" role="img" viewbox="0 0 640 230">
+<svg aria-label="Caminho da imagem: o sensor da Camera Module 3 manda dados pelo cabo flat; o processador de imagem do Pi ajusta cor e exposiçêo; a picamera2 entrega um array NumPy ao seu código; o OpenCV processa e salva." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <defs><pattern height="32" id="m32-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><marker id="m32-ah2" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"></path></marker></defs>
 <rect fill="url(#m32-grid2)" height="230" width="640"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle">
 <g class="rb-a"><rect fill="#0e1b26" height="90" rx="12" stroke="#38bdf8" stroke-width="2" width="135" x="12" y="50"></rect><text fill="#7dd3fc" font-size="17" font-weight="600" x="80" y="86">sensor</text><text fill="#bfe6ff" font-size="14" x="80" y="112">Camera Module 3</text></g>
-<g class="rb-a"><rect fill="#1a1029" height="90" rx="12" stroke="#a855f7" stroke-width="2" width="135" x="170" y="50"></rect><text fill="#c084fc" font-size="17" font-weight="600" x="237" y="86">ISP do Pi</text><text fill="#ede9fe" font-size="14" x="237" y="112">cor, exposição</text></g>
+<g class="rb-a"><rect fill="#1a1029" height="90" rx="12" stroke="#a855f7" stroke-width="2" width="135" x="170" y="50"></rect><text fill="#c084fc" font-size="17" font-weight="600" x="237" y="86">ISP do Pi</text><text fill="#ede9fe" font-size="14" x="237" y="112">cor, exposiçêo</text></g>
 <g class="rb-a"><rect fill="#22153a" height="90" rx="12" stroke="#a855f7" stroke-width="2.5" width="135" x="328" y="50"></rect><text fill="#c084fc" font-size="17" font-weight="600" x="395" y="86">picamera2</text><text fill="#ede9fe" font-size="14" x="395" y="112">array NumPy</text></g>
 <rect fill="#1a1029" height="90" rx="12" stroke="#c084fc" stroke-width="2" width="142" x="486" y="50"></rect><text fill="#c084fc" font-size="17" font-weight="600" x="557" y="86">OpenCV</text><text fill="#ede9fe" font-size="14" x="557" y="112">seu código</text>
 <text fill="#a8a8b3" font-size="14" x="80" y="174">cabo flat</text>
@@ -306,7 +306,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <g fill="none" stroke="#c084fc" stroke-width="2"><path d="M147,95 L162,95" marker-end="url(#m32-ah2)"></path><path d="M305,95 L320,95" marker-end="url(#m32-ah2)"></path><path d="M463,95 L478,95" marker-end="url(#m32-ah2)"></path></g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> da esquerda para a direita, a luz vira números. O ISP (processador de imagem) corrige cor e exposição antes de você receber o quadro; por isso a primeira imagem logo após ligar a câmera pode sair escura, e o código espera um segundo antes de capturar.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> da esquerda para a direita, a luz vira números. O ISP (processador de imagem) corrige cor e exposiçêo antes de você receber o quadro; por isso a primeira imagem logo após ligar a câmera pode sair escura, e o código espera um segundo antes de capturar.</p>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-2-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> confirmar que a câmera foi detectada, tirar uma foto pelo terminal e depois capturar um quadro em Python. Instale o OpenCV do sistema uma vez (o venv do módulo 3.1 enxerga ele).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal do Pi</span></div>
@@ -326,7 +326,7 @@ picam2 = Picamera2()
 config = picam2.create_preview_configuration(main={<span class="s">"size"</span>: (640, 480), <span class="s">"format"</span>: <span class="s">"RGB888"</span>})
 picam2.configure(config)
 picam2.start()
-time.sleep(1)                         <span class="c"># deixa a exposição automática se ajustar</span>
+time.sleep(1)                         <span class="c"># deixa a exposiçêo automática se ajustar</span>
 
 quadro = picam2.capture_array()       <span class="c"># array NumPy na ordem BGR</span>
 print(<span class="s">"formato:"</span>, quadro.shape, quadro.dtype)
@@ -344,7 +344,7 @@ print(<span class="s">"salvo em ~/robo/quadro.jpg"</span>)</code></pre>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t2-p4">Esse bloco de configuração (tamanho, formato, start, capture_array) é a porta de entrada de tudo o que vem depois: máscara de cor, YOLO26 e o projeto da trilha. Testar primeiro pelo <span class="font-mono text-xs">rpicam-hello</span> separa problema de hardware de problema de código.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t2-p4">Esse bloco de configuraçêo (tamanho, formato, start, capture_array) é a porta de entrada de tudo o que vem depois: máscara de cor, YOLO26 e o projeto da trilha. Testar primeiro pelo <span class="font-mono text-xs">rpicam-hello</span> separa problema de hardware de problema de código.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">rpicam-apps</div><div class="text-xs text-neutral-400">teste no terminal</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">picamera2</div><div class="text-xs text-neutral-400">câmera em Python</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">capture_array</div><div class="text-xs text-neutral-400">quadro como NumPy</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Cabo 22 → 15</div><div class="text-xs text-neutral-400">o certo para o Pi 5</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
@@ -359,10 +359,10 @@ print(<span class="s">"salvo em ~/robo/quadro.jpg"</span>)</code></pre>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t3-p1">Uma bola vermelha na sombra e a mesma bola ao sol têm números BGR bem diferentes. No espaço <strong class="text-purple-400">HSV</strong> a diferença cai quase toda no V (brilho), e o H (matiz, "qual cor") continua parecido. Por isso o caminho padrão é: converter o quadro para HSV, escolher uma faixa de H, S e V e criar uma <strong class="text-neutral-100">máscara</strong>, uma imagem preto e branco em que só os pixels dentro da faixa ficam brancos.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t3-p1">Uma bola vermelha na sombra e a mesma bola ao sol têm números BGR bem diferentes. No espaço <strong class="text-purple-400">HSV</strong> a diferença cai quase toda no V (brilho), e o H (matiz, "qual cor") continua parecido. Por isso o caminho padrêo é: converter o quadro para HSV, escolher uma faixa de H, S e V e criar uma <strong class="text-neutral-100">máscara</strong>, uma imagem preto e branco em que só os pixels dentro da faixa ficam brancos.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-2-t3-p2"><strong>Matiz (H)</strong> é a cor no círculo das cores; no OpenCV vai de 0 a 179. <strong>Saturação (S)</strong> é o quanto a cor é viva (0 = cinza). <strong>Brilho (V)</strong> é o quanto há de luz (0 = preto). Uma <strong>máscara</strong> é um filtro: branco onde a condição vale, preto no resto. O vermelho fica nas duas pontas do círculo (perto de 0 e perto de 179), por isso precisa de duas faixas somadas.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-2-t3-p2"><strong>Matiz (H)</strong> é a cor no círculo das cores; no OpenCV vai de 0 a 179. <strong>Saturaçêo (S)</strong> é o quanto a cor é viva (0 = cinza). <strong>Brilho (V)</strong> é o quanto há de luz (0 = preto). Uma <strong>máscara</strong> é um filtro: branco onde a condiçêo vale, preto no resto. O vermelho fica nas duas pontas do círculo (perto de 0 e perto de 179), por isso precisa de duas faixas somadas.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Faixa de matiz do OpenCV de 0 a 179: vermelho no começo e no fim, depois laranja, amarelo, verde, ciano, azul e roxo. Duas janelas marcam o vermelho, de 0 a 10 e de 170 a 179; uma janela marca o verde, de 40 a 80." class="w-full h-auto" role="img" viewbox="0 0 640 220">
@@ -429,7 +429,7 @@ print(<span class="s">"salvo em ~/robo/mascara.jpg"</span>)</code></pre>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t3-p4">Máscara de cor é a forma mais leve de visão: roda a dezenas de quadros por segundo no Pi, sem IA, e basta para um robô seguir uma bola ou uma faixa colorida. É a primeira versão do projeto 3.6, antes de entrar o YOLO26.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t3-p4">Máscara de cor é a forma mais leve de visêo: roda a dezenas de quadros por segundo no Pi, sem IA, e basta para um robô seguir uma bola ou uma faixa colorida. É a primeira versêo do projeto 3.6, antes de entrar o YOLO26.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">HSV</div><div class="text-xs text-neutral-400">cor separada da luz</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">inRange</div><div class="text-xs text-neutral-400">faixa → máscara</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Morfologia</div><div class="text-xs text-neutral-400">abre e fecha a máscara</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Vermelho duplo</div><div class="text-xs text-neutral-400">0–10 + 170–179</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
@@ -444,9 +444,9 @@ print(<span class="s">"salvo em ~/robo/mascara.jpg"</span>)</code></pre>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t4-p1">A máscara diz "aqui tem vermelho", mas o robô precisa de dois números: <strong class="text-neutral-100">onde</strong> está o objeto e <strong class="text-neutral-100">quão perto</strong>. O OpenCV encontra os <strong class="text-purple-400">contornos</strong> (as bordas de cada mancha branca), você fica com o maior, calcula o centro dele e a área. O centro vira o <strong class="text-neutral-100">erro</strong> horizontal (quanto o objeto está à esquerda ou à direita do meio da imagem) e a área indica a distância: quanto maior, mais perto.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t4-p1">A máscara diz "aqui tem vermelho", mas o robô precisa de dois números: <strong class="text-neutral-100">onde</strong> está o objeto e <strong class="text-neutral-100">quêo perto</strong>. O OpenCV encontra os <strong class="text-purple-400">contornos</strong> (as bordas de cada mancha branca), você fica com o maior, calcula o centro dele e a área. O centro vira o <strong class="text-neutral-100">erro</strong> horizontal (quanto o objeto está à esquerda ou à direita do meio da imagem) e a área indica a distância: quanto maior, mais perto.</p>
 <figure class="fig mb-3">
-<svg aria-label="Do quadro ao comando: a máscara mostra duas manchas; o maior contorno é escolhido; o centro cx fica à direita do meio da imagem; o erro é cx menos 320, positivo, então o robô deve virar à direita." class="w-full h-auto" role="img" viewbox="0 0 640 280">
+<svg aria-label="Do quadro ao comando: a máscara mostra duas manchas; o maior contorno é escolhido; o centro cx fica à direita do meio da imagem; o erro é cx menos 320, positivo, entêo o robô deve virar à direita." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs><pattern height="32" id="m32-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><filter height="180%" id="m32-glow4" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><marker id="m32-ah4" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker></defs>
 <rect fill="url(#m32-grid4)" height="280" width="640"></rect>
 <rect fill="#0b0b10" height="210" rx="8" stroke="#3a3a46" stroke-width="2" width="400" x="40" y="30"></rect>
@@ -527,13 +527,13 @@ print(<span class="s">"Mostre um objeto vermelho. Ctrl+C para sair."</span>)
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2">💡 Área não é distância em metros</h3>
-<p class="text-neutral-300 text-sm">A área serve para comparar ("mais perto", "longe demais"), não para medir. Anote a área com o objeto a 30 cm e a 1 m: esses dois números viram os limites de "chegou" e "aproxime" no projeto.</p>
+<h3 class="text-lg font-semibold text-primary mb-2">💡 Área nêo é distância em metros</h3>
+<p class="text-neutral-300 text-sm">A área serve para comparar ("mais perto", "longe demais"), nêo para medir. Anote a área com o objeto a 30 cm e a 1 m: esses dois números viram os limites de "chegou" e "aproxime" no projeto.</p>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t4-p3">Centro e área são a ponte entre visão e movimento. O YOLO26 do próximo módulo entrega uma caixa em vez de um contorno, mas você vai calcular exatamente o mesmo erro e o mesmo "tamanho" a partir dela.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t4-p3">Centro e área sêo a ponte entre visêo e movimento. O YOLO26 do próximo módulo entrega uma caixa em vez de um contorno, mas você vai calcular exatamente o mesmo erro e o mesmo "tamanho" a partir dela.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Contorno</div><div class="text-xs text-neutral-400">borda da mancha</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Momentos</div><div class="text-xs text-neutral-400">dão o centro (cx, cy)</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Erro</div><div class="text-xs text-neutral-400">cx − meio da imagem</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Área mínima</div><div class="text-xs text-neutral-400">filtra ruído</div></div></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Contorno</div><div class="text-xs text-neutral-400">borda da mancha</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Momentos</div><div class="text-xs text-neutral-400">dêo o centro (cx, cy)</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Erro</div><div class="text-xs text-neutral-400">cx − meio da imagem</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Área mínima</div><div class="text-xs text-neutral-400">filtra ruído</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -542,17 +542,17 @@ print(<span class="s">"Mostre um objeto vermelho. Ctrl+C para sair."</span>)
 <section class="mb-16" data-inema-topic="modulo-3-2#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold pt-1">⏱️ Medir FPS e reduzir resolução</h2>
+<h2 class="text-2xl font-bold pt-1">⏱️ Medir FPS e reduzir resoluçêo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t5-p1">Um robô que vê a 3 quadros por segundo reage tarde: andando a meio metro por segundo, ele percorre mais de 15 cm entre uma imagem e outra. O número que importa é o <strong class="text-purple-400">FPS</strong> do laço inteiro (capturar + processar + decidir), não o da câmera. A alavanca mais forte é a <strong class="text-neutral-100">resolução</strong>: metade da largura e da altura é um quarto dos pixels, e quase todo o processamento cai junto.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t5-p1">Um robô que vê a 3 quadros por segundo reage tarde: andando a meio metro por segundo, ele percorre mais de 15 cm entre uma imagem e outra. O número que importa é o <strong class="text-purple-400">FPS</strong> do laço inteiro (capturar + processar + decidir), nêo o da câmera. A alavanca mais forte é a <strong class="text-neutral-100">resoluçêo</strong>: metade da largura e da altura é um quarto dos pixels, e quase todo o processamento cai junto.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-2-t5-p2"><strong>FPS</strong> (quadros por segundo) conta quantas voltas completas o seu laço dá em um segundo. <strong>Latência</strong> é o atraso entre algo acontecer na frente da câmera e o robô reagir. Os dois andam juntos: FPS baixo quase sempre significa reação atrasada.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-2-t5-p2"><strong>FPS</strong> (quadros por segundo) conta quantas voltas completas o seu laço dá em um segundo. <strong>Latência</strong> é o atraso entre algo acontecer na frente da câmera e o robô reagir. Os dois andam juntos: FPS baixo quase sempre significa reaçêo atrasada.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Barras com a quantidade de pixels por quadro: 1920 por 1080 tem cerca de 2,1 milhões; 1280 por 720, 0,9 milhão; 640 por 480, 0,3 milhão; 320 por 240, 0,08 milhão. Menos pixels, mais quadros por segundo." class="w-full h-auto" role="img" viewbox="0 0 640 260">
+<svg aria-label="Barras com a quantidade de pixels por quadro: 1920 por 1080 tem cerca de 2,1 milhões; 1280 por 720, 0,9 milhêo; 640 por 480, 0,3 milhêo; 320 por 240, 0,08 milhêo. Menos pixels, mais quadros por segundo." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs><pattern height="32" id="m32-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><lineargradient id="m32-bar5" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#a855f7"></stop><stop offset="1" stop-color="#38bdf8"></stop></lineargradient></defs>
 <rect fill="url(#m32-grid5)" height="260" width="640"></rect>
 <g font-family="Inter,sans-serif" font-size="15">
@@ -591,25 +591,25 @@ picam2 = Picamera2()
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Aparecem três linhas, e o FPS sobe conforme a resolução cai (o teto é a taxa da própria câmera).</span></li>
-<li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Anote os números: eles são a sua referência para comparar com o YOLO26 no 3.3.</span></li>
+<li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Aparecem três linhas, e o FPS sobe conforme a resoluçêo cai (o teto é a taxa da própria câmera).</span></li>
+<li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Anote os números: eles sêo a sua referência para comparar com o YOLO26 no 3.3.</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>FPS caindo com o tempo? Rode o <span class="font-mono text-xs">saude.py</span> do 3.1: provavelmente é calor.</span></li>
 </ul>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
 <h4 class="font-bold text-purple-400 mb-3">✓ Ganha FPS</h4>
-<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Pedir à câmera a resolução final (sem redimensionar depois).</span></li><li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Processar só a faixa da imagem que interessa (por exemplo, a metade de baixo).</span></li><li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Imprimir menos: <span class="font-mono text-xs">print</span> a cada quadro também custa.</span></li></ul>
+<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Pedir à câmera a resoluçêo final (sem redimensionar depois).</span></li><li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Processar só a faixa da imagem que interessa (por exemplo, a metade de baixo).</span></li><li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Imprimir menos: <span class="font-mono text-xs">print</span> a cada quadro também custa.</span></li></ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Perde FPS</h4>
-<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Salvar JPEG em todo quadro no cartão.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Abrir área de trabalho com janela de vídeo enquanto o robô roda.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Pi sem cooler: começa rápido e fica lento.</span></li></ul>
+<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Salvar JPEG em todo quadro no cartêo.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Abrir área de trabalho com janela de vídeo enquanto o robô roda.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Pi sem cooler: começa rápido e fica lento.</span></li></ul>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t5-p4">Sem medir, toda otimização é chute. Com o FPS na mão você decide com dados entre "cor rápida" e "IA mais lenta", e sabe quanto o robô pode andar entre duas decisões sem perder o objeto.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t5-p4">Sem medir, toda otimizaçêo é chute. Com o FPS na mêo você decide com dados entre "cor rápida" e "IA mais lenta", e sabe quanto o robô pode andar entre duas decisões sem perder o objeto.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">FPS do laço</div><div class="text-xs text-neutral-400">capturar + processar</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Latência</div><div class="text-xs text-neutral-400">atraso até reagir</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Resolução</div><div class="text-xs text-neutral-400">metade = ¼ do trabalho</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">perf_counter</div><div class="text-xs text-neutral-400">relógio para medir</div></div></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">FPS do laço</div><div class="text-xs text-neutral-400">capturar + processar</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Latência</div><div class="text-xs text-neutral-400">atraso até reagir</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Resoluçêo</div><div class="text-xs text-neutral-400">metade = ¼ do trabalho</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">perf_counter</div><div class="text-xs text-neutral-400">relógio para medir</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -622,13 +622,13 @@ picam2 = Picamera2()
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t6-p1">O Pi no robô não tem tela, e janelas de vídeo pelo SSH não funcionam. A solução é o Pi virar um pequeno <strong class="text-purple-400">servidor web</strong>: ele comprime cada quadro em JPEG e manda a sequência pela rede no formato <strong class="text-neutral-100">MJPEG</strong>, que qualquer navegador mostra como vídeo. Assim você vê, no celular ou no notebook, exatamente o que o robô vê, já com as marcações do seu código.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t6-p1">O Pi no robô nêo tem tela, e janelas de vídeo pelo SSH nêo funcionam. A soluçêo é o Pi virar um pequeno <strong class="text-purple-400">servidor web</strong>: ele comprime cada quadro em JPEG e manda a sequência pela rede no formato <strong class="text-neutral-100">MJPEG</strong>, que qualquer navegador mostra como vídeo. Assim você vê, no celular ou no notebook, exatamente o que o robô vê, já com as marcações do seu código.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-2-t6-p2"><strong>MJPEG</strong> é "JPEG em movimento": uma foto atrás da outra, numa conexão que fica aberta. É simples e tem pouco atraso, mas gasta mais rede que vídeo comprimido de verdade. A <strong>porta</strong> (aqui, 8000) é o número que diferencia os serviços dentro do mesmo computador; por isso o endereço termina em <span class="font-mono text-xs">:8000</span>.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-2-t6-p2"><strong>MJPEG</strong> é "JPEG em movimento": uma foto atrás da outra, numa conexêo que fica aberta. É simples e tem pouco atraso, mas gasta mais rede que vídeo comprimido de verdade. A <strong>porta</strong> (aqui, 8000) é o número que diferencia os serviços dentro do mesmo computador; por isso o endereço termina em <span class="font-mono text-xs">:8000</span>.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Transmissão: no Pi, uma tarefa captura e desenha marcações em cada quadro e guarda o último JPEG; o servidor web na porta 8000 envia esse JPEG em sequência; o celular ou notebook na mesma rede Wi-Fi abre o endereço e vê o vídeo." class="w-full h-auto" role="img" viewbox="0 0 640 240">
+<svg aria-label="Transmissêo: no Pi, uma tarefa captura e desenha marcações em cada quadro e guarda o último JPEG; o servidor web na porta 8000 envia esse JPEG em sequência; o celular ou notebook na mesma rede Wi-Fi abre o endereço e vê o vídeo." class="w-full h-auto" role="img" viewbox="0 0 640 240">
 <defs><pattern height="32" id="m32-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><marker id="m32-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker><filter height="180%" id="m32-glow6" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
 <rect fill="url(#m32-grid6)" height="240" width="640"></rect>
 <rect fill="#140e1f" height="140" rx="14" stroke="#6b5a86" stroke-dasharray="6 5" stroke-width="2" width="380" x="14" y="30"></rect>
@@ -644,8 +644,8 @@ picam2 = Picamera2()
 <path d="M376,130 L452,130" marker-end="url(#m32-ah6)" stroke="#38bdf8" stroke-width="2.2"></path>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> dentro do Pi (tracejado), duas tarefas rodam juntas: uma só captura e prepara o JPEG mais recente; a outra só entrega. Separar as duas impede que um navegador lento atrase a visão do robô.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-2-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> ver o vídeo do robô no navegador, com o centro do objeto vermelho marcado. Usa só a biblioteca padrão do Python, sem instalar nada.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> dentro do Pi (tracejado), duas tarefas rodam juntas: uma só captura e prepara o JPEG mais recente; a outra só entrega. Separar as duas impede que um navegador lento atrase a visêo do robô.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-2-t6-p3"><strong class="text-neutral-100">Objetivo:</strong> ver o vídeo do robô no navegador, com o centro do objeto vermelho marcado. Usa só a biblioteca padrêo do Python, sem instalar nada.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">~/robo/stream.py</span></div>
 <pre><code><span class="c"># Vídeo da câmera no navegador (MJPEG) com o centro do objeto marcado</span>
@@ -713,22 +713,22 @@ ThreadingHTTPServer((<span class="s">"0.0.0.0"</span>, 8000), Servidor).serve_fo
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>No celular (mesmo Wi-Fi), <span class="font-mono text-xs">http://robo.local:8000</span> mostra o vídeo com uma linha vertical no meio.</span></li>
 <li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Um objeto vermelho ganha contorno magenta e um ponto ciano no centro.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>O celular não abre robo.local? Use o IP do Pi (<span class="font-mono text-xs">hostname -I</span>) no lugar do nome.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>O celular nêo abre robo.local? Use o IP do Pi (<span class="font-mono text-xs">hostname -I</span>) no lugar do nome.</span></li>
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Rede local apenas</h3>
-<p class="text-neutral-300 text-sm">Esse servidor não tem senha: qualquer pessoa na mesma rede vê a câmera. Use em casa ou no laboratório, nunca exposto à internet. Em rede de escola, combine com o professor antes de ligar.</p>
+<p class="text-neutral-300 text-sm">Esse servidor nêo tem senha: qualquer pessoa na mesma rede vê a câmera. Use em casa ou no laboratório, nunca exposto à internet. Em rede de escola, combine com o professor antes de ligar.</p>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t6-p4">Ver o que o robô vê é a ferramenta de depuração mais poderosa da trilha. Quando ele girar para o lado errado no projeto 3.6, você vai olhar o vídeo e saber em segundos se o problema é a visão (marcou o objeto errado) ou o controle (marcou certo e virou errado).</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-2-t6-p4">Ver o que o robô vê é a ferramenta de depuraçêo mais poderosa da trilha. Quando ele girar para o lado errado no projeto 3.6, você vai olhar o vídeo e saber em segundos se o problema é a visêo (marcou o objeto errado) ou o controle (marcou certo e virou errado).</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2"><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">MJPEG</div><div class="text-xs text-neutral-400">JPEG em sequência</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Porta 8000</div><div class="text-xs text-neutral-400">endereço do serviço</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Thread</div><div class="text-xs text-neutral-400">capturar e servir juntos</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Overlay</div><div class="text-xs text-neutral-400">marcações no quadro</div></div></div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo</h2>
@@ -742,10 +742,10 @@ ThreadingHTTPServer((<span class="s">"0.0.0.0"</span>, 8000), Servidor).serve_fo
 <h3 class="font-semibold text-purple-400 mb-3">Para ir além</h3>
 <ul class="space-y-2 text-sm mb-8">
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://www.raspberrypi.com/documentation/computers/camera_software.html" rel="noopener" target="_blank">Software de câmera do Raspberry Pi</a> <span class="text-neutral-500">— rpicam-apps e picamera2</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://www.raspberrypi.com/documentation/accessories/camera.html" rel="noopener" target="_blank">Câmeras do Raspberry Pi</a> <span class="text-neutral-500">— modelos, cabos e instalação</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://www.raspberrypi.com/documentation/accessories/camera.html" rel="noopener" target="_blank">Câmeras do Raspberry Pi</a> <span class="text-neutral-500">— modelos, cabos e instalaçêo</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.opencv.org/4.x/df/d9d/tutorial_py_colorspaces.html" rel="noopener" target="_blank">OpenCV: espaços de cor</a> <span class="text-neutral-500">— HSV e inRange passo a passo</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.opencv.org/4.x/d3/d05/tutorial_py_table_of_contents_contours.html" rel="noopener" target="_blank">OpenCV: contornos</a> <span class="text-neutral-500">— momentos, área e caixas</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.opencv.org/4.x/" rel="noopener" target="_blank">Documentação do OpenCV</a> <span class="text-neutral-500">— referência completa</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.opencv.org/4.x/" rel="noopener" target="_blank">Documentaçêo do OpenCV</a> <span class="text-neutral-500">— referência completa</span></li>
 </ul>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6 border border-dark-600">
 <h3 class="font-semibold text-purple-400 mb-1">Próximo módulo</h3>

@@ -8,7 +8,7 @@ Este guia explica como fazer o deploy do site do curso no GitHub Pages.
 2. Git instalado localmente
 3. Repositório criado no GitHub
 
-## 🔧 Configuração Inicial
+## 🔧 Configuraçêo Inicial
 
 ### 1. Criar Repositório no GitHub
 
@@ -41,7 +41,7 @@ git push -u origin master
 
 ## ⚙️ Configurar GitHub Pages
 
-### Opção A: Via GitHub Actions (Recomendado)
+### Opçêo A: Via GitHub Actions (Recomendado)
 
 O arquivo `.github/workflows/pages.yml` já está configurado!
 
@@ -54,7 +54,7 @@ O arquivo `.github/workflows/pages.yml` já está configurado!
 
 O deploy será automático a cada push na branch `main`!
 
-### Opção B: Deploy Manual
+### Opçêo B: Deploy Manual
 
 1. Vá para **Settings** > **Pages**
 2. Em **Source**, selecione:
@@ -89,7 +89,7 @@ git push
 
 O GitHub Pages atualiza automaticamente em 1-2 minutos!
 
-## 🎨 Personalização
+## 🎨 Personalizaçêo
 
 ### Mudar o Nome do Repositório
 
@@ -122,16 +122,16 @@ Se você tem um domínio próprio:
 
 ## 🐛 Troubleshooting
 
-### Site não carrega
+### Site nêo carrega
 
 - ✅ Verifique se o repositório é **Public**
 - ✅ Confirme que GitHub Pages está ativado em Settings
 - ✅ Aguarde 5-10 minutos após o primeiro deploy
 
-### CSS/JS não carregam
+### CSS/JS nêo carregam
 
 - ✅ Verifique que o arquivo `.nojekyll` existe em `docs/`
-- ✅ Confirme que os caminhos em `index.html` são relativos
+- ✅ Confirme que os caminhos em `index.html` sêo relativos
 
 ### 404 Error
 
@@ -180,7 +180,7 @@ robot/
 
 ## 🔗 Links Úteis
 
-- [Documentação GitHub Pages](https://docs.github.com/pages)
+- [Documentaçêo GitHub Pages](https://docs.github.com/pages)
 - [GitHub Actions](https://docs.github.com/actions)
 - [Troubleshooting](https://docs.github.com/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites)
 

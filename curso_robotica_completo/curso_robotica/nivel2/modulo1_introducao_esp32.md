@@ -2,9 +2,9 @@ _# Módulo 2.1: Aprofundando no ESP32
 
 ## Bem-vindo ao Nível Intermediário!
 
-No Nível 1, você construiu um robô funcional e aprendeu os fundamentos da programação e eletrônica. Agora, no Nível 2, vamos mergulhar em conceitos mais avançados para tornar nossos robôs mais inteligentes e autônomos. Começaremos explorando todo o potencial do **ESP32**, o cérebro poderoso que já estamos usando.
+No Nível 1, você construiu um robô funcional e aprendeu os fundamentos da programaçêo e eletrônica. Agora, no Nível 2, vamos mergulhar em conceitos mais avançados para tornar nossos robôs mais inteligentes e autônomos. Começaremos explorando todo o potencial do **ESP32**, o cérebro poderoso que já estamos usando.
 
-Enquanto o Arduino UNO é fantástico para começar, o ESP32 é uma plataforma muito mais robusta, projetada para a era da **Internet das Coisas (IoT)**. Suas principais vantagens são o processamento dual-core e, mais importante, a conectividade sem fio integrada.
+Enquanto o Arduino UNO é fantástico para começar, o ESP32 é uma plataforma muito mais robusta, projetada para a era da **Internet das Coisas (IoT)**. Suas principais vantagens sêo o processamento dual-core e, mais importante, a conectividade sem fio integrada.
 
 ![Pinagem do ESP32](/home/ubuntu/curso_robotica/imagens/esp32_pinout_1.png)
 *Figura 1: Diagrama de pinagem detalhado de um ESP32 DevKit, mostrando a vasta quantidade de periféricos disponíveis.*
@@ -20,7 +20,7 @@ Enquanto o Arduino UNO é fantástico para começar, o ESP32 é uma plataforma m
 | **Memória Flash** | 32 KB | **4 MB** (ou mais) |
 | **Conectividade** | Nenhuma (requer shields) | **Wi-Fi 802.11 b/g/n e Bluetooth 4.2/BLE** |
 | **Pinos GPIO** | 14 Digitais, 6 Analógicos | **Até 34**, com múltiplas funções (ADC, DAC, Touch, etc.) |
-| **Tensão de Operação** | 5V | **3.3V** |
+| **Tensêo de Operaçêo** | 5V | **3.3V** |
 
 Essa superioridade em hardware permite que o ESP32 execute tarefas muito mais complexas, como:
 
@@ -31,7 +31,7 @@ Essa superioridade em hardware permite que o ESP32 execute tarefas muito mais co
 
 ### O Sistema Dual-Core
 
-O ESP32 possui dois núcleos de processamento que podem executar tarefas de forma independente. Isso é extremamente útil em robótica. Podemos, por exemplo, dedicar um núcleo para tarefas críticas de tempo real (como o controle dos motores e a leitura de sensores), enquanto o outro núcleo cuida da comunicação Wi-Fi e da interface do usuário. Essa divisão evita que a conexão de rede interfira na estabilidade do robô.
+O ESP32 possui dois núcleos de processamento que podem executar tarefas de forma independente. Isso é extremamente útil em robótica. Podemos, por exemplo, dedicar um núcleo para tarefas críticas de tempo real (como o controle dos motores e a leitura de sensores), enquanto o outro núcleo cuida da comunicaçêo Wi-Fi e da interface do usuário. Essa divisêo evita que a conexêo de rede interfira na estabilidade do robô.
 
 ---
 
@@ -39,30 +39,30 @@ O ESP32 possui dois núcleos de processamento que podem executar tarefas de form
 
 Além dos pinos digitais e analógicos, o ESP32 oferece uma gama de periféricos avançados:
 
--   **ADC (Conversor Analógico-Digital)**: Múltiplos pinos para ler sensores analógicos com maior precisão.
--   **DAC (Conversor Digital-Analógico)**: Dois pinos que podem gerar um sinal de tensão analógico real, útil para áudio.
+-   **ADC (Conversor Analógico-Digital)**: Múltiplos pinos para ler sensores analógicos com maior precisêo.
+-   **DAC (Conversor Digital-Analógico)**: Dois pinos que podem gerar um sinal de tensêo analógico real, útil para áudio.
 -   **Sensores de Toque**: Pinos que podem detectar o toque capacitivo, permitindo criar interfaces sem botões físicos.
--   **LEDC (PWM Avançado)**: O sistema de PWM do ESP32 é muito mais flexível que o do Arduino, permitindo configurar frequência e resolução para até 16 canais, ideal para controlar muitos servos ou LEDs com precisão.
--   **Comunicação**: Além do Serial (`UART`), o ESP32 suporta `I2C` e `SPI`, protocolos para se comunicar com centenas de sensores e outros chips usando poucos fios.
+-   **LEDC (PWM Avançado)**: O sistema de PWM do ESP32 é muito mais flexível que o do Arduino, permitindo configurar frequência e resoluçêo para até 16 canais, ideal para controlar muitos servos ou LEDs com precisêo.
+-   **Comunicaçêo**: Além do Serial (`UART`), o ESP32 suporta `I2C` e `SPI`, protocolos para se comunicar com centenas de sensores e outros chips usando poucos fios.
 
 ---
 
 ## Projeto Prático: Monitor de Status com Web Server
 
-Vamos criar um projeto que demonstra o poder do ESP32. Construiremos um servidor web que não apenas controla um LED, mas também exibe o status de um pino (como um botão) e o tempo que o ESP32 está ligado (`uptime`).
+Vamos criar um projeto que demonstra o poder do ESP32. Construiremos um servidor web que nêo apenas controla um LED, mas também exibe o status de um pino (como um botêo) e o tempo que o ESP32 está ligado (`uptime`).
 
 **Materiais Necessários:**
 - 1x ESP32 DevKit
 - 1x LED
 - 1x Resistor de 220Ω
-- 1x Botão (Push-button)
+- 1x Botêo (Push-button)
 - 1x Resistor de 10kΩ (pull-down)
 - Protoboard e Fios Jumper
 
 **Montagem do Circuito:**
 
 1.  **LED**: Conecte o anodo (+) do LED ao **GPIO 26** através do resistor de 220Ω. Conecte o catodo (-) ao `GND`.
-2.  **Botão**: Conecte um terminal do botão ao **GPIO 25**. No mesmo terminal, conecte o resistor de 10kΩ, e a outra ponta do resistor ao `GND`. Conecte o outro terminal do botão ao `3.3V` do ESP32.
+2.  **Botêo**: Conecte um terminal do botêo ao **GPIO 25**. No mesmo terminal, conecte o resistor de 10kΩ, e a outra ponta do resistor ao `GND`. Conecte o outro terminal do botêo ao `3.3V` do ESP32.
 
 **Código do Projeto:**
 
@@ -122,7 +122,7 @@ void loop() {
     client.print("<p>Uptime: ");
     client.print(millis() / 1000);
     client.println(" segundos</p>");
-    client.print("<p>Status do Botão: ");
+    client.print("<p>Status do Botêo: ");
     client.print(digitalRead(pinoBotao) == HIGH ? "Pressionado" : "Solto");
     client.println("</p>");
     client.println("<p>Controle do LED:</p>");
@@ -140,6 +140,6 @@ void loop() {
 3.  **Encontre o IP**: Abra o Monitor Serial. Ele mostrará o endereço de IP que o ESP32 recebeu do seu roteador.
 4.  **Acesse o Servidor**: Digite esse endereço de IP no navegador de qualquer dispositivo (computador, celular) conectado à mesma rede Wi-Fi.
 
-Você verá uma página que mostra há quanto tempo o ESP32 está ligado e o estado do botão. A página se atualizará automaticamente a cada 5 segundos. Os botões na página permitirão que você ligue e desligue o LED remotamente.
+Você verá uma página que mostra há quanto tempo o ESP32 está ligado e o estado do botêo. A página se atualizará automaticamente a cada 5 segundos. Os botões na página permitirêo que você ligue e desligue o LED remotamente.
 
-Este projeto demonstra como o ESP32 pode atuar como um dispositivo de IoT completo, servindo uma interface de usuário e interagindo com o hardware simultaneamente. No próximo módulo, vamos aprofundar na criação de interfaces web mais ricas e na comunicação sem fio.
+Este projeto demonstra como o ESP32 pode atuar como um dispositivo de IoT completo, servindo uma interface de usuário e interagindo com o hardware simultaneamente. No próximo módulo, vamos aprofundar na criaçêo de interfaces web mais ricas e na comunicaçêo sem fio.

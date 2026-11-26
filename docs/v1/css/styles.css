@@ -44,7 +44,7 @@ body {
     margin-top: 0.125rem; /* 2px */
 }
 
-/* Botão do tópico */
+/* Botêo do tópico */
 .topic-button {
     cursor: pointer;
     transition: all 0.2s ease;
@@ -214,7 +214,7 @@ body {
    ACCESSIBILITY
    ======================================== */
 
-/* Focus visible para navegação por teclado */
+/* Focus visible para navegaçêo por teclado */
 *:focus-visible {
     outline: 2px solid var(--cor-robo-primary);
     outline-offset: 2px;

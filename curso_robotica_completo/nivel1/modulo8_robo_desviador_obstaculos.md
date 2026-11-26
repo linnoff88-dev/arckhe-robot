@@ -4,30 +4,30 @@
 
 Neste módulo culminante, você construirá um **robô desviador de obstáculos** - um robô móvel autônomo capaz de navegar em ambientes desconhecidos, detectando e evitando obstáculos em tempo real. Este é um dos projetos mais empolgantes da robótica, pois o robô precisa "pensar" e tomar decisões sozinho!
 
-Robôs desviadores de obstáculos são usados em:
+Robôs desviadores de obstáculos sêo usados em:
 
 - **Aspiradores Robóticos**: Como o Roomba, que limpa casas autonomamente
-- **Robôs de Exploração**: Rovers em Marte, robôs de resgate em áreas perigosas
+- **Robôs de Exploraçêo**: Rovers em Marte, robôs de resgate em áreas perigosas
 - **Veículos Autônomos**: Carros que evitam colisões
-- **Drones**: Para navegação em ambientes fechados
+- **Drones**: Para navegaçêo em ambientes fechados
 
 ---
 
 ## O Que Você Vai Aprender
 
-1. **Sensor Ultrassônico HC-SR04**: Medição precisa de distâncias
-2. **Algoritmos de Navegação**: Como fazer o robô decidir para onde ir
-3. **Servo Pan-Tilt**: Varredura do ambiente para melhor percepção
-4. **Máquinas de Estado**: Organização de comportamentos complexos
-5. **Navegação Autônoma em Labirintos**: Desafio final!
+1. **Sensor Ultrassônico HC-SR04**: Mediçêo precisa de distâncias
+2. **Algoritmos de Navegaçêo**: Como fazer o robô decidir para onde ir
+3. **Servo Pan-Tilt**: Varredura do ambiente para melhor percepçêo
+4. **Máquinas de Estado**: Organizaçêo de comportamentos complexos
+5. **Navegaçêo Autônoma em Labirintos**: Desafio final!
 
 ---
 
 ## Módulo 8.1: O Sensor Ultrassônico HC-SR04
 
-### Revisão e Aprofundamento
+### Revisêo e Aprofundamento
 
-Você já foi apresentado ao HC-SR04 no Módulo 3. Agora vamos dominar completamente este sensor e usá-lo para navegação real.
+Você já foi apresentado ao HC-SR04 no Módulo 3. Agora vamos dominar completamente este sensor e usá-lo para navegaçêo real.
 
 ### Especificações Técnicas
 
@@ -38,7 +38,7 @@ Você já foi apresentado ao HC-SR04 no Módulo 3. Agora vamos dominar completam
 </tr></thead>
 <tbody>
 <tr>
-<td class="border border-gray-300 px-4 py-2"><strong>Tensão de Operação</strong></td>
+<td class="border border-gray-300 px-4 py-2"><strong>Tensêo de Operaçêo</strong></td>
 <td class="border border-gray-300 px-4 py-2">5V</td>
 </tr>
 <tr>
@@ -50,11 +50,11 @@ Você já foi apresentado ao HC-SR04 no Módulo 3. Agora vamos dominar completam
 <td class="border border-gray-300 px-4 py-2">2 cm a 400 cm</td>
 </tr>
 <tr>
-<td class="border border-gray-300 px-4 py-2"><strong>Precisão</strong></td>
+<td class="border border-gray-300 px-4 py-2"><strong>Precisêo</strong></td>
 <td class="border border-gray-300 px-4 py-2">±3 mm</td>
 </tr>
 <tr>
-<td class="border border-gray-300 px-4 py-2"><strong>Ângulo de Medição</strong></td>
+<td class="border border-gray-300 px-4 py-2"><strong>Ângulo de Mediçêo</strong></td>
 <td class="border border-gray-300 px-4 py-2">15° (cone)</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@ Você já foi apresentado ao HC-SR04 no Módulo 3. Agora vamos dominar completam
 
 ### Código de Leitura Otimizado
 
-Vamos criar uma função robusta para ler distâncias:
+Vamos criar uma funçêo robusta para ler distâncias:
 
 ```cpp
 const int TRIG_PIN = 26;
@@ -161,11 +161,11 @@ float lerDistanciaFiltrada() {
 
 ---
 
-## Módulo 8.2: Algoritmo de Navegação Básico
+## Módulo 8.2: Algoritmo de Navegaçêo Básico
 
 ### Máquina de Estados Finitos
 
-Vamos organizar o comportamento do robô usando uma **Máquina de Estados Finitos (FSM - Finite State Machine)**. Este é um padrão de design fundamental em robótica.
+Vamos organizar o comportamento do robô usando uma **Máquina de Estados Finitos (FSM - Finite State Machine)**. Este é um padrêo de design fundamental em robótica.
 
 **Estados do Robô:**
 
@@ -178,12 +178,12 @@ Vamos organizar o comportamento do robô usando uma **Máquina de Estados Finito
 ┌─────────────┐
 │    PARAR    │
 └──────┬──────┘
-       │ Avalia situação
+       │ Avalia situaçêo
        ↓
 ┌─────────────┐
 │   DECIDIR   │ ← Verifica direita/esquerda
 └──────┬──────┘
-       │ Escolhe direção
+       │ Escolhe direçêo
        ↓
 ┌─────────────┐
 │    GIRAR    │
@@ -202,20 +202,20 @@ Use os mesmos componentes do Módulo 7 (seguidor de linha), mas:
 
 **Adicione (Opcional):**
 - 1x Servo Motor SG90 (para pan-tilt do sensor)
-- 1x Suporte para servo (pode ser feito com papelão)
+- 1x Suporte para servo (pode ser feito com papelêo)
 
 ---
 
 ## Módulo 8.3: Montagem do Robô
 
-### Configuração 1: Sensor Fixo (Simples)
+### Configuraçêo 1: Sensor Fixo (Simples)
 
 O sensor ultrassônico fica fixo apontando para frente.
 
 **Posicionamento:**
-- Altura: 5-10 cm do chão
+- Altura: 5-10 cm do chêo
 - Ângulo: Ligeiramente inclinado para baixo (10-15°)
-- Posição: Centro da frente do chassi
+- Posiçêo: Centro da frente do chassi
 
 **Conexões:**
 - HC-SR04 VCC → ESP32 5V
@@ -223,7 +223,7 @@ O sensor ultrassônico fica fixo apontando para frente.
 - HC-SR04 TRIG → GPIO 26
 - HC-SR04 ECHO → GPIO 25
 
-### Configuração 2: Sensor com Pan-Tilt (Avançado)
+### Configuraçêo 2: Sensor com Pan-Tilt (Avançado)
 
 O sensor pode girar para "olhar" para os lados.
 
@@ -240,7 +240,7 @@ O sensor pode girar para "olhar" para os lados.
 
 ---
 
-## Módulo 8.4: Código - Versão Básica (Sensor Fixo)
+## Módulo 8.4: Código - Versêo Básica (Sensor Fixo)
 
 ```cpp
 // ===== Pinos dos Motores =====
@@ -262,7 +262,7 @@ const int PWM_RESOLUTION = 8;
 const int PWM_CHANNEL_ESQ = 0;
 const int PWM_CHANNEL_DIR = 1;
 
-// ===== Parâmetros de Navegação =====
+// ===== Parâmetros de Navegaçêo =====
 const int DISTANCIA_SEGURA = 30;        // cm - distância mínima antes de desviar
 const int VELOCIDADE_NORMAL = 180;      // Velocidade de cruzeiro
 const int VELOCIDADE_LENTA = 120;       // Velocidade ao se aproximar de obstáculos
@@ -334,7 +334,7 @@ void loop() {
       parar();
       delay(300);
 
-      // Decide para qual lado girar (aleatório nesta versão simples)
+      // Decide para qual lado girar (aleatório nesta versêo simples)
       if (random(0, 2) == 0) {
         estadoAtual = GIRAR_DIREITA;
       } else {
@@ -367,7 +367,7 @@ void loop() {
   delay(50); // Pequeno delay para estabilidade
 }
 
-// ===== FUNÇÃO DE LEITURA DO SENSOR =====
+// ===== FUNÇêO DE LEITURA DO SENSOR =====
 float lerDistancia() {
   digitalWrite(TRIG_PIN, LOW);
   delayMicroseconds(2);
@@ -378,7 +378,7 @@ float lerDistancia() {
   long duracao = pulseIn(ECHO_PIN, HIGH, 30000);
 
   if (duracao == 0) {
-    return 400; // Retorna valor alto se não detectar nada
+    return 400; // Retorna valor alto se nêo detectar nada
   }
 
   float distancia = (duracao * 0.0343) / 2.0;
@@ -439,7 +439,7 @@ void parar() {
 
 ---
 
-## Módulo 8.5: Código - Versão Avançada (com Pan-Tilt)
+## Módulo 8.5: Código - Versêo Avançada (com Pan-Tilt)
 
 Agora vamos fazer o robô "olhar" para os lados antes de decidir para onde girar!
 
@@ -474,7 +474,7 @@ const int PWM_RESOLUTION = 8;
 const int PWM_CHANNEL_ESQ = 0;
 const int PWM_CHANNEL_DIR = 1;
 
-// ===== Parâmetros de Navegação =====
+// ===== Parâmetros de Navegaçêo =====
 const int DISTANCIA_SEGURA = 35;
 const int VELOCIDADE_NORMAL = 180;
 const int TEMPO_GIRO_90_GRAUS = 500;
@@ -566,20 +566,20 @@ void loop() {
       servoSensor.write(ANGULO_CENTRO);
       delay(300);
 
-      // DECISÃO INTELIGENTE
+      // DECISêO INTELIGENTE
       if (distanciaDireita < 15 && distanciaEsquerda < 15) {
         // Ambos os lados bloqueados - dar ré
-        Serial.println("  → Decisão: DAR RÉ");
+        Serial.println("  → Decisêo: DAR RÉ");
         estadoAtual = RE;
       }
       else if (distanciaDireita > distanciaEsquerda) {
         // Direita está mais livre
-        Serial.println("  → Decisão: GIRAR DIREITA");
+        Serial.println("  → Decisêo: GIRAR DIREITA");
         estadoAtual = GIRAR_DIREITA;
       }
       else {
         // Esquerda está mais livre
-        Serial.println("  → Decisão: GIRAR ESQUERDA");
+        Serial.println("  → Decisêo: GIRAR ESQUERDA");
         estadoAtual = GIRAR_ESQUERDA;
       }
       break;
@@ -616,7 +616,7 @@ void loop() {
   delay(50);
 }
 
-// ===== FUNÇÃO DE LEITURA =====
+// ===== FUNÇêO DE LEITURA =====
 float lerDistancia() {
   digitalWrite(TRIG_PIN, LOW);
   delayMicroseconds(2);
@@ -687,9 +687,9 @@ void parar() {
 
 ---
 
-## Módulo 8.6: Calibração e Otimizações
+## Módulo 8.6: Calibraçêo e Otimizações
 
-### Calibração do Tempo de Giro
+### Calibraçêo do Tempo de Giro
 
 Para que o robô gire exatamente 90°:
 
@@ -715,7 +715,7 @@ void loop() {
 }
 ```
 
-2. Use uma fita no chão como referência
+2. Use uma fita no chêo como referência
 3. Ajuste o valor do `delay()` até o giro ser preciso
 
 ### Ajuste de Distância Segura
@@ -728,7 +728,7 @@ Se o robô estiver:
 **Parando longe demais:**
 - Diminua `DISTANCIA_SEGURA` (ex: de 30 para 20 cm)
 
-### Otimização: Evitando Loops Infinitos
+### Otimizaçêo: Evitando Loops Infinitos
 
 Adicione um contador para detectar quando o robô está preso:
 
@@ -760,13 +760,13 @@ if (estadoAtual == AVANCAR && distanciaFrente > DISTANCIA_SEGURA) {
 
 ---
 
-## Módulo 8.7: Desafio Final - Navegação em Labirinto
+## Módulo 8.7: Desafio Final - Navegaçêo em Labirinto
 
 ### Algoritmo de Seguir Parede (Wall Following)
 
 Este é um algoritmo clássico que sempre mantém uma parede à direita (ou esquerda) do robô:
 
-**Regra de Ouro:** "Sempre mantém a mão direita na parede"
+**Regra de Ouro:** "Sempre mantém a mêo direita na parede"
 
 ```cpp
 void navegarLabirinto() {
@@ -817,7 +817,7 @@ void navegarLabirinto() {
 ### Construindo um Labirinto de Teste
 
 **Materiais:**
-- Caixas de papelão
+- Caixas de papelêo
 - Livros
 - Garrafas PET
 - Blocos de madeira
@@ -826,7 +826,7 @@ void navegarLabirinto() {
 - Corredores de pelo menos 30cm de largura
 - Paredes de pelo menos 15cm de altura
 - Evite superfícies muito reflexivas (espelhos, metal brilhante)
-- Use paredes opacas para melhor detecção
+- Use paredes opacas para melhor detecçêo
 
 **Exemplo de Labirinto Simples:**
 
@@ -849,15 +849,15 @@ void navegarLabirinto() {
 
 ## Módulo 8.8: Funcionalidades Avançadas
 
-### 1. Modo de Operação Selecionável
+### 1. Modo de Operaçêo Selecionável
 
-Adicione um botão para alternar entre modos:
+Adicione um botêo para alternar entre modos:
 
 ```cpp
 const int BOTAO_PIN = 14;
 
 enum Modo {
-  EXPLORADOR,      // Navegação livre
+  EXPLORADOR,      // Navegaçêo livre
   SEGUIR_PAREDE,   // Algoritmo de parede
   RETORNAR_BASE    // Volta para o ponto inicial
 };
@@ -870,7 +870,7 @@ void setup() {
 }
 
 void loop() {
-  // Verifica se o botão foi pressionado
+  // Verifica se o botêo foi pressionado
   if (digitalRead(BOTAO_PIN) == LOW) {
     modoAtual = (Modo)((modoAtual + 1) % 3);
     Serial.print("Modo alterado para: ");
@@ -946,7 +946,7 @@ void enviarTelemetria() {
 }
 ```
 
-### 4. Detecção de Bordas (para mesas)
+### 4. Detecçêo de Bordas (para mesas)
 
 Adicione sensores IR apontando para baixo para detectar quedas:
 
@@ -970,16 +970,16 @@ void verificarBordas() {
 
 ---
 
-## Módulo 8.9: Troubleshooting (Resolução de Problemas)
+## Módulo 8.9: Troubleshooting (Resoluçêo de Problemas)
 
-### Problema 1: Sensor não detecta obstáculos próximos
+### Problema 1: Sensor nêo detecta obstáculos próximos
 
 **Causas possíveis:**
 - Objeto muito pequeno ou fino
 - Superfície absorve ultrassom (tecido, espuma)
 - Ângulo de incidência muito oblíquo
 
-**Solução:**
+**Soluçêo:**
 - Use múltiplos sensores
 - Adicione sensores IR para objetos próximos
 - Teste com diferentes materiais
@@ -990,7 +990,7 @@ void verificarBordas() {
 - Leituras do sensor muito ruidosas
 - Reações muito bruscas
 
-**Solução:**
+**Soluçêo:**
 - Implemente filtro de média móvel
 - Adicione "zona morta" (hysteresis)
 - Reduza velocidades
@@ -1002,7 +1002,7 @@ void verificarBordas() {
 - Curto-circuito
 - Baterias fracas
 
-**Solução:**
+**Soluçêo:**
 - Use baterias de maior capacidade (2500mAh+)
 - Adicione um display de nível de bateria
 - Implemente modo de economia de energia
@@ -1011,7 +1011,7 @@ void verificarBordas() {
 float lerTensaoBateria() {
   // ESP32 ADC no pino 36 (VP)
   int leitura = analogRead(36);
-  float tensao = (leitura / 4095.0) * 3.3 * 2; // Divisor de tensão 1:1
+  float tensao = (leitura / 4095.0) * 3.3 * 2; // Divisor de tensêo 1:1
   return tensao;
 }
 
@@ -1026,19 +1026,19 @@ void verificarBateria() {
 
 ---
 
-## Conclusão do Nível 1
+## Conclusêo do Nível 1
 
 **PARABÉNS!** Você completou o Nível 1 do curso de Robótica!
 
 ### O Que Você Conquistou:
 
 ✓ Domínio de eletrônica básica (lei de Ohm, componentes)
-✓ Programação em C/C++ para microcontroladores
+✓ Programaçêo em C/C++ para microcontroladores
 ✓ Uso de sensores (ultrassônico, IR, temperatura)
 ✓ Controle de atuadores (LEDs, motores DC, servos)
-✓ Comunicação serial (UART, I2C, SPI)
-✓ Construção de dois robôs autônomos completos
-✓ Algoritmos de navegação e controle
+✓ Comunicaçêo serial (UART, I2C, SPI)
+✓ Construçêo de dois robôs autônomos completos
+✓ Algoritmos de navegaçêo e controle
 
 ### Projetos Construídos:
 
@@ -1053,9 +1053,9 @@ void verificarBateria() {
 
 No Nível 2, você aprenderá:
 
-- Visão computacional com câmeras
+- Visêo computacional com câmeras
 - Sensores IMU e odometria
-- SLAM (Localização e Mapeamento Simultâneos)
+- SLAM (Localizaçêo e Mapeamento Simultâneos)
 - ROS (Robot Operating System)
 - Inteligência artificial para robôs
 - Robôs com braços manipuladores
@@ -1064,7 +1064,7 @@ No Nível 2, você aprenderá:
 
 1. **Combine os dois robôs**: Crie um robô que segue linha MAS desvia se houver obstáculo na frente
 
-2. **Competição**: Faça uma corrida de robôs seguidores de linha com amigos
+2. **Competiçêo**: Faça uma corrida de robôs seguidores de linha com amigos
 
 3. **Labirinto Complexo**: Construa um labirinto com múltiplos caminhos e faça o robô encontrar a saída
 

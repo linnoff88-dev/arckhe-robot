@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
 <title>Módulo 3.4 · IA dentro do microcontrolador | Robótica do Zero ao Expert</title>
-<meta content="TinyML no ESP32-S3: por que rodar IA no microcontrolador, quantização int8, Edge Impulse do dado ao sketch Arduino, TensorFlow Lite Micro (LiteRT) com esp-tflite-micro, gesto com IMU, palavra-chave e pessoa na câmera." name="description"/>
+<meta content="TinyML no ESP32-S3: por que rodar IA no microcontrolador, quantizaçêo int8, Edge Impulse do dado ao sketch Arduino, TensorFlow Lite Micro (LiteRT) com esp-tflite-micro, gesto com IMU, palavra-chave e pessoa na câmera." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha3/modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha3/modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T3 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a class="nav-trail text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a aria-current="page" class="nav-trail text-purple-400 bg-purple-500/10" href="index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a aria-current="page" class="nav-trail text-purple-400 bg-purple-500/10" href="index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a class="nav-trail text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -184,7 +184,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </nav>
 <main data-inema-module="3-4" data-inema-track="3" id="conteudo">
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-purple-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
 <a class="hover:text-purple-400" href="index.html">Trilha 3</a><span aria-hidden="true">/</span>
@@ -205,7 +205,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 3.4" class="inema-ring" data-inema-meter="modulo:3-4"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:3-4"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:3-4"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -241,7 +241,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-sm text-neutral-300" data-inema-block="m3-4-t1-p2"><strong>Modelo</strong> é o arquivo com o "conhecimento" aprendido no treino: uma rede de números chamados <strong>pesos</strong>. <strong>Treinar</strong> é ajustar esses pesos com muitos exemplos, e isso acontece no PC ou na nuvem. <strong>Inferência</strong> é usar o modelo pronto para responder sobre um dado novo, e é só isso que o microcontrolador faz.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Três lugares para rodar IA: nuvem com atraso de centenas de milissegundos e dependência de internet; Raspberry Pi 5 com dezenas a centenas de milissegundos e alguns watts; ESP32-S3 com poucos milissegundos, fração de watt e modelo pequeno." class="w-full h-auto" role="img" viewbox="0 0 640 300">
+<svg aria-label="Três lugares para rodar IA: nuvem com atraso de centenas de milissegundos e dependência de internet; Raspberry Pi 5 com dezenas a centenas de milissegundos e alguns watts; ESP32-S3 com poucos milissegundos, fraçêo de watt e modelo pequeno." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs>
 <filter height="180%" id="m34-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <pattern height="32" id="m34-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle></pattern>
@@ -253,7 +253,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <rect fill="#1a1230" height="150" rx="14" stroke="#c084fc" stroke-width="2" width="180" x="230" y="40"></rect>
 <text fill="#c084fc" font-size="20" font-weight="600" x="320" y="76">PI 5</text><text fill="#e9d5ff" font-size="15" x="320" y="106">YOLO26, OpenCV</text><text fill="#e9d5ff" font-size="15" x="320" y="130">alguns watts</text><text fill="#e9d5ff" font-size="15" x="320" y="154">dezenas de ms</text>
 <g filter="url(#m34-glow1)"><rect fill="#221640" height="150" rx="14" stroke="#a855f7" stroke-width="2.5" width="180" x="440" y="40"></rect></g>
-<text fill="#c084fc" font-size="20" font-weight="600" x="530" y="76">ESP32-S3</text><text fill="#e9d5ff" font-size="15" x="530" y="106">modelo de KB</text><text fill="#e9d5ff" font-size="15" x="530" y="130">fração de watt</text><text fill="#e9d5ff" font-size="15" x="530" y="154">poucos ms</text>
+<text fill="#c084fc" font-size="20" font-weight="600" x="530" y="76">ESP32-S3</text><text fill="#e9d5ff" font-size="15" x="530" y="106">modelo de KB</text><text fill="#e9d5ff" font-size="15" x="530" y="130">fraçêo de watt</text><text fill="#e9d5ff" font-size="15" x="530" y="154">poucos ms</text>
 <path d="M40,232 L600,232" opacity="0.6" stroke="#a8a8b3" stroke-width="1.8"></path>
 <text fill="#7dd3fc" font-size="15" x="110" y="262">longe do sensor</text>
 <text fill="#c084fc" font-size="15" x="530" y="262">junto do sensor</text>
@@ -261,14 +261,14 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> da esquerda para a direita o modelo fica menor e mais perto do sensor. A caixa em destaque é o assunto deste módulo. Os tempos são ordens de grandeza, não medidas da sua placa: meça sempre no seu caso.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> da esquerda para a direita o modelo fica menor e mais perto do sensor. A caixa em destaque é o assunto deste módulo. Os tempos sêo ordens de grandeza, nêo medidas da sua placa: meça sempre no seu caso.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-5">
 <h4 class="font-bold text-purple-400 mb-3">✓ Bom para TinyML</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Classificar movimento pela IMU (gesto, queda, vibração de motor).</span></li>
+<li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Classificar movimento pela IMU (gesto, queda, vibraçêo de motor).</span></li>
 <li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Uma ou poucas palavras de comando de voz.</span></li>
-<li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>"Tem pessoa ou não" em imagem pequena, em tons de cinza.</span></li>
+<li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>"Tem pessoa ou nêo" em imagem pequena, em tons de cinza.</span></li>
 <li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Robô a bateria que precisa reagir rápido e sem Wi-Fi.</span></li>
 </ul>
 </div>
@@ -278,7 +278,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Detectar dezenas de classes com caixas, como o YOLO26.</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Entender frases livres ou conversar (isso é a Trilha 5).</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Treinar o modelo: o treino nunca roda no microcontrolador.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Imagem colorida em alta resolução, quadro a quadro.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Imagem colorida em alta resoluçêo, quadro a quadro.</span></li>
 </ul>
 </div>
 </div>
@@ -303,9 +303,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t2-p1"><strong class="text-purple-400">TinyML</strong> é o nome dado a aprendizado de máquina que roda em microcontroladores. O ESP32-S3 tem cerca de 512 KB de RAM interna e alguns megabytes de flash; muitas placas somam uma PSRAM externa de 2 a 8 MB. Um modelo treinado no PC guarda cada peso como <strong class="text-neutral-100">float32</strong> (4 bytes). A <strong class="text-neutral-100">quantização</strong> converte cada peso para <strong class="text-neutral-100">int8</strong> (1 byte, de −128 a 127): o modelo fica 4 vezes menor e as contas com inteiros ficam bem mais rápidas, com perda pequena de acerto quando é bem feita.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t2-p1"><strong class="text-purple-400">TinyML</strong> é o nome dado a aprendizado de máquina que roda em microcontroladores. O ESP32-S3 tem cerca de 512 KB de RAM interna e alguns megabytes de flash; muitas placas somam uma PSRAM externa de 2 a 8 MB. Um modelo treinado no PC guarda cada peso como <strong class="text-neutral-100">float32</strong> (4 bytes). A <strong class="text-neutral-100">quantizaçêo</strong> converte cada peso para <strong class="text-neutral-100">int8</strong> (1 byte, de −128 a 127): o modelo fica 4 vezes menor e as contas com inteiros ficam bem mais rápidas, com perda pequena de acerto quando é bem feita.</p>
 <figure class="fig mb-3">
-<svg aria-label="Quantização: um peso float32 de 4 bytes, por exemplo 0,4172, vira um inteiro int8 de 1 byte, 53, usando uma escala e um ponto zero; o modelo fica quatro vezes menor." class="w-full h-auto" role="img" viewbox="0 0 640 280">
+<svg aria-label="Quantizaçêo: um peso float32 de 4 bytes, por exemplo 0,4172, vira um inteiro int8 de 1 byte, 53, usando uma escala e um ponto zero; o modelo fica quatro vezes menor." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs>
 <pattern height="32" id="m34-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle></pattern>
 <marker id="m34-ah2" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"></path></marker>
@@ -326,7 +326,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> cada peso deixa de ocupar quatro caixinhas (bytes) e passa a ocupar uma. A escala e o ponto zero ficam guardados no modelo para converter de volta quando precisar. Os números do exemplo são ilustrativos.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> cada peso deixa de ocupar quatro caixinhas (bytes) e passa a ocupar uma. A escala e o ponto zero ficam guardados no modelo para converter de volta quando precisar. Os números do exemplo sêo ilustrativos.</p>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 Novo aqui?</p>
 <p class="text-sm text-neutral-300" data-inema-block="m3-4-t2-p2"><strong>Flash</strong> é a memória que guarda o programa e o modelo mesmo sem energia. <strong>RAM</strong> é a memória de trabalho, apagada ao desligar; é nela que ficam as contas intermediárias da inferência (a "arena"). <strong>PSRAM</strong> é uma RAM extra, mais lenta, soldada ao lado do chip em algumas placas, como a XIAO ESP32-S3 Sense.</p>
@@ -337,17 +337,17 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <tbody class="divide-y divide-dark-600 text-neutral-300">
 <tr><td class="p-3">Gesto com IMU</td><td class="p-3">poucos a dezenas de KB</td><td class="p-3">Sim, com folga</td></tr>
 <tr><td class="p-3">Palavra-chave de voz</td><td class="p-3">dezenas de KB</td><td class="p-3">Sim</td></tr>
-<tr><td class="p-3">Pessoa sim/não, 96×96 cinza</td><td class="p-3">algumas centenas de KB</td><td class="p-3">Sim, melhor com PSRAM</td></tr>
-<tr><td class="p-3">YOLO26n, 640 px</td><td class="p-3">alguns MB</td><td class="p-3">Não: use o Pi 5</td></tr>
+<tr><td class="p-3">Pessoa sim/nêo, 96×96 cinza</td><td class="p-3">algumas centenas de KB</td><td class="p-3">Sim, melhor com PSRAM</td></tr>
+<tr><td class="p-3">YOLO26n, 640 px</td><td class="p-3">alguns MB</td><td class="p-3">Nêo: use o Pi 5</td></tr>
 </tbody>
 </table>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t2-p3">Quando um projeto de TinyML falha, quase sempre é por memória: o modelo não cabe na flash ou a arena não cabe na RAM. Entender que int8 é o formato padrão e conhecer a ordem de grandeza de cada tarefa deixa você escolher a placa e o modelo antes de gastar uma tarde compilando.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t2-p3">Quando um projeto de TinyML falha, quase sempre é por memória: o modelo nêo cabe na flash ou a arena nêo cabe na RAM. Entender que int8 é o formato padrêo e conhecer a ordem de grandeza de cada tarefa deixa você escolher a placa e o modelo antes de gastar uma tarde compilando.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">TinyML</div><div class="text-xs text-neutral-400">IA em microcontrolador</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Quantização</div><div class="text-xs text-neutral-400">float32 → int8</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Quantizaçêo</div><div class="text-xs text-neutral-400">float32 → int8</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Arena</div><div class="text-xs text-neutral-400">RAM das contas</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">PSRAM</div><div class="text-xs text-neutral-400">RAM extra da placa</div></div>
 </div>
@@ -363,7 +363,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t3-p1">O <strong class="text-purple-400">Edge Impulse</strong> é uma plataforma web com plano gratuito para projetos pessoais. Você manda os dados do sensor, rotula, escolhe os blocos de processamento e de rede neural com cliques, treina na nuvem e baixa o resultado como uma <strong class="text-neutral-100">biblioteca Arduino em .zip</strong>, já quantizada. Você não escreve a rede; escreve só o sketch que lê o sensor e chama o classificador.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t3-p1">O <strong class="text-purple-400">Edge Impulse</strong> é uma plataforma web com plano gratuito para projetos pessoais. Você manda os dados do sensor, rotula, escolhe os blocos de processamento e de rede neural com cliques, treina na nuvem e baixa o resultado como uma <strong class="text-neutral-100">biblioteca Arduino em .zip</strong>, já quantizada. Você nêo escreve a rede; escreve só o sketch que lê o sensor e chama o classificador.</p>
 <figure class="fig mb-3">
 <svg aria-label="Fluxo do Edge Impulse em cinco etapas: coletar dados do sensor, rotular, desenhar o impulso com janela, processamento e classificador, treinar e testar, e exportar como biblioteca Arduino que roda no ESP32-S3." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs>
@@ -384,26 +384,26 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="15" text-anchor="middle" x="320" y="232">errou no teste? volte e colete mais exemplos da classe confundida</text>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> as cinco caixas são as abas do projeto no Edge Impulse, na ordem em que você passa por elas. A volta ciano é o que acontece na prática: o primeiro modelo quase sempre confunde duas classes, e a solução é coletar mais dados, não mexer na rede.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> as cinco caixas sêo as abas do projeto no Edge Impulse, na ordem em que você passa por elas. A volta ciano é o que acontece na prática: o primeiro modelo quase sempre confunde duas classes, e a soluçêo é coletar mais dados, nêo mexer na rede.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-4">Passo a passo</h3>
 <div class="space-y-4 mb-6">
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Crie o projeto e instale a ferramenta</h4><p class="text-neutral-300 text-sm">Crie uma conta em edgeimpulse.com e um projeto novo. No PC, instale o Node.js e depois a CLI oficial com <span class="font-mono text-xs">npm install -g edge-impulse-cli</span> (confira a instrução atual na documentação).</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Crie o projeto e instale a ferramenta</h4><p class="text-neutral-300 text-sm">Crie uma conta em edgeimpulse.com e um projeto novo. No PC, instale o Node.js e depois a CLI oficial com <span class="font-mono text-xs">npm install -g edge-impulse-cli</span> (confira a instruçêo atual na documentaçêo).</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Mande os dados pela serial</h4><p class="text-neutral-300 text-sm">Grave no ESP32-S3 um sketch que imprime as leituras separadas por vírgula (o do tópico 5). Rode <span class="font-mono text-xs">edge-impulse-data-forwarder</span>, faça login e dê nome aos eixos. A placa aparece na aba de coleta.</p></div></div>
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Desenhe o impulso e treine</h4><p class="text-neutral-300 text-sm">Escolha o tamanho da janela, um bloco de processamento (para IMU, "Spectral Analysis") e um classificador. Treine, olhe a matriz de confusão e rode o teste com os dados separados para isso.</p></div></div>
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Exporte e instale a biblioteca</h4><p class="text-neutral-300 text-sm">Em "Deployment", escolha "Arduino library" com otimização int8 e baixe o .zip. Na Arduino IDE 2.x: Sketch → Incluir biblioteca → Adicionar biblioteca .ZIP. O header gerado tem o nome do seu projeto: <span class="font-mono text-xs">&lt;seu_projeto&gt;_inferencing.h</span>.</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Desenhe o impulso e treine</h4><p class="text-neutral-300 text-sm">Escolha o tamanho da janela, um bloco de processamento (para IMU, "Spectral Analysis") e um classificador. Treine, olhe a matriz de confusêo e rode o teste com os dados separados para isso.</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Exporte e instale a biblioteca</h4><p class="text-neutral-300 text-sm">Em "Deployment", escolha "Arduino library" com otimizaçêo int8 e baixe o .zip. Na Arduino IDE 2.x: Sketch → Incluir biblioteca → Adicionar biblioteca .ZIP. O header gerado tem o nome do seu projeto: <span class="font-mono text-xs">&lt;seu_projeto&gt;_inferencing.h</span>.</p></div></div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2">💡 Primeira compilação demora</h3>
-<p class="text-neutral-300 text-sm">A biblioteca do Edge Impulse traz o motor de inferência inteiro em código-fonte, então a primeira compilação no ESP32 leva vários minutos. É normal. As seguintes aproveitam o cache da IDE e ficam bem mais rápidas.</p>
+<h3 class="text-lg font-semibold text-primary mb-2">💡 Primeira compilaçêo demora</h3>
+<p class="text-neutral-300 text-sm">A biblioteca do Edge Impulse traz o motor de inferência inteiro em código-fonte, entêo a primeira compilaçêo no ESP32 leva vários minutos. É normal. As seguintes aproveitam o cache da IDE e ficam bem mais rápidas.</p>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t3-p2">É o caminho mais curto entre "tenho um sensor" e "tenho um classificador rodando na placa". Para sala de aula, os alunos coletam os próprios dados e veem na hora o efeito de dado ruim ou de classe desbalanceada, que é a lição mais importante de qualquer projeto de IA.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t3-p2">É o caminho mais curto entre "tenho um sensor" e "tenho um classificador rodando na placa". Para sala de aula, os alunos coletam os próprios dados e veem na hora o efeito de dado ruim ou de classe desbalanceada, que é a liçêo mais importante de qualquer projeto de IA.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Impulso</div><div class="text-xs text-neutral-400">janela + blocos</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Rótulo</div><div class="text-xs text-neutral-400">a resposta certa</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Data forwarder</div><div class="text-xs text-neutral-400">serial → Edge Impulse</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Matriz de confusão</div><div class="text-xs text-neutral-400">quem é trocado por quem</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Matriz de confusêo</div><div class="text-xs text-neutral-400">quem é trocado por quem</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
@@ -441,11 +441,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> à esquerda está o que você prepara uma vez (o modelo e a lista de camadas). No centro, o interpretador faz as contas numa área fixa da RAM. À direita, o ciclo de cada inferência: escrever a entrada, chamar <span class="font-mono">Invoke()</span>, ler a saída. O tracejado embaixo indica a aceleração do ESP-NN, que entra sozinha no S3.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> à esquerda está o que você prepara uma vez (o modelo e a lista de camadas). No centro, o interpretador faz as contas numa área fixa da RAM. À direita, o ciclo de cada inferência: escrever a entrada, chamar <span class="font-mono">Invoke()</span>, ler a saída. O tracejado embaixo indica a aceleraçêo do ESP-NN, que entra sozinha no S3.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-4">Os cinco passos de todo programa com TFLM</h3>
 <div class="space-y-3 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-9 h-9 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div><p class="text-neutral-300 text-sm pt-1.5"><span class="font-mono text-xs text-purple-400">tflite::GetModel(g_model)</span> carrega o modelo que foi convertido em vetor C (com <span class="font-mono text-xs">xxd -i</span>).</p></div>
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-9 h-9 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div><p class="text-neutral-300 text-sm pt-1.5"><span class="font-mono text-xs text-purple-400">MicroMutableOpResolver</span> registra só as camadas usadas (convolução, totalmente conectada, softmax), economizando flash.</p></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-9 h-9 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div><p class="text-neutral-300 text-sm pt-1.5"><span class="font-mono text-xs text-purple-400">MicroMutableOpResolver</span> registra só as camadas usadas (convoluçêo, totalmente conectada, softmax), economizando flash.</p></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-9 h-9 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div><p class="text-neutral-300 text-sm pt-1.5"><span class="font-mono text-xs text-purple-400">MicroInterpreter</span> recebe modelo, resolvedor e a arena; <span class="font-mono text-xs">AllocateTensors()</span> avisa se a arena for pequena.</p></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-9 h-9 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div><p class="text-neutral-300 text-sm pt-1.5">Você preenche <span class="font-mono text-xs text-purple-400">interpreter.input(0)</span> com os dados já convertidos para int8 e chama <span class="font-mono text-xs">Invoke()</span>.</p></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-9 h-9 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">5</span></div><p class="text-neutral-300 text-sm pt-1.5">Lê <span class="font-mono text-xs text-purple-400">interpreter.output(0)</span>: uma nota por classe. A maior é a resposta.</p></div>
@@ -470,7 +470,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>O monitor mostra linhas com um valor x e o y previsto, subindo e descendo como uma onda seno.</span></li>
 <li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Funcionou? Repita com <span class="font-mono text-xs">examples/person_detection</span>; ele precisa de uma placa com câmera.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"idf.py: command not found": o terminal não carregou o ambiente do ESP-IDF. Abra o "ESP-IDF Terminal" ou rode o script export do ESP-IDF.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"idf.py: command not found": o terminal nêo carregou o ambiente do ESP-IDF. Abra o "ESP-IDF Terminal" ou rode o script export do ESP-IDF.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
@@ -480,7 +480,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">LiteRT</div><div class="text-xs text-neutral-400">novo nome do TF Lite</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">esp-tflite-micro</div><div class="text-xs text-neutral-400">componente ESP-IDF</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Invoke()</div><div class="text-xs text-neutral-400">roda uma inferência</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">ESP-NN</div><div class="text-xs text-neutral-400">aceleração no S3</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">ESP-NN</div><div class="text-xs text-neutral-400">aceleraçêo no S3</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
@@ -494,9 +494,9 @@ idf.py -p /dev/ttyACM0 flash monitor
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t5-p1">Use a MPU-6050 do módulo 2.2 presa ao ESP32-S3 e ensine três classes: <strong class="text-neutral-100">parado</strong>, <strong class="text-neutral-100">chacoalhar</strong> e <strong class="text-neutral-100">círculo</strong>. O modelo não olha uma leitura isolada, e sim uma <strong class="text-purple-400">janela</strong>: por exemplo 2 segundos de aceleração nos três eixos, lidos 100 vezes por segundo. São dois sketches: um para coletar, outro para classificar.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t5-p1">Use a MPU-6050 do módulo 2.2 presa ao ESP32-S3 e ensine três classes: <strong class="text-neutral-100">parado</strong>, <strong class="text-neutral-100">chacoalhar</strong> e <strong class="text-neutral-100">círculo</strong>. O modelo nêo olha uma leitura isolada, e sim uma <strong class="text-purple-400">janela</strong>: por exemplo 2 segundos de aceleraçêo nos três eixos, lidos 100 vezes por segundo. Sêo dois sketches: um para coletar, outro para classificar.</p>
 <figure class="fig mb-3">
-<svg aria-label="Janela deslizante: três curvas de aceleração x, y e z ao longo do tempo; uma janela de 2 segundos com 200 leituras por eixo é recortada e entregue ao classificador, que devolve as notas parado 0,03, chacoalhar 0,91 e círculo 0,06." class="w-full h-auto" role="img" viewbox="0 0 640 270">
+<svg aria-label="Janela deslizante: três curvas de aceleraçêo x, y e z ao longo do tempo; uma janela de 2 segundos com 200 leituras por eixo é recortada e entregue ao classificador, que devolve as notas parado 0,03, chacoalhar 0,91 e círculo 0,06." class="w-full h-auto" role="img" viewbox="0 0 640 270">
 <defs>
 <pattern height="32" id="m34-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle></pattern>
 <marker id="m34-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"></path></marker>
@@ -521,8 +521,8 @@ idf.py -p /dev/ttyACM0 flash monitor
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> as três linhas são os eixos do acelerômetro. O retângulo é a janela que o modelo enxerga de uma vez. À direita, a saída: uma nota de 0 a 1 por classe, somando 1. Só aceite a resposta se a maior nota passar de um limite (0,8 no sketch).</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t5-p2"><strong class="text-neutral-100">Objetivo (coleta):</strong> imprimir a aceleração em m/s², 100 vezes por segundo, no formato que o <span class="font-mono text-xs">edge-impulse-data-forwarder</span> entende (valores separados por vírgula, uma linha por leitura).</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">Como ler:</strong> as três linhas sêo os eixos do acelerômetro. O retângulo é a janela que o modelo enxerga de uma vez. À direita, a saída: uma nota de 0 a 1 por classe, somando 1. Só aceite a resposta se a maior nota passar de um limite (0,8 no sketch).</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t5-p2"><strong class="text-neutral-100">Objetivo (coleta):</strong> imprimir a aceleraçêo em m/s², 100 vezes por segundo, no formato que o <span class="font-mono text-xs">edge-impulse-data-forwarder</span> entende (valores separados por vírgula, uma linha por leitura).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">coleta-imu.ino</span></div>
 <pre><code><span class="c">// Coleta da MPU-6050 para o Edge Impulse (ESP32-S3, pacote esp32 3.x)</span>
@@ -568,7 +568,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Tudo zero? Confira SDA/SCL e se o sensor responde no endereço 0x68.</span></li>
 </ul>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t5-p3"><strong class="text-neutral-100">Objetivo (classificação):</strong> com a biblioteca exportada instalada, encher a janela com leituras no mesmo ritmo do treino, chamar o classificador e acender o LED quando o gesto "chacoalhar" passar de 0,8. Troque o nome do <span class="font-mono text-xs">#include</span> pelo header do seu projeto e os rótulos pelos que você criou.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t5-p3"><strong class="text-neutral-100">Objetivo (classificaçêo):</strong> com a biblioteca exportada instalada, encher a janela com leituras no mesmo ritmo do treino, chamar o classificador e acender o LED quando o gesto "chacoalhar" passar de 0,8. Troque o nome do <span class="font-mono text-xs">#include</span> pelo header do seu projeto e os rótulos pelos que você criou.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">gesto-imu.ino</span></div>
 <pre><code><span class="c">// Classifica gestos com a biblioteca exportada pelo Edge Impulse (ESP32-S3)</span>
@@ -626,11 +626,11 @@ idf.py -p /dev/ttyACM0 flash monitor
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>A cada 2 segundos aparece uma linha com as três notas e o tempo da inferência em milissegundos.</span></li>
 <li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>Chacoalhe a placa: a nota de "chacoalhar" passa de 0,8 e o LED acende.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Erro de compilação no <span class="font-mono text-xs">#include</span>? O nome do header não bate com o da biblioteca instalada.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Erro de compilaçêo no <span class="font-mono text-xs">#include</span>? O nome do header nêo bate com o da biblioteca instalada.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t5-p4">O mesmo esquema serve para detectar que o robô capotou, que uma roda está batendo ou que alguém pegou o robô no colo. São reações que precisam ser locais e rápidas, sem esperar o Pi.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t5-p4">O mesmo esquema serve para detectar que o robô capotou, que uma roda está batendo ou que alguém pegou o robô no colo. Sêo reações que precisam ser locais e rápidas, sem esperar o Pi.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Janela</div><div class="text-xs text-neutral-400">trecho de tempo analisado</div></div>
@@ -652,7 +652,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t6-p1">Placas como a <strong class="text-neutral-100">XIAO ESP32-S3 Sense</strong> trazem microfone e câmera. Com elas você roda os dois exemplos clássicos do esp-tflite-micro: o <span class="font-mono text-xs">micro_speech</span>, que reconhece as palavras em inglês "yes" e "no", e o <span class="font-mono text-xs">person_detection</span>, que dá uma nota de "tem pessoa" para uma imagem de 96×96 pixels em tons de cinza. Para palavras em português, treine o seu modelo de palavra-chave no Edge Impulse com gravações da sua turma.</p>
 <figure class="fig mb-3">
-<svg aria-label="Dois fluxos: áudio de 1 segundo vira espectrograma e o modelo responde sim, não, silêncio ou desconhecido; imagem da câmera reduzida para 96 por 96 em cinza vira nota de pessoa e nota de sem pessoa." class="w-full h-auto" role="img" viewbox="0 0 640 280">
+<svg aria-label="Dois fluxos: áudio de 1 segundo vira espectrograma e o modelo responde sim, nêo, silêncio ou desconhecido; imagem da câmera reduzida para 96 por 96 em cinza vira nota de pessoa e nota de sem pessoa." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs>
 <pattern height="32" id="m34-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.12" r="1.3"></circle></pattern>
 <marker id="m34-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"></path></marker>
@@ -665,7 +665,7 @@ idf.py -p /dev/ttyACM0 flash monitor
 <rect fill="#1a1230" height="70" rx="10" stroke="#c084fc" stroke-width="2" width="160" x="225" y="48"></rect>
 <g opacity="0.85"><rect fill="#a855f7" height="46" opacity="0.4" width="16" x="240" y="60"></rect><rect fill="#a855f7" height="46" opacity="0.8" width="16" x="260" y="60"></rect><rect fill="#a855f7" height="46" opacity="0.6" width="16" x="280" y="60"></rect><rect fill="#a855f7" height="46" opacity="0.9" width="16" x="300" y="60"></rect><rect fill="#a855f7" height="46" opacity="0.3" width="16" x="320" y="60"></rect><rect fill="#a855f7" height="46" opacity="0.5" width="16" x="340" y="60"></rect><rect fill="#a855f7" height="46" opacity="0.2" width="12" x="360" y="60"></rect></g>
 <rect fill="#221640" height="70" rx="10" stroke="#a855f7" stroke-width="2.5" width="180" x="440" y="48"></rect>
-<text fill="#e9d5ff" font-size="15" x="530" y="78">sim · não</text><text fill="#a8a8b3" font-size="14" x="530" y="102">silêncio · outra</text>
+<text fill="#e9d5ff" font-size="15" x="530" y="78">sim · nêo</text><text fill="#a8a8b3" font-size="14" x="530" y="102">silêncio · outra</text>
 <text fill="#e9d5ff" font-size="14" x="95" y="140">1 s de áudio</text><text fill="#e9d5ff" font-size="14" x="305" y="140">espectrograma</text>
 <text fill="#7dd3fc" font-size="16" font-weight="600" text-anchor="start" x="20" y="182">CÂMERA</text>
 <rect fill="#0e1b26" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="20" y="196"></rect><text fill="#bfe6ff" font-size="15" x="95" y="232">quadro QVGA</text>
@@ -689,12 +689,12 @@ idf.py -p /dev/ttyACM0 flash monitor
 <h4 class="font-bold text-red-400 mb-3">✗ Expectativa errada</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Transcrever frases: isso é Whisper, no Pi ou no PC (Trilha 5).</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Dizer onde está a pessoa e quem é: o modelo só responde sim ou não.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Dizer onde está a pessoa e quem é: o modelo só responde sim ou nêo.</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Treinar só com a sua voz e esperar que funcione com a turma.</span></li>
 </ul>
 </div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> gravar o detector de pessoa oficial numa placa ESP32-S3 com câmera e PSRAM. Os pinos da câmera de cada placa ficam no arquivo de configuração do exemplo; confira no README dele se a sua placa já está listada.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m3-4-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> gravar o detector de pessoa oficial numa placa ESP32-S3 com câmera e PSRAM. Os pinos da câmera de cada placa ficam no arquivo de configuraçêo do exemplo; confira no README dele se a sua placa já está listada.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal (ESP-IDF)</span></div>
 <pre><code>cd esp-tflite-micro/examples/person_detection
@@ -707,40 +707,40 @@ idf.py -p /dev/ttyACM0 flash monitor</code></pre>
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>O monitor imprime as notas de "person" e "no person" a cada imagem; aponte a câmera para você e a primeira sobe.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Erro ao iniciar a câmera? Os pinos configurados não são os da sua placa, ou a PSRAM está desligada.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Erro ao iniciar a câmera? Os pinos configurados nêo sêo os da sua placa, ou a PSRAM está desligada.</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-purple-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m3-4-t6-p3">Um <strong>espectrograma</strong> é uma "foto" do som: o eixo horizontal é o tempo, o vertical é a frequência e a cor diz a intensidade. Os modelos de palavra-chave tratam esse mapa como se fosse uma imagem pequena. <strong>Palavra-chave</strong> (keyword spotting) é reconhecer uma palavra de uma lista curta, não entender a fala.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m3-4-t6-p3">Um <strong>espectrograma</strong> é uma "foto" do som: o eixo horizontal é o tempo, o vertical é a frequência e a cor diz a intensidade. Os modelos de palavra-chave tratam esse mapa como se fosse uma imagem pequena. <strong>Palavra-chave</strong> (keyword spotting) é reconhecer uma palavra de uma lista curta, nêo entender a fala.</p>
 </div>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t6-p4">Um "para" falado que o ESP32 entende sozinho é uma trava de segurança que não depende do Wi-Fi nem do Pi. E um detector de pessoa barato pode acordar o Pi só quando há alguém na frente, economizando bateria. No módulo 3.5 você vai ligar os dois mundos por um fio serial.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m3-4-t6-p4">Um "para" falado que o ESP32 entende sozinho é uma trava de segurança que nêo depende do Wi-Fi nem do Pi. E um detector de pessoa barato pode acordar o Pi só quando há alguém na frente, economizando bateria. No módulo 3.5 você vai ligar os dois mundos por um fio serial.</p>
 <h3 class="text-lg font-semibold text-purple-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Palavra-chave</div><div class="text-xs text-neutral-400">lista curta de palavras</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Espectrograma</div><div class="text-xs text-neutral-400">som como imagem</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">person_detection</div><div class="text-xs text-neutral-400">pessoa sim ou não</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">person_detection</div><div class="text-xs text-neutral-400">pessoa sim ou nêo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-purple-400 font-semibold text-sm">Pré-processamento</div><div class="text-xs text-neutral-400">igual ao do treino</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo</h2>
 <div class="space-y-3 mb-8">
 <div class="flex items-start gap-3"><span class="text-purple-400 mt-0.5">✓</span><div><strong class="text-neutral-100">IA junto do sensor</strong><span class="text-neutral-400">: menos atraso, menos energia e nada sai do robô; o preço é um modelo pequeno.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-purple-400 mt-0.5">✓</span><div><strong class="text-neutral-100">int8 é o padrão</strong><span class="text-neutral-400">: quantizar deixa o modelo 4 vezes menor e mais rápido.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-purple-400 mt-0.5">✓</span><div><strong class="text-neutral-100">int8 é o padrêo</strong><span class="text-neutral-400">: quantizar deixa o modelo 4 vezes menor e mais rápido.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-purple-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Edge Impulse</strong><span class="text-neutral-400">: coletar, rotular, treinar e exportar como biblioteca Arduino.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-purple-400 mt-0.5">✓</span><div><strong class="text-neutral-100">TFLM / LiteRT</strong><span class="text-neutral-400">: modelo, resolvedor, interpretador, arena e Invoke(); esp-tflite-micro no S3.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-purple-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Expectativa certa</strong><span class="text-neutral-400">: gesto, poucas palavras e "tem pessoa?" cabem; detecção completa fica no Pi.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-purple-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Expectativa certa</strong><span class="text-neutral-400">: gesto, poucas palavras e "tem pessoa?" cabem; detecçêo completa fica no Pi.</span></div></div>
 </div>
 <h3 class="font-semibold text-purple-400 mb-3">Para ir além</h3>
 <ul class="space-y-2 text-sm mb-8">
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.edgeimpulse.com/" rel="noopener" target="_blank">Documentação do Edge Impulse</a> <span class="text-neutral-500">— data forwarder, deployment Arduino</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.edgeimpulse.com/" rel="noopener" target="_blank">Documentaçêo do Edge Impulse</a> <span class="text-neutral-500">— data forwarder, deployment Arduino</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/espressif/esp-tflite-micro" rel="noopener" target="_blank">esp-tflite-micro (Espressif)</a> <span class="text-neutral-500">— exemplos hello_world, micro_speech, person_detection</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://ai.google.dev/edge/litert/microcontrollers/overview" rel="noopener" target="_blank">LiteRT para microcontroladores (Google)</a> <span class="text-neutral-500">— o TensorFlow Lite Micro</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/get-started/" rel="noopener" target="_blank">ESP-IDF: primeiros passos no ESP32-S3</a> <span class="text-neutral-500">— instalar o ambiente</span></li>

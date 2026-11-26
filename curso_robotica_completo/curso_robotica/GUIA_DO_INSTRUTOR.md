@@ -1,6 +1,6 @@
 # Guia do Instrutor - Curso de Robótica
 
-## Visão Geral do Curso
+## Visêo Geral do Curso
 
 Este curso foi desenvolvido para ensinar robótica de forma progressiva, desde os fundamentos básicos até projetos avançados com inteligência artificial. O material está organizado em três níveis, cada um com múltiplos módulos teóricos e práticos.
 
@@ -17,7 +17,7 @@ Este curso foi desenvolvido para ensinar robótica de forma progressiva, desde o
 5.  **imagens_e_diagramas.zip**: Arquivo compactado contendo todas as imagens, fotos e diagramas utilizados no curso.
 6.  **estrutura_curricular.md**: Documento com a estrutura detalhada do currículo, objetivos de aprendizagem e carga horária.
 
-### Organização por Pastas
+### Organizaçêo por Pastas
 
 ```
 curso_robotica/
@@ -36,27 +36,27 @@ curso_robotica/
 
 O curso foi projetado com base na metodologia de **aprendizagem baseada em projetos**. Cada módulo combina:
 
-1.  **Teoria Fundamental**: Explicação dos conceitos essenciais com linguagem acessível.
-2.  **Exemplos Práticos**: Demonstrações concretas de aplicação dos conceitos.
+1.  **Teoria Fundamental**: Explicaçêo dos conceitos essenciais com linguagem acessível.
+2.  **Exemplos Práticos**: Demonstrações concretas de aplicaçêo dos conceitos.
 3.  **Projeto Hands-On**: Um projeto prático que consolida o aprendizado.
-4.  **Desafios de Extensão**: Sugestões para os alunos irem além do básico.
+4.  **Desafios de Extensêo**: Sugestões para os alunos irem além do básico.
 
-### Progressão Recomendada
+### Progressêo Recomendada
 
 **Nível 1 (40 horas)**
-- Foco em fundamentos de eletrônica e programação básica.
+- Foco em fundamentos de eletrônica e programaçêo básica.
 - Os alunos devem dominar circuitos simples e controle de LEDs e servos antes de avançar.
 - O projeto final (Rover de Papel) é crucial para consolidar todos os conceitos.
 
 **Nível 2 (60 horas)**
 - Introduz conceitos de sistemas autônomos e algoritmos de controle.
-- Requer que os alunos já tenham familiaridade com programação básica.
+- Requer que os alunos já tenham familiaridade com programaçêo básica.
 - O controle PID pode ser desafiador; reserve tempo extra para prática e ajuste de parâmetros.
 
 **Nível 3 (80 horas)**
 - Nível avançado que exige conhecimentos sólidos dos níveis anteriores.
-- Muitos conceitos são introduzidos de forma teórica devido à complexidade do hardware necessário.
-- Incentive os alunos a usar simuladores quando o hardware não estiver disponível.
+- Muitos conceitos sêo introduzidos de forma teórica devido à complexidade do hardware necessário.
+- Incentive os alunos a usar simuladores quando o hardware nêo estiver disponível.
 
 ---
 
@@ -67,13 +67,13 @@ O curso foi projetado com base na metodologia de **aprendizagem baseada em proje
 Por aluno ou grupo de 2-3 alunos:
 - 1x ESP32 DevKit
 - 1x Protoboard 830 pontos
-- 2x Servos de Rotação Contínua FS90R
+- 2x Servos de Rotaçêo Contínua FS90R
 - 1x Sensor Ultrassônico HC-SR04
 - 1x Kit de LEDs (5 cores variadas)
 - 1x Kit de Resistores (220Ω, 1kΩ, 2kΩ, 10kΩ)
 - 1x Kit de Jumpers (macho-macho, macho-fêmea)
 - 1x Power Bank 5V/2A
-- Papelão, cola quente, tesoura (para chassi)
+- Papelêo, cola quente, tesoura (para chassi)
 
 **Custo estimado**: R$ 150-200 por kit
 
@@ -105,26 +105,26 @@ Adicional aos kits anteriores:
 
 ## Dicas para Aulas Práticas
 
-### Preparação
+### Preparaçêo
 
-1.  **Teste todos os componentes** antes da aula. Componentes defeituosos são a principal causa de frustração dos alunos.
-2.  **Prepare kits pré-montados** para economizar tempo de aula (ex: divisores de tensão já soldados).
+1.  **Teste todos os componentes** antes da aula. Componentes defeituosos sêo a principal causa de frustraçêo dos alunos.
+2.  **Prepare kits pré-montados** para economizar tempo de aula (ex: divisores de tensêo já soldados).
 3.  **Tenha componentes extras** disponíveis. LEDs e resistores queimam facilmente.
 
 ### Durante a Aula
 
 1.  **Demonstre primeiro**: Mostre o projeto funcionando antes de os alunos começarem.
 2.  **Circule pela sala**: Identifique problemas comuns e aborde-os com toda a turma.
-3.  **Incentive a depuração**: Ensine os alunos a usar o Monitor Serial e a verificar conexões sistematicamente.
+3.  **Incentive a depuraçêo**: Ensine os alunos a usar o Monitor Serial e a verificar conexões sistematicamente.
 4.  **Documente erros comuns**: Crie um "FAQ de Problemas" baseado nas dúvidas recorrentes.
 
-### Avaliação
+### Avaliaçêo
 
-Sugestões de critérios de avaliação:
-- **Participação e Engajamento** (20%)
+Sugestões de critérios de avaliaçêo:
+- **Participaçêo e Engajamento** (20%)
 - **Projetos Práticos Funcionais** (40%)
-- **Compreensão Teórica** (20%)
-- **Criatividade e Inovação** (20%)
+- **Compreensêo Teórica** (20%)
+- **Criatividade e Inovaçêo** (20%)
 
 ---
 
@@ -132,7 +132,7 @@ Sugestões de critérios de avaliação:
 
 ### Plataformas Online Recomendadas
 
-- **Tinkercad Circuits**: Para simulação de circuitos Arduino antes de montar fisicamente.
+- **Tinkercad Circuits**: Para simulaçêo de circuitos Arduino antes de montar fisicamente.
 - **Wokwi**: Simulador online de ESP32 com suporte a muitos sensores.
 - **GitHub**: Para os alunos compartilharem e versionarem seus códigos.
 
@@ -167,7 +167,7 @@ Sugestões de critérios de avaliação:
 ### Alunos Avançados
 
 - Desafie-os com os "upgrades" sugeridos ao final de cada projeto.
-- Incentive-os a pesquisar e implementar sensores ou algoritmos não cobertos no curso.
+- Incentive-os a pesquisar e implementar sensores ou algoritmos nêo cobertos no curso.
 - Proponha que desenvolvam um projeto final completamente original.
 
 ---
@@ -181,5 +181,5 @@ Este material foi desenvolvido para ser um ponto de partida. Sinta-se livre para
 ---
 
 **Autor do Curso**: Manus AI  
-**Data de Criação**: Novembro de 2025  
-**Versão**: 1.0
+**Data de Criaçêo**: Novembro de 2025  
+**Versêo**: 1.0

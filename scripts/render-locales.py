@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera docs/en/ e docs/es/ a partir do PT + i18n/<lang>.json (offline, sem API).
-Regrava seletor de idioma e alternates no PT. Trecho sem tradução = erro (lista e sai rc=1).
+Regrava seletor de idioma e alternates no PT. Trecho sem traduçêo = erro (lista e sai rc=1).
 Uso: python3 scripts/render-locales.py"""
 import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
@@ -102,7 +102,7 @@ def render(lang):
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(str(soup))
     if missing:
-        print(f'{lang}: {len(missing)} trechos sem tradução, ex.: {missing[:5]}')
+        print(f'{lang}: {len(missing)} trechos sem traduçêo, ex.: {missing[:5]}')
         return False
     print(lang, ':', len(pages()), 'páginas')
     return True

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Extrai os code boxes das páginas PT e verifica:
 - .ino  → arduino-cli compile (esp32:esp32:esp32, ou esp32s3 se o código citar S3/câmera/TFLite)
-- .py   → compilação de sintaxe (py_compile)
+- .py   → compilaçêo de sintaxe (py_compile)
 Uso: python3 scripts/compile-check.py [filtro-de-arquivo]   (ex.: modulo-1-6)
 Saída: OK/FALHA por bloco; rc=1 se algum falhar. Pula blocos com <partes variáveis> marcadas."""
 import html, json, re, subprocess, sys, tempfile, py_compile

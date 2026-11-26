@@ -2,9 +2,9 @@ _# Módulo 2.1: Aprofundando no ESP32
 
 ## Bem-vindo ao Nível Intermediário!
 
-No Nível 1, você construiu um robô funcional e aprendeu os fundamentos da programação e eletrônica. Agora, no Nível 2, vamos mergulhar em conceitos mais avançados para tornar nossos robôs mais inteligentes e autônomos. Começaremos explorando todo o potencial do **ESP32**, o cérebro poderoso que já estamos usando.
+No Nível 1, você construiu um robô funcional e aprendeu os fundamentos da programaçêo e eletrônica. Agora, no Nível 2, vamos mergulhar em conceitos mais avançados para tornar nossos robôs mais inteligentes e autônomos. Começaremos explorando todo o potencial do **ESP32**, o cérebro poderoso que já estamos usando.
 
-Enquanto o Arduino UNO é fantástico para começar, o ESP32 é uma plataforma muito mais robusta, projetada para a era da **Internet das Coisas (IoT)**. Suas principais vantagens são o processamento dual-core e, mais importante, a conectividade sem fio integrada.
+Enquanto o Arduino UNO é fantástico para começar, o ESP32 é uma plataforma muito mais robusta, projetada para a era da **Internet das Coisas (IoT)**. Suas principais vantagens sêo o processamento dual-core e, mais importante, a conectividade sem fio integrada.
 
 ![Pinagem do ESP32](/home/ubuntu/curso_robotica/imagens/esp32_pinout_1.png)
 *Figura 1: Diagrama de pinagem detalhado de um ESP32 DevKit, mostrando a vasta quantidade de periféricos disponíveis.*
@@ -20,7 +20,7 @@ Enquanto o Arduino UNO é fantástico para começar, o ESP32 é uma plataforma m
 | **Memória Flash** | 32 KB | **4 MB** (ou mais) |
 | **Conectividade** | Nenhuma (requer shields) | **Wi-Fi 802.11 b/g/n e Bluetooth 4.2/BLE** |
 | **Pinos GPIO** | 14 Digitais, 6 Analógicos | **Até 34**, com múltiplas funções (ADC, DAC, Touch, etc.) |
-| **Tensão de Operação** | 5V | **3.3V** |
+| **Tensêo de Operaçêo** | 5V | **3.3V** |
 
 Essa superioridade em hardware permite que o ESP32 execute tarefas muito mais complexas, como:
 
@@ -31,7 +31,7 @@ Essa superioridade em hardware permite que o ESP32 execute tarefas muito mais co
 
 ### O Sistema Dual-Core
 
-O ESP32 possui dois núcleos de processamento que podem executar tarefas de forma independente. Isso é extremamente útil em robótica. Podemos, por exemplo, dedicar um núcleo para tarefas críticas de tempo real (como o controle dos motores e a leitura de sensores), enquanto o outro núcleo cuida da comunicação Wi-Fi e da interface do usuário. Essa divisão evita que a conexão de rede interfira na estabilidade do robô.
+O ESP32 possui dois núcleos de processamento que podem executar tarefas de forma independente. Isso é extremamente útil em robótica. Podemos, por exemplo, dedicar um núcleo para tarefas críticas de tempo real (como o controle dos motores e a leitura de sensores), enquanto o outro núcleo cuida da comunicaçêo Wi-Fi e da interface do usuário. Essa divisêo evita que a conexêo de rede interfira na estabilidade do robô.
 
 ---
 
@@ -39,30 +39,30 @@ O ESP32 possui dois núcleos de processamento que podem executar tarefas de form
 
 Além dos pinos digitais e analógicos, o ESP32 oferece uma gama de periféricos avançados:
 
--   **ADC (Conversor Analógico-Digital)**: Múltiplos pinos para ler sensores analógicos com maior precisão.
--   **DAC (Conversor Digital-Analógico)**: Dois pinos que podem gerar um sinal de tensão analógico real, útil para áudio.
+-   **ADC (Conversor Analógico-Digital)**: Múltiplos pinos para ler sensores analógicos com maior precisêo.
+-   **DAC (Conversor Digital-Analógico)**: Dois pinos que podem gerar um sinal de tensêo analógico real, útil para áudio.
 -   **Sensores de Toque**: Pinos que podem detectar o toque capacitivo, permitindo criar interfaces sem botões físicos.
--   **LEDC (PWM Avançado)**: O sistema de PWM do ESP32 é muito mais flexível que o do Arduino, permitindo configurar frequência e resolução para até 16 canais, ideal para controlar muitos servos ou LEDs com precisão.
--   **Comunicação**: Além do Serial (`UART`), o ESP32 suporta `I2C` e `SPI`, protocolos para se comunicar com centenas de sensores e outros chips usando poucos fios.
+-   **LEDC (PWM Avançado)**: O sistema de PWM do ESP32 é muito mais flexível que o do Arduino, permitindo configurar frequência e resoluçêo para até 16 canais, ideal para controlar muitos servos ou LEDs com precisêo.
+-   **Comunicaçêo**: Além do Serial (`UART`), o ESP32 suporta `I2C` e `SPI`, protocolos para se comunicar com centenas de sensores e outros chips usando poucos fios.
 
 ---
 
 ## Projeto Prático: Monitor de Status com Web Server
 
-Vamos criar um projeto que demonstra o poder do ESP32. Construiremos um servidor web que não apenas controla um LED, mas também exibe o status de um pino (como um botão) e o tempo que o ESP32 está ligado (`uptime`).
+Vamos criar um projeto que demonstra o poder do ESP32. Construiremos um servidor web que nêo apenas controla um LED, mas também exibe o status de um pino (como um botêo) e o tempo que o ESP32 está ligado (`uptime`).
 
 **Materiais Necessários:**
 - 1x ESP32 DevKit
 - 1x LED
 - 1x Resistor de 220Ω
-- 1x Botão (Push-button)
+- 1x Botêo (Push-button)
 - 1x Resistor de 10kΩ (pull-down)
 - Protoboard e Fios Jumper
 
 **Montagem do Circuito:**
 
 1.  **LED**: Conecte o anodo (+) do LED ao **GPIO 26** através do resistor de 220Ω. Conecte o catodo (-) ao `GND`.
-2.  **Botão**: Conecte um terminal do botão ao **GPIO 25**. No mesmo terminal, conecte o resistor de 10kΩ, e a outra ponta do resistor ao `GND`. Conecte o outro terminal do botão ao `3.3V` do ESP32.
+2.  **Botêo**: Conecte um terminal do botêo ao **GPIO 25**. No mesmo terminal, conecte o resistor de 10kΩ, e a outra ponta do resistor ao `GND`. Conecte o outro terminal do botêo ao `3.3V` do ESP32.
 
 **Código do Projeto:**
 
@@ -122,7 +122,7 @@ void loop() {
     client.print("<p>Uptime: ");
     client.print(millis() / 1000);
     client.println(" segundos</p>");
-    client.print("<p>Status do Botão: ");
+    client.print("<p>Status do Botêo: ");
     client.print(digitalRead(pinoBotao) == HIGH ? "Pressionado" : "Solto");
     client.println("</p>");
     client.println("<p>Controle do LED:</p>");
@@ -140,39 +140,39 @@ void loop() {
 3.  **Encontre o IP**: Abra o Monitor Serial. Ele mostrará o endereço de IP que o ESP32 recebeu do seu roteador.
 4.  **Acesse o Servidor**: Digite esse endereço de IP no navegador de qualquer dispositivo (computador, celular) conectado à mesma rede Wi-Fi.
 
-Você verá uma página que mostra há quanto tempo o ESP32 está ligado e o estado do botão. A página se atualizará automaticamente a cada 5 segundos. Os botões na página permitirão que você ligue e desligue o LED remotamente.
+Você verá uma página que mostra há quanto tempo o ESP32 está ligado e o estado do botêo. A página se atualizará automaticamente a cada 5 segundos. Os botões na página permitirêo que você ligue e desligue o LED remotamente.
 
-Este projeto demonstra como o ESP32 pode atuar como um dispositivo de IoT completo, servindo uma interface de usuário e interagindo com o hardware simultaneamente. No próximo módulo, vamos aprofundar na criação de interfaces web mais ricas e na comunicação sem fio.
-_# Módulo 2.2: Comunicação Sem Fio e Interfaces Web
+Este projeto demonstra como o ESP32 pode atuar como um dispositivo de IoT completo, servindo uma interface de usuário e interagindo com o hardware simultaneamente. No próximo módulo, vamos aprofundar na criaçêo de interfaces web mais ricas e na comunicaçêo sem fio.
+_# Módulo 2.2: Comunicaçêo Sem Fio e Interfaces Web
 
-## Wi-Fi: O Coração da Conectividade
+## Wi-Fi: O Coraçêo da Conectividade
 
 No projeto anterior, usamos o ESP32 no modo **Station (STA)**, onde ele se conecta a uma rede Wi-Fi existente, como um celular ou computador. No projeto do Nível 1 (Rover de Papel), usamos o modo **Access Point (AP)**, onde o ESP32 cria sua própria rede Wi-Fi.
 
 Compreender a diferença é fundamental para a robótica conectada:
 
-| Modo | Descrição | Vantagens | Desvantagens |
+| Modo | Descriçêo | Vantagens | Desvantagens |
 | :--- | :--- | :--- | :--- |
-| **Station (STA)** | O ESP32 é um **cliente** em uma rede maior (seu roteador de casa). | Acesso à internet, comunicação com outros dispositivos na rede. | Depende de uma rede Wi-Fi existente. |
+| **Station (STA)** | O ESP32 é um **cliente** em uma rede maior (seu roteador de casa). | Acesso à internet, comunicaçêo com outros dispositivos na rede. | Depende de uma rede Wi-Fi existente. |
 | **Access Point (AP)** | O ESP32 é o **roteador**, criando sua própria rede. | Autocontido, funciona em qualquer lugar sem infraestrutura externa. | Sem acesso à internet, apenas dispositivos conectados diretamente a ele podem se comunicar. |
-| **AP + STA** | Modo híbrido onde o ESP32 cria sua rede e simultaneamente se conecta a outra. | O melhor dos dois mundos: oferece um ponto de acesso para configuração e ainda se conecta à internet. | Mais complexo de gerenciar. |
+| **AP + STA** | Modo híbrido onde o ESP32 cria sua rede e simultaneamente se conecta a outra. | O melhor dos dois mundos: oferece um ponto de acesso para configuraçêo e ainda se conecta à internet. | Mais complexo de gerenciar. |
 
 Para robôs móveis, o modo AP é excelente para controle direto em campo, enquanto o modo STA é ideal para robôs que precisam buscar informações da internet ou serem controlados de qualquer lugar do mundo.
 
 ---
 
-## HTTP e a Web: Como Funciona a Comunicação
+## HTTP e a Web: Como Funciona a Comunicaçêo
 
-Quando você acessa uma página no seu navegador, seu dispositivo está fazendo uma **requisição HTTP** para um servidor. O servidor então envia de volta uma **resposta HTTP**, que contém o conteúdo da página (geralmente HTML, CSS e JavaScript).
+Quando você acessa uma página no seu navegador, seu dispositivo está fazendo uma **requisiçêo HTTP** para um servidor. O servidor entêo envia de volta uma **resposta HTTP**, que contém o conteúdo da página (geralmente HTML, CSS e JavaScript).
 
--   **Requisição (Request)**: O cliente (navegador) pede um recurso. Ex: `GET /led/on`.
--   **Resposta (Response)**: O servidor (ESP32) envia o recurso ou uma confirmação. Ex: `HTTP/1.1 200 OK` seguido do código HTML.
+-   **Requisiçêo (Request)**: O cliente (navegador) pede um recurso. Ex: `GET /led/on`.
+-   **Resposta (Response)**: O servidor (ESP32) envia o recurso ou uma confirmaçêo. Ex: `HTTP/1.1 200 OK` seguido do código HTML.
 
 Nosso ESP32 atua como um mini servidor web. Ele escuta por requisições e responde de acordo com a lógica que programamos.
 
 ### Criando Interfaces Web Melhores
 
-No código anterior, o HTML e o CSS estavam misturados em uma única `String` no código C++, o que é difícil de manter. Uma abordagem muito mais limpa é armazenar o HTML em uma variável separada usando a notação `R"rawliteral(...)rawliteral"` do C++. Isso permite escrever HTML de forma muito mais natural.
+No código anterior, o HTML e o CSS estavam misturados em uma única `String` no código C++, o que é difícil de manter. Uma abordagem muito mais limpa é armazenar o HTML em uma variável separada usando a notaçêo `R"rawliteral(...)rawliteral"` do C++. Isso permite escrever HTML de forma muito mais natural.
 
 ![Robô com Interface Web](/home/ubuntu/curso_robotica/imagens/esp32cam_robot.jpg)
 *Figura 1: Um robô com ESP32-CAM sendo controlado por uma interface web sofisticada em um smartphone.*
@@ -289,9 +289,9 @@ void loop() {
 **Como o Código Funciona:**
 
 1.  **HTML/CSS**: A página agora tem um estilo mais agradável, com um "card" para organizar o conteúdo.
-2.  **JavaScript (AJAX)**: A função `sendCommand(cmd)` usa a API `fetch()` do navegador. Quando um botão é clicado, o JavaScript envia a requisição (ex: `/led/on`) para o ESP32 em segundo plano. Ele não recarrega a página inteira.
-3.  **Lógica do ESP32**: O servidor agora é mais inteligente. Se ele recebe um comando `/led/on` ou `/led/off`, ele muda o estado do LED e responde apenas com o novo status em texto puro (ex: "LIGADO"). Se ele recebe qualquer outra requisição, ele responde com a página HTML completa.
-4.  **Atualização da Interface**: O JavaScript recebe a resposta de texto puro e atualiza apenas o `<span>` com o ID "status", mudando o texto na tela sem piscar.
+2.  **JavaScript (AJAX)**: A funçêo `sendCommand(cmd)` usa a API `fetch()` do navegador. Quando um botêo é clicado, o JavaScript envia a requisiçêo (ex: `/led/on`) para o ESP32 em segundo plano. Ele nêo recarrega a página inteira.
+3.  **Lógica do ESP32**: O servidor agora é mais inteligente. Se ele recebe um comando `/led/on` ou `/led/off`, ele muda o estado do LED e responde apenas com o novo status em texto puro (ex: "LIGADO"). Se ele recebe qualquer outra requisiçêo, ele responde com a página HTML completa.
+4.  **Atualizaçêo da Interface**: O JavaScript recebe a resposta de texto puro e atualiza apenas o `<span>` com o ID "status", mudando o texto na tela sem piscar.
 
 **Resultado Esperado:**
 
@@ -302,7 +302,7 @@ _# Módulo 2.3: Sensores Avançados
 
 ## Dando Mais Sentidos ao Robô
 
-No Nível 1, usamos o sensor ultrassônico para dar ao nosso robô uma percepção básica de distância. Agora, vamos equipá-lo com sentidos mais aguçados que permitem tarefas de navegação complexas, como seguir uma linha ou saber sua própria orientação no espaço.
+No Nível 1, usamos o sensor ultrassônico para dar ao nosso robô uma percepçêo básica de distância. Agora, vamos equipá-lo com sentidos mais aguçados que permitem tarefas de navegaçêo complexas, como seguir uma linha ou saber sua própria orientaçêo no espaço.
 
 ### Sensor de Linha Infravermelho (TCRT5000)
 
@@ -316,14 +316,14 @@ Ao ler a intensidade do sinal refletido, o robô pode distinguir entre uma linha
 ![Sensor de Linha](/home/ubuntu/curso_robotica/imagens/tcrt5000_module.jpg)
 *Figura 1: Um módulo com o sensor TCRT5000. Ele já inclui o circuito necessário e um pino de saída digital e/ou analógico.*
 
-### Unidade de Medição Inercial (IMU) - MPU-6050
+### Unidade de Mediçêo Inercial (IMU) - MPU-6050
 
 A IMU é um dos sensores mais poderosos para robótica. O MPU-6050 é um chip que combina dois sensores em um:
 
-1.  **Acelerômetro**: Mede a aceleração linear em três eixos (X, Y, Z). Pode ser usado para detectar inclinação e movimento.
-2.  **Giroscópio**: Mede a velocidade angular (rotação) em três eixos (X, Y, Z). É essencial para saber o quão rápido o robô está virando.
+1.  **Acelerômetro**: Mede a aceleraçêo linear em três eixos (X, Y, Z). Pode ser usado para detectar inclinaçêo e movimento.
+2.  **Giroscópio**: Mede a velocidade angular (rotaçêo) em três eixos (X, Y, Z). É essencial para saber o quêo rápido o robô está virando.
 
-Combinando os dados desses dois sensores (um processo chamado de **fusão de sensores**), podemos obter uma estimativa muito precisa da orientação do robô no espaço (seu *roll*, *pitch* e *yaw*). Isso é crucial para realizar curvas precisas (ex: virar exatamente 90 graus) ou para manter o robô equilibrado.
+Combinando os dados desses dois sensores (um processo chamado de **fusêo de sensores**), podemos obter uma estimativa muito precisa da orientaçêo do robô no espaço (seu *roll*, *pitch* e *yaw*). Isso é crucial para realizar curvas precisas (ex: virar exatamente 90 graus) ou para manter o robô equilibrado.
 
 ![Sensor IMU MPU-6050](/home/ubuntu/curso_robotica/imagens/mpu6050_wiring.png)
 *Figura 2: Um módulo MPU-6050 conectado a um Arduino via protocolo I2C, que usa apenas dois fios de dados (SDA e SCL).*
@@ -332,7 +332,7 @@ Combinando os dados desses dois sensores (um processo chamado de **fusão de sen
 
 ## Projeto Prático: Navegador com IMU
 
-Vamos construir um programa que lê os dados do MPU-6050 e os exibe no Monitor Serial. Este é o primeiro passo para usar a IMU em um sistema de navegação.
+Vamos construir um programa que lê os dados do MPU-6050 e os exibe no Monitor Serial. Este é o primeiro passo para usar a IMU em um sistema de navegaçêo.
 
 **Materiais Necessários:**
 - 1x ESP32 DevKit
@@ -343,10 +343,10 @@ Vamos construir um programa que lê os dados do MPU-6050 e os exibe no Monitor S
 
 O MPU-6050 se comunica usando o protocolo I2C, que é muito conveniente pois usa apenas dois pinos de dados.
 
-1.  **Alimentação**: Conecte o pino `VCC` do MPU-6050 ao pino `3.3V` do ESP32. Conecte o `GND` do MPU-6050 ao `GND` do ESP32.
+1.  **Alimentaçêo**: Conecte o pino `VCC` do MPU-6050 ao pino `3.3V` do ESP32. Conecte o `GND` do MPU-6050 ao `GND` do ESP32.
 2.  **Dados I2C**:
-    -   Conecte o pino `SCL` (Serial Clock) do MPU-6050 ao pino **GPIO 22** do ESP32 (pino SCL padrão).
-    -   Conecte o pino `SDA` (Serial Data) do MPU-6050 ao pino **GPIO 21** do ESP32 (pino SDA padrão).
+    -   Conecte o pino `SCL` (Serial Clock) do MPU-6050 ao pino **GPIO 22** do ESP32 (pino SCL padrêo).
+    -   Conecte o pino `SDA` (Serial Data) do MPU-6050 ao pino **GPIO 21** do ESP32 (pino SDA padrêo).
 
 **Código do Projeto:**
 
@@ -372,7 +372,7 @@ void setup() {
   }
   Serial.println(\"MPU6050 Encontrado!\");
 
-  // Configura as faixas de medição (opcional)
+  // Configura as faixas de mediçêo (opcional)
   mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
   mpu.setGyroRange(MPU6050_RANGE_500_DPS);
   mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
@@ -384,7 +384,7 @@ void loop() {
   mpu.getEvent(&a, &g, &temp);
 
   // Imprime os dados do Acelerômetro (em m/s^2)
-  Serial.print(\"Aceleração X: \");
+  Serial.print(\"Aceleraçêo X: \");
   Serial.print(a.acceleration.x);
   Serial.print(\", Y: \");
   Serial.print(a.acceleration.y);
@@ -393,7 +393,7 @@ void loop() {
   Serial.println(\" m/s^2\");
 
   // Imprime os dados do Giroscópio (em rad/s)
-  Serial.print(\"Rotação X: \");
+  Serial.print(\"Rotaçêo X: \");
   Serial.print(g.gyro.x);
   Serial.print(\", Y: \");
   Serial.print(g.gyro.y);
@@ -411,7 +411,7 @@ void loop() {
 
 Abra o Monitor Serial. Você verá um fluxo contínuo de dados do acelerômetro e do giroscópio. Tente mover e girar o sensor MPU-6050. Observe como os valores nos eixos X, Y e Z mudam de acordo com o movimento.
 
--   **Acelerômetro**: Com o sensor parado e nivelado, o eixo Z deve mostrar um valor próximo a 9.8 m/s², que é a aceleração da gravidade. Ao inclinar o sensor, a gravidade será distribuída entre os eixos X e Y.
+-   **Acelerômetro**: Com o sensor parado e nivelado, o eixo Z deve mostrar um valor próximo a 9.8 m/s², que é a aceleraçêo da gravidade. Ao inclinar o sensor, a gravidade será distribuída entre os eixos X e Y.
 -   **Giroscópio**: Com o sensor parado, os valores devem ser próximos de zero. Ao girá-lo, você verá picos de velocidade angular no eixo correspondente.
 
 Entender e interpretar esses dados é o primeiro passo para criar algoritmos de controle sofisticados, que é exatamente o que faremos no próximo módulo.
@@ -419,7 +419,7 @@ _# Módulo 2.4: Algoritmos de Controle
 
 ## Dando Inteligência ao Movimento
 
-Até agora, nossos robôs ou eram controlados diretamente por nós (teleoperados) ou tinham uma lógica de decisão muito simples (se a distância for menor que X, faça Y). Para criar robôs verdadeiramente autônomos, precisamos de **algoritmos de controle**: um conjunto de regras e cálculos que permitem ao robô tomar decisões inteligentes com base nos dados dos sensores para atingir um objetivo.
+Até agora, nossos robôs ou eram controlados diretamente por nós (teleoperados) ou tinham uma lógica de decisêo muito simples (se a distância for menor que X, faça Y). Para criar robôs verdadeiramente autônomos, precisamos de **algoritmos de controle**: um conjunto de regras e cálculos que permitem ao robô tomar decisões inteligentes com base nos dados dos sensores para atingir um objetivo.
 
 Neste módulo, vamos explorar dois algoritmos fundamentais: a lógica para seguir uma linha e o famoso controle PID.
 
@@ -431,76 +431,76 @@ Um dos desafios clássicos da robótica é construir um robô que possa seguir u
 
 Imagine que nosso robô tem **três sensores de linha** (TCRT5000) na frente: um à esquerda, um no centro e um à direita.
 
-![Ilustração de Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
+![Ilustraçêo de Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
 *Figura 1: Um robô autônomo precisa de algoritmos para interpretar os dados dos seus sensores e decidir como se mover.*
 
-A lógica de decisão pode ser descrita como uma série de regras "SE-ENTÃO":
+A lógica de decisêo pode ser descrita como uma série de regras "SE-ENTêO":
 
-| Leitura dos Sensores (Esquerda, Centro, Direita) | Situação | Ação do Robô |
+| Leitura dos Sensores (Esquerda, Centro, Direita) | Situaçêo | Açêo do Robô |
 | :--- | :--- | :--- |
 | Branco, **Preto**, Branco | O robô está perfeitamente sobre a linha. | **Mover para frente** em velocidade normal. |
 | Branco, Branco, **Preto** | O robô está desviando para a esquerda. | **Virar para a direita** para corrigir. |
 | **Preto**, Branco, Branco | O robô está desviando para a direita. | **Virar para a esquerda** para corrigir. |
-| Branco, Branco, Branco | O robô perdeu a linha (ou chegou a uma interrupção). | **Parar** ou iniciar uma rotina de busca. |
-| **Preto**, **Preto**, **Preto** | O robô encontrou uma intersecção ou a linha de chegada. | **Parar** ou tomar uma decisão mais complexa. |
+| Branco, Branco, Branco | O robô perdeu a linha (ou chegou a uma interrupçêo). | **Parar** ou iniciar uma rotina de busca. |
+| **Preto**, **Preto**, **Preto** | O robô encontrou uma intersecçêo ou a linha de chegada. | **Parar** ou tomar uma decisêo mais complexa. |
 
 Este é um exemplo de uma **máquina de estados finitos**, onde o robô está sempre em um de vários estados possíveis e transita entre eles com base nas leituras dos sensores.
 
 ---
 
-## Controle PID: O Segredo da Precisão
+## Controle PID: O Segredo da Precisêo
 
-A lógica "SE-ENTÃO" funciona, mas muitas vezes resulta em um movimento oscilante, onde o robô ziguezagueia sobre a linha. Para um movimento suave e preciso, usamos um **Controlador Proporcional-Integral-Derivativo (PID)**.
+A lógica "SE-ENTêO" funciona, mas muitas vezes resulta em um movimento oscilante, onde o robô ziguezagueia sobre a linha. Para um movimento suave e preciso, usamos um **Controlador Proporcional-Integral-Derivativo (PID)**.
 
 O PID é um algoritmo de controle de malha fechada amplamente utilizado na indústria e na robótica. Seu objetivo é minimizar o **erro** entre o estado atual de um sistema e o estado desejado (o *setpoint*).
 
-No nosso robô seguidor de linha, o **erro** pode ser definido como a distância do sensor central até o centro da linha. O PID calcula uma **saída de correção** para os motores com base em três termos:
+No nosso robô seguidor de linha, o **erro** pode ser definido como a distância do sensor central até o centro da linha. O PID calcula uma **saída de correçêo** para os motores com base em três termos:
 
 ![Fluxograma de Programa](/home/ubuntu/curso_robotica/imagens/diagrama_fluxo_programa.png)
-*Figura 2: Um fluxograma de programa de robô. O controle PID se encaixa no passo de "Processar Dados" e "Tomar Decisão".*
+*Figura 2: Um fluxograma de programa de robô. O controle PID se encaixa no passo de "Processar Dados" e "Tomar Decisêo".*
 
 ### 1. Termo Proporcional (P)
 
-O termo **Proporcional** é a parte mais intuitiva. A correção é **proporcional ao erro atual**. 
+O termo **Proporcional** é a parte mais intuitiva. A correçêo é **proporcional ao erro atual**. 
 
--   Se o robô está muito longe da linha (erro grande), a correção é forte (vira bruscamente).
--   Se o robô está perto da linha (erro pequeno), a correção é suave.
+-   Se o robô está muito longe da linha (erro grande), a correçêo é forte (vira bruscamente).
+-   Se o robô está perto da linha (erro pequeno), a correçêo é suave.
 
-**Correção_P = Kp * erro**
+**Correçêo_P = Kp * erro**
 
 O `Kp` é uma constante de ganho que ajustamos. Um `Kp` muito alto causa oscilações; um `Kp` muito baixo torna o robô lento para reagir.
 
 ### 2. Termo Integral (I)
 
-O termo **Integral** lida com o **erro acumulado ao longo do tempo**. Ele serve para corrigir pequenos erros persistentes que o termo P sozinho não consegue eliminar (erro de estado estacionário).
+O termo **Integral** lida com o **erro acumulado ao longo do tempo**. Ele serve para corrigir pequenos erros persistentes que o termo P sozinho nêo consegue eliminar (erro de estado estacionário).
 
--   Se o robô fica consistentemente um pouco à direita da linha, o erro se acumula, e o termo I aumenta gradualmente a correção para a esquerda até que o erro seja zerado.
+-   Se o robô fica consistentemente um pouco à direita da linha, o erro se acumula, e o termo I aumenta gradualmente a correçêo para a esquerda até que o erro seja zerado.
 
-**Correção_I = Ki * (soma_dos_erros)**
+**Correçêo_I = Ki * (soma_dos_erros)**
 
-O `Ki` é a constante integral. Um `Ki` muito alto pode levar a uma correção exagerada e instabilidade.
+O `Ki` é a constante integral. Um `Ki` muito alto pode levar a uma correçêo exagerada e instabilidade.
 
 ### 3. Termo Derivativo (D)
 
-O termo **Derivativo** olha para a **taxa de variação do erro** (a "velocidade" com que o erro está mudando). Ele tem um efeito de amortecimento, prevendo o erro futuro e agindo para evitar que a correção seja excessiva (*overshoot*).
+O termo **Derivativo** olha para a **taxa de variaçêo do erro** (a "velocidade" com que o erro está mudando). Ele tem um efeito de amortecimento, prevendo o erro futuro e agindo para evitar que a correçêo seja excessiva (*overshoot*).
 
--   Se o robô está se aproximando da linha muito rápido, o termo D reduz a força da correção para que ele não passe direto pelo centro.
+-   Se o robô está se aproximando da linha muito rápido, o termo D reduz a força da correçêo para que ele nêo passe direto pelo centro.
 
-**Correção_D = Kd * (erro_atual - erro_anterior)**
+**Correçêo_D = Kd * (erro_atual - erro_anterior)**
 
 O `Kd` é a constante derivativa. Ele ajuda a estabilizar o sistema e reduzir as oscilações.
 
-### A Equação Final do PID
+### A Equaçêo Final do PID
 
-A correção total aplicada aos motores é a soma dos três termos:
+A correçêo total aplicada aos motores é a soma dos três termos:
 
-**Correção_Final = (Kp * erro) + (Ki * soma_dos_erros) + (Kd * (erro_atual - erro_anterior))**
+**Correçêo_Final = (Kp * erro) + (Ki * soma_dos_erros) + (Kd * (erro_atual - erro_anterior))**
 
-Esta `Correção_Final` é então usada para ajustar a velocidade dos motores esquerdo e direito, fazendo o robô seguir a linha de forma suave e eficiente.
+Esta `Correçêo_Final` é entêo usada para ajustar a velocidade dos motores esquerdo e direito, fazendo o robô seguir a linha de forma suave e eficiente.
 
 ---
 
-## Projeto Prático: Simulação de Controle PID
+## Projeto Prático: Simulaçêo de Controle PID
 
 Implementar um PID completo em hardware requer um ajuste cuidadoso (chamado de *tuning*) das constantes Kp, Ki e Kd. Antes de colocar no robô, vamos fazer um programa simples que simula a lógica do PID no Monitor Serial.
 
@@ -549,7 +549,7 @@ void loop() {
   // Calcula a saída do PID
   double saidaPID = (Kp * erro) + (Ki * integral) + (Kd * derivativo);
 
-  // ===== Simulação do Sistema =====
+  // ===== Simulaçêo do Sistema =====
   // A saída do PID afeta o valor atual do sistema (simulando o motor empurrando o robô)
   valorAtual += saidaPID * dt;
 
@@ -559,9 +559,9 @@ void loop() {
   Serial.print(" | Erro: "); Serial.print(erro);
   Serial.print(" | Saída PID: "); Serial.println(saidaPID);
 
-  // Para a simulação quando chegar perto do setpoint
+  // Para a simulaçêo quando chegar perto do setpoint
   if (abs(erro) < 0.1) {
-    Serial.println("\nSetpoint alcançado! Fim da simulação.");
+    Serial.println("\nSetpoint alcançado! Fim da simulaçêo.");
     while(true) delay(1000);
   }
 
@@ -578,12 +578,12 @@ Experimente mudar os valores de `Kp`, `Ki` e `Kd`:
 -   Aumente `Ki`: o sistema eliminará erros pequenos mais rápido, mas pode se tornar instável.
 -   Aumente `Kd`: o sistema ficará mais estável e com menos oscilações.
 
-Entender essa dinâmica é a chave para aplicar o PID em projetos reais. No projeto final deste nível, usaremos essa lógica para criar um robô autônomo que navega com precisão.
-_# Módulo 2.5: Alimentação e Gestão de Energia
+Entender essa dinâmica é a chave para aplicar o PID em projetos reais. No projeto final deste nível, usaremos essa lógica para criar um robô autônomo que navega com precisêo.
+_# Módulo 2.5: Alimentaçêo e Gestêo de Energia
 
 ## A Força Vital do Robô
 
-Um robô autônomo só é verdadeiramente autônomo se puder carregar sua própria fonte de energia. No Nível 1, usamos um power bank, que é uma solução simples e eficaz. No entanto, para robôs mais compactos e integrados, precisamos de um sistema de alimentação dedicado. Este módulo aborda os fundamentos da gestão de energia para robôs móveis.
+Um robô autônomo só é verdadeiramente autônomo se puder carregar sua própria fonte de energia. No Nível 1, usamos um power bank, que é uma soluçêo simples e eficaz. No entanto, para robôs mais compactos e integrados, precisamos de um sistema de alimentaçêo dedicado. Este módulo aborda os fundamentos da gestêo de energia para robôs móveis.
 
 ## Tipos de Baterias
 
@@ -591,15 +591,15 @@ A escolha da bateria é uma das decisões mais críticas no design de um robô. 
 
 | Tipo de Bateria | Vantagens | Desvantagens |
 | :--- | :--- | :--- |
-| **Alcalinas (AA, AAA)** | Baratas, fáceis de encontrar. | Não recarregáveis, baixa capacidade de corrente. |
+| **Alcalinas (AA, AAA)** | Baratas, fáceis de encontrar. | Nêo recarregáveis, baixa capacidade de corrente. |
 | **NiMH (Níquel-Hidreto Metálico)** | Recarregáveis, mais seguras que Li-Ion. | Menor densidade de energia, efeito memória (em modelos antigos). |
-| **Li-Ion (Íon de Lítio) / Li-Po (Polímero de Lítio)** | **Alta densidade de energia** (muita capacidade em pouco peso), alta capacidade de corrente. | **Requerem circuitos de proteção** (contra sobrecarga, descarga excessiva e curto-circuito), mais caras, sensíveis a danos físicos. |
+| **Li-Ion (Íon de Lítio) / Li-Po (Polímero de Lítio)** | **Alta densidade de energia** (muita capacidade em pouco peso), alta capacidade de corrente. | **Requerem circuitos de proteçêo** (contra sobrecarga, descarga excessiva e curto-circuito), mais caras, sensíveis a danos físicos. |
 
-Para robótica, as baterias de **Li-Ion** (como as células 18650) e **Li-Po** são as mais populares devido à sua excelente relação energia/peso. No entanto, elas exigem um cuidado extremo no manuseio e carregamento.
+Para robótica, as baterias de **Li-Ion** (como as células 18650) e **Li-Po** sêo as mais populares devido à sua excelente relaçêo energia/peso. No entanto, elas exigem um cuidado extremo no manuseio e carregamento.
 
-**AVISO DE SEGURANÇA:** Nunca use baterias de Lítio sem um **BMS (Battery Management System)** ou um circuito de proteção adequado. Uma sobrecarga ou um curto-circuito pode causar incêndios ou explosões.
+**AVISO DE SEGURANÇA:** Nunca use baterias de Lítio sem um **BMS (Battery Management System)** ou um circuito de proteçêo adequado. Uma sobrecarga ou um curto-circuito pode causar incêndios ou explosões.
 
-## Reguladores de Tensão
+## Reguladores de Tensêo
 
 Os componentes de um robô geralmente operam em tensões diferentes. Por exemplo:
 
@@ -607,27 +607,27 @@ Os componentes de um robô geralmente operam em tensões diferentes. Por exemplo
 -   **ESP32**: Opera com 3.3V, mas pode ser alimentado com 5V em seu pino VIN.
 -   **Sensores**: Alguns operam em 5V, outros em 3.3V.
 
-Uma bateria de Li-Ion fornece uma tensão que varia (ex: de 4.2V quando cheia a 3.0V quando vazia). Para fornecer as tensões estáveis que nossos componentes precisam, usamos **reguladores de tensão**.
+Uma bateria de Li-Ion fornece uma tensêo que varia (ex: de 4.2V quando cheia a 3.0V quando vazia). Para fornecer as tensões estáveis que nossos componentes precisam, usamos **reguladores de tensêo**.
 
 ### Reguladores Step-Down (Buck Converter)
 
-Um conversor *step-down* **reduz** a tensão. Por exemplo, ele pode pegar os 7.4V de duas células de Li-Ion em série e convertê-los em 5V estáveis para alimentar o ESP32 e os servos.
+Um conversor *step-down* **reduz** a tensêo. Por exemplo, ele pode pegar os 7.4V de duas células de Li-Ion em série e convertê-los em 5V estáveis para alimentar o ESP32 e os servos.
 
 ### Reguladores Step-Up (Boost Converter)
 
-Um conversor *step-up* **aumenta** a tensão. Por exemplo, ele pode pegar os 3.7V de uma única célula de Li-Ion e elevá-los para 5V.
+Um conversor *step-up* **aumenta** a tensêo. Por exemplo, ele pode pegar os 3.7V de uma única célula de Li-Ion e elevá-los para 5V.
 
 O uso de conversores DC-DC (como os Buck e Boost) é muito mais eficiente do que usar reguladores lineares (como o LM7805), pois eles desperdiçam muito menos energia na forma de calor, o que é crucial para maximizar a autonomia da bateria.
 
-## Projeto Prático: Sistema de Alimentação com Bateria 18650
+## Projeto Prático: Sistema de Alimentaçêo com Bateria 18650
 
-Vamos projetar um sistema de alimentação básico para nosso robô usando uma célula de Li-Ion 18650 e um módulo que já inclui o carregador e o conversor step-up.
+Vamos projetar um sistema de alimentaçêo básico para nosso robô usando uma célula de Li-Ion 18650 e um módulo que já inclui o carregador e o conversor step-up.
 
 **Materiais Necessários:**
 - 1x Célula de Li-Ion 18650
 - 1x Suporte para bateria 18650
-- 1x Módulo Carregador TP4056 com Proteção e Step-Up
-    - *Este tipo de módulo é muito popular. Ele possui uma entrada micro-USB para carregar a bateria, um circuito de proteção e uma saída de 5V estabilizada.*
+- 1x Módulo Carregador TP4056 com Proteçêo e Step-Up
+    - *Este tipo de módulo é muito popular. Ele possui uma entrada micro-USB para carregar a bateria, um circuito de proteçêo e uma saída de 5V estabilizada.*
 - Fios e conectores
 
 **Montagem do Circuito:**
@@ -663,21 +663,21 @@ graph TD
 
 **Resultado:**
 
-Você agora tem um sistema de alimentação compacto e recarregável. A saída de 5V do módulo pode ser conectada diretamente à protoboard do seu robô, substituindo o power bank. Isso torna o robô totalmente independente e muito mais profissional.
+Você agora tem um sistema de alimentaçêo compacto e recarregável. A saída de 5V do módulo pode ser conectada diretamente à protoboard do seu robô, substituindo o power bank. Isso torna o robô totalmente independente e muito mais profissional.
 
 No próximo módulo, vamos juntar todos os conceitos do Nível 2 para construir um robô autônomo completo, capaz de navegar em um ambiente usando sensores avançados e algoritmos de controle.
 # Módulo 2.6: Projeto Final Nível 2 - Robô Autônomo Multi-Sensor
 
 ## O Desafio da Autonomia
 
-Bem-vindo ao projeto final do Nível Intermediário! É hora de combinar o poder do ESP32, a precisão dos sensores avançados, a inteligência dos algoritmos de controle e um sistema de energia dedicado para construir um **robô autônomo multi-sensor**.
+Bem-vindo ao projeto final do Nível Intermediário! É hora de combinar o poder do ESP32, a precisêo dos sensores avançados, a inteligência dos algoritmos de controle e um sistema de energia dedicado para construir um **robô autônomo multi-sensor**.
 
 Nosso objetivo é construir um robô que possa navegar em um ambiente simples, realizando duas tarefas principais:
 
-1.  **Seguir uma linha preta** no chão.
+1.  **Seguir uma linha preta** no chêo.
 2.  **Parar automaticamente** se um obstáculo aparecer em seu caminho.
 
-Este projeto representa um salto significativo em complexidade e capacidade em relação ao robô do Nível 1, transformando-o de um veículo teleoperado para um agente autônomo.
+Este projeto representa um salto significativo em complexidade e capacidade em relaçêo ao robô do Nível 1, transformando-o de um veículo teleoperado para um agente autônomo.
 
 ![Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
 *Figura 1: Nosso objetivo é um robô que integra múltiplos sensores para navegar de forma inteligente.*
@@ -690,24 +690,24 @@ Vamos partir do nosso Rover de Papel e adicionar os novos componentes.
 
 **Materiais Adicionais:**
 - 1x Módulo com 3 ou mais sensores de linha (TCRT5000)
-- 1x Sensor Ultrassônico HC-SR04 (com divisor de tensão)
-- 1x Sistema de alimentação com bateria (como o projetado no Módulo 2.5)
-- Um chassi mais robusto (acrílico ou MDF é uma boa opção, mas o de papelão ainda funciona para prototipagem)
+- 1x Sensor Ultrassônico HC-SR04 (com divisor de tensêo)
+- 1x Sistema de alimentaçêo com bateria (como o projetado no Módulo 2.5)
+- Um chassi mais robusto (acrílico ou MDF é uma boa opçêo, mas o de papelêo ainda funciona para prototipagem)
 
 **Montagem:**
 
 1.  **Chassi**: Monte o novo chassi, garantindo espaço para todos os componentes.
-2.  **Motores e Rodas**: Fixe os servos de rotação contínua e as rodas, como no projeto anterior.
-3.  **Sistema de Alimentação**: Instale a bateria e o módulo de gerenciamento de energia, garantindo que a saída de 5V esteja acessível.
+2.  **Motores e Rodas**: Fixe os servos de rotaçêo contínua e as rodas, como no projeto anterior.
+3.  **Sistema de Alimentaçêo**: Instale a bateria e o módulo de gerenciamento de energia, garantindo que a saída de 5V esteja acessível.
 4.  **Montagem dos Sensores**:
-    -   **Sensores de Linha**: Monte o módulo de sensores de linha na frente do robô, o mais próximo possível do chão (cerca de 3-5 mm de altura é o ideal).
+    -   **Sensores de Linha**: Monte o módulo de sensores de linha na frente do robô, o mais próximo possível do chêo (cerca de 3-5 mm de altura é o ideal).
     -   **Sensor Ultrassônico**: Monte o HC-SR04 na frente do robô, apontado para frente, a uma altura que possa detectar obstáculos comuns.
 5.  **Eletrônica**: Posicione o ESP32 e a protoboard no chassi e faça todas as conexões.
 
 **Esquema de Conexões Sugerido:**
 
 -   **Motores**: Esquerdo no **GPIO 18**, Direito no **GPIO 19**.
--   **Sensor Ultrassônico**: `Trig` no **GPIO 12**, `Echo` no **GPIO 13** (com divisor de tensão).
+-   **Sensor Ultrassônico**: `Trig` no **GPIO 12**, `Echo` no **GPIO 13** (com divisor de tensêo).
 -   **Sensores de Linha** (exemplo para 3 sensores):
     -   Sensor Esquerdo: **GPIO 32**
     -   Sensor Central: **GPIO 33**
@@ -727,10 +727,10 @@ stateDiagram-v2
     EVITANDO_OBSTACULO: Parar e esperar
 ```
 
--   O estado padrão é `SEGUINDO_LINHA`.
+-   O estado padrêo é `SEGUINDO_LINHA`.
 -   A cada ciclo do `loop()`, o robô primeiro verifica a distância com o sensor ultrassônico.
--   Se a distância for menor que um limiar (ex: 15 cm), ele transita para o estado `EVITANDO_OBSTACULO`, onde a ação principal é **parar**.
--   Se não houver obstáculo, ele executa a lógica do estado `SEGUINDO_LINHA`, usando os sensores de linha para ajustar a direção.
+-   Se a distância for menor que um limiar (ex: 15 cm), ele transita para o estado `EVITANDO_OBSTACULO`, onde a açêo principal é **parar**.
+-   Se nêo houver obstáculo, ele executa a lógica do estado `SEGUINDO_LINHA`, usando os sensores de linha para ajustar a direçêo.
 
 ---
 
@@ -741,7 +741,7 @@ Este código integra a leitura de todos os sensores e implementa a máquina de e
 ```cpp
 #include <ESP32Servo.h>
 
-// --- Configuração dos Pinos ---
+// --- Configuraçêo dos Pinos ---
 const int pinoServoEsquerdo = 18;
 const int pinoServoDireito = 19;
 
@@ -796,7 +796,7 @@ int lerDistancia() {
 }
 
 void loop() {
-  // 1. Verificação de Obstáculos (maior prioridade)
+  // 1. Verificaçêo de Obstáculos (maior prioridade)
   int distancia = lerDistancia();
   if (distancia < DISTANCIA_OBSTACulo && distancia > 0) {
     estadoAtual = EVITANDO_OBSTACULO;
@@ -840,8 +840,8 @@ void loop() {
 
 1.  **Crie uma Pista**: Desenhe uma pista simples em uma cartolina branca grande usando fita isolante preta. Comece com retas e curvas suaves.
 2.  **Calibre os Motores**: Certifique-se de que os valores de `1500` em `parar()` realmente param seus motores. Ajuste se necessário.
-3.  **Teste os Sensores**: Antes de colocar o robô na pista, verifique se os sensores de linha e o sensor ultrassônico estão fornecendo leituras corretas via Monitor Serial.
-4.  **Execute o Robô**: Coloque o robô na pista e ligue-o. Ele deve começar a seguir a linha. Teste a função de evitar obstáculos colocando sua mão na frente dele.
+3.  **Teste os Sensores**: Antes de colocar o robô na pista, verifique se os sensores de linha e o sensor ultrassônico estêo fornecendo leituras corretas via Monitor Serial.
+4.  **Execute o Robô**: Coloque o robô na pista e ligue-o. Ele deve começar a seguir a linha. Teste a funçêo de evitar obstáculos colocando sua mêo na frente dele.
 
 **Desafios para Evoluir:**
 
@@ -849,4 +849,4 @@ void loop() {
 -   **Intersecções**: Melhore o código para que o robô possa lidar com intersecções em "T" ou em cruz.
 -   **Interface de Status**: Use o que aprendeu no Módulo 2.2 para criar um web server que mostre o estado atual do robô (seguindo linha, parado, etc.) e as leituras dos sensores em tempo real.
 
-**Parabéns por concluir o Nível 2!** Você agora tem um robô autônomo e inteligente, e possui as habilidades necessárias para enfrentar os desafios do Nível 3, onde exploraremos o excitante mundo da Inteligência Artificial, Visão Computacional e Reconhecimento de Voz.
+**Parabéns por concluir o Nível 2!** Você agora tem um robô autônomo e inteligente, e possui as habilidades necessárias para enfrentar os desafios do Nível 3, onde exploraremos o excitante mundo da Inteligência Artificial, Visêo Computacional e Reconhecimento de Voz.

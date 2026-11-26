@@ -1,24 +1,24 @@
-# Módulo 1.6: Comunicação Serial
+# Módulo 1.6: Comunicaçêo Serial
 
-## O Que é Comunicação Serial?
+## O Que é Comunicaçêo Serial?
 
-Até agora, nossos robôs funcionavam de forma independente, sem nos informar o que estava acontecendo "dentro" deles. A **comunicação serial** é a ponte que permite que microcontroladores como o ESP32 conversem com computadores, outros dispositivos eletrônicos e até mesmo entre si.
+Até agora, nossos robôs funcionavam de forma independente, sem nos informar o que estava acontecendo "dentro" deles. A **comunicaçêo serial** é a ponte que permite que microcontroladores como o ESP32 conversem com computadores, outros dispositivos eletrônicos e até mesmo entre si.
 
-A palavra "serial" significa que os dados são enviados **um bit por vez**, em sequência, através de um ou mais fios. Isso contrasta com a comunicação "paralela", onde múltiplos bits são enviados simultaneamente através de múltiplos fios.
+A palavra "serial" significa que os dados sêo enviados **um bit por vez**, em sequência, através de um ou mais fios. Isso contrasta com a comunicaçêo "paralela", onde múltiplos bits sêo enviados simultaneamente através de múltiplos fios.
 
-Imagine a comunicação serial como um túnel estreito onde os carros (bits de dados) passam um de cada vez, enquanto a comunicação paralela seria como uma rodovia de várias pistas onde os carros podem passar lado a lado.
+Imagine a comunicaçêo serial como um túnel estreito onde os carros (bits de dados) passam um de cada vez, enquanto a comunicaçêo paralela seria como uma rodovia de várias pistas onde os carros podem passar lado a lado.
 
 ---
 
-## Por Que a Comunicação Serial é Importante em Robótica?
+## Por Que a Comunicaçêo Serial é Importante em Robótica?
 
-A comunicação serial é fundamental para:
+A comunicaçêo serial é fundamental para:
 
-- **Depuração**: Ver o que o robô está "pensando" através do Serial Monitor
+- **Depuraçêo**: Ver o que o robô está "pensando" através do Serial Monitor
 - **Telemetria**: Enviar dados de sensores para um computador para análise
 - **Controle Remoto**: Receber comandos de um computador ou smartphone
-- **Data Logging**: Armazenar dados de sensores em um cartão SD
-- **Comunicação entre Dispositivos**: Conectar múltiplos microcontroladores ou sensores inteligentes
+- **Data Logging**: Armazenar dados de sensores em um cartêo SD
+- **Comunicaçêo entre Dispositivos**: Conectar múltiplos microcontroladores ou sensores inteligentes
 
 ---
 
@@ -26,17 +26,17 @@ A comunicação serial é fundamental para:
 
 ### O Que é UART?
 
-**UART** (Universal Asynchronous Receiver-Transmitter) é o protocolo de comunicação serial mais básico e amplamente usado. "Asynchronous" significa que não há um sinal de clock compartilhado entre os dispositivos - eles devem concordar previamente sobre a velocidade de transmissão.
+**UART** (Universal Asynchronous Receiver-Transmitter) é o protocolo de comunicaçêo serial mais básico e amplamente usado. "Asynchronous" significa que nêo há um sinal de clock compartilhado entre os dispositivos - eles devem concordar previamente sobre a velocidade de transmissêo.
 
-### Componentes da Comunicação UART
+### Componentes da Comunicaçêo UART
 
-Uma comunicação UART usa, no mínimo, três fios:
+Uma comunicaçêo UART usa, no mínimo, três fios:
 
 <table class="w-full border-collapse border border-gray-300">
 <thead class="bg-gray-100"><tr>
 <th class="border border-gray-300 px-4 py-2 text-left font-semibold">Fio</th>
 <th class="border border-gray-300 px-4 py-2 text-left font-semibold">Nome</th>
-<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Funçêo</th>
 </tr></thead>
 <tbody>
 <tr>
@@ -52,18 +52,18 @@ Uma comunicação UART usa, no mínimo, três fios:
 <tr>
 <td class="border border-gray-300 px-4 py-2"><strong>GND</strong></td>
 <td class="border border-gray-300 px-4 py-2">Ground (Terra)</td>
-<td class="border border-gray-300 px-4 py-2">Referência comum de tensão</td>
+<td class="border border-gray-300 px-4 py-2">Referência comum de tensêo</td>
 </tr>
 </tbody>
 </table>
 
 **Regra de Ouro**: O TX de um dispositivo deve ser conectado ao RX do outro, e vice-versa. Pense nisso como uma conversa: quando você fala (TX), a outra pessoa escuta (RX).
 
-### Baud Rate (Taxa de Transmissão)
+### Baud Rate (Taxa de Transmissêo)
 
-O **Baud Rate** é a velocidade de comunicação, medida em bits por segundo (bps). Ambos os dispositivos devem usar o mesmo Baud Rate. Os valores mais comuns são:
+O **Baud Rate** é a velocidade de comunicaçêo, medida em bits por segundo (bps). Ambos os dispositivos devem usar o mesmo Baud Rate. Os valores mais comuns sêo:
 
-- 9600 bps (padrão, confiável)
+- 9600 bps (padrêo, confiável)
 - 115200 bps (mais rápido, usado em projetos avançados)
 
 ### Usando o Serial Monitor
@@ -80,10 +80,10 @@ Vamos começar com o exemplo mais básico: fazer o ESP32 enviar uma mensagem par
 
 ```cpp
 void setup() {
-  // Inicializa a comunicação serial a 115200 bps
+  // Inicializa a comunicaçêo serial a 115200 bps
   Serial.begin(115200);
 
-  // Aguarda a conexão serial (útil para algumas placas)
+  // Aguarda a conexêo serial (útil para algumas placas)
   delay(1000);
 
   Serial.println("=================================");
@@ -154,7 +154,7 @@ void loop() {
     // Remove espaços em branco no início e fim
     comando.trim();
 
-    // Converte para maiúsculas para facilitar a comparação
+    // Converte para maiúsculas para facilitar a comparaçêo
     comando.toUpperCase();
 
     // Processa o comando
@@ -174,7 +174,7 @@ void loop() {
       }
     }
     else {
-      Serial.println("✗ Comando não reconhecido: " + comando);
+      Serial.println("✗ Comando nêo reconhecido: " + comando);
       Serial.println("Use: ON, OFF ou STATUS");
     }
   }
@@ -185,7 +185,7 @@ void loop() {
 
 1. Carregue o código e abra o Serial Monitor
 2. No campo de entrada do Serial Monitor, digite `ON` e pressione Enter
-3. O LED deve acender e você verá a confirmação
+3. O LED deve acender e você verá a confirmaçêo
 4. Experimente os comandos `OFF` e `STATUS`
 
 **Conceitos Importantes:**
@@ -201,13 +201,13 @@ void loop() {
 
 ### O Que é I2C?
 
-**I2C** (Inter-Integrated Circuit), pronunciado "I-squared-C" ou "I-two-C", é um protocolo de comunicação que permite conectar **múltiplos dispositivos** usando apenas **dois fios** para dados.
+**I2C** (Inter-Integrated Circuit), pronunciado "I-squared-C" ou "I-two-C", é um protocolo de comunicaçêo que permite conectar **múltiplos dispositivos** usando apenas **dois fios** para dados.
 
 ### Como o I2C Funciona?
 
 O I2C usa um sistema de **mestre-escravo** (master-slave):
 
-- **Mestre** (Master): Geralmente o microcontrolador (ESP32), que inicia e controla a comunicação
+- **Mestre** (Master): Geralmente o microcontrolador (ESP32), que inicia e controla a comunicaçêo
 - **Escravo** (Slave): Sensores, displays ou outros dispositivos que respondem às solicitações do mestre
 
 **Fios do I2C:**
@@ -216,7 +216,7 @@ O I2C usa um sistema de **mestre-escravo** (master-slave):
 <thead class="bg-gray-100"><tr>
 <th class="border border-gray-300 px-4 py-2 text-left font-semibold">Fio</th>
 <th class="border border-gray-300 px-4 py-2 text-left font-semibold">Nome Completo</th>
-<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Funçêo</th>
 </tr></thead>
 <tbody>
 <tr>
@@ -237,7 +237,7 @@ O I2C usa um sistema de **mestre-escravo** (master-slave):
 <tr>
 <td class="border border-gray-300 px-4 py-2"><strong>VCC</strong></td>
 <td class="border border-gray-300 px-4 py-2">Power</td>
-<td class="border border-gray-300 px-4 py-2">Alimentação (3.3V ou 5V)</td>
+<td class="border border-gray-300 px-4 py-2">Alimentaçêo (3.3V ou 5V)</td>
 </tr>
 </tbody>
 </table>
@@ -333,7 +333,7 @@ Vamos usar o que aprendemos para controlar um display OLED usando I2C.
 - OLED SDA → GPIO 21
 - OLED SCL → GPIO 22
 
-**Instalação da Biblioteca:**
+**Instalaçêo da Biblioteca:**
 1. Vá em `Ferramentas > Gerenciar Bibliotecas`
 2. Procure por "Adafruit SSD1306"
 3. Instale a biblioteca "Adafruit SSD1306 by Adafruit"
@@ -346,7 +346,7 @@ Vamos usar o que aprendemos para controlar um display OLED usando I2C.
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 
-// Configuração do display
+// Configuraçêo do display
 #define SCREEN_WIDTH 128
 #define SCREEN_HEIGHT 64
 #define OLED_RESET -1  // Reset pin (ou -1 se compartilhado com ESP32)
@@ -405,7 +405,7 @@ void loop() {
 
 **Resultado Esperado:**
 
-O display OLED mostrará o texto "Robo Expert" e um contador que aumenta a cada segundo. Você acabou de dominar a comunicação I2C!
+O display OLED mostrará o texto "Robo Expert" e um contador que aumenta a cada segundo. Você acabou de dominar a comunicaçêo I2C!
 
 ---
 
@@ -413,17 +413,17 @@ O display OLED mostrará o texto "Robo Expert" e um contador que aumenta a cada 
 
 ### O Que é SPI?
 
-**SPI** (Serial Peripheral Interface) é um protocolo de comunicação serial **síncrono** de alta velocidade. Ele é mais rápido que o I2C, mas requer mais fios.
+**SPI** (Serial Peripheral Interface) é um protocolo de comunicaçêo serial **síncrono** de alta velocidade. Ele é mais rápido que o I2C, mas requer mais fios.
 
 ### Como o SPI Funciona?
 
-O SPI também usa um sistema mestre-escravo, mas com mais linhas de comunicação:
+O SPI também usa um sistema mestre-escravo, mas com mais linhas de comunicaçêo:
 
 <table class="w-full border-collapse border border-gray-300">
 <thead class="bg-gray-100"><tr>
 <th class="border border-gray-300 px-4 py-2 text-left font-semibold">Fio</th>
 <th class="border border-gray-300 px-4 py-2 text-left font-semibold">Nome Completo</th>
-<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Função</th>
+<th class="border border-gray-300 px-4 py-2 text-left font-semibold">Funçêo</th>
 </tr></thead>
 <tbody>
 <tr>
@@ -466,7 +466,7 @@ O SPI também usa um sistema mestre-escravo, mas com mais linhas de comunicaçã
 <tbody>
 <tr>
 <td class="border border-gray-300 px-4 py-2"><strong>Velocidade</strong></td>
-<td class="border border-gray-300 px-4 py-2">Até 400 kHz (padrão)</td>
+<td class="border border-gray-300 px-4 py-2">Até 400 kHz (padrêo)</td>
 <td class="border border-gray-300 px-4 py-2">Até 80 MHz no ESP32</td>
 </tr>
 <tr>
@@ -489,14 +489,14 @@ O SPI também usa um sistema mestre-escravo, mas com mais linhas de comunicaçã
 
 ---
 
-## Projeto Prático 5: Data Logger com Cartão SD (SPI)
+## Projeto Prático 5: Data Logger com Cartêo SD (SPI)
 
-Vamos criar um sistema que grava dados de sensores em um arquivo de texto no cartão SD.
+Vamos criar um sistema que grava dados de sensores em um arquivo de texto no cartêo SD.
 
 **Materiais:**
 - 1x ESP32
-- 1x Módulo Leitor de Cartão SD
-- 1x Cartão microSD (formatado em FAT32)
+- 1x Módulo Leitor de Cartêo SD
+- 1x Cartêo microSD (formatado em FAT32)
 - 1x Sensor de temperatura DHT22 (opcional, usaremos dados simulados)
 
 **Montagem:**
@@ -523,34 +523,34 @@ void setup() {
 
   Serial.println("=== Sistema de Data Logger ===");
 
-  // Inicializa o cartão SD
+  // Inicializa o cartêo SD
   if (!SD.begin(CS_PIN)) {
-    Serial.println("ERRO: Falha ao inicializar o cartão SD!");
-    Serial.println("Verifique se o cartão está inserido.");
+    Serial.println("ERRO: Falha ao inicializar o cartêo SD!");
+    Serial.println("Verifique se o cartêo está inserido.");
     while (1);
   }
 
-  Serial.println("✓ Cartão SD inicializado com sucesso!");
+  Serial.println("✓ Cartêo SD inicializado com sucesso!");
 
-  // Verifica o tipo do cartão
+  // Verifica o tipo do cartêo
   uint8_t tipoCartao = SD.cardType();
   if (tipoCartao == CARD_NONE) {
-    Serial.println("Nenhum cartão SD detectado!");
+    Serial.println("Nenhum cartêo SD detectado!");
     return;
   }
 
-  Serial.print("Tipo do Cartão: ");
+  Serial.print("Tipo do Cartêo: ");
   if (tipoCartao == CARD_MMC) Serial.println("MMC");
   else if (tipoCartao == CARD_SD) Serial.println("SD");
   else if (tipoCartao == CARD_SDHC) Serial.println("SDHC");
 
-  // Mostra o tamanho do cartão
+  // Mostra o tamanho do cartêo
   uint64_t tamanhoCartao = SD.cardSize() / (1024 * 1024);
-  Serial.print("Tamanho do Cartão: ");
+  Serial.print("Tamanho do Cartêo: ");
   Serial.print(tamanhoCartao);
   Serial.println(" MB");
 
-  Serial.println("\nIniciando gravação de dados...\n");
+  Serial.println("\nIniciando gravaçêo de dados...\n");
 }
 
 void loop() {
@@ -584,11 +584,11 @@ void loop() {
 
 **Como Usar:**
 
-1. Insira um cartão microSD formatado (FAT32) no módulo
+1. Insira um cartêo microSD formatado (FAT32) no módulo
 2. Carregue o código
 3. Abra o Serial Monitor
 4. O sistema gravará dados simulados de temperatura e umidade a cada 5 segundos
-5. Após alguns minutos, desligue o ESP32 e insira o cartão SD no computador
+5. Após alguns minutos, desligue o ESP32 e insira o cartêo SD no computador
 6. Abra o arquivo `dados.txt` - você verá um log CSV dos dados!
 
 **Formato dos Dados (CSV):**
@@ -602,7 +602,7 @@ Você pode abrir este arquivo no Excel ou Google Sheets para análise!
 
 ---
 
-## Módulo 6.4: Comparação de Protocolos
+## Módulo 6.4: Comparaçêo de Protocolos
 
 ### Tabela Resumo
 
@@ -669,14 +669,14 @@ Vamos integrar tudo em um projeto final que combina UART, I2C e conceitos de dat
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 
-// Configuração do OLED
+// Configuraçêo do OLED
 #define SCREEN_WIDTH 128
 #define SCREEN_HEIGHT 64
 #define OLED_RESET -1
 #define SCREEN_ADDRESS 0x3C
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
 
-// Configuração do sensor ultrassônico
+// Configuraçêo do sensor ultrassônico
 const int trigPin = 26;
 const int echoPin = 25;
 
@@ -701,7 +701,7 @@ void setup() {
 
   // Inicializa OLED
   if(!display.begin(SSD1306_SWITCHCAPVCC, SCREEN_ADDRESS)) {
-    Serial.println("ERRO: Display OLED não encontrado!");
+    Serial.println("ERRO: Display OLED nêo encontrado!");
     while(1);
   }
 
@@ -807,24 +807,24 @@ void atualizarDisplay(float dist, String status) {
 
 - O display OLED mostra a distância medida e o status
 - O Serial Monitor exibe os dados em formato CSV para análise
-- O LED acende quando objetos estão próximos
+- O LED acende quando objetos estêo próximos
 - Você tem um sistema completo de telemetria!
 
-**Desafios de Extensão:**
+**Desafios de Extensêo:**
 
-1. Adicione um botão para pausar/retomar as leituras
+1. Adicione um botêo para pausar/retomar as leituras
 2. Calcule a média das últimas 10 leituras para suavizar os dados
-3. Implemente logging em cartão SD
+3. Implemente logging em cartêo SD
 4. Crie gráficos em tempo real usando Processing ou Python
 
 ---
 
-## Conclusão do Módulo 6
+## Conclusêo do Módulo 6
 
-Parabéns! Você dominou os três principais protocolos de comunicação serial:
+Parabéns! Você dominou os três principais protocolos de comunicaçêo serial:
 
-- **UART**: Para comunicação simples ponto-a-ponto (debug, GPS, Bluetooth)
+- **UART**: Para comunicaçêo simples ponto-a-ponto (debug, GPS, Bluetooth)
 - **I2C**: Para conectar múltiplos sensores e displays com apenas 2 fios
-- **SPI**: Para comunicação de alta velocidade (SD, displays TFT)
+- **SPI**: Para comunicaçêo de alta velocidade (SD, displays TFT)
 
-Estes protocolos são a base de praticamente todos os projetos de robótica e IoT. No próximo módulo, usaremos todas essas habilidades para construir nosso primeiro robô autônomo completo: o Robô Seguidor de Linha!
+Estes protocolos sêo a base de praticamente todos os projetos de robótica e IoT. No próximo módulo, usaremos todas essas habilidades para construir nosso primeiro robô autônomo completo: o Robô Seguidor de Linha!

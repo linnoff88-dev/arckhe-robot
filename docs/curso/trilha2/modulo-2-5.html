@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
 <title>Módulo 2.5 · Telemetria e registro de dados | Robótica do Zero ao Expert</title>
-<meta content="Telemetria do robô com ESP32: o que medir e com que frequência, Serial Plotter, log CSV em cartão microSD, MQTT com PubSubClient, painel no navegador ou Node-RED/Grafana e análise do log em Python com pandas." name="description"/>
+<meta content="Telemetria do robô com ESP32: o que medir e com que frequência, Serial Plotter, log CSV em cartêo microSD, MQTT com PubSubClient, painel no navegador ou Node-RED/Grafana e análise do log em Python com pandas." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha2/modulo-2-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha2/modulo-2-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a aria-current="page" class="nav-trail text-blue-400 bg-blue-500/10" href="index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a class="nav-trail text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -183,7 +183,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </nav>
 <main data-inema-module="2-5" data-inema-track="2" id="conteudo">
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
 <a class="hover:text-blue-400" href="index.html">Trilha 2</a><span aria-hidden="true">/</span>
@@ -194,7 +194,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.5 · PRÁTICA</span>
 <h1 class="text-2xl sm:text-4xl font-bold mb-4">📡 Telemetria e registro de dados</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Ajustar um robô "no olho" é adivinhar. Aqui você faz o robô <strong class="text-neutral-100">contar o que sente e o que decide</strong>: gráfico ao vivo no Serial Plotter, arquivo CSV no cartão microSD, mensagens <strong class="text-blue-400">MQTT</strong> para um painel na rede e, no fim, a análise do log em <strong class="text-blue-400">Python</strong>.</p>
+<p class="text-lg text-neutral-400 max-w-3xl">Ajustar um robô "no olho" é adivinhar. Aqui você faz o robô <strong class="text-neutral-100">contar o que sente e o que decide</strong>: gráfico ao vivo no Serial Plotter, arquivo CSV no cartêo microSD, mensagens <strong class="text-blue-400">MQTT</strong> para um painel na rede e, no fim, a análise do log em <strong class="text-blue-400">Python</strong>.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Intermediário</div><div class="text-xs text-neutral-400">Nível</div></div>
@@ -203,7 +203,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 2.5" class="inema-ring" data-inema-meter="modulo:2-5"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:2-5"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:2-5"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -232,7 +232,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t1-p1"><strong class="text-blue-400">Telemetria</strong> é o robô relatando o próprio estado enquanto trabalha. A regra prática: registre a <strong class="text-neutral-100">entrada</strong> (o que o sensor leu), a <strong class="text-neutral-100">decisão</strong> (erro, saída do PID, estado da máquina) e a <strong class="text-neutral-100">saída</strong> (PWM de cada motor), sempre com o tempo em milissegundos. Com essas três colunas você descobre se o problema está no sentir, no pensar ou no agir.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t1-p1"><strong class="text-blue-400">Telemetria</strong> é o robô relatando o próprio estado enquanto trabalha. A regra prática: registre a <strong class="text-neutral-100">entrada</strong> (o que o sensor leu), a <strong class="text-neutral-100">decisêo</strong> (erro, saída do PID, estado da máquina) e a <strong class="text-neutral-100">saída</strong> (PWM de cada motor), sempre com o tempo em milissegundos. Com essas três colunas você descobre se o problema está no sentir, no pensar ou no agir.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
 <p class="text-sm text-neutral-300" data-inema-block="m2-5-t1-p2"><strong>Frequência de amostragem</strong> é quantas medidas por segundo você guarda, em hertz (Hz): 50 Hz = uma linha a cada 20 ms. <strong>Baud</strong> é a velocidade da porta serial em bits por segundo; a 115200 baud cabem cerca de 11 500 caracteres por segundo, porque cada caractere gasta 10 bits.</p>
@@ -240,11 +240,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-3">O que</th><th class="text-left p-3">Exemplo</th><th class="text-left p-3">Ritmo sugerido</th></tr></thead>
 <tbody class="divide-y divide-dark-600 text-neutral-300">
-<tr><td class="p-3">Laço de controle</td><td class="p-3">erro, correção do PID, PWM</td><td class="p-3">50 a 200 Hz (o ritmo do PID)</td></tr><tr><td class="p-3">Movimento</td><td class="p-3">velocidade das rodas, ângulo da IMU</td><td class="p-3">20 a 100 Hz</td></tr><tr><td class="p-3">Saúde</td><td class="p-3">tensão da bateria, sinal Wi-Fi (RSSI)</td><td class="p-3">1 a 2 Hz</td></tr><tr><td class="p-3">Eventos</td><td class="p-3">troca de estado, linha perdida</td><td class="p-3">quando acontecem</td></tr><tr><td class="p-3">Painel para pessoas</td><td class="p-3">resumo dos itens acima</td><td class="p-3">5 a 10 Hz (o olho não vê mais)</td></tr>
+<tr><td class="p-3">Laço de controle</td><td class="p-3">erro, correçêo do PID, PWM</td><td class="p-3">50 a 200 Hz (o ritmo do PID)</td></tr><tr><td class="p-3">Movimento</td><td class="p-3">velocidade das rodas, ângulo da IMU</td><td class="p-3">20 a 100 Hz</td></tr><tr><td class="p-3">Saúde</td><td class="p-3">tensêo da bateria, sinal Wi-Fi (RSSI)</td><td class="p-3">1 a 2 Hz</td></tr><tr><td class="p-3">Eventos</td><td class="p-3">troca de estado, linha perdida</td><td class="p-3">quando acontecem</td></tr><tr><td class="p-3">Painel para pessoas</td><td class="p-3">resumo dos itens acima</td><td class="p-3">5 a 10 Hz (o olho nêo vê mais)</td></tr>
 </tbody></table>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Orçamento da porta serial a 115200 baud: cerca de 11,5 kB por segundo. Uma linha de 40 bytes a 50 Hz usa 2 kB/s e cabe com folga; a 200 Hz usa 8 kB/s e ainda cabe; a 500 Hz precisaria de 20 kB/s e não cabe." class="w-full h-auto" role="img" viewbox="0 0 640 250">
+<svg aria-label="Orçamento da porta serial a 115200 baud: cerca de 11,5 kB por segundo. Uma linha de 40 bytes a 50 Hz usa 2 kB/s e cabe com folga; a 200 Hz usa 8 kB/s e ainda cabe; a 500 Hz precisaria de 20 kB/s e nêo cabe." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><pattern height="32" id="m25-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.12" r="1.3"></circle></pattern></defs>
 <rect fill="url(#m25-grid1)" height="250" width="640"></rect>
 <g font-family="Inter,sans-serif" font-size="15">
@@ -253,11 +253,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <rect fill="#3b82f6" height="26" rx="6" width="80" x="20" y="96"></rect><text fill="#bfdbfe" x="112" y="115">40 B × 50 Hz = 2 kB/s: folga</text>
 <rect fill="#38bdf8" height="26" rx="6" width="320" x="20" y="144"></rect><text fill="#bfe6ff" x="350" y="163">8 kB/s: cabe</text>
 <rect fill="#f87171" height="26" opacity="0.85" rx="6" width="460" x="20" y="192"></rect><rect fill="none" height="26" rx="6" stroke="#f87171" stroke-dasharray="5 4" width="140" x="480" y="192"></rect>
-<text fill="#2a1416" font-weight="600" x="30" y="211">40 B × 500 Hz = 20 kB/s: não cabe</text>
+<text fill="#2a1416" font-weight="600" x="30" y="211">40 B × 500 Hz = 20 kB/s: nêo cabe</text>
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a caixa tracejada de cima é a capacidade da porta serial. Cada barra é uma linha de CSV com cerca de 40 caracteres, mandada em ritmos diferentes. Quando a barra passa do limite (vermelho), o envio começa a atrasar o próprio laço de controle. Grave rápido no cartão; mande devagar pela rede.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a caixa tracejada de cima é a capacidade da porta serial. Cada barra é uma linha de CSV com cerca de 40 caracteres, mandada em ritmos diferentes. Quando a barra passa do limite (vermelho), o envio começa a atrasar o próprio laço de controle. Grave rápido no cartêo; mande devagar pela rede.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
 <h4 class="font-bold text-blue-400 mb-3">✓ Faça</h4>
@@ -265,14 +265,14 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Evite</h4>
-<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Frases longas a cada ciclo ("O valor do sensor agora é...").</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Imprimir dentro do laço de controle mais rápido do que a porta aguenta.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Log sem tempo: você não sabe o que veio antes.</span></li></ul>
+<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Frases longas a cada ciclo ("O valor do sensor agora é...").</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Imprimir dentro do laço de controle mais rápido do que a porta aguenta.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Log sem tempo: você nêo sabe o que veio antes.</span></li></ul>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t1-p3">No seguidor de linha do 2.6 você vai ajustar Kp e Kd olhando gráficos de antes e depois. Se o log não tiver as colunas certas no ritmo certo, o gráfico não mostra a oscilação que você quer corrigir.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t1-p3">No seguidor de linha do 2.6 você vai ajustar Kp e Kd olhando gráficos de antes e depois. Se o log nêo tiver as colunas certas no ritmo certo, o gráfico nêo mostra a oscilaçêo que você quer corrigir.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Telemetria</div><div class="text-xs text-neutral-400">o robô relata a si mesmo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Hz</div><div class="text-xs text-neutral-400">medidas por segundo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Entrada/decisão/saída</div><div class="text-xs text-neutral-400">as três colunas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Orçamento</div><div class="text-xs text-neutral-400">bytes × Hz cabem?</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Telemetria</div><div class="text-xs text-neutral-400">o robô relata a si mesmo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Hz</div><div class="text-xs text-neutral-400">medidas por segundo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Entrada/decisêo/saída</div><div class="text-xs text-neutral-400">as três colunas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Orçamento</div><div class="text-xs text-neutral-400">bytes × Hz cabem?</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -287,7 +287,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t2-p1">A Arduino IDE 2.x tem um <strong class="text-blue-400">Serial Plotter</strong> (menu Ferramentas, ou o ícone de gráfico no canto superior direito). Ele lê cada linha da Serial e desenha uma curva por valor. O formato é uma linha por instante, com pares <span class="font-mono text-sm">nome:valor</span> separados por vírgula. Só uma janela pode usar a porta: feche o Serial Monitor antes de abrir o Plotter.</p>
 <figure class="fig mb-3">
-<svg aria-label="Simulação do Serial Plotter: a leitura crua do sensor (azul) treme muito, o valor filtrado (ciano) segue a tendência sem tremer e o alvo (tracejado) fica parado em 2000." class="w-full h-auto" role="img" viewbox="0 0 640 260">
+<svg aria-label="Simulaçêo do Serial Plotter: a leitura crua do sensor (azul) treme muito, o valor filtrado (ciano) segue a tendência sem tremer e o alvo (tracejado) fica parado em 2000." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <rect fill="url(#m25-grid1)" height="260" width="640"></rect>
 <g font-family="Inter,sans-serif" font-size="15">
 <line stroke="#a8a8b3" x1="50" x2="50" y1="20" y2="210"></line><line stroke="#a8a8b3" x1="50" x2="620" y1="210" y2="210"></line>
@@ -300,7 +300,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> o eixo horizontal é o tempo (as linhas chegando), o vertical é o valor. A curva azul é o que o sensor entrega; a ciano é a mesma leitura depois do filtro, mais lisa e um pouco atrasada; o tracejado é o alvo fixo. Comparar as curvas lado a lado é o jeito mais rápido de ver ruído, atraso e erro.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> desenhar três curvas ao vivo: a leitura crua de um potenciômetro (ou sensor IR) no GPIO 34, a versão filtrada e um alvo fixo. Funciona no Wokwi, que também tem Serial Plotter.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t2-p2"><strong class="text-neutral-100">Objetivo:</strong> desenhar três curvas ao vivo: a leitura crua de um potenciômetro (ou sensor IR) no GPIO 34, a versêo filtrada e um alvo fixo. Funciona no Wokwi, que também tem Serial Plotter.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">plotter-tres-curvas.ino</span></div>
 <pre><code><span class="c">// Três curvas no Serial Plotter da Arduino IDE 2.x (ESP32, pacote esp32 3.x)</span>
@@ -320,11 +320,11 @@ void loop() {
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
-<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O Plotter mostra três curvas com a legenda pot, filtrado e alvo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Girando o potenciômetro rápido, a curva filtrada chega depois, sem os picos.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Uma curva só, chamada "value 1"? Confira o separador: dois-pontos entre nome e valor, vírgula entre pares. Se a sua versão da IDE mudar o formato, a ajuda do Plotter mostra o atual.</span></li></ul>
+<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O Plotter mostra três curvas com a legenda pot, filtrado e alvo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Girando o potenciômetro rápido, a curva filtrada chega depois, sem os picos.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Uma curva só, chamada "value 1"? Confira o separador: dois-pontos entre nome e valor, vírgula entre pares. Se a sua versêo da IDE mudar o formato, a ajuda do Plotter mostra o atual.</span></li></ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 O mesmo formato serve para o PID</h3>
-<p class="text-neutral-300 text-sm">Troque as variáveis por <span class="font-mono text-xs">erro:%d,corr:%d,esq:%d,dir:%d</span> e você vê o PID do 2.3 trabalhando: a correção sobe quando o erro aparece e as rodas se separam. Com o robô sobre a mesa, preso ao cabo, isso já revela sinal trocado e ganho exagerado.</p>
+<p class="text-neutral-300 text-sm">Troque as variáveis por <span class="font-mono text-xs">erro:%d,corr:%d,esq:%d,dir:%d</span> e você vê o PID do 2.3 trabalhando: a correçêo sobe quando o erro aparece e as rodas se separam. Com o robô sobre a mesa, preso ao cabo, isso já revela sinal trocado e ganho exagerado.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t2-p3">É a telemetria de custo zero: nenhum fio extra, nenhum programa extra. Para testes de bancada (sensor, filtro, sinal do PID) resolve a maior parte das dúvidas em minutos.</p>
@@ -339,17 +339,17 @@ void loop() {
 <section class="mb-16" data-inema-topic="modulo-2-5#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold pt-1">💾 Gravar em cartão microSD (CSV)</h2>
+<h2 class="text-2xl font-bold pt-1">💾 Gravar em cartêo microSD (CSV)</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t3-p1">Robô andando não pode arrastar cabo USB. A solução é levar um <strong class="text-neutral-100">caderno de bordo</strong>: um módulo de cartão microSD gravando um arquivo <strong class="text-blue-400">CSV</strong> a 50 ou 100 linhas por segundo. Depois do teste, você tira o cartão e abre no computador, na planilha ou no Python. O cartão conversa com o ESP32 pelo barramento SPI.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t3-p1">Robô andando nêo pode arrastar cabo USB. A soluçêo é levar um <strong class="text-neutral-100">caderno de bordo</strong>: um módulo de cartêo microSD gravando um arquivo <strong class="text-blue-400">CSV</strong> a 50 ou 100 linhas por segundo. Depois do teste, você tira o cartêo e abre no computador, na planilha ou no Python. O cartêo conversa com o ESP32 pelo barramento SPI.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-5-t3-p2"><strong>CSV</strong> (valores separados por vírgula) é um texto em que cada linha é um registro e cada vírgula separa uma coluna; a primeira linha dá os nomes. <strong>SPI</strong> é um barramento de quatro fios (relógio SCK, dados MOSI e MISO, seleção CS) mais rápido que o I2C, usado por cartões, telas e alguns sensores.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-5-t3-p2"><strong>CSV</strong> (valores separados por vírgula) é um texto em que cada linha é um registro e cada vírgula separa uma coluna; a primeira linha dá os nomes. <strong>SPI</strong> é um barramento de quatro fios (relógio SCK, dados MOSI e MISO, seleçêo CS) mais rápido que o I2C, usado por cartões, telas e alguns sensores.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Ligação do módulo microSD no ESP32: CS no GPIO 5, SCK no GPIO 18, MISO no GPIO 19, MOSI no GPIO 23, alimentação e GND comuns." class="w-full h-auto" role="img" viewbox="0 0 640 280">
+<svg aria-label="Ligaçêo do módulo microSD no ESP32: CS no GPIO 5, SCK no GPIO 18, MISO no GPIO 19, MOSI no GPIO 23, alimentaçêo e GND comuns." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <rect fill="url(#m25-grid1)" height="280" width="640"></rect>
 <g font-family="Inter,sans-serif" font-size="15">
 <rect fill="#122240" height="240" rx="14" stroke="#3b82f6" stroke-width="2.5" width="170" x="30" y="20"></rect><text fill="#dbeafe" font-size="17" font-weight="600" text-anchor="middle" x="115" y="48">ESP32</text>
@@ -357,18 +357,18 @@ void loop() {
 <g fill="#dbeafe" text-anchor="end"><text x="188" y="84">GPIO 5</text><text x="188" y="118">GPIO 18</text><text x="188" y="152">GPIO 19</text><text x="188" y="186">GPIO 23</text><text x="188" y="220">3V3</text><text x="188" y="250">GND</text></g>
 <g fill="#bfe6ff"><text x="452" y="84">CS</text><text x="452" y="118">SCK</text><text x="452" y="152">MISO</text><text x="452" y="186">MOSI</text><text x="452" y="220">VCC</text><text x="452" y="250">GND</text></g>
 <g stroke-width="3"><line stroke="#60a5fa" x1="200" x2="440" y1="79" y2="79"></line><line stroke="#38bdf8" x1="200" x2="440" y1="113" y2="113"></line><line stroke="#60a5fa" x1="200" x2="440" y1="147" y2="147"></line><line stroke="#38bdf8" x1="200" x2="440" y1="181" y2="181"></line><line stroke="#f87171" x1="200" x2="440" y1="215" y2="215"></line><line stroke="#a8a8b3" x1="200" x2="440" y1="245" y2="245"></line></g>
-<text fill="#fecaca" font-size="14" text-anchor="middle" x="320" y="206">confira a tensão do seu módulo</text>
+<text fill="#fecaca" font-size="14" text-anchor="middle" x="320" y="206">confira a tensêo do seu módulo</text>
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> cada fio liga o pino do ESP32 (esquerda) ao pino de mesmo papel no módulo (direita). Os quatro de cima são o SPI padrão do ESP32 (VSPI). O vermelho é a alimentação: há módulos de 3,3 V e módulos com regulador que pedem 5 V no VCC; leia a serigrafia antes de ligar.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> criar um arquivo novo a cada ligação (<span class="font-mono text-xs">/log001.csv</span>, <span class="font-mono text-xs">/log002.csv</span>...), gravar 50 linhas por segundo e fechar com segurança ao apertar BOOT. Cartão formatado em FAT32.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> cada fio liga o pino do ESP32 (esquerda) ao pino de mesmo papel no módulo (direita). Os quatro de cima sêo o SPI padrêo do ESP32 (VSPI). O vermelho é a alimentaçêo: há módulos de 3,3 V e módulos com regulador que pedem 5 V no VCC; leia a serigrafia antes de ligar.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> criar um arquivo novo a cada ligaçêo (<span class="font-mono text-xs">/log001.csv</span>, <span class="font-mono text-xs">/log002.csv</span>...), gravar 50 linhas por segundo e fechar com segurança ao apertar BOOT. Cartêo formatado em FAT32.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">sd-log.ino</span></div>
-<pre><code><span class="c">// Log CSV no cartão microSD (ESP32, pacote esp32 3.x, módulo microSD por SPI)</span>
+<pre><code><span class="c">// Log CSV no cartêo microSD (ESP32, pacote esp32 3.x, módulo microSD por SPI)</span>
 #include &lt;SPI.h&gt;
 #include &lt;SD.h&gt;
-const int PINO_CS = 5, PINO_SENSOR = 34, BOTAO = 0;   <span class="c">// SCK 18, MISO 19, MOSI 23 (VSPI padrão)</span>
+const int PINO_CS = 5, PINO_SENSOR = 34, BOTAO = 0;   <span class="c">// SCK 18, MISO 19, MOSI 23 (VSPI padrêo)</span>
 File arq;
 char nome[16];
 unsigned long tLog = 0, linhas = 0;
@@ -395,7 +395,7 @@ void loop() {
     arq.printf(<span class="s">"%lu,%d,%.1f\n"</span>, tLog, cru, filtrado);
     if (++linhas % 25 == 0) arq.flush();                    <span class="c">// grava de fato a cada 0,5 s</span>
   }
-  if (digitalRead(BOTAO) == LOW) {                          <span class="c">// encerrar antes de tirar o cartão</span>
+  if (digitalRead(BOTAO) == LOW) {                          <span class="c">// encerrar antes de tirar o cartêo</span>
     arq.close(); gravando = false;
     Serial.printf(<span class="s">"Arquivo fechado: %lu linhas. Pode tirar o cartao.\n"</span>, linhas);
   }
@@ -403,17 +403,17 @@ void loop() {
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
-<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O Serial Monitor mostra "Gravando em /log001.csv"; depois de apertar BOOT, o total de linhas (cerca de 50 por segundo gravado).</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>No computador, o arquivo abre na planilha com as colunas t_ms, sensor e filtrado.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"SD nao encontrado": cartão maior que 32 GB em exFAT, fio de CS trocado ou módulo sem alimentação certa.</span></li></ul>
+<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>O Serial Monitor mostra "Gravando em /log001.csv"; depois de apertar BOOT, o total de linhas (cerca de 50 por segundo gravado).</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>No computador, o arquivo abre na planilha com as colunas t_ms, sensor e filtrado.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"SD nao encontrado": cartêo maior que 32 GB em exFAT, fio de CS trocado ou módulo sem alimentaçêo certa.</span></li></ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Por que o flush() importa</h3>
-<p class="text-neutral-300 text-sm">O ESP32 junta as linhas na memória e só escreve no cartão de tempos em tempos. Se a bateria cair antes, o fim do teste se perde e o arquivo pode corromper. <span class="font-mono text-xs">flush()</span> a cada meio segundo limita a perda a 0,5 s; <span class="font-mono text-xs">close()</span> antes de tirar o cartão evita arquivo quebrado.</p>
+<p class="text-neutral-300 text-sm">O ESP32 junta as linhas na memória e só escreve no cartêo de tempos em tempos. Se a bateria cair antes, o fim do teste se perde e o arquivo pode corromper. <span class="font-mono text-xs">flush()</span> a cada meio segundo limita a perda a 0,5 s; <span class="font-mono text-xs">close()</span> antes de tirar o cartêo evita arquivo quebrado.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t3-p4">O cartão grava rápido, sem rede e sem cabo, e guarda testes inteiros para comparar depois. É o registro que você vai usar no ajuste do seguidor de linha.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t3-p4">O cartêo grava rápido, sem rede e sem cabo, e guarda testes inteiros para comparar depois. É o registro que você vai usar no ajuste do seguidor de linha.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">CSV</div><div class="text-xs text-neutral-400">texto em colunas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">SPI</div><div class="text-xs text-neutral-400">CS, SCK, MOSI, MISO</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">flush()</div><div class="text-xs text-neutral-400">grava o que está pendente</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">FAT32</div><div class="text-xs text-neutral-400">formato do cartão</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">CSV</div><div class="text-xs text-neutral-400">texto em colunas</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">SPI</div><div class="text-xs text-neutral-400">CS, SCK, MOSI, MISO</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">flush()</div><div class="text-xs text-neutral-400">grava o que está pendente</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">FAT32</div><div class="text-xs text-neutral-400">formato do cartêo</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
@@ -426,7 +426,7 @@ void loop() {
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t4-p1">Para ver o robô ao vivo, sem cabo, use <strong class="text-blue-400">MQTT</strong>: um protocolo leve de mensagens, feito para aparelhos pequenos. O robô <strong class="text-neutral-100">publica</strong> num tópico (<span class="font-mono text-sm">robo/telemetria</span>) e não precisa saber quem está ouvindo. Um servidor chamado <strong class="text-neutral-100">broker</strong> entrega a mensagem a todo mundo que <strong class="text-neutral-100">assinou</strong> aquele tópico: o painel no navegador, o Node-RED, um script Python. Comandos fazem o caminho inverso, por outro tópico.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t4-p1">Para ver o robô ao vivo, sem cabo, use <strong class="text-blue-400">MQTT</strong>: um protocolo leve de mensagens, feito para aparelhos pequenos. O robô <strong class="text-neutral-100">publica</strong> num tópico (<span class="font-mono text-sm">robo/telemetria</span>) e nêo precisa saber quem está ouvindo. Um servidor chamado <strong class="text-neutral-100">broker</strong> entrega a mensagem a todo mundo que <strong class="text-neutral-100">assinou</strong> aquele tópico: o painel no navegador, o Node-RED, um script Python. Comandos fazem o caminho inverso, por outro tópico.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
 <p class="text-sm text-neutral-300" data-inema-block="m2-5-t4-p2">O <strong>broker</strong> é o correio central (o mais usado é o Mosquitto, gratuito). Um <strong>tópico</strong> é o endereço da mensagem, com níveis separados por barra; <span class="font-mono text-xs">robo/#</span> assina tudo abaixo de <span class="font-mono text-xs">robo/</span>. <strong>Publicar</strong> é enviar; <strong>assinar</strong> é pedir para receber.</p>
@@ -449,7 +449,7 @@ void loop() {
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> as setas cheias são a telemetria saindo do robô e sendo copiada pelo broker para cada assinante. As tracejadas são o comando: o painel publica em <span class="font-mono">robo/comando</span> e o broker entrega ao robô. Ninguém fala direto com ninguém; todos falam com o broker.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> as setas cheias sêo a telemetria saindo do robô e sendo copiada pelo broker para cada assinante. As tracejadas sêo o comando: o painel publica em <span class="font-mono">robo/comando</span> e o broker entrega ao robô. Ninguém fala direto com ninguém; todos falam com o broker.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-4">Passo a passo: broker Mosquitto no seu PC ou Raspberry Pi</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Instale</h4><p class="text-neutral-300 text-sm">Linux e Raspberry Pi OS pelo <span class="font-mono text-xs">apt</span> (abaixo). No Windows e no macOS, use o instalador de mosquitto.org/download.</p></div></div>
@@ -511,7 +511,7 @@ void loop() {
   mqtt.loop();                                                 <span class="c">// envia e recebe; chame em toda volta</span>
   if (mqtt.connected() &amp;&amp; millis() - tPub &gt;= 200) {           <span class="c">// 5 mensagens por segundo</span>
     tPub = millis();
-    char json[96];                                             <span class="c">// curto: o buffer padrão é de 256 bytes</span>
+    char json[96];                                             <span class="c">// curto: o buffer padrêo é de 256 bytes</span>
     snprintf(json, sizeof json, <span class="s">"{\"t\":%lu,\"sensor\":%d,\"rssi\":%d,\"parado\":%d}"</span>, tPub, analogRead(PINO_SENSOR), WiFi.RSSI(), parado);
     mqtt.publish(<span class="s">"robo/telemetria"</span>, json);
   }
@@ -562,7 +562,7 @@ const $ = id =&gt; document.getElementById(id);
 cli.on('connect', () =&gt; { $('estado').textContent = 'conectado'; cli.subscribe('robo/telemetria'); });
 cli.on('message', (topico, m) =&gt; {
   const d = JSON.parse(m.toString());
-  $('sensor').textContent = d.sensor; $('rssi').textContent = d.rssi; $('parado').textContent = d.parado ? 'sim' : 'não';
+  $('sensor').textContent = d.sensor; $('rssi').textContent = d.rssi; $('parado').textContent = d.parado ? 'sim' : 'nêo';
   pts.push(d.sensor); if (pts.length &gt; 120) pts.shift();
   g.clearRect(0, 0, 600, 200); g.strokeStyle = '#60a5fa'; g.lineWidth = 2; g.beginPath();
   pts.forEach((v, i) =&gt; g.lineTo(i * 5, 200 - v / 4095 * 200)); g.stroke();
@@ -581,7 +581,7 @@ function cmd(c) { cli.publish('robo/comando', c); }
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Ligue os blocos</h4><p class="text-neutral-300 text-sm"><span class="font-mono text-xs">mqtt in</span> (servidor localhost:1883, tópico robo/telemetria) → <span class="font-mono text-xs">json</span> → <span class="font-mono text-xs">change</span> (<span class="font-mono text-xs">msg.payload = msg.payload.sensor</span>) → <span class="font-mono text-xs">ui-chart</span>. Um <span class="font-mono text-xs">ui-button</span> com payload "parar" ligado a um <span class="font-mono text-xs">mqtt out</span> em robo/comando. Clique em Deploy e abra <span class="font-mono text-xs">/dashboard</span>.</p></div></div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t5-p3">Um painel transforma o robô numa caixa transparente para quem está em volta: o grupo inteiro vê o erro e a bateria enquanto ele anda. Em sala de aula, é o que permite discutir o comportamento do robô com dados, não com impressão.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t5-p3">Um painel transforma o robô numa caixa transparente para quem está em volta: o grupo inteiro vê o erro e a bateria enquanto ele anda. Em sala de aula, é o que permite discutir o comportamento do robô com dados, nêo com impressêo.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">WebSocket</div><div class="text-xs text-neutral-400">MQTT dentro do navegador</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Fluxo</div><div class="text-xs text-neutral-400">blocos ligados no Node-RED</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Série temporal</div><div class="text-xs text-neutral-400">valor + hora, para o Grafana</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">5 a 10 Hz</div><div class="text-xs text-neutral-400">basta para os olhos</div></div>
@@ -597,9 +597,9 @@ function cmd(c) { cli.publish('robo/comando', c); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t6-p1">A planilha abre o CSV, mas trava com 50 000 linhas e não compara dois testes com facilidade. O <strong class="text-blue-400">pandas</strong> lê o arquivo numa tabela em uma linha de código, calcula médias e intervalos, e o <strong class="text-blue-400">matplotlib</strong> desenha os gráficos. O script abaixo serve para qualquer log deste curso: você diz o arquivo e as colunas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-5-t6-p1">A planilha abre o CSV, mas trava com 50 000 linhas e nêo compara dois testes com facilidade. O <strong class="text-blue-400">pandas</strong> lê o arquivo numa tabela em uma linha de código, calcula médias e intervalos, e o <strong class="text-blue-400">matplotlib</strong> desenha os gráficos. O script abaixo serve para qualquer log deste curso: você diz o arquivo e as colunas.</p>
 <figure class="fig mb-3">
-<svg aria-label="Do cartão ao gráfico em quatro passos: o arquivo CSV do microSD vai para o pandas, que calcula estatísticas e o intervalo entre linhas, e o matplotlib gera uma imagem PNG com os gráficos." class="w-full h-auto" role="img" viewbox="0 0 640 170">
+<svg aria-label="Do cartêo ao gráfico em quatro passos: o arquivo CSV do microSD vai para o pandas, que calcula estatísticas e o intervalo entre linhas, e o matplotlib gera uma imagem PNG com os gráficos." class="w-full h-auto" role="img" viewbox="0 0 640 170">
 <defs><marker id="m25-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker></defs>
 <rect fill="url(#m25-grid1)" height="170" width="640"></rect>
 <g font-family="Inter,sans-serif" font-size="15" text-anchor="middle">
@@ -612,7 +612,7 @@ function cmd(c) { cli.publish('robo/comando', c); }
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> siga as caixas da esquerda para a direita. O passo do meio é o que mais ensina: a diferença entre um <span class="font-mono">t_ms</span> e o seguinte deveria ser sempre 20 ms; um pico ali revela onde o laço atrasou (cartão lento, Wi-Fi, um delay esquecido).</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> siga as caixas da esquerda para a direita. O passo do meio é o que mais ensina: a diferença entre um <span class="font-mono">t_ms</span> e o seguinte deveria ser sempre 20 ms; um pico ali revela onde o laço atrasou (cartêo lento, Wi-Fi, um delay esquecido).</p>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-5-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> ler o CSV do tópico 3, imprimir um resumo e salvar um PNG com as curvas e o intervalo entre linhas. Prepare o ambiente uma vez: <span class="font-mono text-xs">python3 -m venv .venv</span>, <span class="font-mono text-xs">source .venv/bin/activate</span> (no Windows, <span class="font-mono text-xs">.venv\Scripts\activate</span>) e <span class="font-mono text-xs">pip install pandas matplotlib</span>.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">analisa_log.py</span></div>
@@ -623,7 +623,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 arquivo = sys.argv[1] if len(sys.argv) &gt; 1 else <span class="s">"log001.csv"</span>
-df = pd.read_csv(arquivo, comment=<span class="s">"#"</span>)                    <span class="c"># linhas com # são anotações</span>
+df = pd.read_csv(arquivo, comment=<span class="s">"#"</span>)                    <span class="c"># linhas com # sêo anotações</span>
 colunas = sys.argv[2:] or [c for c in df.columns if c != <span class="s">"t_ms"</span>]
 df[<span class="s">"t_s"</span>] = (df[<span class="s">"t_ms"</span>] - df[<span class="s">"t_ms"</span>].iloc[0]) / 1000      <span class="c"># segundos desde o início</span>
 dt = df[<span class="s">"t_ms"</span>].diff()                                       <span class="c"># intervalo entre linhas</span>
@@ -643,7 +643,7 @@ plt.show()</code></pre>
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
-<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span><span class="font-mono text-xs">python analisa_log.py log001.csv</span> imprime algo como "1500 linhas, 30.0 s gravados" e "intervalo: médio 20.0 ms".</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Aparece uma janela com dois gráficos e o arquivo <span class="font-mono text-xs">log001.png</span> fica salvo ao lado do CSV.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"externally-managed-environment" no pip? O ambiente virtual não está ativo: rode o <span class="font-mono text-xs">activate</span> de novo.</span></li></ul>
+<ul class="space-y-1 text-sm text-neutral-300"><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span><span class="font-mono text-xs">python analisa_log.py log001.csv</span> imprime algo como "1500 linhas, 30.0 s gravados" e "intervalo: médio 20.0 ms".</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Aparece uma janela com dois gráficos e o arquivo <span class="font-mono text-xs">log001.png</span> fica salvo ao lado do CSV.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"externally-managed-environment" no pip? O ambiente virtual nêo está ativo: rode o <span class="font-mono text-xs">activate</span> de novo.</span></li></ul>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5">
@@ -652,7 +652,7 @@ plt.show()</code></pre>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Conclusões apressadas</h4>
-<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Comparar dois testes com bateria em cargas diferentes.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Mudar três parâmetros de uma vez e não saber qual ajudou.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Olhar só a média: ela esconde o pico que derrubou o robô.</span></li></ul>
+<ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Comparar dois testes com bateria em cargas diferentes.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Mudar três parâmetros de uma vez e nêo saber qual ajudou.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Olhar só a média: ela esconde o pico que derrubou o robô.</span></li></ul>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
@@ -664,12 +664,12 @@ plt.show()</code></pre>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span><span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo</h2>
 <div class="space-y-3 mb-8">
-<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Entrada, decisão e saída</strong><span class="text-neutral-400">, sempre com t_ms, no ritmo do fenômeno e dentro do orçamento da porta.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Entrada, decisêo e saída</strong><span class="text-neutral-400">, sempre com t_ms, no ritmo do fenômeno e dentro do orçamento da porta.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Serial Plotter</strong><span class="text-neutral-400">: pares nome:valor por linha; ideal para a bancada.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">microSD</strong><span class="text-neutral-400">: CSV rápido e sem cabo; flush() periódico e close() antes de tirar.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">MQTT</strong><span class="text-neutral-400">: o robô publica, o broker entrega; comandos voltam por outro tópico.</span></div></div>

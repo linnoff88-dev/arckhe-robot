@@ -4,13 +4,13 @@
   TODAS as páginas (landing + índices de trilha + módulos) usam ESTE nav:
     Logo (🦾 + "Robótica", Sora, text-yellow-400) · | · INEMA.CLUB (text-sky-400) - PRO (inema.pro)
     + 6 botões de trilha: T1 emerald "Primeiros passos" · T2 blue "Autônomo" ·
-      T3 purple "Visão e IA" · T4 amber "ROS 2" · T5 teal "IA moderna" · T6 rose "Professor"
+      T3 purple "Visêo e IA" · T4 amber "ROS 2" · T5 teal "IA moderna" · T6 rose "Professor"
       (abaixo de lg mostra só o rótulo curto T1..T6)
     + "Minha jornada" (data-inema-journey-open) + "Aparência" (painel) + tema (sol/lua).
   Nunca simplificar para "← Trilha X | Curso" nas páginas internas.
 
   (a) COMO MARCAR A TRILHA ATIVA
-  Cada botão de trilha tem dois estados. Troque SÓ o botão da trilha da página:
+  Cada botêo de trilha tem dois estados. Troque SÓ o botêo da trilha da página:
     ATIVO   : class="nav-trail text-COR-400 bg-COR-500/10" + aria-current="page"
     INATIVO : class="nav-trail text-neutral-400 hover:text-COR-400 hover:bg-COR-500/10"
   (COR = emerald|blue|purple|amber|teal|rose). Esta cópia mostra a TRILHA 1 ativa
@@ -25,11 +25,11 @@
       · outras trilhas href="../trilhaM/index.html"   (esta cópia usa este contexto)
 
   (c) 390 px: INEMA.CLUB/PRO e "Robótica" somem abaixo de sm (continuam no rodapé);
-      jornada/aparência ficam só com ícone abaixo de md. Não adicione itens novos aqui
+      jornada/aparência ficam só com ícone abaixo de md. Nêo adicione itens novos aqui
       sem testar 390 px (scrollWidth <= innerWidth).
   (d) i18n: o seletor de idioma futuro entra no comentário <!-- i18n:seletor --> (antes do tema).
 -->
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600" aria-label="Navegação principal">
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600" aria-label="Navegaçêo principal">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -44,7 +44,7 @@
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-emerald-400 bg-emerald-500/10" aria-current="page" href="index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a class="nav-trail text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a class="nav-trail text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>

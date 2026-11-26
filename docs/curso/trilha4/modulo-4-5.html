@@ -5,8 +5,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
-<title>Módulo 4.5 · Navegação com Nav2 | Robótica do Zero ao Expert</title>
-<meta content="Nav2 na prática: localização com AMCL, mapas de custo, planejadores, mandar o robô a um ponto pelo RViz2 e por Python (nav2_simple_commander), recuperação e ronda por waypoints." name="description"/>
+<title>Módulo 4.5 · Navegaçêo com Nav2 | Robótica do Zero ao Expert</title>
+<meta content="Nav2 na prática: localizaçêo com AMCL, mapas de custo, planejadores, mandar o robô a um ponto pelo RViz2 e por Python (nav2_simple_commander), recuperaçêo e ronda por waypoints." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha4/modulo-4-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha4/modulo-4-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T4 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a class="nav-trail text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a aria-current="page" class="nav-trail text-amber-400 bg-amber-500/10" href="index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -184,7 +184,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </nav>
 <main data-inema-module="4-5" data-inema-track="4" id="conteudo">
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-amber-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
 <a class="hover:text-amber-400" href="index.html">Trilha 4</a><span aria-hidden="true">/</span>
@@ -195,7 +195,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-10 sm:py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MÓDULO 4.5 · PRÁTICA</span>
-<h1 class="text-2xl sm:text-4xl font-bold mb-4">🧭 Navegação com Nav2</h1>
+<h1 class="text-2xl sm:text-4xl font-bold mb-4">🧭 Navegaçêo com Nav2</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">Com o mapa salvo no módulo 4.4, o robô ganha um objetivo: você clica num ponto (ou manda por Python) e o <strong class="text-neutral-100">Nav2</strong> se localiza, planeja o caminho, desvia do que aparecer e tenta se recuperar quando trava. No fim, o robô faz uma <strong class="text-amber-400">ronda pela casa</strong> sozinho.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
@@ -205,7 +205,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 4.5" class="inema-ring" data-inema-meter="modulo:4-5"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:4-5"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:4-5"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -217,10 +217,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">Neste módulo</p>
 <ol class="space-y-1 text-sm">
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-1">1. A pilha do Nav2</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Localização com AMCL</a></li>
+<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-2">2. Localizaçêo com AMCL</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-3">3. Custos e planejadores</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-4">4. Ir até um ponto</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Recuperação</a></li>
+<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-5">5. Recuperaçêo</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-amber-400" href="#topico-6">6. Waypoints: a ronda</a></li>
 </ol>
 </nav>
@@ -231,17 +231,17 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <section class="mb-16" data-inema-topic="modulo-4-5#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold pt-1">🧱 Nav2: a pilha de navegação</h2>
+<h2 class="text-2xl font-bold pt-1">🧱 Nav2: a pilha de navegaçêo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t1-p1">O <strong class="text-amber-400">Nav2</strong> é o conjunto de pacotes de navegação do ROS 2. Ele não é um nó só: é uma equipe de servidores, cada um com uma tarefa. Um carrega o mapa, outro descobre onde o robô está, outro traça a rota no mapa inteiro, outro decide a velocidade a cada instante e outro tenta desatolar o robô. Quem coordena essa equipe é o <strong class="text-neutral-100">BT Navigator</strong>, seguindo uma árvore de comportamento.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t1-p1">O <strong class="text-amber-400">Nav2</strong> é o conjunto de pacotes de navegaçêo do ROS 2. Ele nêo é um nó só: é uma equipe de servidores, cada um com uma tarefa. Um carrega o mapa, outro descobre onde o robô está, outro traça a rota no mapa inteiro, outro decide a velocidade a cada instante e outro tenta desatolar o robô. Quem coordena essa equipe é o <strong class="text-neutral-100">BT Navigator</strong>, seguindo uma árvore de comportamento.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-5-t1-p2">Uma <strong>ação</strong> do ROS 2 (módulo 4.1) é um pedido demorado com retorno parcial: "vá até ali" e, enquanto anda, "faltam 2 m". O Nav2 recebe seus objetivos pela ação <span class="font-mono text-xs">navigate_to_pose</span>. No fim de tudo, ele publica velocidades em <span class="font-mono text-xs">/cmd_vel</span>, o mesmo tópico que o ESP32 com micro-ROS ouve no módulo 4.3.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m4-5-t1-p2">Uma <strong>açêo</strong> do ROS 2 (módulo 4.1) é um pedido demorado com retorno parcial: "vá até ali" e, enquanto anda, "faltam 2 m". O Nav2 recebe seus objetivos pela açêo <span class="font-mono text-xs">navigate_to_pose</span>. No fim de tudo, ele publica velocidades em <span class="font-mono text-xs">/cmd_vel</span>, o mesmo tópico que o ESP32 com micro-ROS ouve no módulo 4.3.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Arquitetura do Nav2: o objetivo entra no BT Navigator, que chama o planner (rota global no mapa de custo global), o controller (velocidade a cada instante no mapa de custo local) e o behavior server (recuperação); map server e AMCL fornecem mapa e posição; a saída é /cmd_vel para os motores." class="w-full h-auto" role="img" viewbox="0 0 640 340">
+<svg aria-label="Arquitetura do Nav2: o objetivo entra no BT Navigator, que chama o planner (rota global no mapa de custo global), o controller (velocidade a cada instante no mapa de custo local) e o behavior server (recuperaçêo); map server e AMCL fornecem mapa e posiçêo; a saída é /cmd_vel para os motores." class="w-full h-auto" role="img" viewbox="0 0 640 340">
 <defs><pattern height="32" id="m45-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
 <filter height="180%" id="m45-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><marker id="m45-ah1" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"></path></marker>
 <marker id="m45-ah1c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker></defs>
@@ -249,7 +249,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <rect fill="#0e1b26" height="54" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="20" y="20"></rect><text fill="#bfe6ff" font-size="16" x="95" y="53">objetivo (x, y)</text><g filter="url(#m45-glow1)"><rect fill="#2a1d0a" height="66" rx="12" stroke="#fbbf24" stroke-width="2.5" width="180" x="230" y="14"></rect></g>
 <text fill="#fbbf24" font-size="17" font-weight="600" x="320" y="42">BT Navigator</text><text fill="#fef3c7" font-size="14" x="320" y="64">árvore de comportamento</text><rect fill="#261a08" height="70" rx="12" stroke="#f59e0b" stroke-width="2" width="180" x="20" y="130"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="110" y="160">Planner</text><text fill="#fef3c7" font-size="14" x="110" y="182">rota no mapa todo</text>
 <rect fill="#261a08" height="70" rx="12" stroke="#f59e0b" stroke-width="2" width="180" x="230" y="130"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="320" y="160">Controller</text><text fill="#fef3c7" font-size="14" x="320" y="182">velocidade agora</text><rect fill="#261a08" height="70" rx="12" stroke="#f59e0b" stroke-width="2" width="180" x="440" y="130"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="530" y="160">Behaviors</text><text fill="#fef3c7" font-size="14" x="530" y="182">girar, recuar, esperar</text>
-<rect fill="#0e1b26" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="180" x="20" y="250"></rect><text fill="#bfe6ff" font-size="15" x="110" y="276">map server + AMCL</text><text fill="#7dd3fc" font-size="13" x="110" y="296">mapa e posição</text><rect fill="#0e1b26" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="180" x="230" y="250"></rect><text fill="#bfe6ff" font-size="15" x="320" y="276">costmaps</text><text fill="#7dd3fc" font-size="13" x="320" y="296">global e local</text>
+<rect fill="#0e1b26" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="180" x="20" y="250"></rect><text fill="#bfe6ff" font-size="15" x="110" y="276">map server + AMCL</text><text fill="#7dd3fc" font-size="13" x="110" y="296">mapa e posiçêo</text><rect fill="#0e1b26" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="180" x="230" y="250"></rect><text fill="#bfe6ff" font-size="15" x="320" y="276">costmaps</text><text fill="#7dd3fc" font-size="13" x="320" y="296">global e local</text>
 <rect fill="#2a1d0a" height="60" rx="12" stroke="#fbbf24" stroke-width="2" width="150" x="470" y="250"></rect><text fill="#fde68a" font-size="16" font-weight="600" x="545" y="286">/cmd_vel</text></g>
 <g fill="none" stroke-width="2"><path d="M170,47 L222,47" marker-end="url(#m45-ah1c)" stroke="#38bdf8"></path>
 <path d="M290,80 L130,124" marker-end="url(#m45-ah1)" stroke="#fbbf24"></path><path d="M320,80 L320,122" marker-end="url(#m45-ah1)" stroke="#fbbf24"></path>
@@ -258,7 +258,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> o objetivo entra no alto e o BT Navigator distribui o trabalho para os três servidores âmbar. As setas ciano tracejadas são os dados de apoio (mapa, posição e custos). A única coisa que sai do Nav2 para o mundo é a velocidade em <span class="font-mono">/cmd_vel</span>.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> o objetivo entra no alto e o BT Navigator distribui o trabalho para os três servidores âmbar. As setas ciano tracejadas sêo os dados de apoio (mapa, posiçêo e custos). A única coisa que sai do Nav2 para o mundo é a velocidade em <span class="font-mono">/cmd_vel</span>.</p>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t1-p3"><strong class="text-neutral-100">Objetivo:</strong> ver a pilha inteira funcionando no TurtleBot simulado antes de usar o seu robô. Se você já instalou os pacotes no módulo 4.4, pule o <span class="font-mono text-xs">apt</span>.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
@@ -267,7 +267,7 @@ sudo apt install ros-&lt;distro&gt;-navigation2 ros-&lt;distro&gt;-nav2-bringup 
 source /opt/ros/&lt;distro&gt;/setup.bash
 
 <span class="c"># Gazebo + RViz2 + Nav2 completo, já com um mapa de exemplo</span>
-<span class="c"># (se não existir, liste a pasta launch do nav2_bringup e use o tb3_simulation_launch.py)</span>
+<span class="c"># (se nêo existir, liste a pasta launch do nav2_bringup e use o tb3_simulation_launch.py)</span>
 ros2 launch nav2_bringup tb4_simulation_launch.py headless:=False
 
 <span class="c"># em outro terminal: os servidores que subiram</span>
@@ -275,7 +275,7 @@ ros2 node list | grep -E "planner|controller|bt_navigator|amcl|behavior"</code><
 </div>
 <p class="text-xs text-neutral-400 mb-6"><strong class="text-amber-400">Como verificar:</strong> o RViz2 abre com o mapa, o robô e os botões "2D Pose Estimate" e "Nav2 Goal" na barra; a lista de nós mostra <span class="font-mono">planner_server</span>, <span class="font-mono">controller_server</span>, <span class="font-mono">bt_navigator</span>, <span class="font-mono">amcl</span> e <span class="font-mono">behavior_server</span>.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t1-p4">Quando o robô "não anda", saber qual servidor faz o quê transforma um mistério em uma pergunta objetiva: ele não sabe onde está (AMCL), não acha rota (planner) ou acha rota mas não consegue seguir (controller)?</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t1-p4">Quando o robô "nêo anda", saber qual servidor faz o quê transforma um mistério em uma pergunta objetiva: ele nêo sabe onde está (AMCL), nêo acha rota (planner) ou acha rota mas nêo consegue seguir (controller)?</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">BT Navigator</div><div class="text-xs text-neutral-400">o coordenador</div></div>
@@ -291,26 +291,26 @@ ros2 node list | grep -E "planner|controller|bt_navigator|amcl|behavior"</code><
 <section class="mb-16" data-inema-topic="modulo-4-5#topico-2" id="topico-2" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold pt-1">📍 Localização com AMCL no mapa salvo</h2>
+<h2 class="text-2xl font-bold pt-1">📍 Localizaçêo com AMCL no mapa salvo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t2-p1">Com o mapa pronto, o robô não precisa mais de SLAM: ele só precisa descobrir <strong class="text-neutral-100">onde está dentro de um mapa que já conhece</strong>. Quem faz isso no Nav2 é o <strong class="text-amber-400">AMCL</strong>. Ele espalha centenas de "palpites" de posição (partículas) pelo mapa, compara o que o LiDAR deveria ver em cada palpite com o que ele vê de verdade e mantém os palpites que combinam. Conforme o robô anda, a nuvem encolhe em volta da posição real.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t2-p1">Com o mapa pronto, o robô nêo precisa mais de SLAM: ele só precisa descobrir <strong class="text-neutral-100">onde está dentro de um mapa que já conhece</strong>. Quem faz isso no Nav2 é o <strong class="text-amber-400">AMCL</strong>. Ele espalha centenas de "palpites" de posiçêo (partículas) pelo mapa, compara o que o LiDAR deveria ver em cada palpite com o que ele vê de verdade e mantém os palpites que combinam. Conforme o robô anda, a nuvem encolhe em volta da posiçêo real.</p>
 <figure class="fig mb-3">
-<svg aria-label="Três quadros do AMCL: no início as partículas estão espalhadas pela sala; depois de andar um pouco, se juntam em dois grupos; no fim, formam uma nuvem pequena em volta do robô." class="w-full h-auto" role="img" viewbox="0 0 640 230">
+<svg aria-label="Três quadros do AMCL: no início as partículas estêo espalhadas pela sala; depois de andar um pouco, se juntam em dois grupos; no fim, formam uma nuvem pequena em volta do robô." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <defs><pattern height="32" id="m45-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m45-grid2)" height="230" width="640"></rect>
 <g fill="none" stroke="#a8a8b3" stroke-width="2.5"><rect height="150" width="190" x="15" y="20"></rect><rect height="150" width="190" x="225" y="20"></rect><rect height="150" width="190" x="435" y="20"></rect></g><g fill="#fbbf24" opacity="0.85">
 <circle cx="40" cy="45" r="3"></circle><circle cx="90" cy="60" r="3"></circle><circle cx="160" cy="40" r="3"></circle><circle cx="185" cy="100" r="3"></circle><circle cx="60" cy="120" r="3"></circle><circle cx="120" cy="150" r="3"></circle><circle cx="150" cy="110" r="3"></circle><circle cx="35" cy="160" r="3"></circle><circle cx="110" cy="90" r="3"></circle><circle cx="175" cy="150" r="3"></circle><circle cx="260" cy="60" r="3"></circle><circle cx="268" cy="70" r="3"></circle><circle cx="252" cy="72" r="3"></circle><circle cx="270" cy="55" r="3"></circle><circle cx="370" cy="130" r="3"></circle><circle cx="380" cy="122" r="3"></circle><circle cx="362" cy="138" r="3"></circle><circle cx="376" cy="140" r="3"></circle><circle cx="388" cy="132" r="3"></circle>
 <circle cx="560" cy="110" r="3"></circle><circle cx="566" cy="104" r="3"></circle><circle cx="554" cy="116" r="3"></circle><circle cx="570" cy="114" r="3"></circle><circle cx="558" cy="100" r="3"></circle></g>
 <circle cx="562" cy="110" fill="none" r="12" stroke="#38bdf8" stroke-width="2.5"></circle><g font-family="Inter,sans-serif" font-size="15" text-anchor="middle">
-<text fill="#fef3c7" x="110" y="196">1. não sei onde estou</text><text fill="#fef3c7" x="320" y="196">2. dois lugares parecidos</text><text fill="#7dd3fc" x="530" y="196">3. localizado</text><text fill="#a8a8b3" font-size="14" x="320" y="220">cada ponto âmbar é um palpite de posição; o robô real é o círculo ciano</text>
+<text fill="#fef3c7" x="110" y="196">1. nêo sei onde estou</text><text fill="#fef3c7" x="320" y="196">2. dois lugares parecidos</text><text fill="#7dd3fc" x="530" y="196">3. localizado</text><text fill="#a8a8b3" font-size="14" x="320" y="220">cada ponto âmbar é um palpite de posiçêo; o robô real é o círculo ciano</text>
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> da esquerda para a direita, o robô anda e o AMCL descarta os palpites que não batem com o LiDAR. O quadro do meio mostra o caso difícil: dois cantos iguais. Andar mais (ou dar a posição inicial) resolve a dúvida.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> da esquerda para a direita, o robô anda e o AMCL descarta os palpites que nêo batem com o LiDAR. O quadro do meio mostra o caso difícil: dois cantos iguais. Andar mais (ou dar a posiçêo inicial) resolve a dúvida.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-5-t2-p2"><strong>Pose</strong> é posição mais orientação: (x, y) no chão e para que lado o robô está virado (o ângulo, chamado de <em>yaw</em>). <strong>Posição inicial</strong> é o palpite que você dá ao AMCL na largada; com ela, a nuvem já nasce pequena e o robô se localiza em segundos.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m4-5-t2-p2"><strong>Pose</strong> é posiçêo mais orientaçêo: (x, y) no chêo e para que lado o robô está virado (o ângulo, chamado de <em>yaw</em>). <strong>Posiçêo inicial</strong> é o palpite que você dá ao AMCL na largada; com ela, a nuvem já nasce pequena e o robô se localiza em segundos.</p>
 </div>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> subir o Nav2 com o seu mapa salvo e informar onde o robô está. No simulado, acrescente <span class="font-mono text-xs">use_sim_time:=True</span>.</p>
 <div class="code-box mb-3">
@@ -319,26 +319,26 @@ ros2 node list | grep -E "planner|controller|bt_navigator|amcl|behavior"</code><
 source /opt/ros/&lt;distro&gt;/setup.bash
 ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml
 
-<span class="c"># terminal 2: RViz2 com a configuração do Nav2</span>
+<span class="c"># terminal 2: RViz2 com a configuraçêo do Nav2</span>
 ros2 launch nav2_bringup rviz_launch.py
 
-<span class="c"># alternativa ao botão "2D Pose Estimate": robô na origem do mapa, virado para x</span>
+<span class="c"># alternativa ao botêo "2D Pose Estimate": robô na origem do mapa, virado para x</span>
 ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
   "{header: {frame_id: map}, pose: {pose: {position: {x: 0.0, y: 0.0}, orientation: {w: 1.0}}}}"</code></pre>
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Depois da posição inicial, o RViz2 mostra os pontos do LiDAR <strong class="text-neutral-100">em cima das paredes</strong> do mapa e a nuvem de partículas pequena em volta do robô.</span></li>
+<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Depois da posiçêo inicial, o RViz2 mostra os pontos do LiDAR <strong class="text-neutral-100">em cima das paredes</strong> do mapa e a nuvem de partículas pequena em volta do robô.</span></li>
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Dirigindo um pouco com o teleop, os pontos continuam encaixados nas paredes.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Pontos do LiDAR "girados" em relação ao mapa? A posição inicial foi dada com o ângulo errado: arraste a seta do "2D Pose Estimate" na direção em que o robô aponta.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Pontos do LiDAR "girados" em relaçêo ao mapa? A posiçêo inicial foi dada com o ângulo errado: arraste a seta do "2D Pose Estimate" na direçêo em que o robô aponta.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t2-p4">Toda navegação depende de uma localização boa. Se o robô acha que está meio metro à esquerda, ele vai planejar uma rota perfeita para um lugar onde não está, e bater no batente da porta.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t2-p4">Toda navegaçêo depende de uma localizaçêo boa. Se o robô acha que está meio metro à esquerda, ele vai planejar uma rota perfeita para um lugar onde nêo está, e bater no batente da porta.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">AMCL</div><div class="text-xs text-neutral-400">localização por partículas</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">AMCL</div><div class="text-xs text-neutral-400">localizaçêo por partículas</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Pose</div><div class="text-xs text-neutral-400">x, y e ângulo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">/initialpose</div><div class="text-xs text-neutral-400">palpite de largada</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">map_server</div><div class="text-xs text-neutral-400">carrega o .yaml</div></div>
@@ -355,22 +355,22 @@ ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t3-p1">O mapa salvo diz só "livre" ou "parede". Para planejar, o Nav2 precisa de mais: <strong class="text-neutral-100">quanto custa passar por cada célula</strong>. Esse é o <strong class="text-amber-400">mapa de custo</strong> (costmap). Ele é feito em camadas somadas: a camada estática vem do mapa salvo, a de obstáculos vem do LiDAR ao vivo (a cadeira que mudou de lugar) e a de inflação cria uma "margem" em volta de tudo, cara perto da parede e barata no meio do corredor.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t3-p1">O mapa salvo diz só "livre" ou "parede". Para planejar, o Nav2 precisa de mais: <strong class="text-neutral-100">quanto custa passar por cada célula</strong>. Esse é o <strong class="text-amber-400">mapa de custo</strong> (costmap). Ele é feito em camadas somadas: a camada estática vem do mapa salvo, a de obstáculos vem do LiDAR ao vivo (a cadeira que mudou de lugar) e a de inflaçêo cria uma "margem" em volta de tudo, cara perto da parede e barata no meio do corredor.</p>
 <figure class="fig mb-3">
-<svg aria-label="Três camadas do mapa de custo empilhadas: estática (paredes do mapa salvo), obstáculos (o que o LiDAR vê agora) e inflação (faixa de margem em volta); somadas, viram o mapa de custo que o planejador usa." class="w-full h-auto" role="img" viewbox="0 0 640 300">
+<svg aria-label="Três camadas do mapa de custo empilhadas: estática (paredes do mapa salvo), obstáculos (o que o LiDAR vê agora) e inflaçêo (faixa de margem em volta); somadas, viram o mapa de custo que o planejador usa." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><pattern height="32" id="m45-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
 <radialgradient id="m45-infl"><stop offset="0.35" stop-color="#f59e0b" stop-opacity="0.9"></stop><stop offset="1" stop-color="#f59e0b" stop-opacity="0"></stop></radialgradient></defs>
 <rect fill="url(#m45-grid3)" height="300" width="640"></rect><g font-family="Inter,sans-serif" font-size="15">
 <polygon fill="#16161e" points="60,40 300,40 260,90 20,90" stroke="#a8a8b3" stroke-width="2"></polygon><rect fill="#e6e6e6" height="8" transform="skewX(-38)" width="150" x="70" y="52"></rect><text fill="#fef3c7" x="320" y="70">estática: paredes do mapa salvo</text>
 <polygon fill="#16161e" points="60,115 300,115 260,165 20,165" stroke="#38bdf8" stroke-width="2"></polygon><circle cx="170" cy="140" fill="#38bdf8" r="8"></circle><text fill="#bfe6ff" x="320" y="145">obstáculos: o que o LiDAR vê agora</text>
-<polygon fill="#16161e" points="60,190 300,190 260,240 20,240" stroke="#f59e0b" stroke-width="2"></polygon><ellipse cx="160" cy="215" fill="url(#m45-infl)" rx="46" ry="20"></ellipse><text fill="#fde68a" x="320" y="220">inflação: margem de segurança</text>
-<text fill="#7dd3fc" font-weight="600" text-anchor="middle" x="320" y="276">estática + obstáculos + inflação = mapa de custo</text></g>
+<polygon fill="#16161e" points="60,190 300,190 260,240 20,240" stroke="#f59e0b" stroke-width="2"></polygon><ellipse cx="160" cy="215" fill="url(#m45-infl)" rx="46" ry="20"></ellipse><text fill="#fde68a" x="320" y="220">inflaçêo: margem de segurança</text>
+<text fill="#7dd3fc" font-weight="600" text-anchor="middle" x="320" y="276">estática + obstáculos + inflaçêo = mapa de custo</text></g>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> pense em três folhas transparentes empilhadas. A de cima nunca muda; a do meio muda a cada volta do LiDAR; a de baixo "espalha" custo em volta do que as outras marcam. O raio dessa faixa âmbar é o parâmetro que você mais vai ajustar.</p>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t3-p2">Existem dois mapas de custo. O <strong class="text-neutral-100">global</strong> cobre o mapa inteiro e serve ao <strong class="text-neutral-100">planner</strong>, que traça a rota do ponto A ao B (algoritmos como NavFn ou Smac). O <strong class="text-neutral-100">local</strong> é uma janela pequena que anda com o robô e serve ao <strong class="text-neutral-100">controller</strong>, que escolhe a velocidade a cada instante para seguir a rota sem bater (algoritmos como DWB, MPPI ou Regulated Pure Pursuit).</p>
 <figure class="fig mb-3">
-<svg aria-label="Rota global tracejada do robô até o objetivo passando pela porta; dentro da janela local em volta do robô, o controlador desvia de uma caixa que não estava no mapa." class="w-full h-auto" role="img" viewbox="0 0 640 250">
+<svg aria-label="Rota global tracejada do robô até o objetivo passando pela porta; dentro da janela local em volta do robô, o controlador desvia de uma caixa que nêo estava no mapa." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><pattern height="32" id="m45-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m45-grid4)" height="250" width="640"></rect>
 <path d="M20,20 H620 V230 H20 Z M330,20 V100 M330,150 V230" fill="none" stroke="#a8a8b3" stroke-width="3"></path><path d="M80,180 C160,170 260,130 330,125 C420,120 520,90 570,60" fill="none" stroke="#fbbf24" stroke-dasharray="8 6" stroke-width="2.5"></path>
 <rect fill="#38bdf8" height="110" opacity="0.07" rx="8" stroke="#38bdf8" stroke-dasharray="4 4" width="170" x="50" y="110"></rect><rect fill="#0e1b26" height="24" stroke="#38bdf8" stroke-width="2" width="30" x="150" y="146"></rect>
@@ -382,10 +382,10 @@ ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> a linha âmbar tracejada é o plano no mapa inteiro, passando pela porta. Dentro do retângulo ciano (o mapa de custo local), apareceu uma caixa nova: o controlador faz a curva ciano em volta dela e volta para a rota, sem precisar replanejar tudo.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> criar o seu arquivo de parâmetros a partir do padrão do Nav2 e ajustar o tamanho do robô, a margem e a velocidade máxima. Os nomes abaixo existem no arquivo padrão; a posição exata muda entre versões, então use a busca do editor.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t3-p3"><strong class="text-neutral-100">Objetivo:</strong> criar o seu arquivo de parâmetros a partir do padrêo do Nav2 e ajustar o tamanho do robô, a margem e a velocidade máxima. Os nomes abaixo existem no arquivo padrêo; a posiçêo exata muda entre versões, entêo use a busca do editor.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal + meu_nav2.yaml</span></div>
-<pre><code><span class="c"># 1) copie o arquivo padrão para editar</span>
+<pre><code><span class="c"># 1) copie o arquivo padrêo para editar</span>
 cp $(ros2 pkg prefix nav2_bringup)/share/nav2_bringup/params/nav2_params.yaml ~/meu_nav2.yaml
 
 <span class="c"># 2) no ~/meu_nav2.yaml, procure e ajuste (nos DOIS costmaps, global e local):</span>
@@ -398,31 +398,31 @@ cp $(ros2 pkg prefix nav2_bringup)/share/nav2_bringup/params/nav2_params.yaml ~/
 <span class="c"># 4) suba o Nav2 com o seu arquivo</span>
 ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_file:=$HOME/meu_nav2.yaml</code></pre>
 </div>
-<p class="text-xs text-neutral-400 mb-6"><strong class="text-amber-400">Como verificar:</strong> no RViz2, ligue as camadas "Global Costmap" e "Local Costmap": a faixa colorida em volta das paredes deve engordar ou afinar conforme o <span class="font-mono">inflation_radius</span>. Com <span class="font-mono">ros2 topic echo /cmd_vel</span> durante uma navegação, o <span class="font-mono">linear.x</span> não passa de 0.2.</p>
+<p class="text-xs text-neutral-400 mb-6"><strong class="text-amber-400">Como verificar:</strong> no RViz2, ligue as camadas "Global Costmap" e "Local Costmap": a faixa colorida em volta das paredes deve engordar ou afinar conforme o <span class="font-mono">inflation_radius</span>. Com <span class="font-mono">ros2 topic echo /cmd_vel</span> durante uma navegaçêo, o <span class="font-mono">linear.x</span> nêo passa de 0.2.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5">
 <h4 class="font-bold text-amber-400 mb-3">✓ Ajuste bom</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>robot_radius um pouco maior que o robô real (fios e rodas contam).</span></li>
-<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Inflação que ainda deixa as portas da casa "passáveis" no mapa de custo.</span></li>
+<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Inflaçêo que ainda deixa as portas da casa "passáveis" no mapa de custo.</span></li>
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Velocidade baixa no começo; suba aos poucos.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Ajuste ruim</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Inflação tão grande que fecha a porta: o planner diz que não há caminho.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Inflação zero: o robô raspa no batente e no pé da mesa.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Mudar dez parâmetros de uma vez: você não sabe qual resolveu.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Inflaçêo têo grande que fecha a porta: o planner diz que nêo há caminho.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Inflaçêo zero: o robô raspa no batente e no pé da mesa.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Mudar dez parâmetros de uma vez: você nêo sabe qual resolveu.</span></li>
 </ul>
 </div>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t3-p4">Quase todo comportamento estranho do Nav2 (passar raspando, recusar uma porta, ziguezaguear no corredor) se explica olhando os dois mapas de custo no RViz2. É a "radiografia" da navegação.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t3-p4">Quase todo comportamento estranho do Nav2 (passar raspando, recusar uma porta, ziguezaguear no corredor) se explica olhando os dois mapas de custo no RViz2. É a "radiografia" da navegaçêo.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Costmap</div><div class="text-xs text-neutral-400">custo por célula</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Inflação</div><div class="text-xs text-neutral-400">margem nas paredes</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Inflaçêo</div><div class="text-xs text-neutral-400">margem nas paredes</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Global x local</div><div class="text-xs text-neutral-400">rota x desvio</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">params_file</div><div class="text-xs text-neutral-400">seus ajustes</div></div>
 </div>
@@ -438,12 +438,12 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t4-p1">O jeito mais rápido de testar é o botão <strong class="text-neutral-100">"Nav2 Goal"</strong> do RViz2: clique no destino e arraste para indicar para onde o robô deve ficar virado. Para um robô que faz tarefas sozinho, você vai querer o mesmo pedido em código. O pacote <strong class="text-amber-400">nav2_simple_commander</strong> traz a classe <span class="font-mono text-xs">BasicNavigator</span>, que esconde a ação do ROS 2 atrás de funções simples como <span class="font-mono text-xs">goToPose</span>.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t4-p1">O jeito mais rápido de testar é o botêo <strong class="text-neutral-100">"Nav2 Goal"</strong> do RViz2: clique no destino e arraste para indicar para onde o robô deve ficar virado. Para um robô que faz tarefas sozinho, você vai querer o mesmo pedido em código. O pacote <strong class="text-amber-400">nav2_simple_commander</strong> traz a classe <span class="font-mono text-xs">BasicNavigator</span>, que esconde a açêo do ROS 2 atrás de funções simples como <span class="font-mono text-xs">goToPose</span>.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-5-t4-p2">O ângulo no ROS 2 é guardado como <strong>quatérnio</strong> (quatro números x, y, z, w), um formato que evita problemas de conta em 3D. Para um robô no chão, girando só em torno do eixo vertical, basta: <span class="font-mono text-xs">z = sin(ângulo/2)</span> e <span class="font-mono text-xs">w = cos(ângulo/2)</span>. Ângulo 0 aponta para o eixo x do mapa.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m4-5-t4-p2">O ângulo no ROS 2 é guardado como <strong>quatérnio</strong> (quatro números x, y, z, w), um formato que evita problemas de conta em 3D. Para um robô no chêo, girando só em torno do eixo vertical, basta: <span class="font-mono text-xs">z = sin(ângulo/2)</span> e <span class="font-mono text-xs">w = cos(ângulo/2)</span>. Ângulo 0 aponta para o eixo x do mapa.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> um script Python que informa a posição inicial, espera o Nav2 ficar pronto, manda o robô para (1,5; 0,5) virado a 90° e mostra quanto falta. Troque as coordenadas por um ponto livre do seu mapa (passe o mouse no RViz2 para ler x e y).</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> um script Python que informa a posiçêo inicial, espera o Nav2 ficar pronto, manda o robô para (1,5; 0,5) virado a 90° e mostra quanto falta. Troque as coordenadas por um ponto livre do seu mapa (passe o mouse no RViz2 para ler x e y).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">ir_ate_ponto.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -484,7 +484,7 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
     <span class="k">elif</span> resultado == TaskResult.CANCELED:
         print(<span class="s">'Cancelado.'</span>)
     <span class="k">else</span>:
-        print(<span class="s">'Falhou: o Nav2 não conseguiu chegar.'</span>)
+        print(<span class="s">'Falhou: o Nav2 nêo conseguiu chegar.'</span>)
     rclpy.shutdown()
 
 
@@ -497,11 +497,11 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>No RViz2 aparece a rota até o ponto e o robô começa a andar; o terminal mostra "Faltam 1.43 m", "Faltam 1.20 m"... até "Cheguei."</span></li>
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>No fim, o robô fica virado para cima no mapa (90°).</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Fica parado em "waiting for amcl"? A posição inicial não chegou; confira se o Nav2 foi iniciado com o mapa e o use_sim_time certo.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Fica parado em "waiting for amcl"? A posiçêo inicial nêo chegou; confira se o Nav2 foi iniciado com o mapa e o use_sim_time certo.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t4-p4">Com o objetivo em código, outro programa pode decidir para onde o robô vai: um botão no celular (Trilha 2), um objeto visto pela câmera (Trilha 3) ou um comando de voz interpretado por um modelo de linguagem (Trilha 5).</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t4-p4">Com o objetivo em código, outro programa pode decidir para onde o robô vai: um botêo no celular (Trilha 2), um objeto visto pela câmera (Trilha 3) ou um comando de voz interpretado por um modelo de linguagem (Trilha 5).</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Nav2 Goal</div><div class="text-xs text-neutral-400">clique no RViz2</div></div>
@@ -517,19 +517,19 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 <section class="mb-16" data-inema-topic="modulo-4-5#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold pt-1">🛟 Recuperação quando o robô trava</h2>
+<h2 class="text-2xl font-bold pt-1">🛟 Recuperaçêo quando o robô trava</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t5-p1">No mundo real o robô vai travar: uma cadeira fecha o caminho, uma pessoa para na frente, a roda prende no tapete. O Nav2 não desiste na primeira falha. A <strong class="text-amber-400">árvore de comportamento</strong> do BT Navigator diz o que tentar: primeiro limpar o mapa de custo (o obstáculo pode ter ido embora), depois girar no lugar para o LiDAR ver melhor, esperar, dar ré um pouco e replanejar. Só depois de algumas tentativas o objetivo é dado como falho.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t5-p1">No mundo real o robô vai travar: uma cadeira fecha o caminho, uma pessoa para na frente, a roda prende no tapete. O Nav2 nêo desiste na primeira falha. A <strong class="text-amber-400">árvore de comportamento</strong> do BT Navigator diz o que tentar: primeiro limpar o mapa de custo (o obstáculo pode ter ido embora), depois girar no lugar para o LiDAR ver melhor, esperar, dar ré um pouco e replanejar. Só depois de algumas tentativas o objetivo é dado como falho.</p>
 <figure class="fig mb-3">
-<svg aria-label="Árvore de comportamento simplificada: o nó de recuperação tenta primeiro navegar (planejar e seguir); se falhar, executa em sequência limpar o mapa de custo, girar, esperar e recuar, e tenta navegar de novo, até um número máximo de tentativas." class="w-full h-auto" role="img" viewbox="0 0 640 300">
+<svg aria-label="Árvore de comportamento simplificada: o nó de recuperaçêo tenta primeiro navegar (planejar e seguir); se falhar, executa em sequência limpar o mapa de custo, girar, esperar e recuar, e tenta navegar de novo, até um número máximo de tentativas." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><pattern height="32" id="m45-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
 <marker id="m45-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#a8a8b3"></path></marker></defs>
 <rect fill="url(#m45-grid5)" height="300" width="640"></rect><g fill="none" stroke="#a8a8b3" stroke-width="1.8">
 <path d="M320,74 L170,118" marker-end="url(#m45-ah5)"></path><path d="M320,74 L470,118" marker-end="url(#m45-ah5)"></path><path d="M170,172 L90,218" marker-end="url(#m45-ah5)"></path><path d="M170,172 L250,218" marker-end="url(#m45-ah5)"></path>
 <path d="M470,172 L385,218" marker-end="url(#m45-ah5)"></path><path d="M470,172 L466,218" marker-end="url(#m45-ah5)"></path><path d="M470,172 L565,218" marker-end="url(#m45-ah5)"></path></g>
-<g font-family="Inter,sans-serif" text-anchor="middle"><rect fill="#2a1d0a" height="54" rx="12" stroke="#fbbf24" stroke-width="2.5" width="220" x="210" y="20"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="320" y="44">Recuperação</text><text fill="#fef3c7" font-size="13" x="320" y="64">até N tentativas</text>
+<g font-family="Inter,sans-serif" text-anchor="middle"><rect fill="#2a1d0a" height="54" rx="12" stroke="#fbbf24" stroke-width="2.5" width="220" x="210" y="20"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="320" y="44">Recuperaçêo</text><text fill="#fef3c7" font-size="13" x="320" y="64">até N tentativas</text>
 <rect fill="#261a08" height="50" rx="10" stroke="#f59e0b" stroke-width="2" width="180" x="80" y="122"></rect><text fill="#fbbf24" font-size="16" x="170" y="153">1º navegar</text><rect fill="#0e1b26" height="50" rx="10" stroke="#38bdf8" stroke-width="2" width="180" x="380" y="122"></rect><text fill="#7dd3fc" font-size="16" x="470" y="153">se falhou: recuperar</text>
 <rect fill="#261a08" height="44" rx="8" stroke="#f59e0b" width="120" x="30" y="222"></rect><text fill="#fef3c7" font-size="14" x="90" y="249">planejar</text><rect fill="#261a08" height="44" rx="8" stroke="#f59e0b" width="120" x="190" y="222"></rect><text fill="#fef3c7" font-size="14" x="250" y="249">seguir</text>
 <rect fill="#0e1b26" height="44" rx="8" stroke="#38bdf8" width="80" x="340" y="222"></rect><text fill="#bfe6ff" font-size="14" x="380" y="249">limpar</text><rect fill="#0e1b26" height="44" rx="8" stroke="#38bdf8" width="76" x="428" y="222"></rect><text fill="#bfe6ff" font-size="14" x="466" y="249">girar</text>
@@ -537,12 +537,12 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> lê-se de cima para baixo e da esquerda para a direita. O ramo âmbar é o caminho normal (planejar e seguir). Se ele falhar, o ramo ciano roda as ações de recuperação em ordem e o topo manda tentar navegar de novo, até esgotar as tentativas.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> lê-se de cima para baixo e da esquerda para a direita. O ramo âmbar é o caminho normal (planejar e seguir). Se ele falhar, o ramo ciano roda as ações de recuperaçêo em ordem e o topo manda tentar navegar de novo, até esgotar as tentativas.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-amber-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m4-5-t5-p2">Uma <strong>árvore de comportamento</strong> (behavior tree) é um jeito de escrever decisões como um organograma: cada caixa devolve "sucesso", "falha" ou "rodando", e os nós de cima decidem o que fazer com a resposta. No Nav2 ela fica num arquivo XML que você pode trocar sem recompilar nada. Comece usando a padrão; personalizar fica para depois.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m4-5-t5-p2">Uma <strong>árvore de comportamento</strong> (behavior tree) é um jeito de escrever decisões como um organograma: cada caixa devolve "sucesso", "falha" ou "rodando", e os nós de cima decidem o que fazer com a resposta. No Nav2 ela fica num arquivo XML que você pode trocar sem recompilar nada. Comece usando a padrêo; personalizar fica para depois.</p>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> não deixar o seu script esperar para sempre. Esta versão cancela o objetivo se passar de 60 segundos e você pode testar a recuperação pondo uma caixa (no Gazebo, um bloco) no caminho.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m4-5-t5-p3"><strong class="text-neutral-100">Objetivo:</strong> nêo deixar o seu script esperar para sempre. Esta versêo cancela o objetivo se passar de 60 segundos e você pode testar a recuperaçêo pondo uma caixa (no Gazebo, um bloco) no caminho.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">ir_com_limite.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -556,7 +556,7 @@ LIMITE_S = 60.0
 
 rclpy.init()
 nav = BasicNavigator()
-nav.waitUntilNav2Active()            <span class="c"># aqui a posição inicial já foi dada pelo RViz2</span>
+nav.waitUntilNav2Active()            <span class="c"># aqui a posiçêo inicial já foi dada pelo RViz2</span>
 
 alvo = PoseStamped()
 alvo.header.frame_id = <span class="s">'map'</span>
@@ -581,16 +581,16 @@ rclpy.shutdown()</code></pre>
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Caminho livre: o robô chega e o terminal mostra <span class="font-mono text-xs">TaskResult.SUCCEEDED</span>.</span></li>
-<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Com o caminho bloqueado: no terminal do Nav2 aparecem mensagens de recuperação (girar, recuar) e o robô gira no lugar antes de desistir ou de achar outra rota.</span></li>
+<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Com o caminho bloqueado: no terminal do Nav2 aparecem mensagens de recuperaçêo (girar, recuar) e o robô gira no lugar antes de desistir ou de achar outra rota.</span></li>
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>Se passar de 60 s, aparece "Demorou demais: cancelando." e o robô para.</span></li>
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Recuar também é movimento</h3>
-<p class="text-neutral-300 text-sm">A ré da recuperação é feita "às cegas" para trás se o seu LiDAR não cobre a traseira (montado atrás de um mastro, por exemplo). Num robô real, perto de gente ou de escada, comece com distâncias de recuo pequenas e mantenha sempre um jeito físico de cortar a energia dos motores.</p>
+<p class="text-neutral-300 text-sm">A ré da recuperaçêo é feita "às cegas" para trás se o seu LiDAR nêo cobre a traseira (montado atrás de um mastro, por exemplo). Num robô real, perto de gente ou de escada, comece com distâncias de recuo pequenas e mantenha sempre um jeito físico de cortar a energia dos motores.</p>
 </div>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t5-p4">Um robô que só funciona com o caminho perfeito não sai da bancada. Entender a recuperação, e pôr um limite no seu próprio programa, é o que separa uma demonstração de um robô que faz a ronda todos os dias.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t5-p4">Um robô que só funciona com o caminho perfeito nêo sai da bancada. Entender a recuperaçêo, e pôr um limite no seu próprio programa, é o que separa uma demonstraçêo de um robô que faz a ronda todos os dias.</p>
 <h3 class="text-lg font-semibold text-amber-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-amber-400 font-semibold text-sm">Behavior tree</div><div class="text-xs text-neutral-400">decisões em XML</div></div>
@@ -610,7 +610,7 @@ rclpy.shutdown()</code></pre>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t6-p1">Uma ronda é uma lista de <strong class="text-amber-400">waypoints</strong> (pontos de passagem): sala, corredor, cozinha, volta à base. O <span class="font-mono text-xs">BasicNavigator</span> tem <span class="font-mono text-xs">followWaypoints</span>, que visita os pontos em ordem e informa em qual está. Se um ponto falhar (porta fechada), por padrão ele segue para o próximo e, no fim, conta quais falharam.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m4-5-t6-p1">Uma ronda é uma lista de <strong class="text-amber-400">waypoints</strong> (pontos de passagem): sala, corredor, cozinha, volta à base. O <span class="font-mono text-xs">BasicNavigator</span> tem <span class="font-mono text-xs">followWaypoints</span>, que visita os pontos em ordem e informa em qual está. Se um ponto falhar (porta fechada), por padrêo ele segue para o próximo e, no fim, conta quais falharam.</p>
 <figure class="fig mb-3">
 <svg aria-label="Planta de uma casa com quatro cômodos e uma ronda: base na sala, ponto 1 no corredor, ponto 2 na cozinha, ponto 3 no quarto e volta à base; a escada fica marcada como área proibida." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><pattern height="32" id="m45-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
@@ -675,7 +675,7 @@ rclpy.shutdown()</code></pre>
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>O terminal mostra "Volta 1: indo para corredor", depois cozinha, quarto e base, e repete na volta 2.</span></li>
 <li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>No RViz2 você vê a rota ser recalculada a cada ponto.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Um ponto "pula" na hora? Ele está dentro da parede ou da inflação; mova-o para o meio do cômodo.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Um ponto "pula" na hora? Ele está dentro da parede ou da inflaçêo; mova-o para o meio do cômodo.</span></li>
 </ul>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
@@ -691,7 +691,7 @@ rclpy.shutdown()</code></pre>
 <h4 class="font-bold text-red-400 mb-3">✗ Ronda arriscada</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Deixar o robô rodando sozinho com crianças ou animais pela casa.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Waypoint no topo ou perto da escada: o LiDAR 2D não vê o degrau.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Waypoint no topo ou perto da escada: o LiDAR 2D nêo vê o degrau.</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Laço infinito de voltas sem limite de tempo nem de bateria.</span></li>
 </ul>
 </div>
@@ -709,24 +709,24 @@ rclpy.shutdown()</code></pre>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo</h2>
 <div class="space-y-3 mb-8">
 <div class="flex items-start gap-3"><span class="text-amber-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Nav2 é uma equipe</strong><span class="text-neutral-400">: BT Navigator coordena planner, controller e behaviors; a saída é /cmd_vel.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-amber-400 mt-0.5">✓</span><div><strong class="text-neutral-100">AMCL</strong><span class="text-neutral-400"> localiza o robô no mapa salvo; dê a posição inicial certa, com o ângulo.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-amber-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Mapas de custo</strong><span class="text-neutral-400">: estática + obstáculos + inflação; ajuste robot_radius, inflation_radius e velocidade máxima.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-amber-400 mt-0.5">✓</span><div><strong class="text-neutral-100">AMCL</strong><span class="text-neutral-400"> localiza o robô no mapa salvo; dê a posiçêo inicial certa, com o ângulo.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-amber-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Mapas de custo</strong><span class="text-neutral-400">: estática + obstáculos + inflaçêo; ajuste robot_radius, inflation_radius e velocidade máxima.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-amber-400 mt-0.5">✓</span><div><strong class="text-neutral-100">BasicNavigator</strong><span class="text-neutral-400">: goToPose para um ponto, followWaypoints para a ronda, cancelTask como limite.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-amber-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Recuperação</strong><span class="text-neutral-400">: limpar, girar, esperar, recuar e tentar de novo, definido na árvore de comportamento.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-amber-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Recuperaçêo</strong><span class="text-neutral-400">: limpar, girar, esperar, recuar e tentar de novo, definido na árvore de comportamento.</span></div></div>
 </div>
 <h3 class="font-semibold text-amber-400 mb-3">Para ir além</h3>
 <ul class="space-y-2 text-sm mb-8">
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.nav2.org/" rel="noopener" target="_blank">Documentação do Nav2</a> <span class="text-neutral-500">— conceitos, tutoriais e guia de configuração</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.nav2.org/" rel="noopener" target="_blank">Documentaçêo do Nav2</a> <span class="text-neutral-500">— conceitos, tutoriais e guia de configuraçêo</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.nav2.org/commander_api/index.html" rel="noopener" target="_blank">Simple Commander API</a> <span class="text-neutral-500">— todas as funções do BasicNavigator</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.nav2.org/configuration/index.html" rel="noopener" target="_blank">Guia de configuração do Nav2</a> <span class="text-neutral-500">— cada parâmetro dos costmaps, planners e controllers</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/SteveMacenski/slam_toolbox" rel="noopener" target="_blank">slam_toolbox</a> <span class="text-neutral-500">— modo de localização como alternativa ao AMCL</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.ros.org/en/lyrical/" rel="noopener" target="_blank">Documentação do ROS 2</a> <span class="text-neutral-500">— ações, parâmetros e launch (troque por jazzy se for a sua)</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.nav2.org/configuration/index.html" rel="noopener" target="_blank">Guia de configuraçêo do Nav2</a> <span class="text-neutral-500">— cada parâmetro dos costmaps, planners e controllers</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/SteveMacenski/slam_toolbox" rel="noopener" target="_blank">slam_toolbox</a> <span class="text-neutral-500">— modo de localizaçêo como alternativa ao AMCL</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.ros.org/en/lyrical/" rel="noopener" target="_blank">Documentaçêo do ROS 2</a> <span class="text-neutral-500">— ações, parâmetros e launch (troque por jazzy se for a sua)</span></li>
 </ul>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6 border border-dark-600">
 <h3 class="font-semibold text-amber-400 mb-1">Próximo módulo</h3>

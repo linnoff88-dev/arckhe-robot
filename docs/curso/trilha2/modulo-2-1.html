@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
 <title>Módulo 2.1 · Controle pelo celular: Wi-Fi e BLE | Robótica do Zero ao Expert</title>
-<meta content="Controle o rover pelo celular com ESP32 (pacote 3.x): Wi-Fi em modo estação e ponto de acesso, servidor web com botões, WebSocket com joystick, BLE e watchdog de comando para parar quando o sinal cai." name="description"/>
+<meta content="Controle o rover pelo celular com ESP32 (pacote 3.x): Wi-Fi em modo estaçêo e ponto de acesso, servidor web com botões, WebSocket com joystick, BLE e watchdog de comando para parar quando o sinal cai." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T2 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a aria-current="page" class="nav-trail text-blue-400 bg-blue-500/10" href="index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a class="nav-trail text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a class="nav-trail text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="../trilha5/index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -184,7 +184,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </nav>
 <main data-inema-module="2-1" data-inema-track="2" id="conteudo">
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
 <a class="hover:text-blue-400" href="index.html">Trilha 2</a><span aria-hidden="true">/</span>
@@ -205,7 +205,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 2.1" class="inema-ring" data-inema-meter="modulo:2-1"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:2-1"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:2-1"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -216,7 +216,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <nav aria-label="Índice da página" class="sticky top-20 self-start" data-inema-toc="">
 <p class="text-xs font-semibold uppercase tracking-wide text-neutral-500 mb-3">Neste módulo</p>
 <ol class="space-y-1 text-sm">
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Estação e ponto de acesso</a></li>
+<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Estaçêo e ponto de acesso</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-2">2. Servidor web com botões</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-3">3. WebSocket sem atraso</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-blue-400" href="#topico-4">4. BLE pelo app</a></li>
@@ -231,20 +231,20 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <section class="mb-16" data-inema-topic="modulo-2-1#topico-1" id="topico-1" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold pt-1">📶 Wi-Fi: modo estação e ponto de acesso</h2>
+<h2 class="text-2xl font-bold pt-1">📶 Wi-Fi: modo estaçêo e ponto de acesso</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t1-p1">O Wi-Fi do ESP32 funciona de dois jeitos. No <strong class="text-blue-400">modo estação</strong> (STA) ele entra na rede da sua casa ou escola, como um celular qualquer, e recebe um endereço do roteador. No <strong class="text-blue-400">modo ponto de acesso</strong> (AP) ele cria a própria rede: o celular se conecta direto no robô, sem roteador. Para o robô que vai para a rua, a feira de ciências ou a quadra, o AP é o caminho mais previsível.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t1-p1">O Wi-Fi do ESP32 funciona de dois jeitos. No <strong class="text-blue-400">modo estaçêo</strong> (STA) ele entra na rede da sua casa ou escola, como um celular qualquer, e recebe um endereço do roteador. No <strong class="text-blue-400">modo ponto de acesso</strong> (AP) ele cria a própria rede: o celular se conecta direto no robô, sem roteador. Para o robô que vai para a rua, a feira de ciências ou a quadra, o AP é o caminho mais previsível.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
 <p class="text-sm text-neutral-300" data-inema-block="m2-1-t1-p2">O <strong>SSID</strong> é o nome da rede que aparece no celular. O <strong>endereço IP</strong> é o "número da casa" de cada aparelho na rede (ex.: 192.168.4.1). Um <strong>roteador</strong> distribui esses endereços. No modo AP, o próprio ESP32 faz esse papel e fica sempre em 192.168.4.1.</p>
 </div>
 <figure class="fig mb-3">
-<svg aria-label="Comparação dos dois modos de Wi-Fi: no modo estação, celular e ESP32 se ligam ao roteador da casa, que dá o endereço; no modo ponto de acesso, o celular se liga direto à rede criada pelo ESP32, no endereço 192.168.4.1." class="w-full h-auto" role="img" viewbox="0 0 640 300">
+<svg aria-label="Comparaçêo dos dois modos de Wi-Fi: no modo estaçêo, celular e ESP32 se ligam ao roteador da casa, que dá o endereço; no modo ponto de acesso, o celular se liga direto à rede criada pelo ESP32, no endereço 192.168.4.1." class="w-full h-auto" role="img" viewbox="0 0 640 300">
 <defs><pattern height="32" id="m21-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.12" r="1.3"></circle></pattern>
 <filter height="180%" id="m21-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs><rect fill="url(#m21-grid1)" height="300" width="640"></rect>
-<line stroke="#272730" stroke-width="2" x1="320" x2="320" y1="20" y2="280"></line><g font-family="Inter,sans-serif" text-anchor="middle"><text fill="#60a5fa" font-size="18" font-weight="600" x="160" y="34">ESTAÇÃO (STA)</text>
+<line stroke="#272730" stroke-width="2" x1="320" x2="320" y1="20" y2="280"></line><g font-family="Inter,sans-serif" text-anchor="middle"><text fill="#60a5fa" font-size="18" font-weight="600" x="160" y="34">ESTAÇêO (STA)</text>
 <text fill="#38bdf8" font-size="18" font-weight="600" x="480" y="34">PONTO DE ACESSO (AP)</text><rect fill="#1c1c26" height="50" rx="10" stroke="#a8a8b3" stroke-width="2" width="120" x="100" y="66"></rect><text fill="#e6e6e6" font-size="15" x="160" y="97">roteador</text>
 <rect fill="#0e1b26" height="50" rx="10" stroke="#38bdf8" stroke-width="2" width="110" x="30" y="190"></rect><text fill="#bfe6ff" font-size="15" x="85" y="221">celular</text><rect fill="#0e1622" height="50" rx="10" stroke="#60a5fa" stroke-width="2" width="110" x="180" y="190"></rect><text fill="#dbeafe" font-size="15" x="235" y="221">ESP32</text>
 <g filter="url(#m21-glow1)"><rect fill="#0e1622" height="50" rx="10" stroke="#3b82f6" stroke-width="2.5" width="120" x="420" y="66"></rect></g><text fill="#dbeafe" font-size="15" x="480" y="97">ESP32</text>
@@ -252,11 +252,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <text fill="#a8a8b3" font-size="14" x="480" y="276">IP fixo 192.168.4.1</text></g><g fill="none" opacity="0.8" stroke-dasharray="6 5" stroke-width="2"><path d="M140,116 L95,186" stroke="#38bdf8"></path><path d="M180,116 L225,186" stroke="#60a5fa"></path><path d="M480,116 L480,186" stroke="#38bdf8"></path></g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> à esquerda, tudo passa pelo roteador; se ele estiver longe ou a rede pedir login, o robô fica sem controle. À direita, o ESP32 é a própria rede e o celular fala com ele direto. O sketch abaixo tenta o primeiro e cai no segundo se não conseguir.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> à esquerda, tudo passa pelo roteador; se ele estiver longe ou a rede pedir login, o robô fica sem controle. À direita, o ESP32 é a própria rede e o celular fala com ele direto. O sketch abaixo tenta o primeiro e cai no segundo se nêo conseguir.</p>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-1-t1-p3"><strong class="text-neutral-100">Objetivo:</strong> tentar entrar na sua rede por 10 segundos; se falhar, criar a rede própria do robô. O Serial Monitor mostra qual modo venceu e o endereço para abrir no navegador.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">wifi-sta-ou-ap.ino</span></div>
-<pre><code><span class="c">// Wi-Fi: tenta modo estação, cai para ponto de acesso (pacote esp32 3.x)</span>
+<pre><code><span class="c">// Wi-Fi: tenta modo estaçêo, cai para ponto de acesso (pacote esp32 3.x)</span>
 <span class="k">#include</span> &lt;WiFi.h&gt;
 
 <span class="k">const char</span>* REDE_SSID  = <span class="s">"&lt;seu_wifi&gt;"</span>;      <span class="c">// troque pelo nome da sua rede</span>
@@ -287,7 +287,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
   }
 }
 
-<span class="k">void</span> loop() {                                   <span class="c">// a cada 5 s: quantos aparelhos estão na rede do robô</span>
+<span class="k">void</span> loop() {                                   <span class="c">// a cada 5 s: quantos aparelhos estêo na rede do robô</span>
   <span class="k">if</span> (WiFi.getMode() == WIFI_AP) { Serial.print(<span class="s">"Clientes: "</span>); Serial.println(WiFi.softAPgetStationNum()); }
   delay(5000);
 }</code></pre>
@@ -296,11 +296,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Com SSID e senha certos: "Modo ESTACAO. Abra http://192.168.x.y".</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Com a senha errada de propósito: depois de 10 s, a rede "RoverINEMA" aparece no celular e o contador de clientes sobe para 1 quando você entra.</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Nunca conecta? O ESP32 só enxerga redes de 2,4 GHz; redes só de 5 GHz não aparecem para ele.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Nunca conecta? O ESP32 só enxerga redes de 2,4 GHz; redes só de 5 GHz nêo aparecem para ele.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t1-p4">Todo controle remoto deste módulo, e a telemetria do 2.5, começa com o ESP32 na rede. Escolher o modo certo evita a cena clássica da feira: o robô funcionava em casa e não conecta no Wi-Fi da escola, que pede login no navegador.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t1-p4">Todo controle remoto deste módulo, e a telemetria do 2.5, começa com o ESP32 na rede. Escolher o modo certo evita a cena clássica da feira: o robô funcionava em casa e nêo conecta no Wi-Fi da escola, que pede login no navegador.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">STA</div><div class="text-xs text-neutral-400">entra numa rede</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">AP</div><div class="text-xs text-neutral-400">cria a própria rede</div></div>
@@ -318,10 +318,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t2-p1">A biblioteca <span class="font-mono text-xs">WebServer</span>, que já vem no pacote esp32 3.x, transforma a placa num pequeno site. Você registra <strong class="text-neutral-100">rotas</strong> ("quem pedir /cmd?d=F, roda esta função") e o navegador do celular vira o controle remoto. Não precisa instalar app nenhum.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t2-p1">A biblioteca <span class="font-mono text-xs">WebServer</span>, que já vem no pacote esp32 3.x, transforma a placa num pequeno site. Você registra <strong class="text-neutral-100">rotas</strong> ("quem pedir /cmd?d=F, roda esta funçêo") e o navegador do celular vira o controle remoto. Nêo precisa instalar app nenhum.</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-1-t2-p2"><strong>HTTP</strong> é a conversa do navegador com um site: o navegador faz um <strong>pedido</strong> (GET /cmd?d=F) e o servidor manda uma <strong>resposta</strong> (texto ou página). Cada clique abre uma conversa nova, que leva algumas dezenas de milissegundos. Para botões, basta; para um joystick, veremos no tópico 3 que não.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-1-t2-p2"><strong>HTTP</strong> é a conversa do navegador com um site: o navegador faz um <strong>pedido</strong> (GET /cmd?d=F) e o servidor manda uma <strong>resposta</strong> (texto ou página). Cada clique abre uma conversa nova, que leva algumas dezenas de milissegundos. Para botões, basta; para um joystick, veremos no tópico 3 que nêo.</p>
 </div>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-1-t2-p3"><strong class="text-neutral-100">Objetivo:</strong> servir uma página com cinco botões. Cada toque chama uma rota, o ESP32 escreve o comando no Serial Monitor e acende o LED do GPIO 2 enquanto o robô "anda". Teste primeiro sem motores; no tópico 6 você troca o LED pelos motores.</p>
 <div class="code-box mb-3">
@@ -370,7 +370,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>No celular, entre na rede RoverINEMA e abra http://192.168.4.1: aparecem os cinco botões.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Tocar em "Frente" escreve "Comando: F" no Serial Monitor, acende o LED e a página mostra "ok: F".</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>A página abre mas os botões não respondem? O celular pode ter saído da rede do robô por "falta de internet"; mande ele manter a conexão.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>A página abre mas os botões nêo respondem? O celular pode ter saído da rede do robô por "falta de internet"; mande ele manter a conexêo.</span></li>
 </ul>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
@@ -378,13 +378,13 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <h4 class="font-bold text-blue-400 mb-3">✓ Faça</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Chamar <span class="font-mono text-xs">server.handleClient()</span> em todo giro do loop.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Guardar a página numa constante e responder rápido.</span></li>
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Usar um botão "Parar" grande e sempre visível.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Usar um botêo "Parar" grande e sempre visível.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Evite</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span><span class="font-mono text-xs">delay()</span> longo no loop: a página trava até ele acabar.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Carregar imagens e bibliotecas da internet: no modo AP não há internet.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span><span class="font-mono text-xs">delay()</span> longo no loop: a página trava até ele acabar.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Carregar imagens e bibliotecas da internet: no modo AP nêo há internet.</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Comando "andar" sem comando "parar" correspondente.</span></li>
 </ul>
 </div>
@@ -393,7 +393,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t2-p4">Uma página servida pelo próprio robô funciona em qualquer celular, sem loja de apps. O mesmo servidor depois mostra telemetria, ajusta ganhos do PID do 2.3 e liga e desliga modos, sem regravar o ESP32.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Rota</div><div class="text-xs text-neutral-400">endereço → função</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">GET + parâmetro</div><div class="text-xs text-neutral-400">/cmd?d=F</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Rota</div><div class="text-xs text-neutral-400">endereço → funçêo</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">GET + parâmetro</div><div class="text-xs text-neutral-400">/cmd?d=F</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">handleClient</div><div class="text-xs text-neutral-400">atende no loop</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">fetch</div><div class="text-xs text-neutral-400">pedido sem recarregar</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
@@ -408,9 +408,9 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t3-p1">Com HTTP, cada comando abre e fecha uma conversa. Um joystick manda a posição dez vezes por segundo; abrir dez conversas por segundo gera fila, atraso e comandos chegando fora de ordem. O <strong class="text-blue-400">WebSocket</strong> abre <strong class="text-neutral-100">um canal só</strong>, que fica aberto, e as mensagens passam por ele nos dois sentidos com poucos milissegundos de atraso.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t3-p1">Com HTTP, cada comando abre e fecha uma conversa. Um joystick manda a posiçêo dez vezes por segundo; abrir dez conversas por segundo gera fila, atraso e comandos chegando fora de ordem. O <strong class="text-blue-400">WebSocket</strong> abre <strong class="text-neutral-100">um canal só</strong>, que fica aberto, e as mensagens passam por ele nos dois sentidos com poucos milissegundos de atraso.</p>
 <figure class="fig mb-3">
-<svg aria-label="Linha do tempo comparando HTTP e WebSocket: no HTTP, cada comando abre conexão, envia e fecha, com espaços vazios entre eles; no WebSocket, uma conexão aberta uma vez carrega muitas mensagens curtas seguidas." class="w-full h-auto" role="img" viewbox="0 0 640 260">
+<svg aria-label="Linha do tempo comparando HTTP e WebSocket: no HTTP, cada comando abre conexêo, envia e fecha, com espaços vazios entre eles; no WebSocket, uma conexêo aberta uma vez carrega muitas mensagens curtas seguidas." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs><pattern height="32" id="m21-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern>
 <filter height="180%" id="m21-glow3" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs><rect fill="url(#m21-grid3)" height="260" width="640"></rect><g font-family="Inter,sans-serif">
 <text fill="#a8a8b3" font-size="16" font-weight="600" x="20" y="40">HTTP</text><line stroke="#3a3a46" stroke-width="2" x1="20" x2="620" y1="80" y2="80"></line><rect fill="#1c1c26" height="36" rx="6" stroke="#a8a8b3" stroke-width="2" width="130" x="30" y="62"></rect>
@@ -418,24 +418,24 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <text fill="#e6e6e6" font-size="14" text-anchor="middle" x="295" y="86">abre·envia·fecha</text><text fill="#e6e6e6" font-size="14" text-anchor="middle" x="495" y="86">abre·envia·fecha</text><text fill="#60a5fa" font-size="16" font-weight="600" x="20" y="150">WebSocket</text>
 <g filter="url(#m21-glow3)"><rect fill="#0e1622" height="36" rx="18" stroke="#3b82f6" stroke-width="2" width="590" x="30" y="172"></rect></g>
 <g fill="#38bdf8"><circle cx="70" cy="190" r="6"></circle><circle cx="125" cy="190" r="6"></circle><circle cx="180" cy="190" r="6"></circle><circle cx="235" cy="190" r="6"></circle><circle cx="290" cy="190" r="6"></circle><circle cx="345" cy="190" r="6"></circle><circle cx="400" cy="190" r="6"></circle><circle cx="455" cy="190" r="6"></circle><circle cx="510" cy="190" r="6"></circle><circle cx="565" cy="190" r="6"></circle></g>
-<text fill="#bfe6ff" font-size="15" text-anchor="middle" x="320" y="240">canal aberto uma vez · cada ponto é uma posição do joystick</text><text fill="#a8a8b3" font-size="14" text-anchor="end" x="620" y="40">tempo →</text></g>
+<text fill="#bfe6ff" font-size="15" text-anchor="middle" x="320" y="240">canal aberto uma vez · cada ponto é uma posiçêo do joystick</text><text fill="#a8a8b3" font-size="14" text-anchor="end" x="620" y="40">tempo →</text></g>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> na linha de cima, três comandos ocupam a linha inteira, cada um pagando o custo de abrir e fechar. Na de baixo, o mesmo tempo carrega dez comandos. Para dirigir, o que importa é o tempo entre mexer o dedo e a roda responder.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
-<table class="w-full text-sm text-left"><thead class="bg-dark-700 text-neutral-200"><tr><th class="p-3 font-semibold">Situação</th><th class="p-3 font-semibold">Use</th><th class="p-3 font-semibold">Por quê</th></tr></thead><tbody class="divide-y divide-dark-600 text-neutral-300"><tr class="bg-dark-800"><td class="p-3">Botões, ajustes, ligar modo</td><td class="p-3 font-semibold text-blue-400">HTTP</td><td class="p-3">poucos pedidos, simples de testar</td></tr><tr class="bg-dark-800"><td class="p-3">Joystick, volante, telemetria contínua</td><td class="p-3 font-semibold text-blue-400">WebSocket</td><td class="p-3">fluxo constante, baixo atraso, mão dupla</td></tr><tr class="bg-dark-800"><td class="p-3">Sem rede, só o celular perto</td><td class="p-3 font-semibold text-blue-400">BLE</td><td class="p-3">baixo consumo, sem roteador (tópico 4)</td></tr></tbody></table>
+<table class="w-full text-sm text-left"><thead class="bg-dark-700 text-neutral-200"><tr><th class="p-3 font-semibold">Situaçêo</th><th class="p-3 font-semibold">Use</th><th class="p-3 font-semibold">Por quê</th></tr></thead><tbody class="divide-y divide-dark-600 text-neutral-300"><tr class="bg-dark-800"><td class="p-3">Botões, ajustes, ligar modo</td><td class="p-3 font-semibold text-blue-400">HTTP</td><td class="p-3">poucos pedidos, simples de testar</td></tr><tr class="bg-dark-800"><td class="p-3">Joystick, volante, telemetria contínua</td><td class="p-3 font-semibold text-blue-400">WebSocket</td><td class="p-3">fluxo constante, baixo atraso, mêo dupla</td></tr><tr class="bg-dark-800"><td class="p-3">Sem rede, só o celular perto</td><td class="p-3 font-semibold text-blue-400">BLE</td><td class="p-3">baixo consumo, sem roteador (tópico 4)</td></tr></tbody></table>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Biblioteca extra</h3>
-<p class="text-neutral-300 text-sm">O pacote esp32 traz <span class="font-mono text-xs">WiFi</span> e <span class="font-mono text-xs">WebServer</span>, mas não um servidor WebSocket. Instale pelo Gerenciador de Bibliotecas da Arduino IDE a biblioteca <strong class="text-neutral-100">WebSockets</strong>, de Markus Sattler (links2004), e use a versão mais recente indicada no repositório. Ela roda na porta 81, ao lado do servidor web da porta 80.</p>
+<p class="text-neutral-300 text-sm">O pacote esp32 traz <span class="font-mono text-xs">WiFi</span> e <span class="font-mono text-xs">WebServer</span>, mas nêo um servidor WebSocket. Instale pelo Gerenciador de Bibliotecas da Arduino IDE a biblioteca <strong class="text-neutral-100">WebSockets</strong>, de Markus Sattler (links2004), e use a versêo mais recente indicada no repositório. Ela roda na porta 81, ao lado do servidor web da porta 80.</p>
 </div>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t3-p2">O protocolo que você vai inventar é mínimo: o navegador manda o texto <span class="font-mono text-xs">x,y</span>, com cada número de -100 a 100 (ex.: <span class="font-mono text-xs">0,80</span> = frente a 80%). O ESP32 converte isso em velocidade de cada roda. O código completo, com página, WebSocket e motores, está no tópico 6.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t3-p3">Robô dirigido com atraso de meio segundo bate na parede antes de obedecer. O WebSocket também é a base do painel ao vivo do 2.5: o mesmo canal que leva o comando traz de volta a velocidade e o ângulo do robô.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Latência</div><div class="text-xs text-neutral-400">dedo → roda</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Canal aberto</div><div class="text-xs text-neutral-400">uma conexão, muitas mensagens</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Mão dupla</div><div class="text-xs text-neutral-400">comando vai, dado volta</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Protocolo "x,y"</div><div class="text-xs text-neutral-400">texto curto e fácil de depurar</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Latência</div><div class="text-xs text-neutral-400">dedo → roda</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Canal aberto</div><div class="text-xs text-neutral-400">uma conexêo, muitas mensagens</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Mêo dupla</div><div class="text-xs text-neutral-400">comando vai, dado volta</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Protocolo "x,y"</div><div class="text-xs text-neutral-400">texto curto e fácil de depurar</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
@@ -465,7 +465,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <rect fill="#1c1c26" height="64" rx="10" stroke="#a8a8b3" stroke-width="2" width="105" x="500" y="110"></rect><text fill="#e6e6e6" font-size="15" x="552" y="148">motores</text></g><path d="M160,140 L268,148" fill="none" marker-end="url(#m21-ah4)" stroke="#38bdf8" stroke-width="2"></path><path d="M455,148 L494,144" fill="none" marker-end="url(#m21-ah4)" stroke="#38bdf8" stroke-width="2"></path>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a caixa tracejada é o serviço; dentro dele, a característica com brilho é o único lugar onde o app escreve. A letra que chega ali vira comando de motor. Os UUIDs do código abaixo seguem o padrão "UART sobre BLE" que muitos apps genéricos já reconhecem.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> a caixa tracejada é o serviço; dentro dele, a característica com brilho é o único lugar onde o app escreve. A letra que chega ali vira comando de motor. Os UUIDs do código abaixo seguem o padrêo "UART sobre BLE" que muitos apps genéricos já reconhecem.</p>
 <p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-1-t4-p3"><strong class="text-neutral-100">Objetivo:</strong> receber letras pelo BLE (F, B, L, R, S), mostrar no Serial Monitor e acender o LED. Use um app genérico gratuito como nRF Connect ou LightBlue para escrever na característica.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">ble-comandos.ino</span></div>
@@ -526,10 +526,10 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-5 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-2">💡 Wi-Fi e BLE no mesmo sketch</h3>
-<p class="text-neutral-300 text-sm">Cada um sozinho cabe na memória padrão. Juntos, o programa costuma passar do espaço de aplicação: em Ferramentas → Partition Scheme, escolha "Huge APP". O ESP32 divide um rádio só entre os dois, então o alcance e o atraso pioram um pouco. Para o rover, escolha um dos dois.</p>
+<p class="text-neutral-300 text-sm">Cada um sozinho cabe na memória padrêo. Juntos, o programa costuma passar do espaço de aplicaçêo: em Ferramentas → Partition Scheme, escolha "Huge APP". O ESP32 divide um rádio só entre os dois, entêo o alcance e o atraso pioram um pouco. Para o rover, escolha um dos dois.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t4-p4">BLE funciona onde não há Wi-Fi, gasta menos e é o mesmo padrão de controles de jogo, relógios e sensores de academia. Entender serviço e característica também ajuda a ler sensores BLE prontos no robô, sem fio.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t4-p4">BLE funciona onde nêo há Wi-Fi, gasta menos e é o mesmo padrêo de controles de jogo, relógios e sensores de academia. Entender serviço e característica também ajuda a ler sensores BLE prontos no robô, sem fio.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Serviço</div><div class="text-xs text-neutral-400">gaveta de dados</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Característica</div><div class="text-xs text-neutral-400">caixinha que o app escreve</div></div>
@@ -543,14 +543,14 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <section class="mb-16" data-inema-topic="modulo-2-1#topico-5" id="topico-5" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold pt-1">🛡️ Segurança: senha e parada se perder a conexão</h2>
+<h2 class="text-2xl font-bold pt-1">🛡️ Segurança: senha e parada se perder a conexêo</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t5-p1">Sem fio, duas coisas dão errado: alguém que não devia entra no controle, e o sinal cai no meio de um comando "frente". No primeiro caso, uma senha resolve. No segundo, a resposta é o <strong class="text-blue-400">watchdog de comando</strong>: o robô só se move enquanto recebe comandos novos. Se passar um tempo curto (300 ms, por exemplo) sem nada chegar, ele para sozinho, mesmo que o último comando fosse "frente".</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t5-p1">Sem fio, duas coisas dêo errado: alguém que nêo devia entra no controle, e o sinal cai no meio de um comando "frente". No primeiro caso, uma senha resolve. No segundo, a resposta é o <strong class="text-blue-400">watchdog de comando</strong>: o robô só se move enquanto recebe comandos novos. Se passar um tempo curto (300 ms, por exemplo) sem nada chegar, ele para sozinho, mesmo que o último comando fosse "frente".</p>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-blue-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m2-1-t5-p2"><strong>Watchdog</strong> ("cão de guarda") é um temporizador que precisa ser "alimentado" de tempos em tempos. Se ninguém alimentar, ele age. Aqui, cada comando que chega alimenta o cão; o silêncio faz o robô parar. Isso se chama projetar para <strong>falha segura</strong>: o estado sem informação é o estado parado.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m2-1-t5-p2"><strong>Watchdog</strong> ("cêo de guarda") é um temporizador que precisa ser "alimentado" de tempos em tempos. Se ninguém alimentar, ele age. Aqui, cada comando que chega alimenta o cêo; o silêncio faz o robô parar. Isso se chama projetar para <strong>falha segura</strong>: o estado sem informaçêo é o estado parado.</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Gráfico no tempo: comandos chegam a cada 100 milissegundos e o motor fica ligado; o sinal cai, nenhum comando chega, e 300 milissegundos depois o watchdog desliga o motor." class="w-full h-auto" role="img" viewbox="0 0 640 270">
@@ -568,14 +568,14 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <h4 class="font-bold text-blue-400 mb-3">✓ Robô sem fio seguro</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Senha no AP (8 caracteres ou mais) e troca da senha de exemplo.</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Watchdog de comando: parar após 200 a 500 ms de silêncio.</span></li>
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Parar ao desconectar (WebSocket ou BLE).</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Velocidade máxima limitada no ESP32, não só na página.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Parar ao desconectar (WebSocket ou BLE).</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Velocidade máxima limitada no ESP32, nêo só na página.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
 <h4 class="font-bold text-red-400 mb-3">✗ Receita de acidente</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Rede aberta, sem senha, numa feira cheia de celulares.</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>"Frente" que vale até chegar um "parar".</span></li>
-<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Confiar que a página do celular vai mandar o "parar".</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Testar o primeiro controle com o robô no chão perto da escada.</span></li>
+<li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Confiar que a página do celular vai mandar o "parar".</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Testar o primeiro controle com o robô no chêo perto da escada.</span></li>
 </ul>
 </div>
 </div>
@@ -583,8 +583,8 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Rodas no ar</h4><p class="text-neutral-300 text-sm">Apoie o rover num estojo ou caixa, com as rodas livres.</p></div></div>
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Segure "frente"</h4><p class="text-neutral-300 text-sm">Com o joystick do tópico 6, mantenha o dedo para cima: as rodas giram.</p></div></div>
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Corte o sinal</h4><p class="text-neutral-300 text-sm">Ative o modo avião do celular sem soltar o dedo.</p></div></div>
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Confira</h4><p class="text-neutral-300 text-sm">As rodas param em menos de meio segundo e o Serial Monitor mostra "watchdog: sem comando, PARADO". Só então leve o robô ao chão.</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Corte o sinal</h4><p class="text-neutral-300 text-sm">Ative o modo aviêo do celular sem soltar o dedo.</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Confira</h4><p class="text-neutral-300 text-sm">As rodas param em menos de meio segundo e o Serial Monitor mostra "watchdog: sem comando, PARADO". Só entêo leve o robô ao chêo.</p></div></div>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t5-p3">Robôs de verdade, de aspirador a empilhadeira autônoma, param quando perdem o controle. Você vai usar a mesma ideia no 3.5, quando o Raspberry Pi mandar comandos ao ESP32, e na Trilha 4, com o tópico /cmd_vel do ROS 2.</p>
@@ -605,7 +605,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t6-p1">Agora tudo junto: o ESP32 cria a rede, serve uma página com um joystick redondo, recebe a posição do dedo pelo WebSocket e converte em velocidade das duas rodas. A conversão é a <strong class="text-blue-400">mistura diferencial</strong>: roda esquerda = y + x, roda direita = y − x. Dedo para cima, as duas giram iguais; dedo para a direita, a esquerda acelera e a direita freia, e o robô vira.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t6-p1">Agora tudo junto: o ESP32 cria a rede, serve uma página com um joystick redondo, recebe a posiçêo do dedo pelo WebSocket e converte em velocidade das duas rodas. A conversêo é a <strong class="text-blue-400">mistura diferencial</strong>: roda esquerda = y + x, roda direita = y − x. Dedo para cima, as duas giram iguais; dedo para a direita, a esquerda acelera e a direita freia, e o robô vira.</p>
 <figure class="fig mb-3">
 <svg aria-label="Mistura diferencial: o joystick dá x e y; a roda esquerda recebe y mais x e a roda direita recebe y menos x. Exemplos: para cima, as duas rodas iguais; para a direita, a esquerda para frente e a direita para trás, e o robô gira no lugar." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs><pattern height="32" id="m21-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.1" r="1.3"></circle></pattern><marker id="m21-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker>
@@ -618,7 +618,7 @@ button{width:90px;height:60px;margin:6px;font-size:18px;border-radius:10px}&lt;/
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-blue-400">Como ler:</strong> o ponto azul é o dedo, a 50 para a direita e 40 para cima. As duas contas à direita viram a velocidade de cada roda, em porcentagem. Valores negativos giram a roda para trás; acima de 100 o código corta em 100.</p>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-1-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> dirigir o rover da Trilha 1 pelo celular, com joystick, WebSocket, parada ao desconectar e watchdog de 300 ms. Ligação no TB6612FNG: PWMA 25, AIN1 26, AIN2 27, PWMB 14, BIN1 16, BIN2 17, STBY ligado no 3V3 (o mesmo mapa de toda a Trilha 2; troque se o seu rover usa outros pinos). Precisa da biblioteca WebSockets (tópico 3).</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m2-1-t6-p2"><strong class="text-neutral-100">Objetivo:</strong> dirigir o rover da Trilha 1 pelo celular, com joystick, WebSocket, parada ao desconectar e watchdog de 300 ms. Ligaçêo no TB6612FNG: PWMA 25, AIN1 26, AIN2 27, PWMB 14, BIN1 16, BIN2 17, STBY ligado no 3V3 (o mesmo mapa de toda a Trilha 2; troque se o seu rover usa outros pinos). Precisa da biblioteca WebSockets (tópico 3).</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">rover-joystick.ino</span></div>
 <pre><code><span class="c">// Rover com joystick no navegador: WebServer + WebSocket + watchdog (pacote esp32 3.x)</span>
@@ -711,7 +711,7 @@ setInterval(function(){if(ws.readyState===1)ws.send(x+','+y)},100);
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Com as rodas no ar, abra http://192.168.4.1: a página diz "conectado" e o Serial Monitor, "Cliente 0 conectou".</span></li><li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Dedo para cima: as duas rodas para a frente. Dedo para a direita: as rodas giram em sentidos opostos. Soltar: param.</span></li>
-<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Fechar a aba com o dedo para cima: "Cliente 0 saiu: PARADO". Modo avião: "watchdog: sem comando, PARADO".</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Uma roda gira ao contrário? Inverta os dois fios daquele motor no driver, não o código.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">✓</span><span>Fechar a aba com o dedo para cima: "Cliente 0 saiu: PARADO". Modo aviêo: "watchdog: sem comando, PARADO".</span></li><li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Uma roda gira ao contrário? Inverta os dois fios daquele motor no driver, nêo o código.</span></li>
 </ul>
 </div>
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-4 mb-6">
@@ -719,7 +719,7 @@ setInterval(function(){if(ws.readyState===1)ws.send(x+','+y)},100);
 <p class="text-sm text-neutral-300" data-inema-block="m2-1-t6-p3">O texto entre <span class="font-mono text-xs">R"html(</span> e <span class="font-mono text-xs">)html"</span> é uma <strong>string crua</strong> do C++: tudo dentro dela, aspas e quebras de linha incluídas, vira texto sem precisar de barra invertida. É o jeito mais limpo de guardar uma página HTML inteira dentro do sketch.</p>
 </div>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t6-p4">Com o rover dirigível pelo celular, você testa cada módulo seguinte com o robô no chão e com as mãos livres: leva até a pista, posiciona, solta. É também a base do modo "manual" que você vai querer em qualquer robô autônomo, para tirá-lo de um canto quando a autonomia errar.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m2-1-t6-p4">Com o rover dirigível pelo celular, você testa cada módulo seguinte com o robô no chêo e com as mêos livres: leva até a pista, posiciona, solta. É também a base do modo "manual" que você vai querer em qualquer robô autônomo, para tirá-lo de um canto quando a autonomia errar.</p>
 <h3 class="text-lg font-semibold text-blue-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Mistura diferencial</div><div class="text-xs text-neutral-400">y + x e y − x</div></div><div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-blue-400 font-semibold text-sm">Pointer events</div><div class="text-xs text-neutral-400">dedo e mouse iguais</div></div>
@@ -729,12 +729,12 @@ setInterval(function(){if(ws.readyState===1)ws.send(x+','+y)},100);
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo</h2>
 <div class="space-y-3 mb-8">
-<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Estação ou ponto de acesso</strong><span class="text-neutral-400">: entre na rede da casa ou crie a do robô; o AP é o mais previsível fora de casa.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Estaçêo ou ponto de acesso</strong><span class="text-neutral-400">: entre na rede da casa ou crie a do robô; o AP é o mais previsível fora de casa.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">WebServer para botões</strong><span class="text-neutral-400">: rotas simples, nenhum app para instalar.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">WebSocket para controle contínuo</strong><span class="text-neutral-400">: um canal aberto, comandos com pouco atraso.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-blue-400 mt-0.5">✓</span><div><strong class="text-neutral-100">BLE sem rede</strong><span class="text-neutral-400">: serviço, característica e um app genérico.</span></div></div>
@@ -742,10 +742,10 @@ setInterval(function(){if(ws.readyState===1)ws.send(x+','+y)},100);
 </div>
 <h3 class="font-semibold text-blue-400 mb-3">Para ir além</h3>
 <ul class="space-y-2 text-sm mb-8">
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/arduino-esp32/en/latest/api/wifi.html" rel="noopener" target="_blank">Wi-Fi API (arduino-esp32)</a> <span class="text-neutral-500">— modos STA e AP, eventos de conexão</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/arduino-esp32/en/latest/api/wifi.html" rel="noopener" target="_blank">Wi-Fi API (arduino-esp32)</a> <span class="text-neutral-500">— modos STA e AP, eventos de conexêo</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/arduino-esp32/en/latest/api/ble.html" rel="noopener" target="_blank">BLE API (arduino-esp32)</a> <span class="text-neutral-500">— a biblioteca BLE embutida</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x_to_3.0.html" rel="noopener" target="_blank">Guia de migração 2.x → 3.0</a> <span class="text-neutral-500">— o que mudou em Wi-Fi e BLE</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/Links2004/arduinoWebSockets" rel="noopener" target="_blank">Biblioteca WebSockets (Links2004)</a> <span class="text-neutral-500">— exemplos e versão atual</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x_to_3.0.html" rel="noopener" target="_blank">Guia de migraçêo 2.x → 3.0</a> <span class="text-neutral-500">— o que mudou em Wi-Fi e BLE</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/Links2004/arduinoWebSockets" rel="noopener" target="_blank">Biblioteca WebSockets (Links2004)</a> <span class="text-neutral-500">— exemplos e versêo atual</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/h2zero/NimBLE-Arduino" rel="noopener" target="_blank">NimBLE-Arduino</a> <span class="text-neutral-500">— alternativa BLE mais leve (opcional)</span></li>
 </ul>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6 border border-dark-600">

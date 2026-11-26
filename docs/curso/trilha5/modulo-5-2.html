@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="inema-course"/>
 <title>Módulo 5.2 · Voz local: ouvir e falar | Robótica do Zero ao Expert</title>
-<meta content="Voz offline no robô: pipeline ouvir, entender e falar com faster-whisper e Piper em português, palavra de ativação, comando validado e latência medida." name="description"/>
+<meta content="Voz offline no robô: pipeline ouvir, entender e falar com faster-whisper e Piper em português, palavra de ativaçêo, comando validado e latência medida." name="description"/>
 <!-- 1) ANTI-FOUC — PRIMEIRO script (Erro #18) -->
 <script>
 (function () { try {
@@ -44,7 +44,7 @@
       { "id": "2-5", "title": "Telemetria e registro de dados", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Projeto: seguidor de linha com PID", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
-    { "n": "3", "title": "Visão e IA embarcada", "modules": [
+    { "n": "3", "title": "Visêo e IA embarcada", "modules": [
       { "id": "3-1", "title": "Raspberry Pi 5 e Linux", "topics": 6, "href": "curso/trilha3/modulo-3-1.html" },
       { "id": "3-2", "title": "Câmera e OpenCV", "topics": 6, "href": "curso/trilha3/modulo-3-2.html" },
       { "id": "3-3", "title": "Detectar objetos com YOLO26", "topics": 6, "href": "curso/trilha3/modulo-3-3.html" },
@@ -52,19 +52,19 @@
       { "id": "3-5", "title": "Raspberry Pi conversa com o ESP32", "topics": 6, "href": "curso/trilha3/modulo-3-5.html" },
       { "id": "3-6", "title": "Projeto: robô que segue um objeto", "topics": 6, "href": "curso/trilha3/modulo-3-6.html" }
     ]},
-    { "n": "4", "title": "ROS 2 e navegação", "modules": [
+    { "n": "4", "title": "ROS 2 e navegaçêo", "modules": [
       { "id": "4-1", "title": "ROS 2 sem medo", "topics": 6, "href": "curso/trilha4/modulo-4-1.html" },
       { "id": "4-2", "title": "Descrever e simular o robô", "topics": 6, "href": "curso/trilha4/modulo-4-2.html" },
       { "id": "4-3", "title": "micro-ROS no ESP32", "topics": 6, "href": "curso/trilha4/modulo-4-3.html" },
       { "id": "4-4", "title": "LiDAR e mapas (SLAM)", "topics": 6, "href": "curso/trilha4/modulo-4-4.html" },
-      { "id": "4-5", "title": "Navegação com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
+      { "id": "4-5", "title": "Navegaçêo com Nav2", "topics": 6, "href": "curso/trilha4/modulo-4-5.html" },
       { "id": "4-6", "title": "Projeto: robô que mapeia e navega", "topics": 6, "href": "curso/trilha4/modulo-4-6.html" }
     ]},
     { "n": "5", "title": "IA moderna e braço robótico", "modules": [
       { "id": "5-1", "title": "Modelo de linguagem como cérebro", "topics": 6, "href": "curso/trilha5/modulo-5-1.html" },
       { "id": "5-2", "title": "Voz local: ouvir e falar", "topics": 6, "href": "curso/trilha5/modulo-5-2.html" },
       { "id": "5-3", "title": "Braço SO-101 e LeRobot", "topics": 6, "href": "curso/trilha5/modulo-5-3.html" },
-      { "id": "5-4", "title": "Aprender por demonstração", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
+      { "id": "5-4", "title": "Aprender por demonstraçêo", "topics": 6, "href": "curso/trilha5/modulo-5-4.html" },
       { "id": "5-5", "title": "Simular antes do real", "topics": 6, "href": "curso/trilha5/modulo-5-5.html" },
       { "id": "5-6", "title": "Projeto final: robô assistente", "topics": 6, "href": "curso/trilha5/modulo-5-6.html" }
     ]},
@@ -136,7 +136,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha5/modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha5/modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T5 ativa -->
-<nav aria-label="Navegação principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14 gap-1">
 <div class="flex items-center gap-2 flex-shrink-0">
@@ -151,7 +151,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="flex items-center gap-0.5 sm:gap-1 min-w-0">
 <a class="nav-trail text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="../trilha1/index.html"><span class="lg:hidden">T1</span><span class="hidden lg:inline">Primeiros passos</span></a>
 <a class="nav-trail text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="../trilha2/index.html"><span class="lg:hidden">T2</span><span class="hidden lg:inline">Autônomo</span></a>
-<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visão e IA</span></a>
+<a class="nav-trail text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="../trilha3/index.html"><span class="lg:hidden">T3</span><span class="hidden lg:inline">Visêo e IA</span></a>
 <a class="nav-trail text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="../trilha4/index.html"><span class="lg:hidden">T4</span><span class="hidden lg:inline">ROS 2</span></a>
 <a aria-current="page" class="nav-trail text-teal-400 bg-teal-500/10" href="index.html"><span class="lg:hidden">T5</span><span class="hidden lg:inline">IA moderna</span></a>
 <a class="nav-trail text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10" href="../trilha6/index.html"><span class="lg:hidden">T6</span><span class="hidden lg:inline">Professor</span></a>
@@ -184,7 +184,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </nav>
 <main data-inema-module="5-2" data-inema-track="5" id="conteudo">
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex flex-wrap items-center gap-2 text-sm text-neutral-400">
 <a class="hover:text-teal-400" href="../../index.html">Início</a><span aria-hidden="true">/</span>
 <a class="hover:text-teal-400" href="index.html">Trilha 5</a><span aria-hidden="true">/</span>
@@ -196,7 +196,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-teal-500/20 text-teal-400 text-xs font-semibold rounded-full mb-4">MÓDULO 5.2 · PRÁTICA</span>
 <h1 class="text-2xl sm:text-4xl font-bold mb-4">🎙️ Voz local: ouvir e falar</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">O robô vai ouvir um pedido em português, transformá-lo em texto com o <strong class="text-neutral-100">Whisper</strong>, passar pelo cérebro seguro do módulo 5.1 e responder em voz alta com o <strong class="text-neutral-100">Piper</strong>. Tudo <strong class="text-teal-400">offline</strong>, no PC ou no Raspberry Pi 5: a voz da sua casa não sai dela.</p>
+<p class="text-lg text-neutral-400 max-w-3xl">O robô vai ouvir um pedido em português, transformá-lo em texto com o <strong class="text-neutral-100">Whisper</strong>, passar pelo cérebro seguro do módulo 5.1 e responder em voz alta com o <strong class="text-neutral-100">Piper</strong>. Tudo <strong class="text-teal-400">offline</strong>, no PC ou no Raspberry Pi 5: a voz da sua casa nêo sai dela.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Avançado</div><div class="text-xs text-neutral-400">Nível</div></div>
@@ -205,7 +205,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="flex items-center gap-3 mt-8">
 <div aria-label="Progresso do módulo 5.2" class="inema-ring" data-inema-meter="modulo:5-2"><span class="inema-ring__value" data-inema-meter-pct="">0%</span></div>
-<div class="inema-meter-label" data-inema-meter="modulo:5-2"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seção 1 de 6</span></div>
+<div class="inema-meter-label" data-inema-meter="modulo:5-2"><strong data-inema-meter-frac="">0 de 0</strong> tópicos lidos · <span data-inema-section-counter="">Seçêo 1 de 6</span></div>
 </div>
 </div>
 </header>
@@ -218,7 +218,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <ol class="space-y-1 text-sm">
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-1">1. Pipeline de voz</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-2">2. Whisper local</a></li>
-<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Ativação e microfone</a></li>
+<li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-3">3. Ativaçêo e microfone</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-4">4. Do texto ao comando</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-5">5. Piper: voz offline</a></li>
 <li><a class="inema-toc-link block py-1 text-neutral-400 hover:text-teal-400" href="#topico-6">6. Latência e privacidade</a></li>
@@ -235,10 +235,10 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t1-p1">Um assistente de voz não é um modelo só: é uma <strong class="text-teal-400">linha de montagem</strong> de quatro estações. O microfone capta o som; o reconhecimento de fala transforma som em texto; o cérebro do módulo 5.1 escolhe e valida a ação; a síntese de voz transforma a resposta em som. Cada estação é um programa separado, que você testa e troca sem mexer nas outras.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t1-p1">Um assistente de voz nêo é um modelo só: é uma <strong class="text-teal-400">linha de montagem</strong> de quatro estações. O microfone capta o som; o reconhecimento de fala transforma som em texto; o cérebro do módulo 5.1 escolhe e valida a açêo; a síntese de voz transforma a resposta em som. Cada estaçêo é um programa separado, que você testa e troca sem mexer nas outras.</p>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-2-t1-p2"><strong>STT</strong> (speech-to-text) é o reconhecimento de fala: som vira texto. <strong>TTS</strong> (text-to-speech) é o caminho inverso. <strong>VAD</strong> (detecção de atividade de voz) separa trechos com fala de trechos em silêncio. A <strong>taxa de amostragem</strong> diz quantas medidas do som o microfone faz por segundo; o Whisper trabalha com 16 000 (16 kHz), em um canal só (mono).</p>
+<p class="text-sm text-neutral-300" data-inema-block="m5-2-t1-p2"><strong>STT</strong> (speech-to-text) é o reconhecimento de fala: som vira texto. <strong>TTS</strong> (text-to-speech) é o caminho inverso. <strong>VAD</strong> (detecçêo de atividade de voz) separa trechos com fala de trechos em silêncio. A <strong>taxa de amostragem</strong> diz quantas medidas do som o microfone faz por segundo; o Whisper trabalha com 16 000 (16 kHz), em um canal só (mono).</p>
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Pipeline de voz: microfone, Whisper que transforma som em texto, cérebro do módulo 5.1 com validador, ESP32 que executa, e Piper que transforma a resposta em som no alto-falante." class="w-full h-auto" role="img" viewbox="0 0 640 280">
@@ -254,13 +254,13 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-5">
 <h4 class="font-bold text-teal-400 mb-3">✓ Faça</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Teste cada estação sozinha antes de juntar.</span></li>
+<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Teste cada estaçêo sozinha antes de juntar.</span></li>
 <li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Mostre na tela o texto que o Whisper entendeu.</span></li>
 <li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Faça o robô dizer o que vai fazer antes de fazer.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
-<h4 class="font-bold text-red-400 mb-3">✗ Não faça</h4>
+<h4 class="font-bold text-red-400 mb-3">✗ Nêo faça</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Pular o validador porque "foi só uma frase".</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Usar a voz como única forma de parar o robô.</span></li>
@@ -269,7 +269,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t1-p3">Voz é a interface mais natural para quem não programa: uma criança, um visitante, um aluno na feira de ciências. Montar o pipeline por partes ensina a desconfiar de cada estação e a achar onde está a demora ou o erro.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t1-p3">Voz é a interface mais natural para quem nêo programa: uma criança, um visitante, um aluno na feira de ciências. Montar o pipeline por partes ensina a desconfiar de cada estaçêo e a achar onde está a demora ou o erro.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">STT</div><div class="text-xs text-neutral-400">som → texto</div></div>
@@ -301,7 +301,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-300 mb-3"><strong class="text-neutral-100">Objetivo:</strong> instalar o faster-whisper e descobrir o número do seu microfone. Na primeira transcrição, o modelo escolhido é baixado uma vez.</p>
+<p class="text-sm text-neutral-300 mb-3"><strong class="text-neutral-100">Objetivo:</strong> instalar o faster-whisper e descobrir o número do seu microfone. Na primeira transcriçêo, o modelo escolhido é baixado uma vez.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code>source ~/robo-ia/bin/activate          <span class="c"># o mesmo ambiente do módulo 5.1</span>
@@ -321,7 +321,7 @@ pip install faster-whisper sounddevice numpy"""</span>
 
 TAXA = 16000                <span class="c"># o Whisper trabalha com 16 kHz, mono</span>
 MODELO_WHISPER = <span class="s">"small"</span>    <span class="c"># tiny, base, small, medium... maior = acerta mais e demora mais</span>
-MICROFONE = None            <span class="c"># None = padrão do sistema; ou o número de: python3 -m sounddevice</span>
+MICROFONE = None            <span class="c"># None = padrêo do sistema; ou o número de: python3 -m sounddevice</span>
 _modelo = None
 
 <span class="k">def</span> carregar():
@@ -348,12 +348,12 @@ _modelo = None
         audio = gravar()
         t0 = time.perf_counter()
         texto = transcrever(audio)
-        print(f<span class="s">"Você disse: '{texto}'  (transcrição em {time.perf_counter() - t0:.1f} s)"</span>)</code></pre>
+        print(f<span class="s">"Você disse: '{texto}'  (transcriçêo em {time.perf_counter() - t0:.1f} s)"</span>)</code></pre>
 </div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-4 mb-6">
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
-<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>"anda trinta centímetros para a frente" aparece escrito quase igual, com o tempo da transcrição.</span></li>
+<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>"anda trinta centímetros para a frente" aparece escrito quase igual, com o tempo da transcriçêo.</span></li>
 <li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Ficando em silêncio, o texto sai vazio (o VAD cortou o silêncio).</span></li>
 <li class="flex items-start gap-2"><span class="text-red-400">✗</span><span>Erro de PortAudio ou texto sempre vazio? Confira o número do microfone em <span class="font-mono text-xs">MICROFONE</span> e o volume de captura do sistema.</span></li>
 </ul>
@@ -365,7 +365,7 @@ _modelo = None
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">faster-whisper</div><div class="text-xs text-neutral-400">Whisper em Python, rápido</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">whisper.cpp</div><div class="text-xs text-neutral-400">Whisper em C++, leve</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">int8</div><div class="text-xs text-neutral-400">números menores, mais rápido</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">language="pt"</div><div class="text-xs text-neutral-400">não perde tempo adivinhando</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">language="pt"</div><div class="text-xs text-neutral-400">nêo perde tempo adivinhando</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
@@ -375,28 +375,28 @@ _modelo = None
 <section class="mb-16" data-inema-topic="modulo-5-2#topico-3" id="topico-3" style="scroll-margin-top:5rem">
 <div class="flex items-start gap-4 mb-4">
 <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold pt-1">🔔 Palavra de ativação e microfone no robô</h2>
+<h2 class="text-2xl font-bold pt-1">🔔 Palavra de ativaçêo e microfone no robô</h2>
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t3-p1">O robô não deve transcrever tudo o que ouve. Ele precisa de um <strong class="text-teal-400">gatilho</strong> para começar a prestar atenção. O mais simples e confiável é <strong class="text-neutral-100">apertar para falar</strong>: uma tecla no PC ou um botão no GPIO do Pi. A alternativa é uma <strong class="text-neutral-100">palavra de ativação</strong> ("ei, robô"), detectada por um modelo minúsculo que roda o tempo todo; projetos abertos como o openWakeWord fazem isso, e você pode treinar uma palavra própria (confira a documentação do projeto escolhido).</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t3-p1">O robô nêo deve transcrever tudo o que ouve. Ele precisa de um <strong class="text-teal-400">gatilho</strong> para começar a prestar atençêo. O mais simples e confiável é <strong class="text-neutral-100">apertar para falar</strong>: uma tecla no PC ou um botêo no GPIO do Pi. A alternativa é uma <strong class="text-neutral-100">palavra de ativaçêo</strong> ("ei, robô"), detectada por um modelo minúsculo que roda o tempo todo; projetos abertos como o openWakeWord fazem isso, e você pode treinar uma palavra própria (confira a documentaçêo do projeto escolhido).</p>
 <figure class="fig mb-3">
-<svg aria-label="Máquina de estados da voz: esperando; com botão ou palavra de ativação passa a ouvindo; depois pensando; depois falando e executando; e volta a esperando. Erro ou silêncio também volta a esperando." class="w-full h-auto" role="img" viewbox="0 0 640 270">
+<svg aria-label="Máquina de estados da voz: esperando; com botêo ou palavra de ativaçêo passa a ouvindo; depois pensando; depois falando e executando; e volta a esperando. Erro ou silêncio também volta a esperando." class="w-full h-auto" role="img" viewbox="0 0 640 270">
 <defs><pattern height="32" id="m52-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern><marker id="m52-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#2dd4bf"></path></marker><marker id="m52-ah3c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
 </defs><rect fill="url(#m52-grid3)" height="270" width="640"></rect><g font-family="Inter,sans-serif" text-anchor="middle"><g class="rb-a"><circle cx="80" cy="110" fill="#0e1b26" r="52" stroke="#38bdf8" stroke-width="2"></circle><text fill="#bfe6ff" font-size="16" x="80" y="115">esperando</text></g>
-<circle cx="245" cy="110" fill="#0b2421" r="52" stroke="#2dd4bf" stroke-width="2"></circle><text fill="#ccfbf1" font-size="16" x="245" y="115">ouvindo</text><circle cx="410" cy="110" fill="#0b2421" r="52" stroke="#2dd4bf" stroke-width="2"></circle><text fill="#ccfbf1" font-size="16" x="410" y="115">pensando</text><circle cx="565" cy="110" fill="#0b2421" r="52" stroke="#2dd4bf" stroke-width="2"></circle><text fill="#ccfbf1" font-size="15" x="565" y="106">falando e</text><text fill="#ccfbf1" font-size="15" x="565" y="126">executando</text><text fill="#99f6e4" font-size="14" x="162" y="62">botão ou</text><text fill="#99f6e4" font-size="14" x="162" y="80">"ei, robô"</text>
+<circle cx="245" cy="110" fill="#0b2421" r="52" stroke="#2dd4bf" stroke-width="2"></circle><text fill="#ccfbf1" font-size="16" x="245" y="115">ouvindo</text><circle cx="410" cy="110" fill="#0b2421" r="52" stroke="#2dd4bf" stroke-width="2"></circle><text fill="#ccfbf1" font-size="16" x="410" y="115">pensando</text><circle cx="565" cy="110" fill="#0b2421" r="52" stroke="#2dd4bf" stroke-width="2"></circle><text fill="#ccfbf1" font-size="15" x="565" y="106">falando e</text><text fill="#ccfbf1" font-size="15" x="565" y="126">executando</text><text fill="#99f6e4" font-size="14" x="162" y="62">botêo ou</text><text fill="#99f6e4" font-size="14" x="162" y="80">"ei, robô"</text>
 <text fill="#99f6e4" font-size="14" x="327" y="80">texto</text><text fill="#99f6e4" font-size="14" x="488" y="80">válido</text><text fill="#7dd3fc" font-size="15" x="320" y="240">terminou, deu erro ou só silêncio: volta a esperar</text></g>
 <g fill="none" stroke="#2dd4bf" stroke-width="2"><path d="M132,110 L186,110" marker-end="url(#m52-ah3)"></path><path d="M297,110 L351,110" marker-end="url(#m52-ah3)"></path><path d="M462,110 L506,110" marker-end="url(#m52-ah3)"></path></g><path d="M565,162 C565,225 80,225 80,169" fill="none" marker-end="url(#m52-ah3c)" stroke="#38bdf8" stroke-dasharray="7 6" stroke-width="2"></path>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Como ler:</strong> o robô passa a maior parte do tempo no círculo da esquerda, que pulsa. Só o gatilho leva a "ouvindo". Qualquer saída ruim (texto vazio, ação recusada, modelo sem resposta) volta pela seta ciano para "esperando", sem mexer em motor.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Como ler:</strong> o robô passa a maior parte do tempo no círculo da esquerda, que pulsa. Só o gatilho leva a "ouvindo". Qualquer saída ruim (texto vazio, açêo recusada, modelo sem resposta) volta pela seta ciano para "esperando", sem mexer em motor.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-5">
 <h4 class="font-bold text-teal-400 mb-3">✓ Microfone que funciona</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Microfone USB simples ou de lapela, apontado para quem fala.</span></li>
 <li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Longe dos motores e do ventilador do Pi (ruído mecânico).</span></li>
-<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Não gravar enquanto o próprio robô fala (ele se ouviria).</span></li>
+<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Nêo gravar enquanto o próprio robô fala (ele se ouviria).</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5">
@@ -410,14 +410,14 @@ _modelo = None
 </div>
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-4 mb-6">
 <p class="text-sm text-teal-400 font-semibold mb-1">🌱 Novo aqui?</p>
-<p class="text-sm text-neutral-300" data-inema-block="m5-2-t3-p2">No Raspberry Pi, um botão de "apertar para falar" é um botão comum entre um GPIO e o GND. Com a biblioteca <strong>gpiozero</strong> (módulo 3.1), <span class="font-mono text-xs">Button(17).wait_for_press()</span> substitui o <span class="font-mono text-xs">input()</span> do script: o robô espera o botão em vez do Enter.</p>
+<p class="text-sm text-neutral-300" data-inema-block="m5-2-t3-p2">No Raspberry Pi, um botêo de "apertar para falar" é um botêo comum entre um GPIO e o GND. Com a biblioteca <strong>gpiozero</strong> (módulo 3.1), <span class="font-mono text-xs">Button(17).wait_for_press()</span> substitui o <span class="font-mono text-xs">input()</span> do script: o robô espera o botêo em vez do Enter.</p>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
 <p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t3-p3">Um robô que obedece a qualquer frase da sala é um robô imprevisível. O gatilho e o bom posicionamento do microfone resolvem a maioria dos problemas de reconhecimento antes de você precisar de um modelo maior.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Apertar para falar</div><div class="text-xs text-neutral-400">o gatilho mais seguro</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Palavra de ativação</div><div class="text-xs text-neutral-400">"ei, robô"</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Palavra de ativaçêo</div><div class="text-xs text-neutral-400">"ei, robô"</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Máquina de estados</div><div class="text-xs text-neutral-400">esperar, ouvir, pensar, falar</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Ruído</div><div class="text-xs text-neutral-400">motor, eco, ventilador</div></div>
 </div>
@@ -433,14 +433,14 @@ _modelo = None
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t4-p1">O texto que sai do Whisper entra exatamente onde, no módulo 5.1, entrava o que você digitava. Nada muda no validador: a voz é só mais uma porta de entrada. A novidade é a <strong class="text-teal-400">confirmação falada</strong>: para movimentos grandes, o robô pergunta "confirma?" e só segue se ouvir "sim".</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t4-p1">O texto que sai do Whisper entra exatamente onde, no módulo 5.1, entrava o que você digitava. Nada muda no validador: a voz é só mais uma porta de entrada. A novidade é a <strong class="text-teal-400">confirmaçêo falada</strong>: para movimentos grandes, o robô pergunta "confirma?" e só segue se ouvir "sim".</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-4">Passo a passo</h3>
 <div class="space-y-4 mb-6">
 <div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Junte os arquivos numa pasta</h4><p class="text-neutral-300 text-sm"><span class="font-mono text-xs">cerebro_llm.py</span> (módulo 5.1), <span class="font-mono text-xs">ouvir.py</span> (tópico 2) e <span class="font-mono text-xs">falar.py</span> (tópico 5). O assistente importa funções dos três.</p></div></div>
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Teste em modo simulado</h4><p class="text-neutral-300 text-sm">Rode com <span class="font-mono text-xs">--simular</span>: o robô fala, mas nenhuma linha vai à serial. Confira o texto ouvido e a ação escolhida em cada pedido.</p></div></div>
-<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Ligue o ESP32 com o robô suspenso</h4><p class="text-neutral-300 text-sm">Grave o executor do módulo 5.1 no ESP32, deixe as rodas no ar ou o braço com espaço livre e só então rode sem <span class="font-mono text-xs">--simular</span>.</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Teste em modo simulado</h4><p class="text-neutral-300 text-sm">Rode com <span class="font-mono text-xs">--simular</span>: o robô fala, mas nenhuma linha vai à serial. Confira o texto ouvido e a açêo escolhida em cada pedido.</p></div></div>
+<div class="flex items-start gap-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold mb-1">Ligue o ESP32 com o robô suspenso</h4><p class="text-neutral-300 text-sm">Grave o executor do módulo 5.1 no ESP32, deixe as rodas no ar ou o braço com espaço livre e só entêo rode sem <span class="font-mono text-xs">--simular</span>.</p></div></div>
 </div>
-<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-2-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> o assistente completo: Enter para falar, transcrição, escolha da ação pelo modelo local, validação, confirmação por voz quando o movimento é grande, envio ao ESP32 e resposta falada, com o tempo de cada etapa no terminal.</p>
+<p class="text-sm text-neutral-300 mb-3" data-inema-block="m5-2-t4-p2"><strong class="text-neutral-100">Objetivo:</strong> o assistente completo: Enter para falar, transcriçêo, escolha da açêo pelo modelo local, validaçêo, confirmaçêo por voz quando o movimento é grande, envio ao ESP32 e resposta falada, com o tempo de cada etapa no terminal.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">assistente_voz.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -474,19 +474,19 @@ FRASES = {<span class="s">"ANDAR"</span>: <span class="s">"andando {} centímetr
         t0 = time.perf_counter(); texto = transcrever(audio); t1 = time.perf_counter()
         print(f<span class="s">"Ouvi: '{texto}'"</span>)
         <span class="k">if not</span> texto:
-            falar(<span class="s">"Não entendi. Pode repetir?"</span>); <span class="k">continue</span>
+            falar(<span class="s">"Nêo entendi. Pode repetir?"</span>); <span class="k">continue</span>
         <span class="k">try</span>:
             resp = perguntar_modelo(texto)
-        <span class="k">except</span> Exception <span class="k">as</span> e:                    <span class="c"># sem resposta ou JSON ilegível: não move nada</span>
-            print(<span class="s">"Falha no modelo:"</span>, e); falar(<span class="s">"Meu cérebro não respondeu."</span>); <span class="k">continue</span>
+        <span class="k">except</span> Exception <span class="k">as</span> e:                    <span class="c"># sem resposta ou JSON ilegível: nêo move nada</span>
+            print(<span class="s">"Falha no modelo:"</span>, e); falar(<span class="s">"Meu cérebro nêo respondeu."</span>); <span class="k">continue</span>
         t2 = time.perf_counter()
         ok, linha, confirmar = validar(resp)
         <span class="k">if not</span> ok:
-            print(<span class="s">"Recusado:"</span>, linha); falar(<span class="s">"Não posso fazer isso."</span>); <span class="k">continue</span>
+            print(<span class="s">"Recusado:"</span>, linha); falar(<span class="s">"Nêo posso fazer isso."</span>); <span class="k">continue</span>
         <span class="k">if</span> confirmar:
-            falar(f<span class="s">"Confirma {em_palavras(linha)}? Diga sim ou não."</span>)
+            falar(f<span class="s">"Confirma {em_palavras(linha)}? Diga sim ou nêo."</span>)
             palavras = transcrever(gravar(2.5)).lower().replace(<span class="s">"."</span>, <span class="s">" "</span>).replace(<span class="s">","</span>, <span class="s">" "</span>).split()
-            <span class="k">if</span> <span class="s">"sim"</span> <span class="k">not in</span> palavras:            <span class="c"># palavra inteira: "assim" não confirma</span>
+            <span class="k">if</span> <span class="s">"sim"</span> <span class="k">not in</span> palavras:            <span class="c"># palavra inteira: "assim" nêo confirma</span>
                 falar(<span class="s">"Cancelado."</span>); <span class="k">continue</span>
         print(<span class="s">"ESP32:"</span>, enviar(s, linha))
         falar(em_palavras(linha))
@@ -502,18 +502,18 @@ FRASES = {<span class="s">"ANDAR"</span>: <span class="s">"andando {} centímetr
 <p class="text-sm font-semibold text-neutral-100 mb-2">Como verificar</p>
 <ul class="space-y-1 text-sm text-neutral-300">
 <li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>"gira noventa graus para a direita" → "Ouvi: ...", "ESP32: (simulado) GIRAR 90" e a voz diz "girando 90 graus".</span></li>
-<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>"anda oitenta centímetros" → o robô pergunta "Confirma...?"; responder "não" cancela.</span></li>
-<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>"dança para mim" → "Não posso fazer isso." e nada é enviado.</span></li>
+<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>"anda oitenta centímetros" → o robô pergunta "Confirma...?"; responder "nêo" cancela.</span></li>
+<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>"dança para mim" → "Nêo posso fazer isso." e nada é enviado.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t4-p3">Juntar peças testadas é como sistemas de verdade são construídos. Como cada arquivo tem uma função clara, o projeto final do módulo 5.6 reaproveita os três sem reescrever nada.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t4-p3">Juntar peças testadas é como sistemas de verdade sêo construídos. Como cada arquivo tem uma funçêo clara, o projeto final do módulo 5.6 reaproveita os três sem reescrever nada.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Importar módulos</div><div class="text-xs text-neutral-400">reaproveitar o 5.1</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Confirmação falada</div><div class="text-xs text-neutral-400">"sim" antes do grande</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Confirmaçêo falada</div><div class="text-xs text-neutral-400">"sim" antes do grande</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">perf_counter</div><div class="text-xs text-neutral-400">cronômetro preciso</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Falha segura</div><div class="text-xs text-neutral-400">erro = não mover</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Falha segura</div><div class="text-xs text-neutral-400">erro = nêo mover</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
@@ -527,7 +527,7 @@ FRASES = {<span class="s">"ANDAR"</span>: <span class="s">"andando {} centímetr
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t5-p1">O <strong class="text-teal-400">Piper</strong> é um sintetizador de voz aberto, rápido o bastante para o Raspberry Pi. Cada voz é um arquivo <span class="font-mono text-xs">.onnx</span> (o modelo) com um <span class="font-mono text-xs">.onnx.json</span> ao lado (a configuração). Há vozes em português do Brasil, como <span class="font-mono text-xs">pt_BR-faber-medium</span>; a lista completa está no repositório de vozes. O projeto saiu do endereço original (rhasspy/piper) e continua como <strong class="text-neutral-100">piper1-gpl</strong>, da Open Home Foundation; o pacote <span class="font-mono text-xs">piper-tts</span> do pip acompanha essa mudança, e a função de síntese mudou de nome entre versões. O script abaixo funciona com as duas.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t5-p1">O <strong class="text-teal-400">Piper</strong> é um sintetizador de voz aberto, rápido o bastante para o Raspberry Pi. Cada voz é um arquivo <span class="font-mono text-xs">.onnx</span> (o modelo) com um <span class="font-mono text-xs">.onnx.json</span> ao lado (a configuraçêo). Há vozes em português do Brasil, como <span class="font-mono text-xs">pt_BR-faber-medium</span>; a lista completa está no repositório de vozes. O projeto saiu do endereço original (rhasspy/piper) e continua como <strong class="text-neutral-100">piper1-gpl</strong>, da Open Home Foundation; o pacote <span class="font-mono text-xs">piper-tts</span> do pip acompanha essa mudança, e a funçêo de síntese mudou de nome entre versões. O script abaixo funciona com as duas.</p>
 <figure class="fig mb-3">
 <svg aria-label="Como o Piper fala: o texto vira fonemas, os fonemas entram no modelo ONNX da voz em português, que gera a onda sonora a 22 mil amostras por segundo, tocada no alto-falante." class="w-full h-auto" role="img" viewbox="0 0 640 220">
 <defs><pattern height="32" id="m52-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern><marker id="m52-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#2dd4bf"></path></marker></defs>
@@ -542,9 +542,9 @@ FRASES = {<span class="s">"ANDAR"</span>: <span class="s">"andando {} centímetr
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">terminal</span></div>
 <pre><code>pip install piper-tts
 python3 -m piper.download_voices pt_BR-faber-medium   <span class="c"># baixa .onnx e .onnx.json na pasta atual</span>
-<span class="c"># versão antiga do pacote? baixe os dois arquivos da voz em huggingface.co/rhasspy/piper-voices</span></code></pre>
+<span class="c"># versêo antiga do pacote? baixe os dois arquivos da voz em huggingface.co/rhasspy/piper-voices</span></code></pre>
 </div>
-<p class="text-sm text-neutral-300 mb-3 mt-6" data-inema-block="m5-2-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> uma função <span class="font-mono text-xs">falar(texto)</span> que sintetiza na memória e toca no alto-falante padrão, sem gravar arquivo no disco.</p>
+<p class="text-sm text-neutral-300 mb-3 mt-6" data-inema-block="m5-2-t5-p2"><strong class="text-neutral-100">Objetivo:</strong> uma funçêo <span class="font-mono text-xs">falar(texto)</span> que sintetiza na memória e toca no alto-falante padrêo, sem gravar arquivo no disco.</p>
 <div class="code-box mb-3">
 <div class="code-head"><button class="copy-btn" onclick="copyCode(this)" type="button"><span class="copy-label">Copiar</span><span class="copy-done">Copiado</span></button><span class="code-file">falar.py</span></div>
 <pre><code><span class="c">#!/usr/bin/env python3</span>
@@ -573,18 +573,18 @@ _voz = None
         taxa = wav.getframerate()
         dados = np.frombuffer(wav.readframes(wav.getnframes()), dtype=np.int16)
     sd.play(dados, taxa)
-    sd.wait()                                 <span class="c"># espera terminar: o robô não se ouve falando</span>
+    sd.wait()                                 <span class="c"># espera terminar: o robô nêo se ouve falando</span>
 
 <span class="k">if</span> __name__ == <span class="s">"__main__"</span>:
     falar(<span class="s">" "</span>.join(sys.argv[1:]) <span class="k">or</span> <span class="s">"Olá, eu sou o robô do curso. Estou pronto."</span>)</code></pre>
 </div>
-<p class="text-xs text-neutral-400 mb-6"><strong class="text-teal-400">Como verificar:</strong> <span class="font-mono">python3 falar.py "Girando noventa graus"</span> toca a frase em português em menos de um segundo num PC (um pouco mais no Pi). Se der "No such file", o nome em <span class="font-mono">VOZ</span> não bate com o arquivo baixado; se não sair som, confira o dispositivo de saída com <span class="font-mono">python3 -m sounddevice</span>.</p>
+<p class="text-xs text-neutral-400 mb-6"><strong class="text-teal-400">Como verificar:</strong> <span class="font-mono">python3 falar.py "Girando noventa graus"</span> toca a frase em português em menos de um segundo num PC (um pouco mais no Pi). Se der "No such file", o nome em <span class="font-mono">VOZ</span> nêo bate com o arquivo baixado; se nêo sair som, confira o dispositivo de saída com <span class="font-mono">python3 -m sounddevice</span>.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t5-p3">Um robô que diz o que vai fazer é mais seguro e mais fácil de depurar: você ouve "girando noventa graus" antes do movimento e tem tempo de apertar a parada se não era isso.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t5-p3">Um robô que diz o que vai fazer é mais seguro e mais fácil de depurar: você ouve "girando noventa graus" antes do movimento e tem tempo de apertar a parada se nêo era isso.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Piper</div><div class="text-xs text-neutral-400">TTS aberto e leve</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">.onnx + .json</div><div class="text-xs text-neutral-400">a voz e a configuração</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">.onnx + .json</div><div class="text-xs text-neutral-400">a voz e a configuraçêo</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Fonema</div><div class="text-xs text-neutral-400">unidade de som da língua</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">pt_BR</div><div class="text-xs text-neutral-400">vozes do Brasil</div></div>
 </div>
@@ -600,21 +600,21 @@ _voz = None
 </div>
 <div class="ml-0 sm:ml-16">
 <div class="flex justify-start mb-5"><button aria-pressed="false" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button></div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t6-p1"><strong class="text-teal-400">Latência</strong> é o tempo entre você parar de falar e o robô reagir. Ela é a soma das estações, e quase sempre uma delas domina. Por isso o assistente imprime os tempos separados: você otimiza a etapa mais lenta, não a que parece mais lenta. A figura mostra a forma típica num PC sem GPU; os números do seu hardware vão ser outros, então meça.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t6-p1"><strong class="text-teal-400">Latência</strong> é o tempo entre você parar de falar e o robô reagir. Ela é a soma das estações, e quase sempre uma delas domina. Por isso o assistente imprime os tempos separados: você otimiza a etapa mais lenta, nêo a que parece mais lenta. A figura mostra a forma típica num PC sem GPU; os números do seu hardware vêo ser outros, entêo meça.</p>
 <figure class="fig mb-3">
-<svg aria-label="Exemplo de latência por etapa em barras: gravação de tamanho fixo, transcrição com Whisper, decisão do modelo de linguagem, que costuma ser a maior, e síntese com Piper, a menor. Valores ilustrativos." class="w-full h-auto" role="img" viewbox="0 0 640 250">
+<svg aria-label="Exemplo de latência por etapa em barras: gravaçêo de tamanho fixo, transcriçêo com Whisper, decisêo do modelo de linguagem, que costuma ser a maior, e síntese com Piper, a menor. Valores ilustrativos." class="w-full h-auto" role="img" viewbox="0 0 640 250">
 <defs><pattern height="32" id="m52-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern></defs><rect fill="url(#m52-grid6)" height="250" width="640"></rect><g font-family="Inter,sans-serif"><text fill="#bfe6ff" font-size="15" x="20" y="52">gravar</text><rect fill="#0e1b26" height="24" rx="6" stroke="#38bdf8" stroke-dasharray="5 4" stroke-width="2" width="200" x="150" y="36"></rect><text fill="#7dd3fc" font-size="14" x="360" y="54">fixo: o tempo que você fala</text>
 <text fill="#ccfbf1" font-size="15" x="20" y="98">Whisper</text><rect fill="#0b2421" height="24" rx="6" stroke="#2dd4bf" stroke-width="2" width="110" x="150" y="82"></rect><text fill="#99f6e4" font-size="14" x="270" y="100">cresce com o modelo</text><text fill="#ccfbf1" font-size="15" x="20" y="144">modelo (LLM)</text><rect class="rb-a" fill="#0e2b28" height="24" rx="6" stroke="#2dd4bf" stroke-width="2.5" width="280" x="150" y="128"></rect><text fill="#99f6e4" font-size="14" x="440" y="146">em geral a maior</text><text fill="#ccfbf1" font-size="15" x="20" y="190">Piper</text><rect fill="#0b2421" height="24" rx="6" stroke="#2dd4bf" stroke-width="2" width="40" x="150" y="174"></rect><text fill="#99f6e4" font-size="14" x="200" y="192">pequena</text><text fill="#a8a8b3" font-size="14" text-anchor="middle" x="320" y="234">valores ilustrativos: rode o assistente e anote os seus</text>
 </g>
 </svg>
 </figure>
-<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Como ler:</strong> cada barra é uma etapa; o comprimento é o tempo. A barra tracejada não depende do computador, depende de quanto você grava. A barra que pulsa costuma ser a do modelo de linguagem: é nela que um modelo menor ou uma GPU fazem mais diferença.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Como ler:</strong> cada barra é uma etapa; o comprimento é o tempo. A barra tracejada nêo depende do computador, depende de quanto você grava. A barra que pulsa costuma ser a do modelo de linguagem: é nela que um modelo menor ou uma GPU fazem mais diferença.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-5">
 <h4 class="font-bold text-teal-400 mb-3">✓ Reduz a espera</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Carregar os modelos uma vez, no início (o script já faz).</span></li>
-<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Gravar só enquanto o botão está apertado, em vez de tempo fixo.</span></li>
+<li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Gravar só enquanto o botêo está apertado, em vez de tempo fixo.</span></li>
 <li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Modelo de linguagem menor e prompt curto; GPU se tiver.</span></li>
 <li class="flex items-start gap-2"><span class="text-teal-400">✓</span><span>Falar um "ok" curto logo, enquanto o modelo pensa.</span></li>
 </ul>
@@ -629,48 +629,48 @@ _voz = None
 </ul>
 </div>
 </div>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t6-p2"><strong class="text-teal-400">Privacidade</strong> é a outra metade da escolha. Num serviço de voz na nuvem, o áudio da sua sala viaja até um servidor de terceiros. Em sala de aula, com vozes de crianças, isso exige autorização e cuidado com a lei de proteção de dados. No pipeline local, o som é processado e descartado dentro do robô.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t6-p2"><strong class="text-teal-400">Privacidade</strong> é a outra metade da escolha. Num serviço de voz na nuvem, o áudio da sua sala viaja até um servidor de terceiros. Em sala de aula, com vozes de crianças, isso exige autorizaçêo e cuidado com a lei de proteçêo de dados. No pipeline local, o som é processado e descartado dentro do robô.</p>
 <figure class="fig mb-3">
-<svg aria-label="Comparação de privacidade: no caminho local, microfone, Pi e alto-falante ficam dentro de casa; no caminho em nuvem, o áudio atravessa a internet até o servidor de uma empresa e volta." class="w-full h-auto" role="img" viewbox="0 0 640 240">
+<svg aria-label="Comparaçêo de privacidade: no caminho local, microfone, Pi e alto-falante ficam dentro de casa; no caminho em nuvem, o áudio atravessa a internet até o servidor de uma empresa e volta." class="w-full h-auto" role="img" viewbox="0 0 640 240">
 <defs><pattern height="32" id="m52-grid7" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.12" r="1.3"></circle></pattern><marker id="m52-ah7" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#2dd4bf"></path></marker><marker id="m52-ah7r" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#f87171"></path></marker>
 </defs><rect fill="url(#m52-grid7)" height="240" width="640"></rect><g font-family="Inter,sans-serif" text-anchor="middle"><rect fill="#0b2421" height="200" rx="16" stroke="#2dd4bf" stroke-width="2" width="290" x="15" y="20"></rect>
-<text fill="#2dd4bf" font-size="17" font-weight="600" x="160" y="48">local</text><rect fill="#0e2b28" height="50" rx="10" stroke="#2dd4bf" stroke-width="1.5" width="90" x="35" y="90"></rect><text fill="#ccfbf1" font-size="15" x="80" y="121">microfone</text><rect fill="#0e2b28" height="50" rx="10" stroke="#2dd4bf" stroke-width="1.5" width="90" x="195" y="90"></rect><text fill="#ccfbf1" font-size="15" x="240" y="121">Pi / PC</text><text fill="#99f6e4" font-size="14" x="160" y="190">o som não sai de casa</text>
+<text fill="#2dd4bf" font-size="17" font-weight="600" x="160" y="48">local</text><rect fill="#0e2b28" height="50" rx="10" stroke="#2dd4bf" stroke-width="1.5" width="90" x="35" y="90"></rect><text fill="#ccfbf1" font-size="15" x="80" y="121">microfone</text><rect fill="#0e2b28" height="50" rx="10" stroke="#2dd4bf" stroke-width="1.5" width="90" x="195" y="90"></rect><text fill="#ccfbf1" font-size="15" x="240" y="121">Pi / PC</text><text fill="#99f6e4" font-size="14" x="160" y="190">o som nêo sai de casa</text>
 <rect fill="#1f0d10" height="200" rx="16" stroke="#f87171" stroke-width="2" width="290" x="335" y="20"></rect><text fill="#f87171" font-size="17" font-weight="600" x="480" y="48">nuvem</text><rect fill="#2a0d0f" height="50" rx="10" stroke="#f87171" stroke-width="1.5" width="90" x="355" y="90"></rect><text fill="#fecaca" font-size="15" x="400" y="121">microfone</text><rect fill="#2a0d0f" height="50" rx="10" stroke="#f87171" stroke-width="1.5" width="90" x="515" y="90"></rect><text fill="#fecaca" font-size="14" x="560" y="114">servidor de</text><text fill="#fecaca" font-size="14" x="560" y="132">terceiros</text>
 <text fill="#fecaca" font-size="14" x="480" y="190">áudio atravessa a internet</text></g><path d="M125,115 L188,115" fill="none" marker-end="url(#m52-ah7)" stroke="#2dd4bf" stroke-width="2"></path><path d="M445,115 L508,115" fill="none" marker-end="url(#m52-ah7r)" stroke="#f87171" stroke-dasharray="6 4" stroke-width="2"></path>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-teal-400">Como ler:</strong> à esquerda, a seta curta fica dentro da moldura teal: o áudio nunca deixa o aparelho. À direita, a seta tracejada vermelha cruza a internet. A nuvem pode ser mais precisa ou mais rápida; a escolha depende de quem fala perto do robô e do que você pode mandar para fora.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Por que aprender</h3>
-<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t6-p3">Medir latência transforma "está lento" em "o modelo de linguagem leva tanto tempo", que tem solução. E pensar em privacidade desde o início evita refazer o projeto quando ele for para uma escola, uma feira ou a casa de alguém.</p>
+<p class="text-neutral-300 leading-relaxed mb-6" data-inema-block="m5-2-t6-p3">Medir latência transforma "está lento" em "o modelo de linguagem leva tanto tempo", que tem soluçêo. E pensar em privacidade desde o início evita refazer o projeto quando ele for para uma escola, uma feira ou a casa de alguém.</p>
 <h3 class="text-lg font-semibold text-teal-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-2">
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Latência</div><div class="text-xs text-neutral-400">soma das etapas</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Gargalo</div><div class="text-xs text-neutral-400">a etapa mais lenta</div></div>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Offline</div><div class="text-xs text-neutral-400">funciona sem internet</div></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Dados de voz</div><div class="text-xs text-neutral-400">pedem autorização</div></div>
+<div class="bg-dark-800 border border-dark-600 rounded-lg p-3"><div class="text-teal-400 font-semibold text-sm">Dados de voz</div><div class="text-xs text-neutral-400">pedem autorizaçêo</div></div>
 </div>
 <div class="flex justify-start mt-6"><button aria-pressed="false" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done"><svg fill="none" height="16" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" width="16"><path d="M5 12l5 5L20 6"></path></svg></span>
 <span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span></button></div>
 </div>
 </section>
-<!-- RESUMO + PARA IR ALÉM + NAVEGAÇÃO -->
+<!-- RESUMO + PARA IR ALÉM + NAVEGAÇêO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-teal-900/30 via-dark-800 to-dark-800 rounded-xl border border-teal-500/30 p-5 sm:p-8">
 <h2 class="text-2xl font-bold mb-6">✅ Resumo do módulo</h2>
 <div class="space-y-3 mb-8">
 <div class="flex items-start gap-3"><span class="text-teal-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Pipeline em estações</strong><span class="text-neutral-400">: microfone, Whisper, cérebro 5.1, ESP32 e Piper, testados um a um.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-teal-400 mt-0.5">✓</span><div><strong class="text-neutral-100">faster-whisper</strong><span class="text-neutral-400">: 16 kHz mono, language="pt", VAD ligado, modelo do tamanho do seu hardware.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-teal-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Gatilho</strong><span class="text-neutral-400">: apertar para falar ou palavra de ativação; microfone perto e longe do motor.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-teal-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Gatilho</strong><span class="text-neutral-400">: apertar para falar ou palavra de ativaçêo; microfone perto e longe do motor.</span></div></div>
 <div class="flex items-start gap-3"><span class="text-teal-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Mesmo validador</strong><span class="text-neutral-400">: a voz só troca o teclado; movimento grande pede "sim" falado.</span></div></div>
-<div class="flex items-start gap-3"><span class="text-teal-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Piper, latência e privacidade</strong><span class="text-neutral-400">: voz pt_BR offline, tempos medidos por etapa, áudio que não sai de casa.</span></div></div>
+<div class="flex items-start gap-3"><span class="text-teal-400 mt-0.5">✓</span><div><strong class="text-neutral-100">Piper, latência e privacidade</strong><span class="text-neutral-400">: voz pt_BR offline, tempos medidos por etapa, áudio que nêo sai de casa.</span></div></div>
 </div>
 <h3 class="font-semibold text-teal-400 mb-3">Para ir além</h3>
 <ul class="space-y-2 text-sm mb-8">
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/SYSTRAN/faster-whisper" rel="noopener" target="_blank">faster-whisper</a> <span class="text-neutral-500">— instalação, modelos e opções de transcribe</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/SYSTRAN/faster-whisper" rel="noopener" target="_blank">faster-whisper</a> <span class="text-neutral-500">— instalaçêo, modelos e opções de transcribe</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/ggml-org/whisper.cpp" rel="noopener" target="_blank">whisper.cpp</a> <span class="text-neutral-500">— Whisper em C++ para o Pi</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/rhasspy/piper" rel="noopener" target="_blank">Piper (repositório original)</a> <span class="text-neutral-500">— aponta para o sucessor piper1-gpl</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://huggingface.co/rhasspy/piper-voices" rel="noopener" target="_blank">Vozes do Piper</a> <span class="text-neutral-500">— procure por pt_BR</span></li>
-<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/dscripka/openWakeWord" rel="noopener" target="_blank">openWakeWord</a> <span class="text-neutral-500">— palavra de ativação aberta</span></li>
+<li><a class="text-sky-400 hover:text-sky-300 underline" href="https://github.com/dscripka/openWakeWord" rel="noopener" target="_blank">openWakeWord</a> <span class="text-neutral-500">— palavra de ativaçêo aberta</span></li>
 <li><a class="text-sky-400 hover:text-sky-300 underline" href="https://ollama.com" rel="noopener" target="_blank">Ollama</a> <span class="text-neutral-500">— o cérebro local do módulo 5.1</span></li>
 </ul>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6 border border-dark-600">

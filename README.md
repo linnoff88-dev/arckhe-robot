@@ -1,40 +1,40 @@
-﻿# ðŸ¦¾ RobÃ³tica do Zero ao Expert â€” ediÃ§Ã£o 2026
+ï»¿# ê°Å¸Â¦Â¾ RobêÂ³tica do Zero ao Expert ê¢â¬â ediêÂ§êÂ£o 2026
 
-Curso aberto e gratuito do **INEMA.CLUB**: do primeiro LED no ESP32 ao braÃ§o robÃ³tico que aprende por demonstraÃ§Ã£o. Sem carga horÃ¡ria: cada trilha resolve um problema e vocÃª entra pela que precisa hoje.
+Curso aberto e gratuito do **INEMA.CLUB**: do primeiro LED no ESP32 ao braêÂ§o robêÂ³tico que aprende por demonstraêÂ§êÂ£o. Sem carga horêÂ¡ria: cada trilha resolve um problema e vocêÂª entra pela que precisa hoje.
 
-**Acesse:** [PortuguÃªs](https://inematds.github.io/robot/) Â· [English](https://inematds.github.io/robot/en/) Â· [EspaÃ±ol](https://inematds.github.io/robot/es/)
+**Acesse:** [PortuguêÂªs](https://inematds.github.io/robot/) êÂ· [English](https://inematds.github.io/robot/en/) êÂ· [EspaêÂ±ol](https://inematds.github.io/robot/es/)
 
 ## Trilhas
 
-| Trilha | MÃ³dulos |
+| Trilha | MêÂ³dulos |
 |---|---|
-| 1 Â· Primeiros passos | O que Ã© um robÃ´ e o seu kit Â· EletrÃ´nica essencial Â· ESP32: o primeiro programa Â· Sensores Â· Motores e energia Â· **Projeto:** rover que desvia de obstÃ¡culos |
-| 2 Â· RobÃ´ autÃ´nomo | Controle pelo celular (Wi-Fi e BLE) Â· IMU e encoders Â· Controle PID Â· VÃ¡rias tarefas ao mesmo tempo Â· Telemetria Â· **Projeto:** seguidor de linha com PID |
-| 3 Â· VisÃ£o e IA embarcada | Raspberry Pi 5 e Linux Â· CÃ¢mera e OpenCV Â· YOLO26 Â· IA no microcontrolador Â· Pi conversa com o ESP32 Â· **Projeto:** robÃ´ que segue um objeto |
-| 4 Â· ROS 2 e navegaÃ§Ã£o | ROS 2 sem medo Â· URDF e Gazebo Â· micro-ROS no ESP32 Â· LiDAR e SLAM Â· Nav2 Â· **Projeto:** robÃ´ que mapeia e navega |
-| 5 Â· IA moderna e braÃ§o robÃ³tico | LLM como cÃ©rebro Â· Voz local Â· SO-101 e LeRobot Â· Aprender por demonstraÃ§Ã£o Â· Simular antes do real Â· **Projeto final:** robÃ´ assistente |
-| 6 Â· Para o professor | Como ministrar este curso (turmas, kits, avaliaÃ§Ã£o, seguranÃ§a) |
+| 1 êÂ· Primeiros passos | O que êÂ© um robêÂ´ e o seu kit êÂ· EletrêÂ´nica essencial êÂ· ESP32: o primeiro programa êÂ· Sensores êÂ· Motores e energia êÂ· **Projeto:** rover que desvia de obstêÂ¡culos |
+| 2 êÂ· RobêÂ´ autêÂ´nomo | Controle pelo celular (Wi-Fi e BLE) êÂ· IMU e encoders êÂ· Controle PID êÂ· VêÂ¡rias tarefas ao mesmo tempo êÂ· Telemetria êÂ· **Projeto:** seguidor de linha com PID |
+| 3 êÂ· VisêÂ£o e IA embarcada | Raspberry Pi 5 e Linux êÂ· CêÂ¢mera e OpenCV êÂ· YOLO26 êÂ· IA no microcontrolador êÂ· Pi conversa com o ESP32 êÂ· **Projeto:** robêÂ´ que segue um objeto |
+| 4 êÂ· ROS 2 e navegaêÂ§êÂ£o | ROS 2 sem medo êÂ· URDF e Gazebo êÂ· micro-ROS no ESP32 êÂ· LiDAR e SLAM êÂ· Nav2 êÂ· **Projeto:** robêÂ´ que mapeia e navega |
+| 5 êÂ· IA moderna e braêÂ§o robêÂ³tico | LLM como cêÂ©rebro êÂ· Voz local êÂ· SO-101 e LeRobot êÂ· Aprender por demonstraêÂ§êÂ£o êÂ· Simular antes do real êÂ· **Projeto final:** robêÂ´ assistente |
+| 6 êÂ· Para o professor | Como ministrar este curso (turmas, kits, avaliaêÂ§êÂ£o, seguranêÂ§a) |
 
-SÃ£o 31 mÃ³dulos e 188 tÃ³picos. Cada mÃ³dulo tem explicaÃ§Ã£o, diagramas, cÃ³digo pronto para copiar e "como verificar". O progresso, as dÃºvidas e as anotaÃ§Ãµes ficam salvos no seu navegador, e vocÃª pode exportÃ¡-los em "Minha jornada".
+SêÂ£o 31 mêÂ³dulos e 188 têÂ³picos. Cada mêÂ³dulo tem explicaêÂ§êÂ£o, diagramas, cêÂ³digo pronto para copiar e "como verificar". O progresso, as dêÂºvidas e as anotaêÂ§êÂµes ficam salvos no seu navegador, e vocêÂª pode exportêÂ¡-los em "Minha jornada".
 
-## O que mudou na ediÃ§Ã£o 2026
+## O que mudou na ediêÂ§êÂ£o 2026
 
-- Formato novo (INEMA curso v2), com progresso, anotaÃ§Ãµes e temas de leitura.
-- ConteÃºdo atualizado: ESP32 core 3.x (`ledcAttach`), ROS 2 Lyrical/Jazzy, Gazebo, YOLO26, LeRobot com o braÃ§o SO-101.
+- Formato novo (INEMA curso v2), com progresso, anotaêÂ§êÂµes e temas de leitura.
+- ConteêÂºdo atualizado: ESP32 core 3.x (`ledcAttach`), ROS 2 Lyrical/Jazzy, Gazebo, YOLO26, LeRobot com o braêÂ§o SO-101.
 - Todos os sketches de ESP32 compilados com `arduino-cli` + esp32 core 3.3.12.
 - Trilha 6 nova, para quem vai dar o curso em escola ou clube.
-- A versÃ£o antiga continua em [/robot/v1/](https://inematds.github.io/robot/v1/).
+- A versêÂ£o antiga continua em [/robot/v1/](https://inematds.github.io/robot/v1/).
 
-## Estrutura do repositÃ³rio
+## Estrutura do repositêÂ³rio
 
 ```
 docs/              site publicado (GitHub Pages)
   index.html       landing
-  curso/trilhaN/   Ã­ndice e mÃ³dulos de cada trilha
-  curso/_shared/   manifesto, convenÃ§Ãµes, currÃ­culo, fatos conferidos
-  en/  es/         versÃµes traduzidas (geradas)
+  curso/trilhaN/   êÂ­ndice e mêÂ³dulos de cada trilha
+  curso/_shared/   manifesto, convenêÂ§êÂµes, currêÂ­culo, fatos conferidos
+  en/  es/         versêÂµes traduzidas (geradas)
   v1/              site antigo
-i18n/              catÃ¡logo PT e traduÃ§Ãµes EN/ES (cache)
+i18n/              catêÂ¡logo PT e traduêÂ§êÂµes EN/ES (cache)
 scripts/           validate.py, compile-check.py, browser-check.cjs, localization.py, translate.py, render-locales.py
 ```
 
@@ -44,22 +44,22 @@ Para conferir: `python3 scripts/validate.py pt|en|es` e `python3 scripts/compile
 
 ## English
 
-**Robotics from Zero to Expert, 2026 edition.** A free, open INEMA.CLUB course that goes from your first LED on an ESP32 to a robot arm that learns by demonstration. Six tracks (first steps, autonomous robot, vision and edge AI, ROS 2 and navigation, modern AI and the SO-101 arm, and a track for teachers), 31 modules, no fixed schedule. â†’ [inematds.github.io/robot/en/](https://inematds.github.io/robot/en/)
+**Robotics from Zero to Expert, 2026 edition.** A free, open INEMA.CLUB course that goes from your first LED on an ESP32 to a robot arm that learns by demonstration. Six tracks (first steps, autonomous robot, vision and edge AI, ROS 2 and navigation, modern AI and the SO-101 arm, and a track for teachers), 31 modules, no fixed schedule. ê¢â â [inematds.github.io/robot/en/](https://inematds.github.io/robot/en/)
 
-## EspaÃ±ol
+## EspaêÂ±ol
 
-**RobÃ³tica de Cero a Experto, ediciÃ³n 2026.** Curso abierto y gratuito de INEMA.CLUB: del primer LED en el ESP32 al brazo robÃ³tico que aprende por demostraciÃ³n. Seis rutas (primeros pasos, robot autÃ³nomo, visiÃ³n e IA embebida, ROS 2 y navegaciÃ³n, IA moderna y el brazo SO-101, y una ruta para el docente), 31 mÃ³dulos, sin carga horaria. â†’ [inematds.github.io/robot/es/](https://inematds.github.io/robot/es/)
+**RobêÂ³tica de Cero a Experto, ediciêÂ³n 2026.** Curso abierto y gratuito de INEMA.CLUB: del primer LED en el ESP32 al brazo robêÂ³tico que aprende por demostraciêÂ³n. Seis rutas (primeros pasos, robot autêÂ³nomo, visiêÂ³n e IA embebida, ROS 2 y navegaciêÂ³n, IA moderna y el brazo SO-101, y una ruta para el docente), 31 mêÂ³dulos, sin carga horaria. ê¢â â [inematds.github.io/robot/es/](https://inematds.github.io/robot/es/)
 
 ## Mais no INEMA.CLUB
 
 - [Ficha deste curso](https://www.inema.club/cursos/29-robotica-do-zero-ao-expert-do-primeiro-led-ao-robo-com-ia/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
 - [Todos os cursos](https://www.inema.club/cursos/)
 
-## LicenÃ§a
+## LicenêÂ§a
 
 MIT. Veja [LICENSE](LICENSE).
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto  - ARCKHÉe

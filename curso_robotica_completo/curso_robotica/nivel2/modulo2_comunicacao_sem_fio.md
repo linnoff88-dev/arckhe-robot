@@ -1,33 +1,33 @@
-_# Módulo 2.2: Comunicação Sem Fio e Interfaces Web
+_# Módulo 2.2: Comunicaçêo Sem Fio e Interfaces Web
 
-## Wi-Fi: O Coração da Conectividade
+## Wi-Fi: O Coraçêo da Conectividade
 
 No projeto anterior, usamos o ESP32 no modo **Station (STA)**, onde ele se conecta a uma rede Wi-Fi existente, como um celular ou computador. No projeto do Nível 1 (Rover de Papel), usamos o modo **Access Point (AP)**, onde o ESP32 cria sua própria rede Wi-Fi.
 
 Compreender a diferença é fundamental para a robótica conectada:
 
-| Modo | Descrição | Vantagens | Desvantagens |
+| Modo | Descriçêo | Vantagens | Desvantagens |
 | :--- | :--- | :--- | :--- |
-| **Station (STA)** | O ESP32 é um **cliente** em uma rede maior (seu roteador de casa). | Acesso à internet, comunicação com outros dispositivos na rede. | Depende de uma rede Wi-Fi existente. |
+| **Station (STA)** | O ESP32 é um **cliente** em uma rede maior (seu roteador de casa). | Acesso à internet, comunicaçêo com outros dispositivos na rede. | Depende de uma rede Wi-Fi existente. |
 | **Access Point (AP)** | O ESP32 é o **roteador**, criando sua própria rede. | Autocontido, funciona em qualquer lugar sem infraestrutura externa. | Sem acesso à internet, apenas dispositivos conectados diretamente a ele podem se comunicar. |
-| **AP + STA** | Modo híbrido onde o ESP32 cria sua rede e simultaneamente se conecta a outra. | O melhor dos dois mundos: oferece um ponto de acesso para configuração e ainda se conecta à internet. | Mais complexo de gerenciar. |
+| **AP + STA** | Modo híbrido onde o ESP32 cria sua rede e simultaneamente se conecta a outra. | O melhor dos dois mundos: oferece um ponto de acesso para configuraçêo e ainda se conecta à internet. | Mais complexo de gerenciar. |
 
 Para robôs móveis, o modo AP é excelente para controle direto em campo, enquanto o modo STA é ideal para robôs que precisam buscar informações da internet ou serem controlados de qualquer lugar do mundo.
 
 ---
 
-## HTTP e a Web: Como Funciona a Comunicação
+## HTTP e a Web: Como Funciona a Comunicaçêo
 
-Quando você acessa uma página no seu navegador, seu dispositivo está fazendo uma **requisição HTTP** para um servidor. O servidor então envia de volta uma **resposta HTTP**, que contém o conteúdo da página (geralmente HTML, CSS e JavaScript).
+Quando você acessa uma página no seu navegador, seu dispositivo está fazendo uma **requisiçêo HTTP** para um servidor. O servidor entêo envia de volta uma **resposta HTTP**, que contém o conteúdo da página (geralmente HTML, CSS e JavaScript).
 
--   **Requisição (Request)**: O cliente (navegador) pede um recurso. Ex: `GET /led/on`.
--   **Resposta (Response)**: O servidor (ESP32) envia o recurso ou uma confirmação. Ex: `HTTP/1.1 200 OK` seguido do código HTML.
+-   **Requisiçêo (Request)**: O cliente (navegador) pede um recurso. Ex: `GET /led/on`.
+-   **Resposta (Response)**: O servidor (ESP32) envia o recurso ou uma confirmaçêo. Ex: `HTTP/1.1 200 OK` seguido do código HTML.
 
 Nosso ESP32 atua como um mini servidor web. Ele escuta por requisições e responde de acordo com a lógica que programamos.
 
 ### Criando Interfaces Web Melhores
 
-No código anterior, o HTML e o CSS estavam misturados em uma única `String` no código C++, o que é difícil de manter. Uma abordagem muito mais limpa é armazenar o HTML em uma variável separada usando a notação `R"rawliteral(...)rawliteral"` do C++. Isso permite escrever HTML de forma muito mais natural.
+No código anterior, o HTML e o CSS estavam misturados em uma única `String` no código C++, o que é difícil de manter. Uma abordagem muito mais limpa é armazenar o HTML em uma variável separada usando a notaçêo `R"rawliteral(...)rawliteral"` do C++. Isso permite escrever HTML de forma muito mais natural.
 
 ![Robô com Interface Web](/home/ubuntu/curso_robotica/imagens/esp32cam_robot.jpg)
 *Figura 1: Um robô com ESP32-CAM sendo controlado por uma interface web sofisticada em um smartphone.*
@@ -144,9 +144,9 @@ void loop() {
 **Como o Código Funciona:**
 
 1.  **HTML/CSS**: A página agora tem um estilo mais agradável, com um "card" para organizar o conteúdo.
-2.  **JavaScript (AJAX)**: A função `sendCommand(cmd)` usa a API `fetch()` do navegador. Quando um botão é clicado, o JavaScript envia a requisição (ex: `/led/on`) para o ESP32 em segundo plano. Ele não recarrega a página inteira.
-3.  **Lógica do ESP32**: O servidor agora é mais inteligente. Se ele recebe um comando `/led/on` ou `/led/off`, ele muda o estado do LED e responde apenas com o novo status em texto puro (ex: "LIGADO"). Se ele recebe qualquer outra requisição, ele responde com a página HTML completa.
-4.  **Atualização da Interface**: O JavaScript recebe a resposta de texto puro e atualiza apenas o `<span>` com o ID "status", mudando o texto na tela sem piscar.
+2.  **JavaScript (AJAX)**: A funçêo `sendCommand(cmd)` usa a API `fetch()` do navegador. Quando um botêo é clicado, o JavaScript envia a requisiçêo (ex: `/led/on`) para o ESP32 em segundo plano. Ele nêo recarrega a página inteira.
+3.  **Lógica do ESP32**: O servidor agora é mais inteligente. Se ele recebe um comando `/led/on` ou `/led/off`, ele muda o estado do LED e responde apenas com o novo status em texto puro (ex: "LIGADO"). Se ele recebe qualquer outra requisiçêo, ele responde com a página HTML completa.
+4.  **Atualizaçêo da Interface**: O JavaScript recebe a resposta de texto puro e atualiza apenas o `<span>` com o ID "status", mudando o texto na tela sem piscar.
 
 **Resultado Esperado:**
 

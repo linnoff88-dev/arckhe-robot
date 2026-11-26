@@ -1,34 +1,34 @@
-# Módulo 3.4: Integração Raspberry Pi + Arduino/ESP32
+# Módulo 3.4: Integraçêo Raspberry Pi + Arduino/ESP32
 
 ## O Cérebro Dividido: A Arquitetura Híbrida
 
 Até agora, tentamos fazer tudo em uma única placa, seja um ESP32 ou um Raspberry Pi. No entanto, na robótica avançada, uma das arquiteturas mais poderosas e eficientes é a **arquitetura híbrida** ou de **processamento distribuído**. A ideia é simples: usar o melhor de cada plataforma para a tarefa em que ela se destaca.
 
--   **Raspberry Pi (O Cérebro de Alto Nível)**: Como um computador Linux completo, o Raspberry Pi é perfeito para tarefas que exigem grande poder de processamento, como visão computacional com OpenCV, execução de modelos de IA complexos, planejamento de trajetória, tomada de decisões estratégicas e hospedagem de interfaces web avançadas.
+-   **Raspberry Pi (O Cérebro de Alto Nível)**: Como um computador Linux completo, o Raspberry Pi é perfeito para tarefas que exigem grande poder de processamento, como visêo computacional com OpenCV, execuçêo de modelos de IA complexos, planejamento de trajetória, tomada de decisões estratégicas e hospedagem de interfaces web avançadas.
 
--   **Arduino/ESP32 (O Cérebro de Baixo Nível ou Controlador de Tempo Real)**: Microcontroladores como o Arduino e o ESP32 são mestres no controle de hardware em **tempo real**. Eles são extremamente confiáveis para gerar sinais PWM precisos para motores, ler sensores com timing exato e garantir que as ações físicas do robô aconteçam sem atrasos ou falhas, tarefas nas quais um sistema operacional como o Linux pode ter dificuldades devido à sua natureza multitarefa.
+-   **Arduino/ESP32 (O Cérebro de Baixo Nível ou Controlador de Tempo Real)**: Microcontroladores como o Arduino e o ESP32 sêo mestres no controle de hardware em **tempo real**. Eles sêo extremamente confiáveis para gerar sinais PWM precisos para motores, ler sensores com timing exato e garantir que as ações físicas do robô aconteçam sem atrasos ou falhas, tarefas nas quais um sistema operacional como o Linux pode ter dificuldades devido à sua natureza multitarefa.
 
 Ao combinar os dois, criamos um robô onde o Raspberry Pi "pensa" e o ESP32 "age". O Pi analisa a imagem da câmera, decide "precisamos virar à direita" e envia um comando simples para o ESP32, que se encarrega de traduzir esse comando em sinais elétricos precisos para os motores das rodas.
 
 ![Arquitetura Híbrida](/home/ubuntu/curso_robotica/imagens/arquitetura_hibrida.png)
-*Figura 1: Diagrama de uma arquitetura híbrida. O Raspberry Pi lida com a IA e a visão, enquanto o ESP32 controla diretamente os motores e sensores de baixo nível.*
+*Figura 1: Diagrama de uma arquitetura híbrida. O Raspberry Pi lida com a IA e a visêo, enquanto o ESP32 controla diretamente os motores e sensores de baixo nível.*
 
 ---
 
-## Comunicação Entre Placas: A Ponte Serial
+## Comunicaçêo Entre Placas: A Ponte Serial
 
-A forma mais simples e robusta de fazer as duas placas conversarem é através da **comunicação serial (UART)**. Ambos os dispositivos possuem pinos de Transmissão (TX) e Recepção (RX).
+A forma mais simples e robusta de fazer as duas placas conversarem é através da **comunicaçêo serial (UART)**. Ambos os dispositivos possuem pinos de Transmissêo (TX) e Recepçêo (RX).
 
-**Conexão Física:**
+**Conexêo Física:**
 -   O pino **TX** (Transmit) do Raspberry Pi é conectado ao pino **RX** (Receive) do ESP32.
 -   O pino **RX** do Raspberry Pi é conectado ao pino **TX** do ESP32.
--   **GND Comum**: É **obrigatório** conectar um pino `GND` do Raspberry Pi a um pino `GND` do ESP32 para que ambos tenham uma referência de tensão comum.
+-   **GND Comum**: É **obrigatório** conectar um pino `GND` do Raspberry Pi a um pino `GND` do ESP32 para que ambos tenham uma referência de tensêo comum.
 
-**Atenção à Tensão:** O Raspberry Pi usa lógica de 3.3V em seus pinos GPIO, assim como o ESP32. Portanto, a conexão entre eles é direta e segura. Se você estivesse conectando um Raspberry Pi a um Arduino UNO (que usa lógica de 5V), seria necessário um conversor de nível lógico para evitar danificar o Pi.
+**Atençêo à Tensêo:** O Raspberry Pi usa lógica de 3.3V em seus pinos GPIO, assim como o ESP32. Portanto, a conexêo entre eles é direta e segura. Se você estivesse conectando um Raspberry Pi a um Arduino UNO (que usa lógica de 5V), seria necessário um conversor de nível lógico para evitar danificar o Pi.
 
-### Protocolo de Comunicação
+### Protocolo de Comunicaçêo
 
-Simplesmente conectar os fios não é suficiente. Precisamos definir um **protocolo**, ou seja, um conjunto de regras para as mensagens. Um protocolo simples pode ser baseado em caracteres ou strings:
+Simplesmente conectar os fios nêo é suficiente. Precisamos definir um **protocolo**, ou seja, um conjunto de regras para as mensagens. Um protocolo simples pode ser baseado em caracteres ou strings:
 
 -   O Pi envia a string `"frente\n"` para o ESP32 se mover para frente.
 -   O Pi envia `"parar\n"` para o robô parar.
@@ -51,11 +51,11 @@ Vamos criar um sistema onde um script Python rodando no Raspberry Pi envia coman
 
 **Montagem:**
 
-1.  **Conexão Serial**: 
+1.  **Conexêo Serial**: 
     -   Conecte o `GND` do Pi ao `GND` do ESP32.
     -   Conecte o **TXD** do Pi (GPIO 14) ao **RX2** do ESP32 (GPIO 16).
     -   Conecte o **RXD** do Pi (GPIO 15) ao **TX2** do ESP32 (GPIO 17).
-    *(Usamos a `Serial2` no ESP32 para deixar a `Serial` principal livre para depuração no computador.)*
+    *(Usamos a `Serial2` no ESP32 para deixar a `Serial` principal livre para depuraçêo no computador.)*
 2.  **Hardware no ESP32**:
     -   Conecte o LED (com resistor) ao **GPIO 26**.
     -   Conecte o servo ao **GPIO 18** (lembre-se de alimentá-lo com uma fonte de 5V externa, compartilhando o GND).
@@ -73,9 +73,9 @@ Servo meuServo;
 const int pinoServo = 18;
 
 void setup() {
-  // Serial para depuração no PC
+  // Serial para depuraçêo no PC
   Serial.begin(115200);
-  // Serial2 para comunicação com o Raspberry Pi
+  // Serial2 para comunicaçêo com o Raspberry Pi
   Serial2.begin(9600, SERIAL_8N1, 16, 17); // RX, TX
 
   pinMode(pinoLed, OUTPUT);
@@ -119,7 +119,7 @@ import time
 # Configura a porta serial. No Raspberry Pi 3/4, geralmente é /dev/ttyS0 ou /dev/serial0
 # É preciso habilitar a porta serial em raspi-config e desabilitar o console serial
 ser = serial.Serial("/dev/ttyS0", 9600, timeout=1)
-time.sleep(2) # Espera a conexão serial estabilizar
+time.sleep(2) # Espera a conexêo serial estabilizar
 
 def enviar_comando(comando):
     print(f"Enviando comando: {comando}")
@@ -165,4 +165,4 @@ if __name__ == "__main__":
 4.  O ESP32 receberá o comando, o imprimirá em seu Monitor Serial (se conectado ao PC) e acenderá o LED.
 5.  Teste os outros comandos para controlar o servo em diferentes ângulos.
 
-Você acabou de criar uma ponte de comando entre um cérebro de alto nível e um controlador de baixo nível. Esta arquitetura é a base para os robôs mais avançados, onde o script Python no Pi poderia estar executando um complexo algoritmo de visão computacional e enviando comandos de movimento para o ESP32. No próximo módulo, vamos explorar o SLAM, a tecnologia que permite a um robô mapear seu ambiente.
+Você acabou de criar uma ponte de comando entre um cérebro de alto nível e um controlador de baixo nível. Esta arquitetura é a base para os robôs mais avançados, onde o script Python no Pi poderia estar executando um complexo algoritmo de visêo computacional e enviando comandos de movimento para o ESP32. No próximo módulo, vamos explorar o SLAM, a tecnologia que permite a um robô mapear seu ambiente.

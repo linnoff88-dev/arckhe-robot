@@ -1,8 +1,8 @@
-_# Módulo 2.5: Alimentação e Gestão de Energia
+_# Módulo 2.5: Alimentaçêo e Gestêo de Energia
 
 ## A Força Vital do Robô
 
-Um robô autônomo só é verdadeiramente autônomo se puder carregar sua própria fonte de energia. No Nível 1, usamos um power bank, que é uma solução simples e eficaz. No entanto, para robôs mais compactos e integrados, precisamos de um sistema de alimentação dedicado. Este módulo aborda os fundamentos da gestão de energia para robôs móveis.
+Um robô autônomo só é verdadeiramente autônomo se puder carregar sua própria fonte de energia. No Nível 1, usamos um power bank, que é uma soluçêo simples e eficaz. No entanto, para robôs mais compactos e integrados, precisamos de um sistema de alimentaçêo dedicado. Este módulo aborda os fundamentos da gestêo de energia para robôs móveis.
 
 ## Tipos de Baterias
 
@@ -10,15 +10,15 @@ A escolha da bateria é uma das decisões mais críticas no design de um robô. 
 
 | Tipo de Bateria | Vantagens | Desvantagens |
 | :--- | :--- | :--- |
-| **Alcalinas (AA, AAA)** | Baratas, fáceis de encontrar. | Não recarregáveis, baixa capacidade de corrente. |
+| **Alcalinas (AA, AAA)** | Baratas, fáceis de encontrar. | Nêo recarregáveis, baixa capacidade de corrente. |
 | **NiMH (Níquel-Hidreto Metálico)** | Recarregáveis, mais seguras que Li-Ion. | Menor densidade de energia, efeito memória (em modelos antigos). |
-| **Li-Ion (Íon de Lítio) / Li-Po (Polímero de Lítio)** | **Alta densidade de energia** (muita capacidade em pouco peso), alta capacidade de corrente. | **Requerem circuitos de proteção** (contra sobrecarga, descarga excessiva e curto-circuito), mais caras, sensíveis a danos físicos. |
+| **Li-Ion (Íon de Lítio) / Li-Po (Polímero de Lítio)** | **Alta densidade de energia** (muita capacidade em pouco peso), alta capacidade de corrente. | **Requerem circuitos de proteçêo** (contra sobrecarga, descarga excessiva e curto-circuito), mais caras, sensíveis a danos físicos. |
 
-Para robótica, as baterias de **Li-Ion** (como as células 18650) e **Li-Po** são as mais populares devido à sua excelente relação energia/peso. No entanto, elas exigem um cuidado extremo no manuseio e carregamento.
+Para robótica, as baterias de **Li-Ion** (como as células 18650) e **Li-Po** sêo as mais populares devido à sua excelente relaçêo energia/peso. No entanto, elas exigem um cuidado extremo no manuseio e carregamento.
 
-**AVISO DE SEGURANÇA:** Nunca use baterias de Lítio sem um **BMS (Battery Management System)** ou um circuito de proteção adequado. Uma sobrecarga ou um curto-circuito pode causar incêndios ou explosões.
+**AVISO DE SEGURANÇA:** Nunca use baterias de Lítio sem um **BMS (Battery Management System)** ou um circuito de proteçêo adequado. Uma sobrecarga ou um curto-circuito pode causar incêndios ou explosões.
 
-## Reguladores de Tensão
+## Reguladores de Tensêo
 
 Os componentes de um robô geralmente operam em tensões diferentes. Por exemplo:
 
@@ -26,27 +26,27 @@ Os componentes de um robô geralmente operam em tensões diferentes. Por exemplo
 -   **ESP32**: Opera com 3.3V, mas pode ser alimentado com 5V em seu pino VIN.
 -   **Sensores**: Alguns operam em 5V, outros em 3.3V.
 
-Uma bateria de Li-Ion fornece uma tensão que varia (ex: de 4.2V quando cheia a 3.0V quando vazia). Para fornecer as tensões estáveis que nossos componentes precisam, usamos **reguladores de tensão**.
+Uma bateria de Li-Ion fornece uma tensêo que varia (ex: de 4.2V quando cheia a 3.0V quando vazia). Para fornecer as tensões estáveis que nossos componentes precisam, usamos **reguladores de tensêo**.
 
 ### Reguladores Step-Down (Buck Converter)
 
-Um conversor *step-down* **reduz** a tensão. Por exemplo, ele pode pegar os 7.4V de duas células de Li-Ion em série e convertê-los em 5V estáveis para alimentar o ESP32 e os servos.
+Um conversor *step-down* **reduz** a tensêo. Por exemplo, ele pode pegar os 7.4V de duas células de Li-Ion em série e convertê-los em 5V estáveis para alimentar o ESP32 e os servos.
 
 ### Reguladores Step-Up (Boost Converter)
 
-Um conversor *step-up* **aumenta** a tensão. Por exemplo, ele pode pegar os 3.7V de uma única célula de Li-Ion e elevá-los para 5V.
+Um conversor *step-up* **aumenta** a tensêo. Por exemplo, ele pode pegar os 3.7V de uma única célula de Li-Ion e elevá-los para 5V.
 
 O uso de conversores DC-DC (como os Buck e Boost) é muito mais eficiente do que usar reguladores lineares (como o LM7805), pois eles desperdiçam muito menos energia na forma de calor, o que é crucial para maximizar a autonomia da bateria.
 
-## Projeto Prático: Sistema de Alimentação com Bateria 18650
+## Projeto Prático: Sistema de Alimentaçêo com Bateria 18650
 
-Vamos projetar um sistema de alimentação básico para nosso robô usando uma célula de Li-Ion 18650 e um módulo que já inclui o carregador e o conversor step-up.
+Vamos projetar um sistema de alimentaçêo básico para nosso robô usando uma célula de Li-Ion 18650 e um módulo que já inclui o carregador e o conversor step-up.
 
 **Materiais Necessários:**
 - 1x Célula de Li-Ion 18650
 - 1x Suporte para bateria 18650
-- 1x Módulo Carregador TP4056 com Proteção e Step-Up
-    - *Este tipo de módulo é muito popular. Ele possui uma entrada micro-USB para carregar a bateria, um circuito de proteção e uma saída de 5V estabilizada.*
+- 1x Módulo Carregador TP4056 com Proteçêo e Step-Up
+    - *Este tipo de módulo é muito popular. Ele possui uma entrada micro-USB para carregar a bateria, um circuito de proteçêo e uma saída de 5V estabilizada.*
 - Fios e conectores
 
 **Montagem do Circuito:**
@@ -82,6 +82,6 @@ graph TD
 
 **Resultado:**
 
-Você agora tem um sistema de alimentação compacto e recarregável. A saída de 5V do módulo pode ser conectada diretamente à protoboard do seu robô, substituindo o power bank. Isso torna o robô totalmente independente e muito mais profissional.
+Você agora tem um sistema de alimentaçêo compacto e recarregável. A saída de 5V do módulo pode ser conectada diretamente à protoboard do seu robô, substituindo o power bank. Isso torna o robô totalmente independente e muito mais profissional.
 
 No próximo módulo, vamos juntar todos os conceitos do Nível 2 para construir um robô autônomo completo, capaz de navegar em um ambiente usando sensores avançados e algoritmos de controle.

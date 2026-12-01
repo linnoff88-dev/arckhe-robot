@@ -8,7 +8,7 @@ from localization import *
 from bs4 import NavigableString
 import posixpath
 
-BASE = 'https://linnoff88-dev.github.io/arckhe-/'
+BASE = 'https://linnoff88-dev.github.io/arckhe-robot/arckhe-/'
 LANGS = {'pt': 'pt-BR', 'en': 'en', 'es': 'es'}
 COURSE_PAGES = {p.relative_to(ROOT).as_posix() for p in pages()}
 SEL_STYLE = ('position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;'

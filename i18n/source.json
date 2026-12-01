@@ -39740,7 +39740,7 @@
     "kind": "text"
   },
   "a2817a190057cf02": {
-    "source": "~/.cache/huggingface/lerobot/",
+    "source": "~/.cache/huggingface/learckhe-robot/",
     "kind": "text"
   },
   "f934771f8897812d": {
@@ -39928,7 +39928,7 @@
     "kind": "pre"
   },
   "2eea9ff6be2b4e01": {
-    "source": "# lê de ~/.cache/huggingface/lerobot/",
+    "source": "# lê de ~/.cache/huggingface/learckhe-robot/",
     "kind": "pre"
   },
   "fb9365312b735775": {
@@ -40436,7 +40436,7 @@
     "kind": "text"
   },
   "6ffd2f4ae5050acf": {
-    "source": "lerobot/smolvla_base",
+    "source": "learckhe-robot/smolvla_base",
     "kind": "text"
   },
   "7bf49e245d58f509": {
@@ -41252,7 +41252,7 @@
     "kind": "text"
   },
   "7042e3a6e5b7ad6b": {
-    "source": "git clone https://github.com/linnoff88-dev/robotica-real2sim\ncd robotica-real2sim\n./instalar.sh                     ",
+    "source": "git clone https://github.com/linnoff88-dev/arckhe-robotica-real2sim\ncd robotica-real2sim\n./instalar.sh                     ",
     "kind": "pre"
   },
   "81f57f333c15c85d": {

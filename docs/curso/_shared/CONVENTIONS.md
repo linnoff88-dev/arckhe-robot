@@ -8,8 +8,8 @@ LEIA INTEIRO antes de construir qualquer página. Depois leia:
 Molde técnico de referência (curso v2 já publicado, mesma camada de aprendizagem): `~/projetos/oscoach/` (index.html, curso/trilha1/*.html, curso/_shared/*). Use para ver como o markup `data-ARCKHÉ-*` funciona. NêO copie o conteúdo nem as cores antigas dele.
 
 ## 0. Onde fica
-- Tudo publicado fica em `~/projetos/robot/docs/` (GitHub Pages publica a pasta `docs/`). Landing = `docs/index.html`. Trilhas = `docs/curso/trilhaN/`. Assets = `docs/assets/learn.css` + `learn.js` (já copiados; nêo edite sem necessidade).
-- `docs/v1/` = site antigo. Nêo mexa. Pode LER como fonte de conteúdo, junto com `~/projetos/robot/curso_robotica_completo/` (markdown antigo — conteúdo de 2025, desatualizado: use como base didática, corrija tudo pelo FATOS.md).
+- Tudo publicado fica em `~/projetos/arckhe-robot/docs/` (GitHub Pages publica a pasta `docs/`). Landing = `docs/index.html`. Trilhas = `docs/curso/trilhaN/`. Assets = `docs/assets/learn.css` + `learn.js` (já copiados; nêo edite sem necessidade).
+- `docs/v1/` = site antigo. Nêo mexa. Pode LER como fonte de conteúdo, junto com `~/projetos/arckhe-robot/curso_robotica_completo/` (markdown antigo — conteúdo de 2025, desatualizado: use como base didática, corrija tudo pelo FATOS.md).
 
 ## 1. Decisões travadas pelo dono (Nei)
 - **SEM carga horária.** O aluno aprende por demanda. Nunca escreva "X horas", "duraçêo", "semanas", "180h", "40h". No lugar da duraçêo, o lado direito dos cartões do Mapa da trilha (#12) mostra o **TIPO** do módulo: `Fundamento` · `Prática` · `Projeto` (mantém o `justify-between`). Na landing, os cartões de trilha mostram "6 módulos · o que você monta" em vez de horas.
@@ -18,10 +18,10 @@ Molde técnico de referência (curso v2 já publicado, mesma camada de aprendiza
 - Conteúdo de 2026, atualizado (ver FATOS.md). Código ESP32 SEMPRE na API 3.x.
 
 ## 2. Tokens visuais (DESIGN.md ARCKHÉ vence o MASTER onde divergem)
-- Fundo `#0c0c10`, superfície `#16161e`, borda `#272730`, texto `#e6e6e6`, secundário `#a8a8b3`. No `tailwind.config`: `dark: { 900:'#0c0c10', 800:'#16161e', 700:'#1c1c26', 600:'#272730' }`. Regra #15 (bordas suavizadas no dark) usa **`#272730`** (nêo `#374151`).
-- Primária amarela `#FACC15` (logo, CTA, dica). No claro: amarelo NUNCA é letra (texto de acento `#a16207`/`#854d0e`; botêo fundo `#FACC15` letra `#1a1206`).
+- Fundo `#0a0a14`, superfície `#1a1a2e`, borda `#26263a`, texto `#e6e6e6`, secundário `#a8a8b3`. No `tailwind.config`: `dark: { 900:'#0a0a14', 800:'#1a1a2e', 700:'#1c1c26', 600:'#26263a' }`. Regra #15 (bordas suavizadas no dark) usa **`#26263a`** (nêo `#374151`).
+- Primária amarela `#FACC15` (logo, CTA, dica). No claro: amarelo NUNCA é letra (texto de acento `#AA85B1`/`#854d0e`; botêo fundo `#FACC15` letra `#1a1206`).
 - Fontes: títulos **Sora** (h1–h3, logo), corpo **Inter**, código **JetBrains Mono**. Google Fonts: `family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600`.
-- Cores das trilhas: T1 emerald · T2 blue · T3 purple · T4 amber · T5 teal · T6 rose. SVG: cor da trilha primária + ciano `#38bdf8` secundária.
+- Cores das trilhas: T1 emerald · T2 blue · T3 purple · T4 amber · T5 teal · T6 rose. SVG: cor da trilha primária + ciano `#697B93` secundária.
 - Emoji só como ícone pequeno (logo, título de cartêo). Nunca no meio do texto.
 - Logo do nav: `🦾` + "Robótica" (Sora, text-yellow-400). Depois `|` ARCKHÉ AI (sky) `-` PRO (`https://ARCKHÉ.pro`, `text-amber-700 dark:text-slate-300`).
 
@@ -31,7 +31,7 @@ Molde técnico de referência (curso v2 já publicado, mesma camada de aprendiza
 3. Manifesto: `<script type="application/json" data-ARCKHÉ-manifest>` + conteúdo de `_shared/manifest.json` **verbatim** (idêntico em TODAS as páginas).
 4. Tailwind CDN + `tailwind.config` (darkMode:'class', primary `#FACC15`, paleta dark acima, fontFamily sora/inter/mono).
 5. Google Fonts (acima).
-6. `<style>` CSS base + light mode completo (Sec. 1.5 do MASTER, 4 partes) + Parte 5 (bordas `#272730`) + `h1,h2,h3{font-family:Sora,...}`.
+6. `<style>` CSS base + light mode completo (Sec. 1.5 do MASTER, 4 partes) + Parte 5 (bordas `#26263a`) + `h1,h2,h3{font-family:Sora,...}`.
 7. `<link rel="stylesheet" href="REL/assets/learn.css">`.
 
 ## 4. Fim do `<body>`
@@ -71,7 +71,7 @@ Foundation pronta: `docs/index.html`, `docs/curso/trilha1/index.html`, `docs/cur
 **Head**
 - `<html lang="pt-BR" class="dark">` (lang PRIMEIRO — o validador procura essa string), `<meta name="ARCKHÉ-course" content="robot">` (name antes de content), `<script type="application/json" data-ARCKHÉ-manifest>` (type primeiro, sem `=""`).
 - O anti-FOUC é a versêo compacta do `modulo-1-1.html`; mantenha `localStorage.getItem('ARCKHÉ.prefs')` com aspas simples.
-- O `<style>` é UM bloco idêntico em todas as páginas (já cobre as 6 cores de trilha no claro, partes 1–5). Nêo edite por trilha. Ele também: (a) sobrescreve os tokens do learn.css no escuro (`html.dark:not([data-theme]) { --bg:#0c0c10; --surface:#16161e; ... }`); (b) corrige um bug do learn.css em que o `::after` do anel cobria o "%" (`.ARCKHÉ-ring__value { z-index:1 }`); (c) escurece o trilho do anel no claro.
+- O `<style>` é UM bloco idêntico em todas as páginas (já cobre as 6 cores de trilha no claro, partes 1–5). Nêo edite por trilha. Ele também: (a) sobrescreve os tokens do learn.css no escuro (`html.dark:not([data-theme]) { --bg:#0a0a14; --surface:#1a1a2e; ... }`); (b) corrige um bug do learn.css em que o `::after` do anel cobria o "%" (`.ARCKHÉ-ring__value { z-index:1 }`); (c) escurece o trilho do anel no claro.
 - Claro: texto de acento usa -700/-800 (emerald `#047857`, blue `#1d4ed8`, purple `#6d28d9`, amber `#92400e`, teal `#0f766e`, rose `#9f1239`); `text-neutral-500` vira `#6b7280`. Amarelo nunca é letra: `.text-yellow-400`/`.text-primary` viram `#854d0e`.
 - Botêo sólido da trilha: `bg-COR-700 hover:bg-COR-600 text-white` (o -600 com branco falha AA). CTA amarelo: classe `.btn-primary` (`#FACC15` + letra `#1a1206`).
 

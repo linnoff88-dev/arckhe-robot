@@ -2,6 +2,7 @@
 
 <html class="dark" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="ARCKHÉ-course"/>
@@ -257,7 +258,7 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
-  colors: { primary: '#FACC15', dark: { 900: '#0c0c10', 800: '#16161e', 700: '#1c1c26', 600: '#272730' } },
+  colors: { primary: '#6C67BD', dark: { 900: '#0a0a14', 800: '#1a1a2e', 700: '#1c1c26', 600: '#26263a' } },
   fontFamily: { sora: ['Sora', 'Inter', 'system-ui', 'sans-serif'], inter: ['Inter', 'system-ui', 'sans-serif'], mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'] }
 } } };
 </script>
@@ -269,22 +270,22 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 <style>
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
-.dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
+.dark body { background-color: #0a0a14; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
+html.dark:not([data-theme]) { --bg: #0a0a14; --surface: #1a1a2e; --surface-2: #26263a; --border: #26263a; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
 @media (min-width: 640px) { .nav-trail { padding: .375rem .625rem; font-size: .875rem; line-height: 1.25rem; } .fig { padding: 1rem; } }
-.btn-primary { background: #FACC15; color: #1a1206; } .btn-primary:hover { background: #fde047; }
+.btn-primary { background: #6C67BD; color: #0a0a14; } .btn-primary:hover { background: #fde047; }
 /* figura SVG: painel escuro nos dois temas (o neon fica legível) · code box: sempre escuro */
-.fig { background: #101016; border: 1px solid #272730; border-radius: 1rem; padding: .75rem; overflow: hidden; }
-.code-box { border: 1px solid #272730; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
-.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #16161e; border-bottom: 1px solid #272730; }
+.fig { background: #101016; border: 1px solid #26263a; border-radius: 1rem; padding: .75rem; overflow: hidden; }
+.code-box { border: 1px solid #26263a; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
+.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #1a1a2e; border-bottom: 1px solid #26263a; }
 .code-file { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .75rem; color: #a8a8b3; }
-.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #272730; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
+.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #26263a; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
 .copy-btn .copy-done { display: none; color: #6ee7b7; } .copy-btn.is-copied .copy-label { display: none; } .copy-btn.is-copied .copy-done { display: inline; }
 .code-box pre { margin: 0; padding: 1rem; overflow-x: auto; background: #0b0b10; color: #e6e6e6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .82rem; line-height: 1.6; max-width: none; }
-.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #fde68a; }
+.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #AA85B1; }
 /* Light — Parte 1: base */
 html:not(.dark) body, html:not(.dark) .bg-dark-900 { background-color: #f6f6f8; color: #111827; } html:not(.dark) .bg-dark-800 { background-color: #fff; } html:not(.dark) .bg-dark-700 { background-color: #eef0f3; } html:not(.dark) .bg-dark-600 { background-color: #e2e4ea; }
 html:not(.dark) .bg-dark-800\/50 { background-color: rgba(255,255,255,.75); } html:not(.dark) .bg-dark-700\/50, html:not(.dark) .bg-dark-700\/30 { background-color: #f3f4f6; } html:not(.dark) .hover\:bg-dark-700\/50:hover, html:not(.dark) .hover\:bg-dark-700:hover { background-color: #e9ebef; } html:not(.dark) .hover\:bg-dark-600:hover { background-color: #dfe2e8; }
@@ -294,16 +295,16 @@ html:not(.dark) .border-dark-600 { border-color: #d6d8df; } html:not(.dark) .bor
 html:not(.dark) .text-emerald-400, html:not(.dark) .hover\:text-emerald-400:hover, html:not(.dark) .group:hover .group-hover\:text-emerald-400 { color: #047857; } html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(4,120,87,.12); } html:not(.dark) .bg-emerald-500\/10, html:not(.dark) .hover\:bg-emerald-500\/10:hover, html:not(.dark) .bg-emerald-900\/20, html:not(.dark) .bg-emerald-900\/30 { background-color: rgba(4,120,87,.07); } html:not(.dark) .border-emerald-500\/30, html:not(.dark) .hover\:border-emerald-500\/30:hover { border-color: rgba(4,120,87,.3); }
 html:not(.dark) .text-blue-400, html:not(.dark) .hover\:text-blue-400:hover, html:not(.dark) .group:hover .group-hover\:text-blue-400 { color: #1d4ed8; } html:not(.dark) .bg-blue-500\/20 { background-color: rgba(29,78,216,.12); } html:not(.dark) .bg-blue-500\/10, html:not(.dark) .hover\:bg-blue-500\/10:hover, html:not(.dark) .bg-blue-900\/20, html:not(.dark) .bg-blue-900\/30 { background-color: rgba(29,78,216,.07); } html:not(.dark) .border-blue-500\/30, html:not(.dark) .hover\:border-blue-500\/30:hover { border-color: rgba(29,78,216,.3); }
 html:not(.dark) .text-purple-400, html:not(.dark) .hover\:text-purple-400:hover, html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #6d28d9; } html:not(.dark) .bg-purple-500\/20 { background-color: rgba(109,40,217,.12); } html:not(.dark) .bg-purple-500\/10, html:not(.dark) .hover\:bg-purple-500\/10:hover, html:not(.dark) .bg-purple-900\/20, html:not(.dark) .bg-purple-900\/30 { background-color: rgba(109,40,217,.07); } html:not(.dark) .border-purple-500\/30, html:not(.dark) .hover\:border-purple-500\/30:hover { border-color: rgba(109,40,217,.3); }
-html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
+html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
 html:not(.dark) .text-teal-400, html:not(.dark) .hover\:text-teal-400:hover, html:not(.dark) .group:hover .group-hover\:text-teal-400 { color: #0f766e; } html:not(.dark) .bg-teal-500\/20 { background-color: rgba(15,118,110,.12); } html:not(.dark) .bg-teal-500\/10, html:not(.dark) .hover\:bg-teal-500\/10:hover, html:not(.dark) .bg-teal-900\/20, html:not(.dark) .bg-teal-900\/30 { background-color: rgba(15,118,110,.07); } html:not(.dark) .border-teal-500\/30, html:not(.dark) .hover\:border-teal-500\/30:hover { border-color: rgba(15,118,110,.3); }
 html:not(.dark) .text-rose-400, html:not(.dark) .hover\:text-rose-400:hover, html:not(.dark) .group:hover .group-hover\:text-rose-400 { color: #9f1239; } html:not(.dark) .bg-rose-500\/20 { background-color: rgba(159,18,57,.12); } html:not(.dark) .bg-rose-500\/10, html:not(.dark) .hover\:bg-rose-500\/10:hover, html:not(.dark) .bg-rose-900\/20, html:not(.dark) .bg-rose-900\/30 { background-color: rgba(159,18,57,.07); } html:not(.dark) .border-rose-500\/30, html:not(.dark) .hover\:border-rose-500\/30:hover { border-color: rgba(159,18,57,.3); }
 /* Light — Parte 3: sem gradiente + especiais (amarelo nunca é letra no claro) */
-html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #854d0e; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
+html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #6C67BD; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
 html:not(.dark) .bg-primary\/10 { background-color: rgba(250,204,21,.16); } html:not(.dark) .border-primary\/30, html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,.35); }
-html:not(.dark) .text-sky-400 { color: #0369a1; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
-/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#272730) */
+html:not(.dark) .text-sky-400 { color: #697B93; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
+/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#26263a) */
 html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
-.dark .border-dark-600 { border-color: #272730; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #272730; }
+.dark .border-dark-600 { border-color: #26263a; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #26263a; }
 /* SVG futurista: suaviza o neon no claro; pulso só sem reduce */
 html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 @keyframes rb-pulse { 0%, 100% { opacity: .6 } 50% { opacity: 1 } }
@@ -311,8 +312,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-1.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-1.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-1.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">EN</a><a href="../../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha1/modulo-1-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/en/curso/trilha1/modulo-1-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/es/curso/trilha1/modulo-1-1.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha1/modulo-1-1.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/en/curso/trilha1/modulo-1-1.html" rel="canonical"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
 <nav aria-label="Main navigation" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -425,7 +427,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <filter height="180%" id="m11-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <pattern height="32" id="m11-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.12" r="1.3"></circle></pattern>
 <marker id="m11-ah1" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"></path></marker>
-<marker id="m11-ah1c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m11-ah1c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="url(#m11-grid1)" height="300" width="640"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle">
@@ -446,7 +448,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <path d="M190,115 L228,115" marker-end="url(#m11-ah1)"></path>
 <path d="M405,115 L443,115" marker-end="url(#m11-ah1)"></path>
 </g>
-<path d="M535,172 C535,250 105,250 105,178" fill="none" marker-end="url(#m11-ah1c)" opacity="0.8" stroke="#38bdf8" stroke-dasharray="7 7" stroke-width="2"></path>
+<path d="M535,172 C535,250 105,250 105,178" fill="none" marker-end="url(#m11-ah1c)" opacity="0.8" stroke="#697B93" stroke-dasharray="7 7" stroke-width="2"></path>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="16" text-anchor="middle" x="320" y="272">movement changes the world → measure again</text>
 </svg>
 </figure>
@@ -495,7 +497,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <svg aria-label="Robot maturity scale in 2026: industrial arms and robot vacuums are already common; warehouse robots are spreading; open-source arms like the SO-101 are gaining ground among makers; humanoids are still being tested." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs>
 <pattern height="32" id="m11-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.12" r="1.3"></circle></pattern>
-<lineargradient id="m11-bar2" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#10b981"></stop><stop offset="1" stop-color="#38bdf8"></stop></lineargradient>
+<lineargradient id="m11-bar2" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#10b981"></stop><stop offset="1" stop-color="#697B93"></stop></lineargradient>
 </defs>
 <rect fill="url(#m11-grid2)" height="260" width="640"></rect>
 <rect fill="url(#m11-bar2)" height="8" opacity="0.7" rx="4" width="580" x="30" y="118"></rect>
@@ -505,8 +507,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <g class="rb-a"><circle cx="70" cy="122" fill="#13261d" r="12" stroke="#34d399" stroke-width="2"></circle><text fill="#d1fae5" font-size="15" x="70" y="170">industrial</text><text fill="#d1fae5" font-size="15" x="70" y="190">arm</text></g>
 <g class="rb-a"><circle cx="190" cy="122" fill="#13261d" r="12" stroke="#34d399" stroke-width="2"></circle><text fill="#d1fae5" font-size="15" x="190" y="170">vacuum</text></g>
 <g class="rb-a"><circle cx="310" cy="122" fill="#13261d" r="12" stroke="#34d399" stroke-width="2"></circle><text fill="#d1fae5" font-size="15" x="310" y="170">warehouse</text><text fill="#d1fae5" font-size="15" x="310" y="190">(AMR)</text></g>
-<circle cx="440" cy="122" fill="#0e1b26" r="12" stroke="#38bdf8" stroke-width="2"></circle><text fill="#bfe6ff" font-size="15" x="440" y="170">open-source arm</text><text fill="#bfe6ff" font-size="15" x="440" y="190">SO-101</text>
-<circle cx="570" cy="122" fill="#0e1b26" r="12" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="2"></circle><text fill="#bfe6ff" font-size="15" x="570" y="170">humanoid</text>
+<circle cx="440" cy="122" fill="#0e1b26" r="12" stroke="#697B93" stroke-width="2"></circle><text fill="#bfe6ff" font-size="15" x="440" y="170">open-source arm</text><text fill="#bfe6ff" font-size="15" x="440" y="190">SO-101</text>
+<circle cx="570" cy="122" fill="#0e1b26" r="12" stroke="#697B93" stroke-dasharray="4 3" stroke-width="2"></circle><text fill="#bfe6ff" font-size="15" x="570" y="170">humanoid</text>
 <text fill="#a8a8b3" font-size="14" x="320" y="238">the farther right, the more expensive and newer it is, and the less it’s been tested in everyday use</text>
 </g>
 </svg>
@@ -549,7 +551,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <defs>
 <pattern height="32" id="m11-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern>
 <marker id="m11-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#a8a8b3"></path></marker>
-<marker id="m11-ah3c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m11-ah3c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 <filter height="180%" id="m11-glow3" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 </defs>
 <rect fill="url(#m11-grid3)" height="330" width="640"></rect>
@@ -563,8 +565,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <text fill="#60a5fa" x="190" y="166">T2</text><text fill="#dbeafe" font-size="13" font-weight="400" x="190" y="188">autonomous</text>
 <rect fill="#1a1229" height="60" rx="12" stroke="#a78bfa" stroke-width="2" width="108" x="260" y="140"></rect>
 <text fill="#a78bfa" x="314" y="166">T3</text><text fill="#ede9fe" font-size="13" font-weight="400" x="314" y="188">vision and AI</text>
-<rect fill="#231a0b" height="60" rx="12" stroke="#fbbf24" stroke-width="2" width="108" x="384" y="140"></rect>
-<text fill="#fbbf24" x="438" y="166">T4</text><text fill="#fef3c7" font-size="13" font-weight="400" x="438" y="188">ROS 2</text>
+<rect fill="#231a0b" height="60" rx="12" stroke="#AA85B1" stroke-width="2" width="108" x="384" y="140"></rect>
+<text fill="#AA85B1" x="438" y="166">T4</text><text fill="#fef3c7" font-size="13" font-weight="400" x="438" y="188">ROS 2</text>
 <rect fill="#0b2220" height="60" rx="12" stroke="#2dd4bf" stroke-width="2" width="108" x="508" y="140"></rect>
 <text fill="#2dd4bf" x="562" y="166">T5</text><text fill="#ccfbf1" font-size="13" font-weight="400" x="562" y="188">Modern AI</text>
 <rect fill="#2a0f18" height="52" rx="12" stroke="#fb7185" stroke-dasharray="6 4" stroke-width="2" width="140" x="244" y="262"></rect>
@@ -577,7 +579,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <text x="562" y="40">I want AI</text><text x="562" y="60">and an arm</text>
 <text x="500" y="293">I’m going to teach</text>
 </g>
-<g fill="none" opacity="0.7" stroke="#38bdf8" stroke-dasharray="5 5" stroke-width="1.8">
+<g fill="none" opacity="0.7" stroke="#697B93" stroke-dasharray="5 5" stroke-width="1.8">
 <path d="M66,68 L66,132" marker-end="url(#m11-ah3c)"></path>
 <path d="M240,48 L196,132" marker-end="url(#m11-ah3c)"></path><path d="M264,48 L308,132" marker-end="url(#m11-ah3c)"></path>
 <path d="M438,48 L438,132" marker-end="url(#m11-ah3c)"></path>
@@ -635,11 +637,11 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <g font-family="Inter,sans-serif" text-anchor="middle">
 <g filter="url(#m11-glow4)"><rect fill="#13261d" height="52" rx="12" stroke="#10b981" stroke-width="2.5" width="300" x="170" y="16"></rect></g>
 <text fill="#34d399" font-size="18" font-weight="600" x="320" y="49">What does the robot need to do?</text>
-<rect fill="#0e1b26" height="70" rx="12" stroke="#38bdf8" stroke-width="2" width="196" x="10" y="116"></rect>
+<rect fill="#0e1b26" height="70" rx="12" stroke="#697B93" stroke-width="2" width="196" x="10" y="116"></rect>
 <text fill="#bfe6ff" font-size="15" x="108" y="145">just sensors and motors,</text><text fill="#bfe6ff" font-size="15" x="108" y="167">small battery</text>
-<rect fill="#0e1b26" height="70" rx="12" stroke="#38bdf8" stroke-width="2" width="196" x="222" y="116"></rect>
+<rect fill="#0e1b26" height="70" rx="12" stroke="#697B93" stroke-width="2" width="196" x="222" y="116"></rect>
 <text fill="#bfe6ff" font-size="15" x="320" y="145">camera, Linux,</text><text fill="#bfe6ff" font-size="15" x="320" y="167">ROS 2, Python</text>
-<rect fill="#0e1b26" height="70" rx="12" stroke="#38bdf8" stroke-width="2" width="196" x="434" y="116"></rect>
+<rect fill="#0e1b26" height="70" rx="12" stroke="#697B93" stroke-width="2" width="196" x="434" y="116"></rect>
 <text fill="#bfe6ff" font-size="15" x="532" y="145">heavy vision, several</text><text fill="#bfe6ff" font-size="15" x="532" y="167">models at once</text>
 <rect fill="#0e2018" height="64" rx="12" stroke="#34d399" stroke-width="2" width="196" x="10" y="236"></rect>
 <text fill="#34d399" font-size="18" font-weight="600" x="108" y="264">ESP32</text><text fill="#d1fae5" font-size="14" x="108" y="286">Learning paths 1 and 2</text>
@@ -653,7 +655,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <path d="M260,68 L120,110" marker-end="url(#m11-ah4)"></path><path d="M320,68 L320,110" marker-end="url(#m11-ah4)"></path><path d="M380,68 L520,110" marker-end="url(#m11-ah4)"></path>
 <path d="M108,186 L108,230" marker-end="url(#m11-ah4)"></path><path d="M320,186 L320,230" marker-end="url(#m11-ah4)"></path><path d="M532,186 L532,230" marker-end="url(#m11-ah4)"></path>
 </g>
-<path d="M108,300 C108,330 532,330 532,300" fill="none" opacity="0.6" stroke="#38bdf8" stroke-dasharray="6 5" stroke-width="1.6"></path>
+<path d="M108,300 C108,330 532,330 532,300" fill="none" opacity="0.6" stroke="#697B93" stroke-dasharray="6 5" stroke-width="1.6"></path>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">How to read this map:</strong> Start at the top and follow the question that describes your robot. The cyan line below reminds you that this isn’t an either-or choice: in robots on Learning Paths 3 to 5, the Raspberry Pi (or Jetson) does the thinking, while an ESP32 continues to handle the motors and emergency stop.</p>
@@ -697,22 +699,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </defs>
 <rect fill="url(#m11-grid5)" height="400" width="640"></rect>
 <rect fill="#121a17" height="270" opacity="0.9" rx="26" stroke="#34d399" stroke-width="2" width="200" x="220" y="70"></rect>
-<rect fill="#0e1b26" height="34" rx="6" stroke="#38bdf8" stroke-width="2" width="140" x="250" y="40"></rect>
-<circle cx="290" cy="57" fill="none" r="11" stroke="#38bdf8" stroke-width="2"></circle><circle cx="350" cy="57" fill="none" r="11" stroke="#38bdf8" stroke-width="2"></circle>
-<rect fill="#38bdf8" height="12" opacity="0.8" rx="2" width="16" x="262" y="92"></rect><rect fill="#38bdf8" height="12" opacity="0.8" rx="2" width="16" x="362" y="92"></rect>
+<rect fill="#0e1b26" height="34" rx="6" stroke="#697B93" stroke-width="2" width="140" x="250" y="40"></rect>
+<circle cx="290" cy="57" fill="none" r="11" stroke="#697B93" stroke-width="2"></circle><circle cx="350" cy="57" fill="none" r="11" stroke="#697B93" stroke-width="2"></circle>
+<rect fill="#697B93" height="12" opacity="0.8" rx="2" width="16" x="262" y="92"></rect><rect fill="#697B93" height="12" opacity="0.8" rx="2" width="16" x="362" y="92"></rect>
 <g filter="url(#m11-glow5)"><rect fill="#13261d" height="70" rx="8" stroke="#10b981" stroke-width="2.5" width="100" x="270" y="140"></rect></g>
 <text fill="#34d399" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="320" y="182">ESP32</text>
 <rect fill="#0e2018" height="30" rx="5" stroke="#34d399" stroke-width="1.8" width="70" x="285" y="222"></rect>
 <rect fill="#1c1c26" height="96" rx="10" stroke="#a8a8b3" stroke-width="2" width="40" x="178" y="150"></rect><rect fill="#1c1c26" height="96" rx="10" stroke="#a8a8b3" stroke-width="2" width="40" x="422" y="150"></rect>
 <rect fill="#0e2018" height="44" rx="4" stroke="#34d399" stroke-width="1.5" width="34" x="232" y="160"></rect><rect fill="#0e2018" height="44" rx="4" stroke="#34d399" stroke-width="1.5" width="34" x="374" y="160"></rect>
-<rect fill="#231a0b" height="44" rx="6" stroke="#fbbf24" stroke-width="2" width="120" x="260" y="270"></rect>
+<rect fill="#231a0b" height="44" rx="6" stroke="#AA85B1" stroke-width="2" width="120" x="260" y="270"></rect>
 <circle cx="320" cy="330" fill="none" r="9" stroke="#a8a8b3" stroke-width="2"></circle>
 <g fill="#d1fae5" font-family="Inter,sans-serif" font-size="15">
-<path d="M390,52 L470,30" fill="none" stroke="#38bdf8" stroke-width="1.4"></path><text x="476" y="34">HC-SR04 (distance)</text>
-<path d="M378,98 L470,86" fill="none" stroke="#38bdf8" stroke-width="1.4"></path><text x="476" y="90">IR sensors (line)</text>
+<path d="M390,52 L470,30" fill="none" stroke="#697B93" stroke-width="1.4"></path><text x="476" y="34">HC-SR04 (distance)</text>
+<path d="M378,98 L470,86" fill="none" stroke="#697B93" stroke-width="1.4"></path><text x="476" y="90">IR sensors (line)</text>
 <path d="M462,198 L500,198" fill="none" stroke="#a8a8b3" stroke-width="1.4"></path><text x="506" y="194">TT motor</text><text x="506" y="214">+ wheel</text>
 <path d="M285,237 L150,300" fill="none" stroke="#34d399" stroke-width="1.4"></path><text x="20" y="318">TB6612FNG driver</text>
-<path d="M260,292 L150,360" fill="none" stroke="#fbbf24" stroke-width="1.4"></path><text x="20" y="378">4×AA or 2×18650 batteries</text>
+<path d="M260,292 L150,360" fill="none" stroke="#AA85B1" stroke-width="1.4"></path><text x="20" y="378">4×AA or 2×18650 batteries</text>
 <path d="M311,330 L470,360" fill="none" stroke="#a8a8b3" stroke-width="1.4"></path><text x="476" y="366">caster wheel</text>
 <path d="M270,150 L150,120" fill="none" stroke="#34d399" stroke-width="1.4"></path><text x="20" y="116">brain</text>
 </g>
@@ -789,7 +791,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <svg aria-label="LED blinking circuit: ESP32 GPIO 2 connects to a 220-ohm resistor, which connects to the LED’s long leg; the LED’s short leg connects back to the ESP32 GND." class="w-full h-auto" role="img" viewbox="0 0 640 210">
 <defs>
 <pattern height="32" id="m11-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern>
-<marker id="m11-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"></path></marker>
+<marker id="m11-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"></path></marker>
 </defs>
 <rect fill="url(#m11-grid6)" height="210" width="640"></rect>
 <rect fill="#13261d" height="130" rx="12" stroke="#10b981" stroke-width="2.5" width="150" x="20" y="40"></rect>
@@ -799,14 +801,14 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <text fill="#d1fae5" text-anchor="end" x="140" y="154">GND</text>
 </g>
 <path d="M170,100 L250,100" fill="none" stroke="#34d399" stroke-width="3"></path>
-<path d="M250,100 l8,-12 l12,24 l12,-24 l12,24 l12,-24 l12,24 l8,-12" fill="none" stroke="#fbbf24" stroke-width="3"></path>
-<text fill="#fde68a" font-family="Inter,sans-serif" font-size="16" text-anchor="middle" x="292" y="72">220 Ω</text>
+<path d="M250,100 l8,-12 l12,24 l12,-24 l12,24 l12,-24 l12,24 l8,-12" fill="none" stroke="#AA85B1" stroke-width="3"></path>
+<text fill="#AA85B1" font-family="Inter,sans-serif" font-size="16" text-anchor="middle" x="292" y="72">220 Ω</text>
 <path d="M326,100 L420,100" fill="none" marker-end="url(#m11-ah6)" stroke="#34d399" stroke-width="3"></path>
 <polygon fill="#3b0f10" points="430,82 430,118 462,100" stroke="#f87171" stroke-width="2.5"></polygon>
 <line stroke="#f87171" stroke-width="3" x1="464" x2="464" y1="80" y2="120"></line>
 <path d="M470,78 l14,-14 M480,86 l14,-14" stroke="#fca5a5" stroke-width="2"></path>
 <text fill="#fecaca" font-family="Inter,sans-serif" font-size="15" text-anchor="middle" x="446" y="146">LED</text>
-<path d="M464,100 L540,100 L540,150 L170,150" fill="none" stroke="#38bdf8" stroke-width="3"></path>
+<path d="M464,100 L540,100 L540,150 L170,150" fill="none" stroke="#697B93" stroke-width="3"></path>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="14" x="560" y="96">short leg</text>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="15" text-anchor="middle" x="360" y="186">current flows out of the pin, through the resistor and LED, and back to GND</text>
 </svg>
@@ -944,7 +946,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->

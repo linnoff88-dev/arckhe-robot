@@ -33,7 +33,7 @@ git add .
 git commit -m "🎉 Inicial commit - Curso completo de Robótica"
 
 # Adicionar remote
-git remote add origin https://github.com/linnoff88-dev/robot.git
+git remote add origin https://github.com/linnoff88-dev/arckhe-robot.git
 
 # Push para GitHub
 git push -u origin master
@@ -67,10 +67,10 @@ O deploy será automático a cada push na branch `main`!
 Após alguns minutos, seu site estará disponível em:
 
 ```
-https://linnoff88-dev.github.io/arckhe-/
+https://linnoff88-dev.github.io/arckhe-robot/arckhe-/
 ```
 
-✅ **Seu site está publicado em:** https://linnoff88-dev.github.io/arckhe-/
+✅ **Seu site está publicado em:** https://linnoff88-dev.github.io/arckhe-robot/arckhe-/
 
 ## 🔄 Atualizando o Site
 
@@ -99,7 +99,7 @@ Se você quiser mudar o nome do repo depois:
 2. Digite o novo nome
 3. Clique em **Rename**
 
-A URL mudará para: `https://linnoff88-dev.github.io/arckhe-/`
+A URL mudará para: `https://linnoff88-dev.github.io/arckhe-robot/arckhe-/`
 
 ### Custom Domain (Opcional)
 
@@ -111,7 +111,7 @@ Se você tem um domínio próprio:
    ```
 2. Configure o DNS do domínio apontando para:
    ```
-   linnoff88-dev.github.io
+   https://linnoff88-dev.github.io/arckhe-robot
    ```
 
 ## 📊 Monitorar Deploys
@@ -147,7 +147,7 @@ Se você tem um domínio próprio:
 ## 📝 Estrutura de Arquivos
 
 ```
-robot/
+arckhe-robot/
 ├── docs/                   # ← Pasta servida pelo GitHub Pages
 │   ├── .nojekyll          # ← Importante!
 │   ├── index.html         # ← Página inicial
@@ -195,4 +195,4 @@ robot/
 
 🤖 **Boa sorte com seu projeto!**
 
-Para dúvidas, abra uma [Issue no repositório](https://github.com/linnoff88-dev/robot/issues).
+Para dúvidas, abra uma [Issue no repositório](https://github.com/linnoff88-dev/arckhe-robot/issues).

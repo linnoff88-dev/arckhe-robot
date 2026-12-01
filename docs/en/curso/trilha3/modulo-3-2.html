@@ -2,6 +2,7 @@
 
 <html class="dark" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="ARCKHÉ-course"/>
@@ -257,7 +258,7 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
-  colors: { primary: '#FACC15', dark: { 900: '#0c0c10', 800: '#16161e', 700: '#1c1c26', 600: '#272730' } },
+  colors: { primary: '#6C67BD', dark: { 900: '#0a0a14', 800: '#1a1a2e', 700: '#1c1c26', 600: '#26263a' } },
   fontFamily: { sora: ['Sora', 'Inter', 'system-ui', 'sans-serif'], inter: ['Inter', 'system-ui', 'sans-serif'], mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'] }
 } } };
 </script>
@@ -269,22 +270,22 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 <style>
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
-.dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
+.dark body { background-color: #0a0a14; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
+html.dark:not([data-theme]) { --bg: #0a0a14; --surface: #1a1a2e; --surface-2: #26263a; --border: #26263a; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
 @media (min-width: 640px) { .nav-trail { padding: .375rem .625rem; font-size: .875rem; line-height: 1.25rem; } .fig { padding: 1rem; } }
-.btn-primary { background: #FACC15; color: #1a1206; } .btn-primary:hover { background: #fde047; }
+.btn-primary { background: #6C67BD; color: #0a0a14; } .btn-primary:hover { background: #fde047; }
 /* figura SVG: painel escuro nos dois temas (o neon fica legível) · code box: sempre escuro */
-.fig { background: #101016; border: 1px solid #272730; border-radius: 1rem; padding: .75rem; overflow: hidden; }
-.code-box { border: 1px solid #272730; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
-.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #16161e; border-bottom: 1px solid #272730; }
+.fig { background: #101016; border: 1px solid #26263a; border-radius: 1rem; padding: .75rem; overflow: hidden; }
+.code-box { border: 1px solid #26263a; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
+.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #1a1a2e; border-bottom: 1px solid #26263a; }
 .code-file { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .75rem; color: #a8a8b3; }
-.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #272730; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
+.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #26263a; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
 .copy-btn .copy-done { display: none; color: #6ee7b7; } .copy-btn.is-copied .copy-label { display: none; } .copy-btn.is-copied .copy-done { display: inline; }
 .code-box pre { margin: 0; padding: 1rem; overflow-x: auto; background: #0b0b10; color: #e6e6e6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .82rem; line-height: 1.6; max-width: none; }
-.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #fde68a; }
+.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #AA85B1; }
 /* Light — Parte 1: base */
 html:not(.dark) body, html:not(.dark) .bg-dark-900 { background-color: #f6f6f8; color: #111827; } html:not(.dark) .bg-dark-800 { background-color: #fff; } html:not(.dark) .bg-dark-700 { background-color: #eef0f3; } html:not(.dark) .bg-dark-600 { background-color: #e2e4ea; }
 html:not(.dark) .bg-dark-800\/50 { background-color: rgba(255,255,255,.75); } html:not(.dark) .bg-dark-700\/50, html:not(.dark) .bg-dark-700\/30 { background-color: #f3f4f6; } html:not(.dark) .hover\:bg-dark-700\/50:hover, html:not(.dark) .hover\:bg-dark-700:hover { background-color: #e9ebef; } html:not(.dark) .hover\:bg-dark-600:hover { background-color: #dfe2e8; }
@@ -294,16 +295,16 @@ html:not(.dark) .border-dark-600 { border-color: #d6d8df; } html:not(.dark) .bor
 html:not(.dark) .text-emerald-400, html:not(.dark) .hover\:text-emerald-400:hover, html:not(.dark) .group:hover .group-hover\:text-emerald-400 { color: #047857; } html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(4,120,87,.12); } html:not(.dark) .bg-emerald-500\/10, html:not(.dark) .hover\:bg-emerald-500\/10:hover, html:not(.dark) .bg-emerald-900\/20, html:not(.dark) .bg-emerald-900\/30 { background-color: rgba(4,120,87,.07); } html:not(.dark) .border-emerald-500\/30, html:not(.dark) .hover\:border-emerald-500\/30:hover { border-color: rgba(4,120,87,.3); }
 html:not(.dark) .text-blue-400, html:not(.dark) .hover\:text-blue-400:hover, html:not(.dark) .group:hover .group-hover\:text-blue-400 { color: #1d4ed8; } html:not(.dark) .bg-blue-500\/20 { background-color: rgba(29,78,216,.12); } html:not(.dark) .bg-blue-500\/10, html:not(.dark) .hover\:bg-blue-500\/10:hover, html:not(.dark) .bg-blue-900\/20, html:not(.dark) .bg-blue-900\/30 { background-color: rgba(29,78,216,.07); } html:not(.dark) .border-blue-500\/30, html:not(.dark) .hover\:border-blue-500\/30:hover { border-color: rgba(29,78,216,.3); }
 html:not(.dark) .text-purple-400, html:not(.dark) .hover\:text-purple-400:hover, html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #6d28d9; } html:not(.dark) .bg-purple-500\/20 { background-color: rgba(109,40,217,.12); } html:not(.dark) .bg-purple-500\/10, html:not(.dark) .hover\:bg-purple-500\/10:hover, html:not(.dark) .bg-purple-900\/20, html:not(.dark) .bg-purple-900\/30 { background-color: rgba(109,40,217,.07); } html:not(.dark) .border-purple-500\/30, html:not(.dark) .hover\:border-purple-500\/30:hover { border-color: rgba(109,40,217,.3); }
-html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
+html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
 html:not(.dark) .text-teal-400, html:not(.dark) .hover\:text-teal-400:hover, html:not(.dark) .group:hover .group-hover\:text-teal-400 { color: #0f766e; } html:not(.dark) .bg-teal-500\/20 { background-color: rgba(15,118,110,.12); } html:not(.dark) .bg-teal-500\/10, html:not(.dark) .hover\:bg-teal-500\/10:hover, html:not(.dark) .bg-teal-900\/20, html:not(.dark) .bg-teal-900\/30 { background-color: rgba(15,118,110,.07); } html:not(.dark) .border-teal-500\/30, html:not(.dark) .hover\:border-teal-500\/30:hover { border-color: rgba(15,118,110,.3); }
 html:not(.dark) .text-rose-400, html:not(.dark) .hover\:text-rose-400:hover, html:not(.dark) .group:hover .group-hover\:text-rose-400 { color: #9f1239; } html:not(.dark) .bg-rose-500\/20 { background-color: rgba(159,18,57,.12); } html:not(.dark) .bg-rose-500\/10, html:not(.dark) .hover\:bg-rose-500\/10:hover, html:not(.dark) .bg-rose-900\/20, html:not(.dark) .bg-rose-900\/30 { background-color: rgba(159,18,57,.07); } html:not(.dark) .border-rose-500\/30, html:not(.dark) .hover\:border-rose-500\/30:hover { border-color: rgba(159,18,57,.3); }
 /* Light — Parte 3: sem gradiente + especiais (amarelo nunca é letra no claro) */
-html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #854d0e; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
+html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #6C67BD; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
 html:not(.dark) .bg-primary\/10 { background-color: rgba(250,204,21,.16); } html:not(.dark) .border-primary\/30, html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,.35); }
-html:not(.dark) .text-sky-400 { color: #0369a1; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
-/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#272730) */
+html:not(.dark) .text-sky-400 { color: #697B93; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
+/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#26263a) */
 html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
-.dark .border-dark-600 { border-color: #272730; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #272730; }
+.dark .border-dark-600 { border-color: #26263a; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #26263a; }
 /* SVG futurista: suaviza o neon no claro; pulso só sem reduce */
 html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 @keyframes rb-pulse { 0%, 100% { opacity: .6 } 50% { opacity: 1 } }
@@ -311,8 +312,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha3/modulo-3-2.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha3/modulo-3-2.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">EN</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha3/modulo-3-2.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/en/curso/trilha3/modulo-3-2.html" rel="canonical"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T3 ativa -->
 <nav aria-label="Main navigation" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -417,9 +419,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <figure class="fig mb-3">
 <svg aria-label="An image enlarged down to the pixels: each pixel has three numbers—blue, green, and red; a red pixel has the value 30, 40, 220. Beside it, the axes: x increases to the right and y downward, starting at the top-left corner." class="w-full h-auto" role="img" viewbox="0 0 640 280">
-<defs><pattern height="32" id="m32-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><marker id="m32-ah1" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker><filter height="180%" id="m32-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
+<defs><pattern height="32" id="m32-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><marker id="m32-ah1" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker><filter height="180%" id="m32-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
 <rect fill="url(#m32-grid1)" height="280" width="640"></rect>
-<g stroke="#272730" stroke-width="2">
+<g stroke="#26263a" stroke-width="2">
 <rect fill="#1e3a5f" height="40" width="40" x="40" y="50"></rect><rect fill="#1e3a5f" height="40" width="40" x="80" y="50"></rect><rect fill="#2b4c7e" height="40" width="40" x="120" y="50"></rect><rect fill="#1e3a5f" height="40" width="40" x="160" y="50"></rect>
 <rect fill="#1e3a5f" height="40" width="40" x="40" y="90"></rect><rect fill="#b91c1c" height="40" width="40" x="80" y="90"></rect><rect fill="#dc2626" height="40" width="40" x="120" y="90"></rect><rect fill="#2b4c7e" height="40" width="40" x="160" y="90"></rect>
 <rect fill="#2b4c7e" height="40" width="40" x="40" y="130"></rect><rect fill="#dc2626" height="40" width="40" x="80" y="130"></rect><rect fill="#b91c1c" height="40" width="40" x="120" y="130"></rect><rect fill="#1e3a5f" height="40" width="40" x="160" y="130"></rect>
@@ -438,8 +440,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <text fill="#7dd3fc" font-size="15" x="500" y="160">y ↓ down</text>
 <text fill="#ddd6fe" font-size="15" x="40" y="244">640 × 480 image → array (480, 640, 3): rows, columns, channels</text>
 </g>
-<path d="M40,222 L210,222" marker-end="url(#m32-ah1)" stroke="#38bdf8" stroke-width="2"></path>
-<path d="M24,50 L24,212" marker-end="url(#m32-ah1)" stroke="#38bdf8" stroke-width="2"></path>
+<path d="M40,222 L210,222" marker-end="url(#m32-ah1)" stroke="#697B93" stroke-width="2"></path>
+<path d="M24,50 L24,212" marker-end="url(#m32-ah1)" stroke="#697B93" stroke-width="2"></path>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">How to read this map:</strong> on the left, a section of an image enlarged until the little squares are visible. The pixel highlighted in purple is “red” because the R channel value is high and the others are low. Notice the B, G, R order: that’s what OpenCV uses. The cyan arrows show that y is counted from top to bottom.</p>
@@ -474,7 +476,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <defs><pattern height="32" id="m32-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><marker id="m32-ah2" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#c084fc"></path></marker></defs>
 <rect fill="url(#m32-grid2)" height="230" width="640"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle">
-<g class="rb-a"><rect fill="#0e1b26" height="90" rx="12" stroke="#38bdf8" stroke-width="2" width="135" x="12" y="50"></rect><text fill="#7dd3fc" font-size="17" font-weight="600" x="80" y="86">sensor</text><text fill="#bfe6ff" font-size="14" x="80" y="112">Camera Module 3</text></g>
+<g class="rb-a"><rect fill="#0e1b26" height="90" rx="12" stroke="#697B93" stroke-width="2" width="135" x="12" y="50"></rect><text fill="#7dd3fc" font-size="17" font-weight="600" x="80" y="86">sensor</text><text fill="#bfe6ff" font-size="14" x="80" y="112">Camera Module 3</text></g>
 <g class="rb-a"><rect fill="#1a1029" height="90" rx="12" stroke="#a855f7" stroke-width="2" width="135" x="170" y="50"></rect><text fill="#c084fc" font-size="17" font-weight="600" x="237" y="86">Pi ISP</text><text fill="#ede9fe" font-size="14" x="237" y="112">color, exposure</text></g>
 <g class="rb-a"><rect fill="#22153a" height="90" rx="12" stroke="#a855f7" stroke-width="2.5" width="135" x="328" y="50"></rect><text fill="#c084fc" font-size="17" font-weight="600" x="395" y="86">picamera2</text><text fill="#ede9fe" font-size="14" x="395" y="112">NumPy array</text></g>
 <rect fill="#1a1029" height="90" rx="12" stroke="#c084fc" stroke-width="2" width="142" x="486" y="50"></rect><text fill="#c084fc" font-size="17" font-weight="600" x="557" y="86">OpenCV</text><text fill="#ede9fe" font-size="14" x="557" y="112">your code</text>
@@ -548,7 +550,7 @@ print(<span class="s">"saved to ~/robo/quadro.jpg"</span>)</code></pre>
 <defs><lineargradient id="m32-hue" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ff0000"></stop><stop offset="0.083" stop-color="#ff8000"></stop><stop offset="0.167" stop-color="#ffff00"></stop><stop offset="0.333" stop-color="#00ff00"></stop><stop offset="0.5" stop-color="#00ffff"></stop><stop offset="0.667" stop-color="#0000ff"></stop><stop offset="0.833" stop-color="#ff00ff"></stop><stop offset="1" stop-color="#ff0000"></stop></lineargradient><pattern height="32" id="m32-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern></defs>
 <rect fill="url(#m32-grid3)" height="220" width="640"></rect>
 <rect fill="url(#m32-hue)" height="44" opacity="0.85" rx="6" width="560" x="40" y="70"></rect>
-<g fill="none" stroke-width="3"><rect height="60" rx="4" stroke="#c084fc" width="34" x="38" y="62"></rect><rect height="60" rx="4" stroke="#c084fc" width="35" x="567" y="62"></rect><rect height="60" rx="4" stroke="#38bdf8" width="126" x="164" y="62"></rect></g>
+<g fill="none" stroke-width="3"><rect height="60" rx="4" stroke="#c084fc" width="34" x="38" y="62"></rect><rect height="60" rx="4" stroke="#c084fc" width="35" x="567" y="62"></rect><rect height="60" rx="4" stroke="#697B93" width="126" x="164" y="62"></rect></g>
 <g font-family="Inter,sans-serif" font-size="15" text-anchor="middle">
 <text fill="#a8a8b3" x="40" y="146">0</text><text fill="#a8a8b3" x="320" y="146">90</text><text fill="#a8a8b3" x="600" y="146">179</text>
 <text fill="#c084fc" font-weight="600" x="56" y="48">0–10</text><text fill="#c084fc" font-weight="600" x="584" y="48">170–179</text>
@@ -626,14 +628,14 @@ print(<span class="s">"saved to ~/robo/mascara.jpg"</span>)</code></pre>
 <p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m3-2-t4-p1">The mask says “there’s red here,” but the robot needs two numbers: <strong class="text-neutral-100">where</strong> the object <strong class="text-neutral-100">how close</strong>. OpenCV finds the <strong class="text-purple-400">contours</strong> (the edges of each white blob), you keep the largest one, calculate its center and area. The center becomes the <strong class="text-neutral-100">error</strong> horizontal position (how far the object is to the left or right of the image center), and the area indicates distance: the larger it is, the closer the object is.</p>
 <figure class="fig mb-3">
 <svg aria-label="From frame to command: the mask shows two blobs; the largest contour is selected; center cx is to the right of the image’s midpoint; the error is cx minus 320, a positive value, so the robot should turn right." class="w-full h-auto" role="img" viewbox="0 0 640 280">
-<defs><pattern height="32" id="m32-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><filter height="180%" id="m32-glow4" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><marker id="m32-ah4" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker></defs>
+<defs><pattern height="32" id="m32-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><filter height="180%" id="m32-glow4" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><marker id="m32-ah4" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker></defs>
 <rect fill="url(#m32-grid4)" height="280" width="640"></rect>
 <rect fill="#0b0b10" height="210" rx="8" stroke="#3a3a46" stroke-width="2" width="400" x="40" y="30"></rect>
 <path d="M240,30 L240,240" stroke="#a8a8b3" stroke-dasharray="6 5" stroke-width="1.5"></path>
 <circle cx="90" cy="200" fill="#e6e6e6" opacity="0.5" r="12"></circle>
 <g filter="url(#m32-glow4)"><ellipse cx="340" cy="120" fill="#e6e6e6" opacity="0.9" rx="52" ry="46" stroke="#c084fc" stroke-width="3"></ellipse></g>
 <circle cx="340" cy="120" fill="#a855f7" r="6"></circle>
-<path d="M240,120 L330,120" marker-end="url(#m32-ah4)" stroke="#38bdf8" stroke-width="2.5"></path>
+<path d="M240,120 L330,120" marker-end="url(#m32-ah4)" stroke="#697B93" stroke-width="2.5"></path>
 <g font-family="Inter,sans-serif" font-size="15">
 <text fill="#a8a8b3" x="246" y="52">center: x = 320</text>
 <text fill="#ddd6fe" x="352" y="196">largest contour</text>
@@ -732,13 +734,13 @@ print(<span class="s">"Show a red object. Ctrl+C to exit."</span>)
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Bars showing the number of pixels per frame: 1920 by 1080 has about 2.1 million; 1280 by 720, 0.9 million; 640 by 480, 0.3 million; 320 by 240, 0.08 million. Fewer pixels, more frames per second." class="w-full h-auto" role="img" viewbox="0 0 640 260">
-<defs><pattern height="32" id="m32-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><lineargradient id="m32-bar5" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#a855f7"></stop><stop offset="1" stop-color="#38bdf8"></stop></lineargradient></defs>
+<defs><pattern height="32" id="m32-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><lineargradient id="m32-bar5" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#a855f7"></stop><stop offset="1" stop-color="#697B93"></stop></lineargradient></defs>
 <rect fill="url(#m32-grid5)" height="260" width="640"></rect>
 <g font-family="Inter,sans-serif" font-size="15">
 <text fill="#ede9fe" x="20" y="52">1920 × 1080</text><rect fill="url(#m32-bar5)" height="22" opacity="0.55" rx="4" width="420" x="140" y="36"></rect><text fill="#a8a8b3" x="566" y="52">2,1 M</text>
 <text fill="#ede9fe" x="20" y="102">1280 × 720</text><rect fill="url(#m32-bar5)" height="22" opacity="0.7" rx="4" width="184" x="140" y="86"></rect><text fill="#a8a8b3" x="332" y="102">0,9 M</text>
 <text fill="#c084fc" font-weight="600" x="20" y="152">640 × 480</text><rect fill="url(#m32-bar5)" height="22" rx="4" width="61" x="140" y="136"></rect><text fill="#c084fc" font-weight="600" x="210" y="152">0.3 M · good starting point</text>
-<text fill="#7dd3fc" x="20" y="202">320 × 240</text><rect fill="#38bdf8" height="22" rx="4" width="16" x="140" y="186"></rect><text fill="#7dd3fc" x="166" y="202">0.08 M · simple color, very fast</text>
+<text fill="#7dd3fc" x="20" y="202">320 × 240</text><rect fill="#697B93" height="22" rx="4" width="16" x="140" y="186"></rect><text fill="#7dd3fc" x="166" y="202">0.08 M · simple color, very fast</text>
 <text fill="#a8a8b3" font-size="14" x="20" y="244">pixels per frame (millions): processing time grows with the count</text>
 </g>
 </svg>
@@ -808,19 +810,19 @@ picam2 = Picamera2()
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Streaming: on the Pi, one task captures each frame, draws markings on it, and saves the latest JPEG; the web server on port 8000 sends that JPEG in a sequence; a phone or laptop on the same Wi-Fi network opens the address and views the video." class="w-full h-auto" role="img" viewbox="0 0 640 240">
-<defs><pattern height="32" id="m32-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><marker id="m32-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker><filter height="180%" id="m32-glow6" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
+<defs><pattern height="32" id="m32-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#a855f7" opacity="0.1" r="1.3"></circle></pattern><marker id="m32-ah6" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker><filter height="180%" id="m32-glow6" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
 <rect fill="url(#m32-grid6)" height="240" width="640"></rect>
 <rect fill="#140e1f" height="140" rx="14" stroke="#6b5a86" stroke-dasharray="6 5" stroke-width="2" width="380" x="14" y="30"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle">
 <text fill="#a8a8b3" font-size="14" x="204" y="54">Raspberry Pi 5</text>
 <rect fill="#1a1029" height="84" rx="12" stroke="#a855f7" stroke-width="2" width="160" x="30" y="70"></rect><text fill="#c084fc" font-size="16" font-weight="600" x="110" y="102">capture</text><text fill="#ede9fe" font-size="14" x="110" y="126">draw, encode</text>
 <g filter="url(#m32-glow6)"><rect fill="#22153a" height="84" rx="12" stroke="#a855f7" stroke-width="2.5" width="160" x="216" y="70"></rect></g><text fill="#c084fc" font-size="16" font-weight="600" x="296" y="102">server</text><text fill="#ede9fe" font-size="14" x="296" y="126">port 8000</text>
-<rect fill="#0e1b26" height="112" rx="16" stroke="#38bdf8" stroke-width="2" width="160" x="460" y="56"></rect><text fill="#7dd3fc" font-size="16" font-weight="600" x="540" y="96">browser</text><text fill="#bfe6ff" font-size="14" x="540" y="122">phone or</text><text fill="#bfe6ff" font-size="14" x="540" y="142">laptop</text>
+<rect fill="#0e1b26" height="112" rx="16" stroke="#697B93" stroke-width="2" width="160" x="460" y="56"></rect><text fill="#7dd3fc" font-size="16" font-weight="600" x="540" y="96">browser</text><text fill="#bfe6ff" font-size="14" x="540" y="122">phone or</text><text fill="#bfe6ff" font-size="14" x="540" y="142">laptop</text>
 <text fill="#7dd3fc" font-size="14" x="420" y="94">JPEG,</text><text fill="#7dd3fc" font-size="14" x="420" y="112">JPEG…</text>
 <text fill="#ddd6fe" font-size="15" x="320" y="206">http://robo.local:8000 · local network only</text>
 </g>
 <path d="M190,112 L208,112" marker-end="url(#m32-ah6)" stroke="#c084fc" stroke-width="2"></path>
-<path d="M376,130 L452,130" marker-end="url(#m32-ah6)" stroke="#38bdf8" stroke-width="2.2"></path>
+<path d="M376,130 L452,130" marker-end="url(#m32-ah6)" stroke="#697B93" stroke-width="2.2"></path>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-purple-400">How to read this map:</strong> Inside the Pi (dashed outline), two tasks run at the same time: one only captures and prepares the latest JPEG; the other only delivers it. Keeping them separate prevents a slow browser from delaying the robot’s vision.</p>
@@ -942,7 +944,7 @@ ThreadingHTTPServer((<span class="s">"0.0.0.0"</span>, 8000), Servidor).serve_fo
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->

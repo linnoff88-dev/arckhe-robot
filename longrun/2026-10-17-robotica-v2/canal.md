@@ -10,7 +10,7 @@ Formato: `- AAAA-MM-DD HH:MM · fato|aprendizado|glossário|armadilha · texto`
 - Pages = workflow publicando `docs/` no branch `master`. Site antigo movido p/ docs/v1/ (git mv).
 - Decisões do Nei: sem carga horária; v2; depois EN/ES; +1 módulo "como o professor ministra" (trilha 6, módulo 6-1, 8 tópicos).
 - Mapa da trilha: lado direito = tipo (Fundamento/Prática/Projeto) no lugar da duraçêo.
-- Tokens DESIGN.md (#0c0c10/#16161e/#272730, Sora) vencem o MASTER/oscoach.
+- Tokens DESIGN.md (#0a0a14/#1a1a2e/#26263a, Sora) vencem o MASTER/oscoach.
 - Fatos conferidos em docs/curso/_shared/FATOS.md (ROS 2 Lyrical LTS 22/05/2026, Gazebo Jetty/Harmonic, YOLO26, AI HAT+ 2, Orin Nano Super US$ 399 jul/2026, ledcAttach/ledcWrite(pino)).
 - i18n: scripts/localization.py → translate.py (Codex gpt-6-luna, lotes paralelos, checagem do esqueleto de código em <pre>) → render-locales.py. <code> inline nêo traduz.
 - Validador: scripts/validate.py [pt|en|es].

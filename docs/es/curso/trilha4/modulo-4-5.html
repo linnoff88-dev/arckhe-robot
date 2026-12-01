@@ -2,6 +2,7 @@
 
 <html class="dark" lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="ARCKHÉ-course"/>
@@ -257,7 +258,7 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
-  colors: { primary: '#FACC15', dark: { 900: '#0c0c10', 800: '#16161e', 700: '#1c1c26', 600: '#272730' } },
+  colors: { primary: '#6C67BD', dark: { 900: '#0a0a14', 800: '#1a1a2e', 700: '#1c1c26', 600: '#26263a' } },
   fontFamily: { sora: ['Sora', 'Inter', 'system-ui', 'sans-serif'], inter: ['Inter', 'system-ui', 'sans-serif'], mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'] }
 } } };
 </script>
@@ -269,22 +270,22 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 <style>
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
-.dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
+.dark body { background-color: #0a0a14; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
+html.dark:not([data-theme]) { --bg: #0a0a14; --surface: #1a1a2e; --surface-2: #26263a; --border: #26263a; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
 @media (min-width: 640px) { .nav-trail { padding: .375rem .625rem; font-size: .875rem; line-height: 1.25rem; } .fig { padding: 1rem; } }
-.btn-primary { background: #FACC15; color: #1a1206; } .btn-primary:hover { background: #fde047; }
+.btn-primary { background: #6C67BD; color: #0a0a14; } .btn-primary:hover { background: #fde047; }
 /* figura SVG: painel escuro nos dois temas (o neon fica legível) · code box: sempre escuro */
-.fig { background: #101016; border: 1px solid #272730; border-radius: 1rem; padding: .75rem; overflow: hidden; }
-.code-box { border: 1px solid #272730; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
-.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #16161e; border-bottom: 1px solid #272730; }
+.fig { background: #101016; border: 1px solid #26263a; border-radius: 1rem; padding: .75rem; overflow: hidden; }
+.code-box { border: 1px solid #26263a; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
+.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #1a1a2e; border-bottom: 1px solid #26263a; }
 .code-file { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .75rem; color: #a8a8b3; }
-.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #272730; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
+.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #26263a; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
 .copy-btn .copy-done { display: none; color: #6ee7b7; } .copy-btn.is-copied .copy-label { display: none; } .copy-btn.is-copied .copy-done { display: inline; }
 .code-box pre { margin: 0; padding: 1rem; overflow-x: auto; background: #0b0b10; color: #e6e6e6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .82rem; line-height: 1.6; max-width: none; }
-.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #fde68a; }
+.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #AA85B1; }
 /* Light — Parte 1: base */
 html:not(.dark) body, html:not(.dark) .bg-dark-900 { background-color: #f6f6f8; color: #111827; } html:not(.dark) .bg-dark-800 { background-color: #fff; } html:not(.dark) .bg-dark-700 { background-color: #eef0f3; } html:not(.dark) .bg-dark-600 { background-color: #e2e4ea; }
 html:not(.dark) .bg-dark-800\/50 { background-color: rgba(255,255,255,.75); } html:not(.dark) .bg-dark-700\/50, html:not(.dark) .bg-dark-700\/30 { background-color: #f3f4f6; } html:not(.dark) .hover\:bg-dark-700\/50:hover, html:not(.dark) .hover\:bg-dark-700:hover { background-color: #e9ebef; } html:not(.dark) .hover\:bg-dark-600:hover { background-color: #dfe2e8; }
@@ -294,16 +295,16 @@ html:not(.dark) .border-dark-600 { border-color: #d6d8df; } html:not(.dark) .bor
 html:not(.dark) .text-emerald-400, html:not(.dark) .hover\:text-emerald-400:hover, html:not(.dark) .group:hover .group-hover\:text-emerald-400 { color: #047857; } html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(4,120,87,.12); } html:not(.dark) .bg-emerald-500\/10, html:not(.dark) .hover\:bg-emerald-500\/10:hover, html:not(.dark) .bg-emerald-900\/20, html:not(.dark) .bg-emerald-900\/30 { background-color: rgba(4,120,87,.07); } html:not(.dark) .border-emerald-500\/30, html:not(.dark) .hover\:border-emerald-500\/30:hover { border-color: rgba(4,120,87,.3); }
 html:not(.dark) .text-blue-400, html:not(.dark) .hover\:text-blue-400:hover, html:not(.dark) .group:hover .group-hover\:text-blue-400 { color: #1d4ed8; } html:not(.dark) .bg-blue-500\/20 { background-color: rgba(29,78,216,.12); } html:not(.dark) .bg-blue-500\/10, html:not(.dark) .hover\:bg-blue-500\/10:hover, html:not(.dark) .bg-blue-900\/20, html:not(.dark) .bg-blue-900\/30 { background-color: rgba(29,78,216,.07); } html:not(.dark) .border-blue-500\/30, html:not(.dark) .hover\:border-blue-500\/30:hover { border-color: rgba(29,78,216,.3); }
 html:not(.dark) .text-purple-400, html:not(.dark) .hover\:text-purple-400:hover, html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #6d28d9; } html:not(.dark) .bg-purple-500\/20 { background-color: rgba(109,40,217,.12); } html:not(.dark) .bg-purple-500\/10, html:not(.dark) .hover\:bg-purple-500\/10:hover, html:not(.dark) .bg-purple-900\/20, html:not(.dark) .bg-purple-900\/30 { background-color: rgba(109,40,217,.07); } html:not(.dark) .border-purple-500\/30, html:not(.dark) .hover\:border-purple-500\/30:hover { border-color: rgba(109,40,217,.3); }
-html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
+html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
 html:not(.dark) .text-teal-400, html:not(.dark) .hover\:text-teal-400:hover, html:not(.dark) .group:hover .group-hover\:text-teal-400 { color: #0f766e; } html:not(.dark) .bg-teal-500\/20 { background-color: rgba(15,118,110,.12); } html:not(.dark) .bg-teal-500\/10, html:not(.dark) .hover\:bg-teal-500\/10:hover, html:not(.dark) .bg-teal-900\/20, html:not(.dark) .bg-teal-900\/30 { background-color: rgba(15,118,110,.07); } html:not(.dark) .border-teal-500\/30, html:not(.dark) .hover\:border-teal-500\/30:hover { border-color: rgba(15,118,110,.3); }
 html:not(.dark) .text-rose-400, html:not(.dark) .hover\:text-rose-400:hover, html:not(.dark) .group:hover .group-hover\:text-rose-400 { color: #9f1239; } html:not(.dark) .bg-rose-500\/20 { background-color: rgba(159,18,57,.12); } html:not(.dark) .bg-rose-500\/10, html:not(.dark) .hover\:bg-rose-500\/10:hover, html:not(.dark) .bg-rose-900\/20, html:not(.dark) .bg-rose-900\/30 { background-color: rgba(159,18,57,.07); } html:not(.dark) .border-rose-500\/30, html:not(.dark) .hover\:border-rose-500\/30:hover { border-color: rgba(159,18,57,.3); }
 /* Light — Parte 3: sem gradiente + especiais (amarelo nunca é letra no claro) */
-html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #854d0e; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
+html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #6C67BD; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
 html:not(.dark) .bg-primary\/10 { background-color: rgba(250,204,21,.16); } html:not(.dark) .border-primary\/30, html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,.35); }
-html:not(.dark) .text-sky-400 { color: #0369a1; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
-/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#272730) */
+html:not(.dark) .text-sky-400 { color: #697B93; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
+/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#26263a) */
 html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
-.dark .border-dark-600 { border-color: #272730; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #272730; }
+.dark .border-dark-600 { border-color: #26263a; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #26263a; }
 /* SVG futurista: suaviza o neon no claro; pulso só sem reduce */
 html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 @keyframes rb-pulse { 0%, 100% { opacity: .6 } 50% { opacity: 1 } }
@@ -311,8 +312,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha4/modulo-4-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-5.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-5.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-5.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha4/modulo-4-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-4-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha4/modulo-4-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/en/curso/trilha4/modulo-4-5.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/es/curso/trilha4/modulo-4-5.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha4/modulo-4-5.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/es/curso/trilha4/modulo-4-5.html" rel="canonical"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="../../../en/curso/trilha4/modulo-4-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="modulo-4-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <a class="skip" href="#conteudo">Saltar al contenido</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T4 ativa -->
 <nav aria-label="Navegación principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -421,19 +423,19 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Arquitectura de Nav2: el objetivo entra en BT Navigator, que llama al planner (ruta global en el mapa de costo global), al controller (velocidad en cada instante en el mapa de costo local) y al behavior server (recuperación); map server y AMCL proporcionan el mapa y la posición; la salida es /cmd_vel para los motores." class="w-full h-auto" role="img" viewbox="0 0 640 340">
-<defs><pattern height="32" id="m45-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
-<filter height="180%" id="m45-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><marker id="m45-ah1" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"></path></marker>
-<marker id="m45-ah1c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker></defs>
+<defs><pattern height="32" id="m45-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern>
+<filter height="180%" id="m45-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><marker id="m45-ah1" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"></path></marker>
+<marker id="m45-ah1c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker></defs>
 <rect fill="url(#m45-grid1)" height="340" width="640"></rect><g font-family="Inter,sans-serif" text-anchor="middle">
-<rect fill="#0e1b26" height="54" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="20" y="20"></rect><text fill="#bfe6ff" font-size="16" x="95" y="53">objetivo (x, y)</text><g filter="url(#m45-glow1)"><rect fill="#2a1d0a" height="66" rx="12" stroke="#fbbf24" stroke-width="2.5" width="180" x="230" y="14"></rect></g>
-<text fill="#fbbf24" font-size="17" font-weight="600" x="320" y="42">BT Navigator</text><text fill="#fef3c7" font-size="14" x="320" y="64">árbol de comportamiento</text><rect fill="#261a08" height="70" rx="12" stroke="#f59e0b" stroke-width="2" width="180" x="20" y="130"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="110" y="160">Planner</text><text fill="#fef3c7" font-size="14" x="110" y="182">ruta en todo el mapa</text>
-<rect fill="#261a08" height="70" rx="12" stroke="#f59e0b" stroke-width="2" width="180" x="230" y="130"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="320" y="160">Controller</text><text fill="#fef3c7" font-size="14" x="320" y="182">velocidad actual</text><rect fill="#261a08" height="70" rx="12" stroke="#f59e0b" stroke-width="2" width="180" x="440" y="130"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="530" y="160">Behaviors</text><text fill="#fef3c7" font-size="14" x="530" y="182">girar, retroceder, esperar</text>
-<rect fill="#0e1b26" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="180" x="20" y="250"></rect><text fill="#bfe6ff" font-size="15" x="110" y="276">map server + AMCL</text><text fill="#7dd3fc" font-size="13" x="110" y="296">mapa y posición</text><rect fill="#0e1b26" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="180" x="230" y="250"></rect><text fill="#bfe6ff" font-size="15" x="320" y="276">costmaps</text><text fill="#7dd3fc" font-size="13" x="320" y="296">global y local</text>
-<rect fill="#2a1d0a" height="60" rx="12" stroke="#fbbf24" stroke-width="2" width="150" x="470" y="250"></rect><text fill="#fde68a" font-size="16" font-weight="600" x="545" y="286">/cmd_vel</text></g>
-<g fill="none" stroke-width="2"><path d="M170,47 L222,47" marker-end="url(#m45-ah1c)" stroke="#38bdf8"></path>
-<path d="M290,80 L130,124" marker-end="url(#m45-ah1)" stroke="#fbbf24"></path><path d="M320,80 L320,122" marker-end="url(#m45-ah1)" stroke="#fbbf24"></path>
-<path d="M350,80 L510,124" marker-end="url(#m45-ah1)" stroke="#fbbf24"></path><path d="M110,244 L110,208" marker-end="url(#m45-ah1c)" stroke="#38bdf8" stroke-dasharray="5 4"></path>
-<path d="M320,244 L320,208" marker-end="url(#m45-ah1c)" stroke="#38bdf8" stroke-dasharray="5 4"></path><path d="M410,165 C450,165 470,220 520,244" marker-end="url(#m45-ah1)" stroke="#fbbf24"></path>
+<rect fill="#0e1b26" height="54" rx="10" stroke="#697B93" stroke-width="2" width="150" x="20" y="20"></rect><text fill="#bfe6ff" font-size="16" x="95" y="53">objetivo (x, y)</text><g filter="url(#m45-glow1)"><rect fill="#2a1d0a" height="66" rx="12" stroke="#AA85B1" stroke-width="2.5" width="180" x="230" y="14"></rect></g>
+<text fill="#AA85B1" font-size="17" font-weight="600" x="320" y="42">BT Navigator</text><text fill="#fef3c7" font-size="14" x="320" y="64">árbol de comportamiento</text><rect fill="#261a08" height="70" rx="12" stroke="#6C67BD" stroke-width="2" width="180" x="20" y="130"></rect><text fill="#AA85B1" font-size="16" font-weight="600" x="110" y="160">Planner</text><text fill="#fef3c7" font-size="14" x="110" y="182">ruta en todo el mapa</text>
+<rect fill="#261a08" height="70" rx="12" stroke="#6C67BD" stroke-width="2" width="180" x="230" y="130"></rect><text fill="#AA85B1" font-size="16" font-weight="600" x="320" y="160">Controller</text><text fill="#fef3c7" font-size="14" x="320" y="182">velocidad actual</text><rect fill="#261a08" height="70" rx="12" stroke="#6C67BD" stroke-width="2" width="180" x="440" y="130"></rect><text fill="#AA85B1" font-size="16" font-weight="600" x="530" y="160">Behaviors</text><text fill="#fef3c7" font-size="14" x="530" y="182">girar, retroceder, esperar</text>
+<rect fill="#0e1b26" height="60" rx="12" stroke="#697B93" stroke-width="2" width="180" x="20" y="250"></rect><text fill="#bfe6ff" font-size="15" x="110" y="276">map server + AMCL</text><text fill="#7dd3fc" font-size="13" x="110" y="296">mapa y posición</text><rect fill="#0e1b26" height="60" rx="12" stroke="#697B93" stroke-width="2" width="180" x="230" y="250"></rect><text fill="#bfe6ff" font-size="15" x="320" y="276">costmaps</text><text fill="#7dd3fc" font-size="13" x="320" y="296">global y local</text>
+<rect fill="#2a1d0a" height="60" rx="12" stroke="#AA85B1" stroke-width="2" width="150" x="470" y="250"></rect><text fill="#AA85B1" font-size="16" font-weight="600" x="545" y="286">/cmd_vel</text></g>
+<g fill="none" stroke-width="2"><path d="M170,47 L222,47" marker-end="url(#m45-ah1c)" stroke="#697B93"></path>
+<path d="M290,80 L130,124" marker-end="url(#m45-ah1)" stroke="#AA85B1"></path><path d="M320,80 L320,122" marker-end="url(#m45-ah1)" stroke="#AA85B1"></path>
+<path d="M350,80 L510,124" marker-end="url(#m45-ah1)" stroke="#AA85B1"></path><path d="M110,244 L110,208" marker-end="url(#m45-ah1c)" stroke="#697B93" stroke-dasharray="5 4"></path>
+<path d="M320,244 L320,208" marker-end="url(#m45-ah1c)" stroke="#697B93" stroke-dasharray="5 4"></path><path d="M410,165 C450,165 470,220 520,244" marker-end="url(#m45-ah1)" stroke="#AA85B1"></path>
 </g>
 </svg>
 </figure>
@@ -477,11 +479,11 @@ ros2 node list | grep -E "planner|controller|bt_navigator|amcl|behavior"</code><
 <p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t2-p1">Con el mapa listo, el robot ya no necesita SLAM: solo necesita descubrir <strong class="text-neutral-100">dónde está dentro de un mapa que ya conoce</strong>. Quien hace esto en Nav2 es <strong class="text-amber-400">AMCL</strong>. Distribuye cientos de «posibles» posiciones (partículas) por el mapa, compara lo que el LiDAR debería ver en cada una con lo que realmente ve y conserva las que coinciden. A medida que el robot avanza, la nube se concentra alrededor de la posición real.</p>
 <figure class="fig mb-3">
 <svg aria-label="Tres cuadros de AMCL: al inicio las partículas están dispersas por la habitación; después de avanzar un poco, se agrupan en dos grupos; al final, forman una nube pequeña alrededor del robot." class="w-full h-auto" role="img" viewbox="0 0 640 230">
-<defs><pattern height="32" id="m45-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m45-grid2)" height="230" width="640"></rect>
-<g fill="none" stroke="#a8a8b3" stroke-width="2.5"><rect height="150" width="190" x="15" y="20"></rect><rect height="150" width="190" x="225" y="20"></rect><rect height="150" width="190" x="435" y="20"></rect></g><g fill="#fbbf24" opacity="0.85">
+<defs><pattern height="32" id="m45-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m45-grid2)" height="230" width="640"></rect>
+<g fill="none" stroke="#a8a8b3" stroke-width="2.5"><rect height="150" width="190" x="15" y="20"></rect><rect height="150" width="190" x="225" y="20"></rect><rect height="150" width="190" x="435" y="20"></rect></g><g fill="#AA85B1" opacity="0.85">
 <circle cx="40" cy="45" r="3"></circle><circle cx="90" cy="60" r="3"></circle><circle cx="160" cy="40" r="3"></circle><circle cx="185" cy="100" r="3"></circle><circle cx="60" cy="120" r="3"></circle><circle cx="120" cy="150" r="3"></circle><circle cx="150" cy="110" r="3"></circle><circle cx="35" cy="160" r="3"></circle><circle cx="110" cy="90" r="3"></circle><circle cx="175" cy="150" r="3"></circle><circle cx="260" cy="60" r="3"></circle><circle cx="268" cy="70" r="3"></circle><circle cx="252" cy="72" r="3"></circle><circle cx="270" cy="55" r="3"></circle><circle cx="370" cy="130" r="3"></circle><circle cx="380" cy="122" r="3"></circle><circle cx="362" cy="138" r="3"></circle><circle cx="376" cy="140" r="3"></circle><circle cx="388" cy="132" r="3"></circle>
 <circle cx="560" cy="110" r="3"></circle><circle cx="566" cy="104" r="3"></circle><circle cx="554" cy="116" r="3"></circle><circle cx="570" cy="114" r="3"></circle><circle cx="558" cy="100" r="3"></circle></g>
-<circle cx="562" cy="110" fill="none" r="12" stroke="#38bdf8" stroke-width="2.5"></circle><g font-family="Inter,sans-serif" font-size="15" text-anchor="middle">
+<circle cx="562" cy="110" fill="none" r="12" stroke="#697B93" stroke-width="2.5"></circle><g font-family="Inter,sans-serif" font-size="15" text-anchor="middle">
 <text fill="#fef3c7" x="110" y="196">1. no sé dónde estoy</text><text fill="#fef3c7" x="320" y="196">2. dos lugares parecidos</text><text fill="#7dd3fc" x="530" y="196">3. localizado</text><text fill="#a8a8b3" font-size="14" x="320" y="220">cada punto ámbar es una posible posición; el robot real es el círculo cian</text>
 </g>
 </svg>
@@ -537,12 +539,12 @@ ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
 <p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t3-p1">El mapa guardado solo indica "libre" o "pared". Para planificar, Nav2 necesita algo más: <strong class="text-neutral-100">cuánto cuesta pasar por cada celda</strong>. Este es el <strong class="text-amber-400">mapa de costos</strong> (costmap). Se compone de capas sumadas: la capa estática proviene del mapa guardado, la de obstáculos proviene del LiDAR en tiempo real (la silla que cambió de lugar) y la de inflación crea un "margen" alrededor de todo, con un costo alto cerca de la pared y bajo en medio del pasillo.</p>
 <figure class="fig mb-3">
 <svg aria-label="Tres capas del mapa de costo apiladas: estática (paredes del mapa guardado), obstáculos (lo que ve el LiDAR ahora) e inflación (franja de margen alrededor); al sumarlas, forman el mapa de costo que usa el planificador." class="w-full h-auto" role="img" viewbox="0 0 640 300">
-<defs><pattern height="32" id="m45-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
-<radialgradient id="m45-infl"><stop offset="0.35" stop-color="#f59e0b" stop-opacity="0.9"></stop><stop offset="1" stop-color="#f59e0b" stop-opacity="0"></stop></radialgradient></defs>
+<defs><pattern height="32" id="m45-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern>
+<radialgradient id="m45-infl"><stop offset="0.35" stop-color="#6C67BD" stop-opacity="0.9"></stop><stop offset="1" stop-color="#6C67BD" stop-opacity="0"></stop></radialgradient></defs>
 <rect fill="url(#m45-grid3)" height="300" width="640"></rect><g font-family="Inter,sans-serif" font-size="15">
-<polygon fill="#16161e" points="60,40 300,40 260,90 20,90" stroke="#a8a8b3" stroke-width="2"></polygon><rect fill="#e6e6e6" height="8" transform="skewX(-38)" width="150" x="70" y="52"></rect><text fill="#fef3c7" x="320" y="70">estática: paredes del mapa guardado</text>
-<polygon fill="#16161e" points="60,115 300,115 260,165 20,165" stroke="#38bdf8" stroke-width="2"></polygon><circle cx="170" cy="140" fill="#38bdf8" r="8"></circle><text fill="#bfe6ff" x="320" y="145">obstáculos: lo que ve el LiDAR ahora</text>
-<polygon fill="#16161e" points="60,190 300,190 260,240 20,240" stroke="#f59e0b" stroke-width="2"></polygon><ellipse cx="160" cy="215" fill="url(#m45-infl)" rx="46" ry="20"></ellipse><text fill="#fde68a" x="320" y="220">inflación: margen de seguridad</text>
+<polygon fill="#1a1a2e" points="60,40 300,40 260,90 20,90" stroke="#a8a8b3" stroke-width="2"></polygon><rect fill="#e6e6e6" height="8" transform="skewX(-38)" width="150" x="70" y="52"></rect><text fill="#fef3c7" x="320" y="70">estática: paredes del mapa guardado</text>
+<polygon fill="#1a1a2e" points="60,115 300,115 260,165 20,165" stroke="#697B93" stroke-width="2"></polygon><circle cx="170" cy="140" fill="#697B93" r="8"></circle><text fill="#bfe6ff" x="320" y="145">obstáculos: lo que ve el LiDAR ahora</text>
+<polygon fill="#1a1a2e" points="60,190 300,190 260,240 20,240" stroke="#6C67BD" stroke-width="2"></polygon><ellipse cx="160" cy="215" fill="url(#m45-infl)" rx="46" ry="20"></ellipse><text fill="#AA85B1" x="320" y="220">inflación: margen de seguridad</text>
 <text fill="#7dd3fc" font-weight="600" text-anchor="middle" x="320" y="276">estática + obstáculos + inflación = mapa de costos</text></g>
 </svg>
 </figure>
@@ -550,12 +552,12 @@ ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
 <p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t3-p2">Hay dos mapas de costos. El <strong class="text-neutral-100">global</strong> cubre todo el mapa y sirve al <strong class="text-neutral-100">planner</strong>, que traza la ruta del punto A al B (algoritmos como NavFn o Smac). El <strong class="text-neutral-100">local</strong> es una ventana pequeña que se mueve con el robot y sirve al <strong class="text-neutral-100">controller</strong>, que elige la velocidad en cada instante para seguir la ruta sin chocar (algoritmos como DWB, MPPI o Regulated Pure Pursuit).</p>
 <figure class="fig mb-3">
 <svg aria-label="Ruta global discontinua del robot hasta el objetivo pasando por la puerta; dentro de la ventana local alrededor del robot, el controlador esquiva una caja que no estaba en el mapa." class="w-full h-auto" role="img" viewbox="0 0 640 250">
-<defs><pattern height="32" id="m45-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m45-grid4)" height="250" width="640"></rect>
-<path d="M20,20 H620 V230 H20 Z M330,20 V100 M330,150 V230" fill="none" stroke="#a8a8b3" stroke-width="3"></path><path d="M80,180 C160,170 260,130 330,125 C420,120 520,90 570,60" fill="none" stroke="#fbbf24" stroke-dasharray="8 6" stroke-width="2.5"></path>
-<rect fill="#38bdf8" height="110" opacity="0.07" rx="8" stroke="#38bdf8" stroke-dasharray="4 4" width="170" x="50" y="110"></rect><rect fill="#0e1b26" height="24" stroke="#38bdf8" stroke-width="2" width="30" x="150" y="146"></rect>
-<path d="M80,180 C110,178 140,190 165,190 C190,190 200,160 215,150" fill="none" stroke="#38bdf8" stroke-width="3"></path><circle cx="80" cy="180" fill="#261a08" r="12" stroke="#f59e0b" stroke-width="2.5"></circle>
-<circle cx="570" cy="60" fill="none" r="10" stroke="#fbbf24" stroke-width="3"></circle><circle cx="570" cy="60" fill="#fbbf24" r="3"></circle><g font-family="Inter,sans-serif" font-size="15">
-<text fill="#fde68a" x="440" y="200">ruta global (planner)</text><text fill="#7dd3fc" x="60" y="104">ventana local (controller)</text>
+<defs><pattern height="32" id="m45-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern></defs><rect fill="url(#m45-grid4)" height="250" width="640"></rect>
+<path d="M20,20 H620 V230 H20 Z M330,20 V100 M330,150 V230" fill="none" stroke="#a8a8b3" stroke-width="3"></path><path d="M80,180 C160,170 260,130 330,125 C420,120 520,90 570,60" fill="none" stroke="#AA85B1" stroke-dasharray="8 6" stroke-width="2.5"></path>
+<rect fill="#697B93" height="110" opacity="0.07" rx="8" stroke="#697B93" stroke-dasharray="4 4" width="170" x="50" y="110"></rect><rect fill="#0e1b26" height="24" stroke="#697B93" stroke-width="2" width="30" x="150" y="146"></rect>
+<path d="M80,180 C110,178 140,190 165,190 C190,190 200,160 215,150" fill="none" stroke="#697B93" stroke-width="3"></path><circle cx="80" cy="180" fill="#261a08" r="12" stroke="#6C67BD" stroke-width="2.5"></circle>
+<circle cx="570" cy="60" fill="none" r="10" stroke="#AA85B1" stroke-width="3"></circle><circle cx="570" cy="60" fill="#AA85B1" r="3"></circle><g font-family="Inter,sans-serif" font-size="15">
+<text fill="#AA85B1" x="440" y="200">ruta global (planner)</text><text fill="#7dd3fc" x="60" y="104">ventana local (controller)</text>
 <text fill="#fef3c7" x="545" y="40">objetivo</text><text fill="#a8a8b3" x="345" y="88">puerto</text>
 </g>
 </svg>
@@ -703,16 +705,16 @@ ros2 launch nav2_bringup bringup_launch.py map:=$HOME/mapas/mapa.yaml params_fil
 <p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t5-p1">En el mundo real, el robot se va a atascar: una silla bloquea el camino, una persona se detiene enfrente, una rueda se queda atrapada en la alfombra. Nav2 no se rinde ante el primer fallo. La <strong class="text-amber-400">árbol de comportamiento</strong> del BT Navigator indica qué intentar: primero limpiar el mapa de costos (puede que el obstáculo ya no esté), después girar en el lugar para que el LiDAR vea mejor, esperar, retroceder un poco y volver a planificar. Solo después de varios intentos se considera que el objetivo falló.</p>
 <figure class="fig mb-3">
 <svg aria-label="Árbol de comportamiento simplificado: el nodo de recuperación primero intenta navegar (planificar y seguir); si falla, ejecuta en secuencia limpiar el mapa de costo, girar, esperar y retroceder, e intenta navegar de nuevo, hasta alcanzar un número máximo de intentos." class="w-full h-auto" role="img" viewbox="0 0 640 300">
-<defs><pattern height="32" id="m45-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
+<defs><pattern height="32" id="m45-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern>
 <marker id="m45-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#a8a8b3"></path></marker></defs>
 <rect fill="url(#m45-grid5)" height="300" width="640"></rect><g fill="none" stroke="#a8a8b3" stroke-width="1.8">
 <path d="M320,74 L170,118" marker-end="url(#m45-ah5)"></path><path d="M320,74 L470,118" marker-end="url(#m45-ah5)"></path><path d="M170,172 L90,218" marker-end="url(#m45-ah5)"></path><path d="M170,172 L250,218" marker-end="url(#m45-ah5)"></path>
 <path d="M470,172 L385,218" marker-end="url(#m45-ah5)"></path><path d="M470,172 L466,218" marker-end="url(#m45-ah5)"></path><path d="M470,172 L565,218" marker-end="url(#m45-ah5)"></path></g>
-<g font-family="Inter,sans-serif" text-anchor="middle"><rect fill="#2a1d0a" height="54" rx="12" stroke="#fbbf24" stroke-width="2.5" width="220" x="210" y="20"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="320" y="44">Recuperación</text><text fill="#fef3c7" font-size="13" x="320" y="64">hasta N intentos</text>
-<rect fill="#261a08" height="50" rx="10" stroke="#f59e0b" stroke-width="2" width="180" x="80" y="122"></rect><text fill="#fbbf24" font-size="16" x="170" y="153">1.º navegar</text><rect fill="#0e1b26" height="50" rx="10" stroke="#38bdf8" stroke-width="2" width="180" x="380" y="122"></rect><text fill="#7dd3fc" font-size="16" x="470" y="153">si falla: recuperar</text>
-<rect fill="#261a08" height="44" rx="8" stroke="#f59e0b" width="120" x="30" y="222"></rect><text fill="#fef3c7" font-size="14" x="90" y="249">planificar</text><rect fill="#261a08" height="44" rx="8" stroke="#f59e0b" width="120" x="190" y="222"></rect><text fill="#fef3c7" font-size="14" x="250" y="249">seguir</text>
-<rect fill="#0e1b26" height="44" rx="8" stroke="#38bdf8" width="80" x="340" y="222"></rect><text fill="#bfe6ff" font-size="14" x="380" y="249">limpiar</text><rect fill="#0e1b26" height="44" rx="8" stroke="#38bdf8" width="76" x="428" y="222"></rect><text fill="#bfe6ff" font-size="14" x="466" y="249">girar</text>
-<rect fill="#0e1b26" height="44" rx="8" stroke="#38bdf8" width="116" x="512" y="222"></rect><text fill="#bfe6ff" font-size="14" x="570" y="249">esperar, retroceder</text><text fill="#a8a8b3" font-size="14" x="320" y="292">después de recuperarse, vuelve a intentar "navegar"</text>
+<g font-family="Inter,sans-serif" text-anchor="middle"><rect fill="#2a1d0a" height="54" rx="12" stroke="#AA85B1" stroke-width="2.5" width="220" x="210" y="20"></rect><text fill="#AA85B1" font-size="16" font-weight="600" x="320" y="44">Recuperación</text><text fill="#fef3c7" font-size="13" x="320" y="64">hasta N intentos</text>
+<rect fill="#261a08" height="50" rx="10" stroke="#6C67BD" stroke-width="2" width="180" x="80" y="122"></rect><text fill="#AA85B1" font-size="16" x="170" y="153">1.º navegar</text><rect fill="#0e1b26" height="50" rx="10" stroke="#697B93" stroke-width="2" width="180" x="380" y="122"></rect><text fill="#7dd3fc" font-size="16" x="470" y="153">si falla: recuperar</text>
+<rect fill="#261a08" height="44" rx="8" stroke="#6C67BD" width="120" x="30" y="222"></rect><text fill="#fef3c7" font-size="14" x="90" y="249">planificar</text><rect fill="#261a08" height="44" rx="8" stroke="#6C67BD" width="120" x="190" y="222"></rect><text fill="#fef3c7" font-size="14" x="250" y="249">seguir</text>
+<rect fill="#0e1b26" height="44" rx="8" stroke="#697B93" width="80" x="340" y="222"></rect><text fill="#bfe6ff" font-size="14" x="380" y="249">limpiar</text><rect fill="#0e1b26" height="44" rx="8" stroke="#697B93" width="76" x="428" y="222"></rect><text fill="#bfe6ff" font-size="14" x="466" y="249">girar</text>
+<rect fill="#0e1b26" height="44" rx="8" stroke="#697B93" width="116" x="512" y="222"></rect><text fill="#bfe6ff" font-size="14" x="570" y="249">esperar, retroceder</text><text fill="#a8a8b3" font-size="14" x="320" y="292">después de recuperarse, vuelve a intentar "navegar"</text>
 </g>
 </svg>
 </figure>
@@ -792,13 +794,13 @@ rclpy.shutdown()</code></pre>
 <p class="text-neutral-300 leading-relaxed mb-6" data-ARCKHÉ-block="m4-5-t6-p1">Una ronda es una lista de <strong class="text-amber-400">waypoints</strong> (puntos de paso): sala, pasillo, cocina y regreso a la base. Nav2 <span class="font-mono text-xs">BasicNavigator</span> tiene <span class="font-mono text-xs">followWaypoints</span>, que visita los puntos en orden e informa en cuál está. Si falla un punto (puerta cerrada), de forma predeterminada continúa al siguiente y, al final, indica cuáles fallaron.</p>
 <figure class="fig mb-3">
 <svg aria-label="Plano de una casa con cuatro habitaciones y una ronda: base en la sala, punto 1 en el pasillo, punto 2 en la cocina, punto 3 en el dormitorio y regreso a la base; la escalera está marcada como área prohibida." class="w-full h-auto" role="img" viewbox="0 0 640 300">
-<defs><pattern height="32" id="m45-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
+<defs><pattern height="32" id="m45-grid6" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern>
 <pattern height="10" id="m45-hatch" patterntransform="rotate(45)" patternunits="userSpaceOnUse" width="10"><line stroke="#f87171" stroke-width="3" x1="0" x2="0" y1="0" y2="10"></line></pattern></defs>
 <rect fill="url(#m45-grid6)" height="300" width="640"></rect><g fill="none" stroke="#a8a8b3" stroke-width="3"><rect height="260" width="600" x="20" y="20"></rect><path d="M300,20 V120 M300,170 V280 M20,150 H120 M170,150 H300 M300,150 H420 M470,150 H620"></path></g>
 <rect fill="url(#m45-hatch)" height="70" opacity="0.5" width="90" x="520" y="200"></rect><g fill="#a8a8b3" font-family="Inter,sans-serif" font-size="15"><text x="40" y="45">sala</text><text x="320" y="45">cocina</text><text x="40" y="175">dormitorio</text><text x="320" y="175">pasillo</text><text fill="#fca5a5" x="526" y="194">escalera</text></g>
-<path d="M150,90 C220,100 260,150 360,150 C420,150 440,90 460,80 M460,80 C380,110 340,200 160,220 C120,220 120,140 150,90" fill="none" stroke="#fbbf24" stroke-dasharray="8 5" stroke-width="2.5"></path><g font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle">
-<circle cx="150" cy="90" fill="#0e1b26" r="15" stroke="#38bdf8" stroke-width="2.5"></circle><text fill="#7dd3fc" x="150" y="95">B</text><circle cx="360" cy="150" fill="#261a08" r="14" stroke="#f59e0b" stroke-width="2.5"></circle><text fill="#fbbf24" x="360" y="155">1</text>
-<circle cx="460" cy="80" fill="#261a08" r="14" stroke="#f59e0b" stroke-width="2.5"></circle><text fill="#fbbf24" x="460" y="85">2</text><circle cx="160" cy="220" fill="#261a08" r="14" stroke="#f59e0b" stroke-width="2.5"></circle><text fill="#fbbf24" x="160" y="225">3</text>
+<path d="M150,90 C220,100 260,150 360,150 C420,150 440,90 460,80 M460,80 C380,110 340,200 160,220 C120,220 120,140 150,90" fill="none" stroke="#AA85B1" stroke-dasharray="8 5" stroke-width="2.5"></path><g font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+<circle cx="150" cy="90" fill="#0e1b26" r="15" stroke="#697B93" stroke-width="2.5"></circle><text fill="#7dd3fc" x="150" y="95">B</text><circle cx="360" cy="150" fill="#261a08" r="14" stroke="#6C67BD" stroke-width="2.5"></circle><text fill="#AA85B1" x="360" y="155">1</text>
+<circle cx="460" cy="80" fill="#261a08" r="14" stroke="#6C67BD" stroke-width="2.5"></circle><text fill="#AA85B1" x="460" y="85">2</text><circle cx="160" cy="220" fill="#261a08" r="14" stroke="#6C67BD" stroke-width="2.5"></circle><text fill="#AA85B1" x="160" y="225">3</text>
 </g>
 </svg>
 </figure>
@@ -923,7 +925,7 @@ rclpy.shutdown()</code></pre>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica de cero a experto · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licencia MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->

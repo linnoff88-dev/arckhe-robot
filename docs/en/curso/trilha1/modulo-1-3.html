@@ -2,6 +2,7 @@
 
 <html class="dark" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="ARCKHÉ-course"/>
@@ -257,7 +258,7 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
-  colors: { primary: '#FACC15', dark: { 900: '#0c0c10', 800: '#16161e', 700: '#1c1c26', 600: '#272730' } },
+  colors: { primary: '#6C67BD', dark: { 900: '#0a0a14', 800: '#1a1a2e', 700: '#1c1c26', 600: '#26263a' } },
   fontFamily: { sora: ['Sora', 'Inter', 'system-ui', 'sans-serif'], inter: ['Inter', 'system-ui', 'sans-serif'], mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'] }
 } } };
 </script>
@@ -269,22 +270,22 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 <style>
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
-.dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
+.dark body { background-color: #0a0a14; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
+html.dark:not([data-theme]) { --bg: #0a0a14; --surface: #1a1a2e; --surface-2: #26263a; --border: #26263a; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
 @media (min-width: 640px) { .nav-trail { padding: .375rem .625rem; font-size: .875rem; line-height: 1.25rem; } .fig { padding: 1rem; } }
-.btn-primary { background: #FACC15; color: #1a1206; } .btn-primary:hover { background: #fde047; }
+.btn-primary { background: #6C67BD; color: #0a0a14; } .btn-primary:hover { background: #fde047; }
 /* figura SVG: painel escuro nos dois temas (o neon fica legível) · code box: sempre escuro */
-.fig { background: #101016; border: 1px solid #272730; border-radius: 1rem; padding: .75rem; overflow: hidden; }
-.code-box { border: 1px solid #272730; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
-.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #16161e; border-bottom: 1px solid #272730; }
+.fig { background: #101016; border: 1px solid #26263a; border-radius: 1rem; padding: .75rem; overflow: hidden; }
+.code-box { border: 1px solid #26263a; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
+.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #1a1a2e; border-bottom: 1px solid #26263a; }
 .code-file { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .75rem; color: #a8a8b3; }
-.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #272730; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
+.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #26263a; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
 .copy-btn .copy-done { display: none; color: #6ee7b7; } .copy-btn.is-copied .copy-label { display: none; } .copy-btn.is-copied .copy-done { display: inline; }
 .code-box pre { margin: 0; padding: 1rem; overflow-x: auto; background: #0b0b10; color: #e6e6e6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .82rem; line-height: 1.6; max-width: none; }
-.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #fde68a; }
+.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #AA85B1; }
 /* Light — Parte 1: base */
 html:not(.dark) body, html:not(.dark) .bg-dark-900 { background-color: #f6f6f8; color: #111827; } html:not(.dark) .bg-dark-800 { background-color: #fff; } html:not(.dark) .bg-dark-700 { background-color: #eef0f3; } html:not(.dark) .bg-dark-600 { background-color: #e2e4ea; }
 html:not(.dark) .bg-dark-800\/50 { background-color: rgba(255,255,255,.75); } html:not(.dark) .bg-dark-700\/50, html:not(.dark) .bg-dark-700\/30 { background-color: #f3f4f6; } html:not(.dark) .hover\:bg-dark-700\/50:hover, html:not(.dark) .hover\:bg-dark-700:hover { background-color: #e9ebef; } html:not(.dark) .hover\:bg-dark-600:hover { background-color: #dfe2e8; }
@@ -294,16 +295,16 @@ html:not(.dark) .border-dark-600 { border-color: #d6d8df; } html:not(.dark) .bor
 html:not(.dark) .text-emerald-400, html:not(.dark) .hover\:text-emerald-400:hover, html:not(.dark) .group:hover .group-hover\:text-emerald-400 { color: #047857; } html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(4,120,87,.12); } html:not(.dark) .bg-emerald-500\/10, html:not(.dark) .hover\:bg-emerald-500\/10:hover, html:not(.dark) .bg-emerald-900\/20, html:not(.dark) .bg-emerald-900\/30 { background-color: rgba(4,120,87,.07); } html:not(.dark) .border-emerald-500\/30, html:not(.dark) .hover\:border-emerald-500\/30:hover { border-color: rgba(4,120,87,.3); }
 html:not(.dark) .text-blue-400, html:not(.dark) .hover\:text-blue-400:hover, html:not(.dark) .group:hover .group-hover\:text-blue-400 { color: #1d4ed8; } html:not(.dark) .bg-blue-500\/20 { background-color: rgba(29,78,216,.12); } html:not(.dark) .bg-blue-500\/10, html:not(.dark) .hover\:bg-blue-500\/10:hover, html:not(.dark) .bg-blue-900\/20, html:not(.dark) .bg-blue-900\/30 { background-color: rgba(29,78,216,.07); } html:not(.dark) .border-blue-500\/30, html:not(.dark) .hover\:border-blue-500\/30:hover { border-color: rgba(29,78,216,.3); }
 html:not(.dark) .text-purple-400, html:not(.dark) .hover\:text-purple-400:hover, html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #6d28d9; } html:not(.dark) .bg-purple-500\/20 { background-color: rgba(109,40,217,.12); } html:not(.dark) .bg-purple-500\/10, html:not(.dark) .hover\:bg-purple-500\/10:hover, html:not(.dark) .bg-purple-900\/20, html:not(.dark) .bg-purple-900\/30 { background-color: rgba(109,40,217,.07); } html:not(.dark) .border-purple-500\/30, html:not(.dark) .hover\:border-purple-500\/30:hover { border-color: rgba(109,40,217,.3); }
-html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
+html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
 html:not(.dark) .text-teal-400, html:not(.dark) .hover\:text-teal-400:hover, html:not(.dark) .group:hover .group-hover\:text-teal-400 { color: #0f766e; } html:not(.dark) .bg-teal-500\/20 { background-color: rgba(15,118,110,.12); } html:not(.dark) .bg-teal-500\/10, html:not(.dark) .hover\:bg-teal-500\/10:hover, html:not(.dark) .bg-teal-900\/20, html:not(.dark) .bg-teal-900\/30 { background-color: rgba(15,118,110,.07); } html:not(.dark) .border-teal-500\/30, html:not(.dark) .hover\:border-teal-500\/30:hover { border-color: rgba(15,118,110,.3); }
 html:not(.dark) .text-rose-400, html:not(.dark) .hover\:text-rose-400:hover, html:not(.dark) .group:hover .group-hover\:text-rose-400 { color: #9f1239; } html:not(.dark) .bg-rose-500\/20 { background-color: rgba(159,18,57,.12); } html:not(.dark) .bg-rose-500\/10, html:not(.dark) .hover\:bg-rose-500\/10:hover, html:not(.dark) .bg-rose-900\/20, html:not(.dark) .bg-rose-900\/30 { background-color: rgba(159,18,57,.07); } html:not(.dark) .border-rose-500\/30, html:not(.dark) .hover\:border-rose-500\/30:hover { border-color: rgba(159,18,57,.3); }
 /* Light — Parte 3: sem gradiente + especiais (amarelo nunca é letra no claro) */
-html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #854d0e; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
+html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #6C67BD; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
 html:not(.dark) .bg-primary\/10 { background-color: rgba(250,204,21,.16); } html:not(.dark) .border-primary\/30, html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,.35); }
-html:not(.dark) .text-sky-400 { color: #0369a1; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
-/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#272730) */
+html:not(.dark) .text-sky-400 { color: #697B93; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
+/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#26263a) */
 html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
-.dark .border-dark-600 { border-color: #272730; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #272730; }
+.dark .border-dark-600 { border-color: #26263a; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #26263a; }
 /* SVG futurista: suaviza o neon no claro; pulso só sem reduce */
 html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 @keyframes rb-pulse { 0%, 100% { opacity: .6 } 50% { opacity: 1 } }
@@ -311,8 +312,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-3.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-3.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-3.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">EN</a><a href="../../../es/curso/trilha1/modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha1/modulo-1-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/en/curso/trilha1/modulo-1-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/es/curso/trilha1/modulo-1-3.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha1/modulo-1-3.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/en/curso/trilha1/modulo-1-3.html" rel="canonical"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">PT</a><a href="modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha1/modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Skip to content</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T1 ativa -->
 <nav aria-label="Main navigation" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -433,7 +435,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <rect fill="url(#m13-grid1)" height="270" width="640"></rect><g font-family="Inter,sans-serif" text-anchor="middle"><text fill="#a8a8b3" font-size="17" font-weight="600" x="160" y="30">API 2.x (old)</text>
 <rect fill="#1c1c26" height="56" rx="10" stroke="#6b7280" stroke-dasharray="5 4" stroke-width="2" width="120" x="30" y="50"></rect><text fill="#d1d5db" font-size="15" x="90" y="76">channel 0</text><text fill="#a8a8b3" font-size="14" x="90" y="96">frequency + bits</text>
 <rect fill="#1c1c26" height="56" rx="10" stroke="#6b7280" stroke-dasharray="5 4" stroke-width="2" width="100" x="190" y="50"></rect><text fill="#d1d5db" font-size="15" x="240" y="83">pin 2</text><path d="M150,78 L182,78" marker-end="url(#m13-ah1)" stroke="#a8a8b3" stroke-width="2"></path>
-<text fill="#d1d5db" font-size="14" x="160" y="140">write to the CHANNEL, not the pin</text><text fill="#fca5a5" font-size="14" x="160" y="162">doesn't compile with package 3.x</text><line stroke="#272730" stroke-width="2" x1="320" x2="320" y1="20" y2="250"></line>
+<text fill="#d1d5db" font-size="14" x="160" y="140">write to the CHANNEL, not the pin</text><text fill="#fca5a5" font-size="14" x="160" y="162">doesn't compile with package 3.x</text><line stroke="#26263a" stroke-width="2" x1="320" x2="320" y1="20" y2="250"></line>
 <text fill="#34d399" font-size="17" font-weight="600" x="480" y="30">API 3.x (current)</text><g filter="url(#m13-glow1)"><rect fill="#13261d" height="56" rx="10" stroke="#10b981" stroke-width="2.5" width="240" x="360" y="50"></rect></g><text fill="#34d399" font-size="15" font-weight="600" x="480" y="76">ledcAttach(2, 5000, 8)</text>
 <text fill="#d1fae5" font-size="14" x="480" y="96">pin, frequency, bits</text><path d="M480,108 L480,128" marker-end="url(#m13-ah1g)" stroke="#34d399" stroke-width="2"></path><rect fill="#0e2018" height="56" rx="10" stroke="#34d399" stroke-width="2" width="240" x="360" y="134"></rect>
 <text fill="#34d399" font-size="15" font-weight="600" x="480" y="160">ledcWrite(2, 128)</text><text fill="#d1fae5" font-size="14" x="480" y="180">takes the PIN</text><text fill="#7dd3fc" font-size="14" x="480" y="222">the channel is chosen automatically</text>
@@ -572,15 +574,15 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <figure class="fig mb-3">
 <svg aria-label="Sketch flow: when powered on, the global variables are created, setup runs once, and then loop repeats forever, calling your functions such as lerSensor, decidir, and mover." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs><pattern height="32" id="m13-grid3" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.1" r="1.3"></circle></pattern><marker id="m13-ah3" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"></path></marker>
-<marker id="m13-ah3c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker><filter height="180%" id="m13-glow3" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
+<marker id="m13-ah3c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker><filter height="180%" id="m13-glow3" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
 <rect fill="url(#m13-grid3)" height="260" width="640"></rect><g font-family="Inter,sans-serif" text-anchor="middle"><rect fill="#1c1c26" height="60" rx="12" stroke="#9ca3af" stroke-width="2" width="120" x="14" y="80"></rect>
 <text fill="#e5e7eb" font-size="15" font-weight="600" x="74" y="106">starts</text><text fill="#a8a8b3" font-size="14" x="74" y="126">global variables</text><rect fill="#0e2018" height="60" rx="12" stroke="#34d399" stroke-width="2" width="120" x="160" y="80"></rect>
 <text fill="#34d399" font-size="15" font-weight="600" x="220" y="106">setup()</text><text fill="#d1fae5" font-size="14" x="220" y="126">once</text><g filter="url(#m13-glow3)"><rect fill="#13261d" height="80" rx="12" stroke="#10b981" stroke-width="2.5" width="140" x="306" y="70"></rect></g>
 <text fill="#34d399" font-size="17" font-weight="600" x="376" y="104">loop()</text><text fill="#d1fae5" font-size="14" x="376" y="126">forever</text><path d="M134,110 L152,110" marker-end="url(#m13-ah3)" stroke="#34d399" stroke-width="2"></path>
-<path d="M280,110 L298,110" marker-end="url(#m13-ah3)" stroke="#34d399" stroke-width="2"></path><path d="M376,152 C376,200 300,200 300,170 C300,150 330,150 340,152" fill="none" marker-end="url(#m13-ah3c)" stroke="#38bdf8" stroke-dasharray="6 5" stroke-width="2"></path><text fill="#7dd3fc" font-size="14" x="300" y="222">repeats</text>
-<rect fill="#0e1b26" height="44" rx="10" stroke="#38bdf8" stroke-width="2" width="146" x="480" y="30"></rect><text fill="#bfe6ff" font-size="14" x="553" y="58">lerDistancia()</text><rect fill="#0e1b26" height="44" rx="10" stroke="#38bdf8" stroke-width="2" width="146" x="480" y="88"></rect>
-<text fill="#bfe6ff" font-size="14" x="553" y="116">decidir()</text><rect fill="#0e1b26" height="44" rx="10" stroke="#38bdf8" stroke-width="2" width="146" x="480" y="146"></rect><text fill="#bfe6ff" font-size="14" x="553" y="174">mover()</text>
-<path d="M446,95 L476,55 M446,110 L476,110 M446,125 L476,165" opacity="0.6" stroke="#38bdf8" stroke-width="1.8"></path><text fill="#9ad6ff" font-size="14" x="553" y="222">your functions</text></g>
+<path d="M280,110 L298,110" marker-end="url(#m13-ah3)" stroke="#34d399" stroke-width="2"></path><path d="M376,152 C376,200 300,200 300,170 C300,150 330,150 340,152" fill="none" marker-end="url(#m13-ah3c)" stroke="#697B93" stroke-dasharray="6 5" stroke-width="2"></path><text fill="#7dd3fc" font-size="14" x="300" y="222">repeats</text>
+<rect fill="#0e1b26" height="44" rx="10" stroke="#697B93" stroke-width="2" width="146" x="480" y="30"></rect><text fill="#bfe6ff" font-size="14" x="553" y="58">lerDistancia()</text><rect fill="#0e1b26" height="44" rx="10" stroke="#697B93" stroke-width="2" width="146" x="480" y="88"></rect>
+<text fill="#bfe6ff" font-size="14" x="553" y="116">decidir()</text><rect fill="#0e1b26" height="44" rx="10" stroke="#697B93" stroke-width="2" width="146" x="480" y="146"></rect><text fill="#bfe6ff" font-size="14" x="553" y="174">mover()</text>
+<path d="M446,95 L476,55 M446,110 L476,110 M446,125 L476,165" opacity="0.6" stroke="#697B93" stroke-width="1.8"></path><text fill="#9ad6ff" font-size="14" x="553" y="222">your functions</text></g>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-emerald-400">How to read this map:</strong> From left to right is the order in time. The dashed arrow shows that the <span class="font-mono">loop()</span> never ends. On the right, the cyan boxes are functions you write and loop calls: loop stays short, and each function does just one thing, with a name that explains it.</p>
@@ -727,12 +729,12 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <g font-family="Inter,sans-serif"><text fill="#34d399" font-size="18" font-weight="600" text-anchor="middle" x="320" y="62">ESP32</text><text fill="#d1fae5" font-size="15" x="242" y="104">GPIO 4</text>
 <text fill="#d1fae5" font-size="15" x="242" y="174">GND</text><text fill="#d1fae5" font-size="15" text-anchor="end" x="398" y="104">GPIO 34</text><text fill="#d1fae5" font-size="15" text-anchor="end" x="398" y="144">3,3 V</text>
 <text fill="#d1fae5" font-size="15" text-anchor="end" x="398" y="184">GND</text><text fill="#d1fae5" font-size="15" text-anchor="end" x="398" y="230">GPIO 2</text><path d="M230,100 L120,100" stroke="#34d399" stroke-width="3"></path>
-<circle cx="116" cy="100" fill="#38bdf8" r="4"></circle><circle cx="116" cy="150" fill="#38bdf8" r="4"></circle><path d="M104,104 L92,146" stroke="#38bdf8" stroke-width="3"></path><path d="M116,154 L116,170 L230,170" fill="none" stroke="#38bdf8" stroke-width="3"></path>
-<text fill="#bfe6ff" font-size="15" text-anchor="middle" x="70" y="132">button</text><text fill="#a8a8b3" font-size="14" text-anchor="middle" x="70" y="210">internal pull-up</text><rect fill="#0e1b26" height="80" rx="6" stroke="#38bdf8" stroke-width="2" width="40" x="500" y="110"></rect>
-<path d="M480,150 L498,150" stroke="#38bdf8" stroke-width="2.5"></path><path d="M486,140 L498,150 L486,160" fill="none" stroke="#38bdf8" stroke-width="2.5"></path><path d="M410,100 L470,100 L470,150 L480,150" fill="none" stroke="#34d399" stroke-width="3"></path>
-<path d="M410,140 L450,140 L450,80 L520,80 L520,110" fill="none" stroke="#f87171" stroke-width="3"></path><path d="M410,180 L520,180 L520,190" fill="none" stroke="#38bdf8" stroke-width="3"></path><text fill="#bfe6ff" font-size="14" text-anchor="middle" x="580" y="140">potentio-</text>
-<text fill="#bfe6ff" font-size="14" text-anchor="middle" x="580" y="158">meter</text><path d="M410,226 L470,226" stroke="#34d399" stroke-width="3"></path><path d="M470,226 l6,-9 l9,18 l9,-18 l9,18 l6,-9" fill="none" stroke="#fbbf24" stroke-width="2.5"></path>
-<polygon fill="#3b0f10" points="520,214 520,238 544,226" stroke="#f87171" stroke-width="2"></polygon><path d="M546,226 L600,226 L600,262" fill="none" stroke="#38bdf8" stroke-width="3"></path><text fill="#7dd3fc" font-size="14" text-anchor="middle" x="600" y="278">GND</text>
+<circle cx="116" cy="100" fill="#697B93" r="4"></circle><circle cx="116" cy="150" fill="#697B93" r="4"></circle><path d="M104,104 L92,146" stroke="#697B93" stroke-width="3"></path><path d="M116,154 L116,170 L230,170" fill="none" stroke="#697B93" stroke-width="3"></path>
+<text fill="#bfe6ff" font-size="15" text-anchor="middle" x="70" y="132">button</text><text fill="#a8a8b3" font-size="14" text-anchor="middle" x="70" y="210">internal pull-up</text><rect fill="#0e1b26" height="80" rx="6" stroke="#697B93" stroke-width="2" width="40" x="500" y="110"></rect>
+<path d="M480,150 L498,150" stroke="#697B93" stroke-width="2.5"></path><path d="M486,140 L498,150 L486,160" fill="none" stroke="#697B93" stroke-width="2.5"></path><path d="M410,100 L470,100 L470,150 L480,150" fill="none" stroke="#34d399" stroke-width="3"></path>
+<path d="M410,140 L450,140 L450,80 L520,80 L520,110" fill="none" stroke="#f87171" stroke-width="3"></path><path d="M410,180 L520,180 L520,190" fill="none" stroke="#697B93" stroke-width="3"></path><text fill="#bfe6ff" font-size="14" text-anchor="middle" x="580" y="140">potentio-</text>
+<text fill="#bfe6ff" font-size="14" text-anchor="middle" x="580" y="158">meter</text><path d="M410,226 L470,226" stroke="#34d399" stroke-width="3"></path><path d="M470,226 l6,-9 l9,18 l9,-18 l9,18 l6,-9" fill="none" stroke="#AA85B1" stroke-width="2.5"></path>
+<polygon fill="#3b0f10" points="520,214 520,238 544,226" stroke="#f87171" stroke-width="2"></polygon><path d="M546,226 L600,226 L600,262" fill="none" stroke="#697B93" stroke-width="3"></path><text fill="#7dd3fc" font-size="14" text-anchor="middle" x="600" y="278">GND</text>
 </g>
 </svg>
 </figure>
@@ -933,7 +935,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robotics from Zero to Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · MIT License · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->

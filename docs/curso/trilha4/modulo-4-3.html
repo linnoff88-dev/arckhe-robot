@@ -2,6 +2,7 @@
 
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="robot" name="ARCKHÉ-course"/>
@@ -78,7 +79,7 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode: 'class', theme: { extend: {
-  colors: { primary: '#FACC15', dark: { 900: '#0c0c10', 800: '#16161e', 700: '#1c1c26', 600: '#272730' } },
+  colors: { primary: '#6C67BD', dark: { 900: '#0a0a14', 800: '#1a1a2e', 700: '#1c1c26', 600: '#26263a' } },
   fontFamily: { sora: ['Sora', 'Inter', 'system-ui', 'sans-serif'], inter: ['Inter', 'system-ui', 'sans-serif'], mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'] }
 } } };
 </script>
@@ -90,22 +91,22 @@ tailwind.config = { darkMode: 'class', theme: { extend: {
 <style>
 body { font-family: 'Inter', system-ui, sans-serif; }
 h1, h2, h3, .font-sora { font-family: 'Sora', 'Inter', system-ui, sans-serif; letter-spacing: -0.01em; }
-.dark body { background-color: #0c0c10; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
-html.dark:not([data-theme]) { --bg: #0c0c10; --surface: #16161e; --surface-2: #272730; --border: #272730; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
+.dark body { background-color: #0a0a14; color: #e6e6e6; } .dark .text-neutral-100 { color: #e6e6e6; } .dark .text-neutral-400 { color: #a8a8b3; }
+html.dark:not([data-theme]) { --bg: #0a0a14; --surface: #1a1a2e; --surface-2: #26263a; --border: #26263a; --border-strong: #3a3a46; } .ARCKHÉ-ring__value { z-index: 1; }
 html:not(.dark):not([data-theme]) { --surface-2: #dcdfe6; }
 .topic-explanation { display: none; } .topic-explanation.active { display: block; }
 .nav-trail { padding: .3rem .4rem; border-radius: .5rem; font-size: .75rem; line-height: 1rem; font-weight: 600; white-space: nowrap; transition: color .15s, background-color .15s; }
 @media (min-width: 640px) { .nav-trail { padding: .375rem .625rem; font-size: .875rem; line-height: 1.25rem; } .fig { padding: 1rem; } }
-.btn-primary { background: #FACC15; color: #1a1206; } .btn-primary:hover { background: #fde047; }
+.btn-primary { background: #6C67BD; color: #0a0a14; } .btn-primary:hover { background: #fde047; }
 /* figura SVG: painel escuro nos dois temas (o neon fica legível) · code box: sempre escuro */
-.fig { background: #101016; border: 1px solid #272730; border-radius: 1rem; padding: .75rem; overflow: hidden; }
-.code-box { border: 1px solid #272730; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
-.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #16161e; border-bottom: 1px solid #272730; }
+.fig { background: #101016; border: 1px solid #26263a; border-radius: 1rem; padding: .75rem; overflow: hidden; }
+.code-box { border: 1px solid #26263a; border-radius: .75rem; overflow: hidden; background: #0b0b10; }
+.code-head { display: flex; align-items: center; justify-content: flex-start; gap: .75rem; padding: .5rem .75rem; background: #1a1a2e; border-bottom: 1px solid #26263a; }
 .code-file { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .75rem; color: #a8a8b3; }
-.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #272730; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
+.copy-btn { font-size: .75rem; font-weight: 600; padding: .25rem .6rem; border-radius: .4rem; background: #26263a; color: #e6e6e6; border: 1px solid #3a3a46; } .copy-btn:hover { background: #33333f; }
 .copy-btn .copy-done { display: none; color: #6ee7b7; } .copy-btn.is-copied .copy-label { display: none; } .copy-btn.is-copied .copy-done { display: inline; }
 .code-box pre { margin: 0; padding: 1rem; overflow-x: auto; background: #0b0b10; color: #e6e6e6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .82rem; line-height: 1.6; max-width: none; }
-.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #fde68a; }
+.code-box .c { color: #8b8b9a; } .code-box .k { color: #7dd3fc; } .code-box .s { color: #AA85B1; }
 /* Light — Parte 1: base */
 html:not(.dark) body, html:not(.dark) .bg-dark-900 { background-color: #f6f6f8; color: #111827; } html:not(.dark) .bg-dark-800 { background-color: #fff; } html:not(.dark) .bg-dark-700 { background-color: #eef0f3; } html:not(.dark) .bg-dark-600 { background-color: #e2e4ea; }
 html:not(.dark) .bg-dark-800\/50 { background-color: rgba(255,255,255,.75); } html:not(.dark) .bg-dark-700\/50, html:not(.dark) .bg-dark-700\/30 { background-color: #f3f4f6; } html:not(.dark) .hover\:bg-dark-700\/50:hover, html:not(.dark) .hover\:bg-dark-700:hover { background-color: #e9ebef; } html:not(.dark) .hover\:bg-dark-600:hover { background-color: #dfe2e8; }
@@ -115,16 +116,16 @@ html:not(.dark) .border-dark-600 { border-color: #d6d8df; } html:not(.dark) .bor
 html:not(.dark) .text-emerald-400, html:not(.dark) .hover\:text-emerald-400:hover, html:not(.dark) .group:hover .group-hover\:text-emerald-400 { color: #047857; } html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(4,120,87,.12); } html:not(.dark) .bg-emerald-500\/10, html:not(.dark) .hover\:bg-emerald-500\/10:hover, html:not(.dark) .bg-emerald-900\/20, html:not(.dark) .bg-emerald-900\/30 { background-color: rgba(4,120,87,.07); } html:not(.dark) .border-emerald-500\/30, html:not(.dark) .hover\:border-emerald-500\/30:hover { border-color: rgba(4,120,87,.3); }
 html:not(.dark) .text-blue-400, html:not(.dark) .hover\:text-blue-400:hover, html:not(.dark) .group:hover .group-hover\:text-blue-400 { color: #1d4ed8; } html:not(.dark) .bg-blue-500\/20 { background-color: rgba(29,78,216,.12); } html:not(.dark) .bg-blue-500\/10, html:not(.dark) .hover\:bg-blue-500\/10:hover, html:not(.dark) .bg-blue-900\/20, html:not(.dark) .bg-blue-900\/30 { background-color: rgba(29,78,216,.07); } html:not(.dark) .border-blue-500\/30, html:not(.dark) .hover\:border-blue-500\/30:hover { border-color: rgba(29,78,216,.3); }
 html:not(.dark) .text-purple-400, html:not(.dark) .hover\:text-purple-400:hover, html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #6d28d9; } html:not(.dark) .bg-purple-500\/20 { background-color: rgba(109,40,217,.12); } html:not(.dark) .bg-purple-500\/10, html:not(.dark) .hover\:bg-purple-500\/10:hover, html:not(.dark) .bg-purple-900\/20, html:not(.dark) .bg-purple-900\/30 { background-color: rgba(109,40,217,.07); } html:not(.dark) .border-purple-500\/30, html:not(.dark) .hover\:border-purple-500\/30:hover { border-color: rgba(109,40,217,.3); }
-html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
+html:not(.dark) .text-amber-400, html:not(.dark) .hover\:text-amber-400:hover, html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; } html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146,64,14,.12); } html:not(.dark) .bg-amber-500\/10, html:not(.dark) .hover\:bg-amber-500\/10:hover, html:not(.dark) .bg-amber-900\/20, html:not(.dark) .bg-amber-900\/30 { background-color: rgba(146,64,14,.07); } html:not(.dark) .border-amber-500\/30, html:not(.dark) .hover\:border-amber-500\/30:hover { border-color: rgba(146,64,14,.3); }
 html:not(.dark) .text-teal-400, html:not(.dark) .hover\:text-teal-400:hover, html:not(.dark) .group:hover .group-hover\:text-teal-400 { color: #0f766e; } html:not(.dark) .bg-teal-500\/20 { background-color: rgba(15,118,110,.12); } html:not(.dark) .bg-teal-500\/10, html:not(.dark) .hover\:bg-teal-500\/10:hover, html:not(.dark) .bg-teal-900\/20, html:not(.dark) .bg-teal-900\/30 { background-color: rgba(15,118,110,.07); } html:not(.dark) .border-teal-500\/30, html:not(.dark) .hover\:border-teal-500\/30:hover { border-color: rgba(15,118,110,.3); }
 html:not(.dark) .text-rose-400, html:not(.dark) .hover\:text-rose-400:hover, html:not(.dark) .group:hover .group-hover\:text-rose-400 { color: #9f1239; } html:not(.dark) .bg-rose-500\/20 { background-color: rgba(159,18,57,.12); } html:not(.dark) .bg-rose-500\/10, html:not(.dark) .hover\:bg-rose-500\/10:hover, html:not(.dark) .bg-rose-900\/20, html:not(.dark) .bg-rose-900\/30 { background-color: rgba(159,18,57,.07); } html:not(.dark) .border-rose-500\/30, html:not(.dark) .hover\:border-rose-500\/30:hover { border-color: rgba(159,18,57,.3); }
 /* Light — Parte 3: sem gradiente + especiais (amarelo nunca é letra no claro) */
-html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #854d0e; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
+html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; } html:not(.dark) .text-primary, html:not(.dark) .text-yellow-400 { color: #6C67BD; } html:not(.dark) .hover\:text-yellow-300:hover { color: #713f12; }
 html:not(.dark) .bg-primary\/10 { background-color: rgba(250,204,21,.16); } html:not(.dark) .border-primary\/30, html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,.35); }
-html:not(.dark) .text-sky-400 { color: #0369a1; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
-/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#272730) */
+html:not(.dark) .text-sky-400 { color: #697B93; } html:not(.dark) .hover\:text-sky-300:hover { color: #075985; } html:not(.dark) .text-red-400 { color: #b91c1c; } html:not(.dark) .bg-red-900\/20 { background-color: rgba(185,28,28,.06); } html:not(.dark) .border-red-500\/30 { border-color: rgba(185,28,28,.28); }
+/* Light — Parte 4: nav · Parte 5: bordas suavizadas no DARK (#26263a) */
 html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
-.dark .border-dark-600 { border-color: #272730; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #272730; }
+.dark .border-dark-600 { border-color: #26263a; } .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #26263a; }
 /* SVG futurista: suaviza o neon no claro; pulso só sem reduce */
 html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 @keyframes rb-pulse { 0%, 100% { opacity: .6 } 50% { opacity: 1 } }
@@ -132,8 +133,9 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 </style>
 <!-- 6) learn.css DEPOIS do CSS base -->
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha4/modulo-4-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha4/modulo-4-3.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-3.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha4/modulo-4-3.html" rel="canonical"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#FACC15">PT</a><a href="../../en/curso/trilha4/modulo-4-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha4/modulo-4-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha4/modulo-4-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/en/curso/trilha4/modulo-4-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/es/curso/trilha4/modulo-4-3.html" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha4/modulo-4-3.html" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robot/arckhe-/curso/trilha4/modulo-4-3.html" rel="canonical"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div aria-label="Idioma / Language" class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.85);border:1px solid rgba(250,204,21,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-4-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha4/modulo-4-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">EN</a><a href="../../es/curso/trilha4/modulo-4-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e6e6e6">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV canônico (_shared/nav.html) — contexto curso/, T4 ativa -->
 <nav aria-label="Navegaçêo principal" class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -243,22 +245,22 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.85); }
 <figure class="fig mb-3">
 <svg aria-label="Fluxo micro-ROS: o ESP32 com rclc e cliente XRCE-DDS conversa por cabo USB serial ou por Wi-Fi UDP com o micro-ROS Agent no PC ou Pi, que traduz para DDS; do outro lado do DDS estêo os nós ROS 2 comuns como teleop, odometria e RViz." class="w-full h-auto" role="img" viewbox="0 0 640 260">
 <defs>
-<pattern height="32" id="m43-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
+<pattern height="32" id="m43-grid1" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern>
 <filter height="180%" id="m43-glow1" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<marker id="m43-ah1" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m43-ah1" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="url(#m43-grid1)" height="260" width="640"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle">
-<rect fill="#1f1604" height="150" rx="14" stroke="#fbbf24" stroke-width="2" width="170" x="16" y="50"></rect>
-<text fill="#fbbf24" font-size="18" font-weight="600" x="101" y="80">ESP32</text><text fill="#fde68a" font-size="15" x="101" y="110">seu firmware</text><text fill="#fde68a" font-size="15" x="101" y="136">rclc</text><text fill="#fde68a" font-size="15" x="101" y="162">cliente XRCE</text>
-<g filter="url(#m43-glow1)"><rect fill="#2a1d05" height="90" rx="14" stroke="#f59e0b" stroke-width="2.5" width="160" x="236" y="80"></rect></g>
-<text fill="#fbbf24" font-size="17" font-weight="600" x="316" y="116">Agent</text><text fill="#fde68a" font-size="15" x="316" y="142">PC ou Pi</text>
-<rect fill="#0e1b26" height="150" rx="14" stroke="#38bdf8" stroke-width="2" width="178" x="446" y="50"></rect>
+<rect fill="#1f1604" height="150" rx="14" stroke="#AA85B1" stroke-width="2" width="170" x="16" y="50"></rect>
+<text fill="#AA85B1" font-size="18" font-weight="600" x="101" y="80">ESP32</text><text fill="#AA85B1" font-size="15" x="101" y="110">seu firmware</text><text fill="#AA85B1" font-size="15" x="101" y="136">rclc</text><text fill="#AA85B1" font-size="15" x="101" y="162">cliente XRCE</text>
+<g filter="url(#m43-glow1)"><rect fill="#2a1d05" height="90" rx="14" stroke="#6C67BD" stroke-width="2.5" width="160" x="236" y="80"></rect></g>
+<text fill="#AA85B1" font-size="17" font-weight="600" x="316" y="116">Agent</text><text fill="#AA85B1" font-size="15" x="316" y="142">PC ou Pi</text>
+<rect fill="#0e1b26" height="150" rx="14" stroke="#697B93" stroke-width="2" width="178" x="446" y="50"></rect>
 <text fill="#7dd3fc" font-size="18" font-weight="600" x="535" y="80">grafo ROS 2</text><text fill="#bfe6ff" font-size="15" x="535" y="110">teleop</text><text fill="#bfe6ff" font-size="15" x="535" y="136">odometria</text><text fill="#bfe6ff" font-size="15" x="535" y="162">RViz, Nav2</text>
 <text fill="#a8a8b3" font-size="14" x="211" y="66">USB ou Wi-Fi</text><text fill="#a8a8b3" font-size="14" x="421" y="66">DDS</text>
 <text fill="#a8a8b3" font-size="14" x="320" y="236">para o grafo, o ESP32 é só mais um nó: /esp32_base</text>
 </g>
-<g fill="none" stroke="#38bdf8" stroke-width="1.8"><path d="M186,112 L228,112" marker-end="url(#m43-ah1)"></path><path d="M236,140 L194,140" marker-end="url(#m43-ah1)"></path><path d="M396,112 L438,112" marker-end="url(#m43-ah1)"></path><path d="M446,140 L404,140" marker-end="url(#m43-ah1)"></path></g>
+<g fill="none" stroke="#697B93" stroke-width="1.8"><path d="M186,112 L228,112" marker-end="url(#m43-ah1)"></path><path d="M236,140 L194,140" marker-end="url(#m43-ah1)"></path><path d="M396,112 L438,112" marker-end="url(#m43-ah1)"></path><path d="M446,140 L404,140" marker-end="url(#m43-ah1)"></path></g>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> o caminho tem dois trechos. À esquerda, ESP32 e agente conversam pelo protocolo leve (cabo ou Wi-Fi). À direita, o agente entrega tudo ao DDS, e os nós comuns nem sabem que existe um microcontrolador. Se o agente (caixa com brilho) cair, o ESP32 fica isolado.</p>
@@ -303,13 +305,13 @@ docker run -it --rm --net=host microros/micro-ros-agent:&lt;distro&gt; udp4 --po
 </div>
 <figure class="fig mb-3">
 <svg aria-label="Comparaçêo de transportes: pelo cabo USB serial, a conexêo é estável e o ESP32 recebe energia, mas o robô fica preso ao computador; pelo Wi-Fi UDP, o robô anda livre, mas depende da rede e de saber o IP do agente." class="w-full h-auto" role="img" viewbox="0 0 640 240">
-<defs><pattern height="32" id="m43-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern></defs>
+<defs><pattern height="32" id="m43-grid2" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern></defs>
 <rect fill="url(#m43-grid2)" height="240" width="640"></rect>
 <g font-family="Inter,sans-serif">
-<rect fill="#1f1604" height="200" rx="14" stroke="#fbbf24" stroke-width="2" width="296" x="16" y="20"></rect>
-<text fill="#fbbf24" font-size="18" font-weight="600" x="36" y="52">serial (cabo USB)</text>
-<g fill="#fde68a" font-size="15"><text x="36" y="88">+ estável, sem configurar rede</text><text x="36" y="116">+ ideal para o primeiro teste</text><text x="36" y="144">+ com o Pi a bordo, fica no robô</text><text x="36" y="172">− com o PC, robô preso no fio</text><text x="36" y="200">− porta ocupada = sem upload</text></g>
-<rect fill="#0e1b26" height="200" rx="14" stroke="#38bdf8" stroke-width="2" width="296" x="328" y="20"></rect>
+<rect fill="#1f1604" height="200" rx="14" stroke="#AA85B1" stroke-width="2" width="296" x="16" y="20"></rect>
+<text fill="#AA85B1" font-size="18" font-weight="600" x="36" y="52">serial (cabo USB)</text>
+<g fill="#AA85B1" font-size="15"><text x="36" y="88">+ estável, sem configurar rede</text><text x="36" y="116">+ ideal para o primeiro teste</text><text x="36" y="144">+ com o Pi a bordo, fica no robô</text><text x="36" y="172">− com o PC, robô preso no fio</text><text x="36" y="200">− porta ocupada = sem upload</text></g>
+<rect fill="#0e1b26" height="200" rx="14" stroke="#697B93" stroke-width="2" width="296" x="328" y="20"></rect>
 <text fill="#7dd3fc" font-size="18" font-weight="600" x="348" y="52">UDP (Wi-Fi)</text>
 <g fill="#bfe6ff" font-size="15"><text x="348" y="88">+ robô livre, sem cabo</text><text x="348" y="116">+ agente pode ficar no PC</text><text x="348" y="144">− precisa do IP do agente</text><text x="348" y="172">− rede ruim = comando atrasado</text><text x="348" y="200">− o rádio gasta mais bateria</text></g>
 </g>
@@ -481,23 +483,23 @@ rcl_timer_t timer;
 <figure class="fig mb-3">
 <svg aria-label="Cinemática diferencial: o comando v e ômega vira duas velocidades de roda. Roda esquerda igual a v menos ômega vezes L sobre 2; roda direita igual a v mais ômega vezes L sobre 2, onde L é a distância entre as rodas. Com ômega positivo, a roda direita é mais rápida e o robô curva para a esquerda." class="w-full h-auto" role="img" viewbox="0 0 640 280">
 <defs>
-<pattern height="32" id="m43-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
+<pattern height="32" id="m43-grid4" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern>
 <filter height="180%" id="m43-glow4" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<marker id="m43-ah4" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"></path></marker>
-<marker id="m43-ah4c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m43-ah4" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"></path></marker>
+<marker id="m43-ah4c" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="url(#m43-grid4)" height="280" width="640"></rect>
-<g filter="url(#m43-glow4)"><rect fill="#1f1604" height="120" rx="12" stroke="#fbbf24" stroke-width="2" width="140" x="110" y="80"></rect></g>
-<rect fill="#0e1b26" height="22" rx="5" stroke="#38bdf8" stroke-width="2" width="104" x="128" y="56"></rect>
-<rect fill="#0e1b26" height="22" rx="5" stroke="#38bdf8" stroke-width="2" width="104" x="128" y="202"></rect>
-<g fill="none" stroke-width="2.5"><path d="M232,67 L268,67" marker-end="url(#m43-ah4c)" stroke="#38bdf8"></path><path d="M232,213 L300,213" marker-end="url(#m43-ah4c)" stroke="#38bdf8"></path><path d="M180,140 C220,140 250,125 262,112" marker-end="url(#m43-ah4)" stroke="#fbbf24"></path></g>
+<g filter="url(#m43-glow4)"><rect fill="#1f1604" height="120" rx="12" stroke="#AA85B1" stroke-width="2" width="140" x="110" y="80"></rect></g>
+<rect fill="#0e1b26" height="22" rx="5" stroke="#697B93" stroke-width="2" width="104" x="128" y="56"></rect>
+<rect fill="#0e1b26" height="22" rx="5" stroke="#697B93" stroke-width="2" width="104" x="128" y="202"></rect>
+<g fill="none" stroke-width="2.5"><path d="M232,67 L268,67" marker-end="url(#m43-ah4c)" stroke="#697B93"></path><path d="M232,213 L300,213" marker-end="url(#m43-ah4c)" stroke="#697B93"></path><path d="M180,140 C220,140 250,125 262,112" marker-end="url(#m43-ah4)" stroke="#AA85B1"></path></g>
 <path d="M88,80 L88,200" stroke="#a8a8b3" stroke-width="1.5"></path><path d="M82,80 L94,80 M82,200 L94,200" stroke="#a8a8b3" stroke-width="1.5"></path>
 <g font-family="Inter,sans-serif" font-size="15">
 <text fill="#a8a8b3" text-anchor="end" x="74" y="146">L</text>
-<text fill="#fde68a" x="140" y="140">v, ω</text>
+<text fill="#AA85B1" x="140" y="140">v, ω</text>
 <text fill="#7dd3fc" x="276" y="72">roda esquerda: lenta</text><text fill="#7dd3fc" x="306" y="218">roda direita: rápida</text>
-<text fill="#fbbf24" font-size="17" font-weight="600" x="340" y="132">v_esq = v − ω·L/2</text>
-<text fill="#fbbf24" font-size="17" font-weight="600" x="340" y="162">v_dir = v + ω·L/2</text>
+<text fill="#AA85B1" font-size="17" font-weight="600" x="340" y="132">v_esq = v − ω·L/2</text>
+<text fill="#AA85B1" font-size="17" font-weight="600" x="340" y="162">v_dir = v + ω·L/2</text>
 <text fill="#a8a8b3" text-anchor="middle" x="320" y="264">ω &gt; 0: curva para a esquerda · v = 0 e ω ≠ 0: gira no lugar</text>
 </g>
 </svg>
@@ -549,21 +551,21 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard</code></pre>
 <figure class="fig mb-3">
 <svg aria-label="Pipeline da odometria: o ESP32 publica /ticks; o nó odometria no PC calcula a diferença de pulsos, converte em metros, integra x, y e theta e publica duas saídas: o tópico /odom do tipo nav_msgs/Odometry e a transformaçêo TF de odom para base_link." class="w-full h-auto" role="img" viewbox="0 0 640 230">
 <defs>
-<pattern height="32" id="m43-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.1" r="1.3"></circle></pattern>
+<pattern height="32" id="m43-grid5" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.1" r="1.3"></circle></pattern>
 <filter height="180%" id="m43-glow5" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<marker id="m43-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m43-ah5" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="url(#m43-grid5)" height="230" width="640"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle">
-<rect fill="#1f1604" height="60" rx="12" stroke="#fbbf24" stroke-width="2" width="110" x="14" y="80"></rect><text fill="#fbbf24" font-size="16" font-weight="600" x="69" y="108">ESP32</text><text fill="#fde68a" font-size="14" x="69" y="128">/ticks</text>
-<g filter="url(#m43-glow5)"><rect fill="#2a1d05" height="140" rx="14" stroke="#f59e0b" stroke-width="2.5" width="250" x="168" y="40"></rect></g>
-<text fill="#fbbf24" font-size="17" font-weight="600" x="293" y="68">nó odometria</text>
-<g fill="#fde68a" font-size="14"><text x="293" y="96">Δticks × 2πr / ticks_por_volta</text><text x="293" y="122">d = média; Δθ = diferença / L</text><text x="293" y="148">x += d·cos θ · y += d·sin θ</text></g>
-<rect fill="#0e1b26" height="54" rx="27" stroke="#38bdf8" stroke-width="2" width="164" x="462" y="44"></rect><text fill="#7dd3fc" font-size="16" x="544" y="76">/odom</text>
-<rect fill="#0e1b26" height="54" rx="27" stroke="#38bdf8" stroke-width="2" width="164" x="462" y="124"></rect><text fill="#7dd3fc" font-size="15" x="544" y="156">TF odom→base</text>
+<rect fill="#1f1604" height="60" rx="12" stroke="#AA85B1" stroke-width="2" width="110" x="14" y="80"></rect><text fill="#AA85B1" font-size="16" font-weight="600" x="69" y="108">ESP32</text><text fill="#AA85B1" font-size="14" x="69" y="128">/ticks</text>
+<g filter="url(#m43-glow5)"><rect fill="#2a1d05" height="140" rx="14" stroke="#6C67BD" stroke-width="2.5" width="250" x="168" y="40"></rect></g>
+<text fill="#AA85B1" font-size="17" font-weight="600" x="293" y="68">nó odometria</text>
+<g fill="#AA85B1" font-size="14"><text x="293" y="96">Δticks × 2πr / ticks_por_volta</text><text x="293" y="122">d = média; Δθ = diferença / L</text><text x="293" y="148">x += d·cos θ · y += d·sin θ</text></g>
+<rect fill="#0e1b26" height="54" rx="27" stroke="#697B93" stroke-width="2" width="164" x="462" y="44"></rect><text fill="#7dd3fc" font-size="16" x="544" y="76">/odom</text>
+<rect fill="#0e1b26" height="54" rx="27" stroke="#697B93" stroke-width="2" width="164" x="462" y="124"></rect><text fill="#7dd3fc" font-size="15" x="544" y="156">TF odom→base</text>
 <text fill="#a8a8b3" font-size="14" x="320" y="214">mesmas saídas do Gazebo: o resto do robô nêo percebe a troca</text>
 </g>
-<g fill="none" stroke="#38bdf8" stroke-width="1.8"><path d="M124,110 L160,110" marker-end="url(#m43-ah5)"></path><path d="M418,90 L454,74" marker-end="url(#m43-ah5)"></path><path d="M418,130 L454,148" marker-end="url(#m43-ah5)"></path></g>
+<g fill="none" stroke="#697B93" stroke-width="1.8"><path d="M124,110 L160,110" marker-end="url(#m43-ah5)"></path><path d="M418,90 L454,74" marker-end="url(#m43-ah5)"></path><path d="M418,130 L454,148" marker-end="url(#m43-ah5)"></path></g>
 </svg>
 </figure>
 <p class="text-xs text-neutral-400 mb-6 px-1"><strong class="text-amber-400">Como ler:</strong> pulsos entram à esquerda; no meio, três contas transformam pulsos em deslocamento e o deslocamento em posiçêo acumulada; à direita saem as duas coisas que o Gazebo fornecia. É por isso que o slam_toolbox do 4.4 funciona igual no simulado e no real.</p>
@@ -751,7 +753,7 @@ set_microros_wifi_transports(rede, senha, ip_agente, 8888);   <span class="c">//
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-neutral-500">
-<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/robot" rel="noopener" target="_blank">GitHub</a></p>
+<p>Robótica do Zero ao Expert · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 dark:text-slate-300 hover:underline" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a> · Licença MIT · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-robot" rel="noopener" target="_blank">GitHub</a></p>
 </div>
 </footer>
 <!-- SCRIPTS NÚCLEO v1 (toggleTopic, tema, modal) + copiar código -->

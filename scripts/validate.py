@@ -41,7 +41,7 @@ for p in page_list():
         probs.append(f'{rel}: anti-FOUC depois do Tailwind')
     if 'Sora' not in t:
         probs.append(f'{rel}: sem fonte Sora')
-    if 'ARCKHÉ.pro' not in t:
+    if 'ARCKHÉ AI' not in t:
         probs.append(f'{rel}: sem link PRO')
     vis = strip_code(t)
     for f in FORBID:

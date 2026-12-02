@@ -23,7 +23,7 @@ Molde técnico de referência (curso v2 já publicado, mesma camada de aprendiza
 - Fontes: títulos **Sora** (h1–h3, logo), corpo **Inter**, código **JetBrains Mono**. Google Fonts: `family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600`.
 - Cores das trilhas: T1 emerald · T2 blue · T3 purple · T4 amber · T5 teal · T6 rose. SVG: cor da trilha primária + ciano `#697B93` secundária.
 - Emoji só como ícone pequeno (logo, título de cartêo). Nunca no meio do texto.
-- Logo do nav: `🦾` + "Robótica" (Sora, text-yellow-400). Depois `|` ARCKHÉ AI (sky) `-` PRO (`https://ARCKHÉ.pro`, `text-amber-700 dark:text-slate-300`).
+- Logo do nav: `🦾` + "Robótica" (Sora, text-yellow-400). Depois `|` ARCKHÉ AI (sky) `-` PRO (`https://ARCKHÉ AI`, `text-amber-700 dark:text-slate-300`).
 
 ## 3. Ordem do `<head>` (Erros #18/#28)
 1. `<meta charset>` + viewport + `<meta name="ARCKHÉ-course" content="robot">` + `<html lang="pt-BR">`

@@ -13,7 +13,7 @@ O TCRT5000 é um sensor de refletância. Ele consiste em um LED infravermelho (e
 
 Ao ler a intensidade do sinal refletido, o robô pode distinguir entre uma linha preta e um fundo branco, tornando-se a base para um **robô seguidor de linha**.
 
-![Sensor de Linha](/home/ubuntu/curso_robotica/imagens/tcrt5000_module.jpg)
+![Sensor de Linha](/)
 *Figura 1: Um módulo com o sensor TCRT5000. Ele já inclui o circuito necessário e um pino de saída digital e/ou analógico.*
 
 ### Unidade de Mediçêo Inercial (IMU) - MPU-6050
@@ -25,7 +25,7 @@ A IMU é um dos sensores mais poderosos para robótica. O MPU-6050 é um chip qu
 
 Combinando os dados desses dois sensores (um processo chamado de **fusêo de sensores**), podemos obter uma estimativa muito precisa da orientaçêo do robô no espaço (seu *roll*, *pitch* e *yaw*). Isso é crucial para realizar curvas precisas (ex: virar exatamente 90 graus) ou para manter o robô equilibrado.
 
-![Sensor IMU MPU-6050](/home/ubuntu/curso_robotica/imagens/mpu6050_wiring.png)
+![Sensor IMU MPU-6050](/)
 *Figura 2: Um módulo MPU-6050 conectado a um Arduino via protocolo I2C, que usa apenas dois fios de dados (SDA e SCL).*
 
 ---

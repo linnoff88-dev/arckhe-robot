@@ -6,7 +6,7 @@ Até agora, nosso foco tem sido em robôs móveis. Agora, vamos mudar para um do
 
 O desafio central aqui é a **coordenaçêo olho-mêo**: como traduzir a posiçêo de um objeto detectado por uma câmera em uma série de ângulos de junta que o braço robótico precisa para alcançar esse objeto.
 
-![Braço Robótico com Visêo](/home/ubuntu/curso_robotica/imagens/robotic_arm_vision.png)
+![Braço Robótico com Visêo](/)
 *Figura 1: Um braço robótico industrial usando um sistema de visêo para pegar objetos em uma esteira. Este é um exemplo clássico de coordenaçêo olho-mêo.*
 
 ---

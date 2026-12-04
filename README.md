@@ -4,7 +4,7 @@
 
 Curso aberto e gratuito do **ARCKHÉ AI**: do primeiro LED no ESP32 ao braço robótico que aprende por demonstração. Sem carga horária: cada trilha resolve um problema e você entra pela que precisa hoje.
 
-**Acesse:** [Português](https://linnoff88-dev.github.io/arckhe-robot/) · [English](https://linnoff88-dev.github.io/arckhe-robot/en/) · [Español](https://linnoff88-dev.github.io/arckhe-robot/es/)
+**Acesse:** [Português](https://linnoff88-dev.github.io/arckhe-robot/) · [English](https://linnoff88-dev.github.io/arckhe-robot/) · [Español](https://linnoff88-dev.github.io/arckhe-robot/)
 
 ## Trilhas
 
@@ -25,7 +25,7 @@ São 31 módulos e 188 tópicos. Cada módulo tem explicação, diagramas, códi
 - Conteúdo atualizado: ESP32 core 3.x (`ledcAttach`), ROS 2 Lyrical/Jazzy, Gazebo, YOLO26, LeRobot com o braço SO-101.
 - Todos os sketches de ESP32 compilados com `arduino-cli` + esp32 core 3.3.12.
 - Trilha 6 nova, para quem vai dar o curso em escola ou clube.
-- A versão antiga continua em [/arckhe-robot/v1/](https://linnoff88-dev.github.io/arckhe-robot/v1/).
+- A versão antiga continua em [/arckhe-robot/v1/](https://linnoff88-dev.github.io/arckhe-robot/).
 
 ## Estrutura do repositório
 
@@ -46,17 +46,17 @@ Para conferir: `python3 scripts/validate.py pt|en|es` e `python3 scripts/compile
 
 ## English
 
-**Robotics from Zero to Expert, 2026 edition.** A free, open ARCKHÉ AI course that goes from your first LED on an ESP32 to a robot arm that learns by demonstration. Six tracks (first steps, autonomous robot, vision and edge AI, ROS 2 and navigation, modern AI and the SO-101 arm, and a track for teachers), 31 modules, no fixed schedule. → [https://linnoff88-dev.github.io/arckhe-robot/en/](https://linnoff88-dev.github.io/arckhe-robot/en/)
+**Robotics from Zero to Expert, 2026 edition.** A free, open ARCKHÉ AI course that goes from your first LED on an ESP32 to a robot arm that learns by demonstration. Six tracks (first steps, autonomous robot, vision and edge AI, ROS 2 and navigation, modern AI and the SO-101 arm, and a track for teachers), 31 modules, no fixed schedule. → [https://linnoff88-dev.github.io/arckhe-robot/](https://linnoff88-dev.github.io/arckhe-robot/)
 
 ## Español
 
-**Robótica de Cero a Experto, edición 2026.** Curso abierto y gratuito de ARCKHÉ AI: del primer LED en el ESP32 al brazo robótico que aprende por demostración. Seis rutas (primeros pasos, robot autónomo, visión e IA embebida, ROS 2 y navegación, IA moderna y el brazo SO-101, y una ruta para el docente), 31 módulos, sin carga horaria. → [https://linnoff88-dev.github.io/arckhe-robot/es/](https://linnoff88-dev.github.io/arckhe-robot/es/)
+**Robótica de Cero a Experto, edición 2026.** Curso abierto y gratuito de ARCKHÉ AI: del primer LED en el ESP32 al brazo robótico que aprende por demostración. Seis rutas (primeros pasos, robot autónomo, visión e IA embebida, ROS 2 y navegación, IA moderna y el brazo SO-101, y una ruta para el docente), 31 módulos, sin carga horaria. → [https://linnoff88-dev.github.io/arckhe-robot/](https://linnoff88-dev.github.io/arckhe-robot/)
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-robot/cursos/29-robotica-do-zero-ao-expert-do-primeiro-led-ao-robo-com-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-robot/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-robot/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-robot/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-robot/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-robot/)
 
 ## Licença
 

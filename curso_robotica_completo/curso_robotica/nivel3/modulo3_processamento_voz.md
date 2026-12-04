@@ -13,7 +13,7 @@ O primeiro passo para o processamento de voz é capturar o som do ambiente. Para
 -   **Microfones Analógicos**: Módulos simples com um microfone de eletreto. Eles emitem um sinal de tensêo analógico que varia com a amplitude do som. Podem ser lidos por um pino ADC do ESP32.
 -   **Microfones Digitais I2S**: Módulos mais avançados (como o INMP441 ou o SPH0645) que já digitalizam o som e o enviam via protocolo I2S. Eles oferecem uma qualidade de áudio muito superior e liberam os ADCs para outras tarefas.
 
-![Diagrama de Voz](/home/ubuntu/curso_robotica/imagens/diagrama_voz.png)
+![Diagrama de Voz](/)
 *Figura 1: Fluxo de um sistema de interaçêo por voz: o microfone captura o áudio, que é processado para reconhecimento de fala. A resposta é gerada como texto e convertida em áudio por um sintetizador de voz.*
 
 ---

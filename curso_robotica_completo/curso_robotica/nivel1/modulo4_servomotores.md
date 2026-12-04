@@ -25,7 +25,7 @@ Este servo é projetado para girar para uma posiçêo específica dentro de um a
 
 Visualmente idêntico ao servo padrêo, este tipo é modificado para girar continuamente em 360 graus, sem um limite de posiçêo. Em vez de controlar o ângulo, controlamos a **velocidade e a direçêo** da rotaçêo. É a escolha perfeita para as rodas de um robô móvel.
 
-![Servo FS90R](/home/ubuntu/curso_robotica/imagens/fs90r_servo.jpg)
+![Servo FS90R](/)
 *Figura 1: O servo de rotaçêo contínua FS90R, ideal para as rodas do nosso robô.*
 
 ---
@@ -34,7 +34,7 @@ Visualmente idêntico ao servo padrêo, este tipo é modificado para girar conti
 
 Servos sêo controlados por um sinal de **PWM (Pulse Width Modulation)**, ou Modulaçêo por Largura de Pulso. Em vez de um sinal digital simples (ligado/desligado), o PWM é um pulso que se repete em uma frequência constante (geralmente 50 Hz para servos), mas cuja **largura** (duraçêo) pode ser variada.
 
-![Diagrama de PWM](/home/ubuntu/curso_robotica/imagens/ilustracao_pwm.png)
+![Diagrama de PWM](/)
 *Figura 2: Um sinal PWM com diferentes larguras de pulso (duty cycles). É essa largura que o servo interpreta.*
 
 -   **Para Servos Padrêo (SG90)**:
@@ -49,7 +49,7 @@ Servos sêo controlados por um sinal de **PWM (Pulse Width Modulation)**, ou Mod
 
 O ESP32 possui hardware dedicado (LEDC) para gerar sinais PWM precisos, o que o torna excelente para controlar múltiplos servos.
 
-![Pinagem de um Servo](/home/ubuntu/curso_robotica/imagens/sg90_pinout.png)
+![Pinagem de um Servo](/)
 *Figura 3: A pinagem típica de um servo, com fios para alimentaçêo (VCC), terra (GND) e sinal (PWM).*
 
 ---

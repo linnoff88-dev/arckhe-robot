@@ -6,7 +6,7 @@ Você chegou ao nível final e mais emocionante do curso! Nos níveis anteriores
 
 A **Visêo Computacional** é um campo da Inteligência Artificial que treina computadores para interpretar e entender o mundo visual. Usando imagens digitais de câmeras e vídeos, os robôs podem identificar objetos, navegar em ambientes complexos e interagir com o mundo de uma forma muito mais humana.
 
-![Ilustraçêo de Visêo Computacional](/home/ubuntu/curso_robotica/imagens/ilustracao_visao_computacional.png)
+![Ilustraçêo de Visêo Computacional](/)
 *Figura 1: Um robô usando visêo computacional para identificar e categorizar objetos em seu ambiente.*
 
 ---
@@ -29,7 +29,7 @@ O **Raspberry Pi** é um computador de placa única muito mais poderoso que o ES
 -   **Vantagens**: Alto poder de processamento, suporte completo a sistemas operacionais (Linux), grande comunidade e compatibilidade com frameworks de IA avançados.
 -   **Limitações**: Maior custo, maior consumo de energia e tamanho maior em comparaçêo com o ESP32-CAM.
 
-![Robô com Câmera](/home/ubuntu/curso_robotica/imagens/raspberry_robot.jpg)
+![Robô com Câmera](/)
 *Figura 2: Um robô mais avançado utilizando um Raspberry Pi e uma câmera para tarefas de visêo computacional.*
 
 ---

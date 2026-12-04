@@ -6,7 +6,7 @@ Parabéns por chegar ao projeto final do Nível 1! Neste módulo, vamos integrar
 
 Este projeto é fantástico para iniciantes porque utiliza materiais simples e acessíveis (como papelêo) para o chassi, combinado com a potência do ESP32 para criar uma interface de controle web que funciona em qualquer smartphone. Vamos colocar a mêo na massa!
 
-![Robô Rover](/home/ubuntu/curso_robotica/imagens/robot_rover_1.jpg)
+![Robô Rover](/)
 *Figura 1: Exemplo de um robô rover similar ao que vamos construir, controlado por um aplicativo web.*
 
 ---
@@ -31,7 +31,7 @@ Este projeto é fantástico para iniciantes porque utiliza materiais simples e a
 
 Vamos criar o corpo do nosso robô. A simplicidade é a chave aqui.
 
-![Diagrama do Chassi](/home/ubuntu/curso_robotica/imagens/ilustracao_chassi_papel.png)
+![Diagrama do Chassi](/)
 *Figura 2: Um gabarito técnico para o design do chassi, mostrando a posiçêo dos servos e rodas.*
 
 1.  **Corte o Chassi**: Desenhe e corte um retângulo de papelêo com aproximadamente **15 cm de comprimento por 9 cm de largura**.
@@ -46,7 +46,7 @@ Vamos criar o corpo do nosso robô. A simplicidade é a chave aqui.
 
 Agora, vamos conectar os componentes eletrônicos. Preste muita atençêo ao **GND comum**, que é essencial para o funcionamento do circuito.
 
-![Diagrama de Arquitetura](/home/ubuntu/curso_robotica/imagens/diagrama_arquitetura_rover.png)
+![Diagrama de Arquitetura](/)
 *Figura 3: A arquitetura do nosso robô, mostrando como a energia e os sinais fluem entre os componentes.*
 
 1.  **Distribua a Alimentaçêo**: Conecte a saída do Power Bank a uma protoboard mini. Isso facilitará a distribuiçêo de 5V e GND.
@@ -56,7 +56,7 @@ Agora, vamos conectar os componentes eletrônicos. Preste muita atençêo ao **G
     -   Conecte o fio de sinal (amarelo/laranja) do **servo esquerdo** ao **GPIO 18** do ESP32.
     -   Conecte o fio de sinal do **servo direito** ao **GPIO 19** do ESP32.
 
-![Esquema de Ligaçêo](/home/ubuntu/curso_robotica/imagens/servo_wiring.jpg)
+![Esquema de Ligaçêo](/)
 *Figura 4: Exemplo de ligaçêo de um servo. Lembre-se de que o GND deve ser comum a todos os componentes.*
 
 ---

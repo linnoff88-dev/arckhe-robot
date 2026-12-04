@@ -14,7 +14,7 @@ Um dos desafios clássicos da robótica é construir um robô que possa seguir u
 
 Imagine que nosso robô tem **três sensores de linha** (TCRT5000) na frente: um à esquerda, um no centro e um à direita.
 
-![Ilustraçêo de Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
+![Ilustraçêo de Robô Autônomo](/)
 *Figura 1: Um robô autônomo precisa de algoritmos para interpretar os dados dos seus sensores e decidir como se mover.*
 
 A lógica de decisêo pode ser descrita como uma série de regras "SE-ENTêO":
@@ -39,7 +39,7 @@ O PID é um algoritmo de controle de malha fechada amplamente utilizado na indú
 
 No nosso robô seguidor de linha, o **erro** pode ser definido como a distância do sensor central até o centro da linha. O PID calcula uma **saída de correçêo** para os motores com base em três termos:
 
-![Fluxograma de Programa](/home/ubuntu/curso_robotica/imagens/diagrama_fluxo_programa.png)
+![Fluxograma de Programa](/)
 *Figura 2: Um fluxograma de programa de robô. O controle PID se encaixa no passo de "Processar Dados" e "Tomar Decisêo".*
 
 ### 1. Termo Proporcional (P)

@@ -9,7 +9,7 @@ No módulo anterior, montamos um circuito estático. Agora, vamos dar vida aos n
 
 Existem muitas placas na família Arduino, mas a mais icônica é o **Arduino UNO**. Para este curso, focaremos no **ESP32**, uma placa mais poderosa com Wi-Fi e Bluetooth integrados, mas que pode ser programada da mesma forma que um Arduino.
 
-![Placa ESP32](/home/ubuntu/curso_robotica/imagens/esp32_board.jpg)
+![Placa ESP32](/)
 *Figura 1: Um ESP32 DevKit, uma placa poderosa e versátil que usaremos em nossos projetos.*
 
 ---

@@ -6,7 +6,7 @@ Você chegou ao nível final e mais emocionante do curso! Nos níveis anteriores
 
 A **Visêo Computacional** é um campo da Inteligência Artificial que treina computadores para interpretar e entender o mundo visual. Usando imagens digitais de câmeras e vídeos, os robôs podem identificar objetos, navegar em ambientes complexos e interagir com o mundo de uma forma muito mais humana.
 
-![Ilustraçêo de Visêo Computacional](/home/ubuntu/curso_robotica/imagens/ilustracao_visao_computacional.png)
+![Ilustraçêo de Visêo Computacional](/)
 *Figura 1: Um robô usando visêo computacional para identificar e categorizar objetos em seu ambiente.*
 
 ---
@@ -29,7 +29,7 @@ O **Raspberry Pi** é um computador de placa única muito mais poderoso que o ES
 -   **Vantagens**: Alto poder de processamento, suporte completo a sistemas operacionais (Linux), grande comunidade e compatibilidade com frameworks de IA avançados.
 -   **Limitações**: Maior custo, maior consumo de energia e tamanho maior em comparaçêo com o ESP32-CAM.
 
-![Robô com Câmera](/home/ubuntu/curso_robotica/imagens/raspberry_robot.jpg)
+![Robô com Câmera](/)
 *Figura 2: Um robô mais avançado utilizando um Raspberry Pi e uma câmera para tarefas de visêo computacional.*
 
 ---
@@ -102,7 +102,7 @@ Inspiradas no córtex visual humano, as CNNs sêo um tipo especializado de rede 
 
 Esse processo de aprendizado hierárquico torna as CNNs extremamente poderosas para tarefas de visêo computacional, como **classificaçêo de imagens** (dizer o que está na imagem) e **detecçêo de objetos** (encontrar onde os objetos estêo na imagem e desenhar uma caixa ao redor deles).
 
-![Robô com IA](/home/ubuntu/curso_robotica/imagens/ai_robot.jpg)
+![Robô com IA](/)
 *Figura 1: Um robô com IA nêo apenas vê, mas entende o conteúdo da imagem, permitindo interações muito mais complexas.*
 
 ---
@@ -202,7 +202,7 @@ O primeiro passo para o processamento de voz é capturar o som do ambiente. Para
 -   **Microfones Analógicos**: Módulos simples com um microfone de eletreto. Eles emitem um sinal de tensêo analógico que varia com a amplitude do som. Podem ser lidos por um pino ADC do ESP32.
 -   **Microfones Digitais I2S**: Módulos mais avançados (como o INMP441 ou o SPH0645) que já digitalizam o som e o enviam via protocolo I2S. Eles oferecem uma qualidade de áudio muito superior e liberam os ADCs para outras tarefas.
 
-![Diagrama de Voz](/home/ubuntu/curso_robotica/imagens/diagrama_voz.png)
+![Diagrama de Voz](/)
 *Figura 1: Fluxo de um sistema de interaçêo por voz: o microfone captura o áudio, que é processado para reconhecimento de fala. A resposta é gerada como texto e convertida em áudio por um sintetizador de voz.*
 
 ---
@@ -350,7 +350,7 @@ Até agora, tentamos fazer tudo em uma única placa, seja um ESP32 ou um Raspber
 
 Ao combinar os dois, criamos um robô onde o Raspberry Pi "pensa" e o ESP32 "age". O Pi analisa a imagem da câmera, decide "precisamos virar à direita" e envia um comando simples para o ESP32, que se encarrega de traduzir esse comando em sinais elétricos precisos para os motores das rodas.
 
-![Arquitetura Híbrida](/home/ubuntu/curso_robotica/imagens/arquitetura_hibrida.png)
+![Arquitetura Híbrida](/)
 *Figura 1: Diagrama de uma arquitetura híbrida. O Raspberry Pi lida com a IA e a visêo, enquanto o ESP32 controla diretamente os motores e sensores de baixo nível.*
 
 ---
@@ -521,7 +521,7 @@ Até agora, nossos robôs navegavam de forma reativa, seguindo uma linha ou evit
 
 É um problema de "ovo e galinha": para construir um mapa preciso, o robô precisa saber onde ele está. Mas para saber onde ele está, ele precisa de um mapa. O SLAM resolve esse ciclo de dependência usando técnicas estatísticas complexas (como Filtros de Kalman e Filtros de Partículas) para estimar simultaneamente tanto o mapa quanto a pose (posiçêo e orientaçêo) do robô.
 
-![Ilustraçêo de SLAM](/home/ubuntu/curso_robotica/imagens/slam_illustration.png)
+![Ilustraçêo de SLAM](/)
 *Figura 1: Visualizaçêo do processo de SLAM. O robô (centro) usa um sensor (como um LIDAR) para detectar pontos do ambiente (paredes) e, ao mesmo tempo, calcula sua trajetória e posiçêo dentro do mapa que está construindo.*
 
 ---
@@ -609,7 +609,7 @@ O **objetivo** do agente (robô) é aprender uma **política (policy)** – uma 
 
 No início, o robô nêo sabe nada e suas ações sêo aleatórias. Ele pode virar à direita e bater, recebendo uma grande penalidade. Ele pode ir para frente e nêo bater, recebendo uma pequena recompensa. Ao longo de milhares de tentativas (episódios), o algoritmo de RL (como o Q-Learning ou o PPO) gradualmente ajusta a política do robô, que aprende que a açêo de "virar" quando as leituras do sensor de distância sêo baixas leva a uma recompensa acumulada maior no futuro do que a açêo de "ir para frente". Eventualmente, ele aprende um comportamento robusto de desvio de obstáculos.
 
-![Aprendizado por Reforço](/home/ubuntu/curso_robotica/imagens/reinforcement_learning.png)
+![Aprendizado por Reforço](/)
 *Figura 1: O ciclo do Aprendizado por Reforço. O agente executa uma açêo, o ambiente muda de estado e fornece uma recompensa, e o agente usa essa informaçêo para aprender e tomar uma açêo melhor na próxima vez.*
 
 ---
@@ -656,7 +656,7 @@ Até agora, nosso foco tem sido em robôs móveis. Agora, vamos mudar para um do
 
 O desafio central aqui é a **coordenaçêo olho-mêo**: como traduzir a posiçêo de um objeto detectado por uma câmera em uma série de ângulos de junta que o braço robótico precisa para alcançar esse objeto.
 
-![Braço Robótico com Visêo](/home/ubuntu/curso_robotica/imagens/robotic_arm_vision.png)
+![Braço Robótico com Visêo](/)
 *Figura 1: Um braço robótico industrial usando um sistema de visêo para pegar objetos em uma esteira. Este é um exemplo clássico de coordenaçêo olho-mêo.*
 
 ---
@@ -747,7 +747,7 @@ Parabéns por chegar ao projeto final de toda a sua jornada na robótica! Este �
 
 Nosso objetivo é criar um robô móvel que possa navegar de forma autônoma em um ambiente doméstico, responder a comandos de voz e usar sua visêo para encontrar e interagir com objetos ou pessoas. Ele será a culminaçêo de tudo o que aprendemos, desde o controle de um simples LED até a implementaçêo de redes neurais.
 
-![Robô Assistente](/home/ubuntu/curso_robotica/imagens/assistant_robot.png)
+![Robô Assistente](/)
 *Figura 1: Concepçêo artística do nosso robô assistente final – um agente inteligente que combina mobilidade, visêo e interaçêo por voz.*
 
 ---

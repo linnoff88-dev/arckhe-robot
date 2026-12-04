@@ -32,7 +32,7 @@ Os robôs modernos sêo compostos por três pilares fundamentais:
 
 Neste curso, exploraremos todos os três pilares, começando com os blocos de construçêo da eletrônica.
 
-![Componentes Eletrônicos](/home/ubuntu/curso_robotica/imagens/componentes_eletronicos.png)
+![Componentes Eletrônicos](/)
 *Figura 1: Diversos componentes eletrônicos que formam a base da robótica.*
 
 ---
@@ -59,7 +59,7 @@ Vamos conhecer alguns dos componentes mais comuns que você usará.
 
 A protoboard é uma ferramenta que permite montar e testar circuitos eletrônicos sem a necessidade de solda. Suas conexões internas facilitam a prototipagem rápida.
 
-![Protoboard](/home/ubuntu/curso_robotica/imagens/ilustracao_protoboard.png)
+![Protoboard](/)
 *Figura 2: Diagrama de uma protoboard mostrando as conexões internas das fileiras e colunas.*
 
 -   **Linhas de Alimentaçêo**: As colunas nas laterais (geralmente marcadas com `+` e `-`) sêo conectadas verticalmente. Sêo usadas para distribuir a tensêo (VCC) e o terra (GND) por todo o circuito.
@@ -73,7 +73,7 @@ O LED é um componente que emite luz quando a corrente elétrica passa por ele. 
 
 O resistor é um componente que limita a passagem de corrente. Ele é crucial para proteger componentes sensíveis, como os LEDs, de receberem corrente excessiva e queimarem. O valor de um resistor é medido em Ohms (Ω).
 
-![Circuito de LED](/home/ubuntu/curso_robotica/imagens/led_circuit.png)
+![Circuito de LED](/)
 *Figura 3: Esquema de um circuito simples para acender um LED, mostrando a necessidade de um resistor para limitar a corrente.*
 
 ---
@@ -114,7 +114,7 @@ No módulo anterior, montamos um circuito estático. Agora, vamos dar vida aos n
 
 Existem muitas placas na família Arduino, mas a mais icônica é o **Arduino UNO**. Para este curso, focaremos no **ESP32**, uma placa mais poderosa com Wi-Fi e Bluetooth integrados, mas que pode ser programada da mesma forma que um Arduino.
 
-![Placa ESP32](/home/ubuntu/curso_robotica/imagens/esp32_board.jpg)
+![Placa ESP32](/)
 *Figura 1: Um ESP32 DevKit, uma placa poderosa e versátil que usaremos em nossos projetos.*
 
 ---
@@ -256,7 +256,7 @@ Neste módulo, vamos explorar um dos sensores mais populares e úteis para robô
 
 O HC-SR04 é um sensor que mede distâncias usando ondas sonoras de alta frequência (ultrassom), de forma semelhante a como um morcego ou um sonar de submarino funciona.
 
-![Sensor Ultrassônico HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_sensor.jpg)
+![Sensor Ultrassônico HC-SR04](/)
 *Figura 1: O sensor ultrassônico HC-SR04, com seus dois transdutores (emissor e receptor).*
 
 **Como Funciona:**
@@ -269,7 +269,7 @@ Conhecendo a velocidade do som no ar (aproximadamente 343 metros por segundo), p
 
 ### Pinos do HC-SR04
 
-![Pinagem do HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_pinout.png)
+![Pinagem do HC-SR04](/)
 *Figura 2: Diagrama de pinagem do sensor HC-SR04.*
 
 -   **VCC**: Alimentaçêo de 5V.
@@ -295,7 +295,7 @@ Vamos construir um "alarme de ré" que acende um LED e emite um som (usando o LE
 
 **Montagem do Circuito:**
 
-![Esquema de Ligaçêo do HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_wiring.jpg)
+![Esquema de Ligaçêo do HC-SR04](/)
 *Figura 3: Exemplo de como conectar o sensor HC-SR04 a uma placa Arduino. A lógica para o ESP32 é similar, mas requer o divisor de tensêo.*
 
 1.  Conecte os pinos `VCC` e `GND` do sensor às saídas `5V` e `GND` do ESP32, respectivamente.
@@ -395,7 +395,7 @@ Este servo é projetado para girar para uma posiçêo específica dentro de um a
 
 Visualmente idêntico ao servo padrêo, este tipo é modificado para girar continuamente em 360 graus, sem um limite de posiçêo. Em vez de controlar o ângulo, controlamos a **velocidade e a direçêo** da rotaçêo. É a escolha perfeita para as rodas de um robô móvel.
 
-![Servo FS90R](/home/ubuntu/curso_robotica/imagens/fs90r_servo.jpg)
+![Servo FS90R](/)
 *Figura 1: O servo de rotaçêo contínua FS90R, ideal para as rodas do nosso robô.*
 
 ---
@@ -404,7 +404,7 @@ Visualmente idêntico ao servo padrêo, este tipo é modificado para girar conti
 
 Servos sêo controlados por um sinal de **PWM (Pulse Width Modulation)**, ou Modulaçêo por Largura de Pulso. Em vez de um sinal digital simples (ligado/desligado), o PWM é um pulso que se repete em uma frequência constante (geralmente 50 Hz para servos), mas cuja **largura** (duraçêo) pode ser variada.
 
-![Diagrama de PWM](/home/ubuntu/curso_robotica/imagens/ilustracao_pwm.png)
+![Diagrama de PWM](/)
 *Figura 2: Um sinal PWM com diferentes larguras de pulso (duty cycles). É essa largura que o servo interpreta.*
 
 -   **Para Servos Padrêo (SG90)**:
@@ -419,7 +419,7 @@ Servos sêo controlados por um sinal de **PWM (Pulse Width Modulation)**, ou Mod
 
 O ESP32 possui hardware dedicado (LEDC) para gerar sinais PWM precisos, o que o torna excelente para controlar múltiplos servos.
 
-![Pinagem de um Servo](/home/ubuntu/curso_robotica/imagens/sg90_pinout.png)
+![Pinagem de um Servo](/)
 *Figura 3: A pinagem típica de um servo, com fios para alimentaçêo (VCC), terra (GND) e sinal (PWM).*
 
 ---
@@ -499,7 +499,7 @@ Parabéns por chegar ao projeto final do Nível 1! Neste módulo, vamos integrar
 
 Este projeto é fantástico para iniciantes porque utiliza materiais simples e acessíveis (como papelêo) para o chassi, combinado com a potência do ESP32 para criar uma interface de controle web que funciona em qualquer smartphone. Vamos colocar a mêo na massa!
 
-![Robô Rover](/home/ubuntu/curso_robotica/imagens/robot_rover_1.jpg)
+![Robô Rover](/)
 *Figura 1: Exemplo de um robô rover similar ao que vamos construir, controlado por um aplicativo web.*
 
 ---
@@ -524,7 +524,7 @@ Este projeto é fantástico para iniciantes porque utiliza materiais simples e a
 
 Vamos criar o corpo do nosso robô. A simplicidade é a chave aqui.
 
-![Diagrama do Chassi](/home/ubuntu/curso_robotica/imagens/ilustracao_chassi_papel.png)
+![Diagrama do Chassi](/)
 *Figura 2: Um gabarito técnico para o design do chassi, mostrando a posiçêo dos servos e rodas.*
 
 1.  **Corte o Chassi**: Desenhe e corte um retângulo de papelêo com aproximadamente **15 cm de comprimento por 9 cm de largura**.
@@ -539,7 +539,7 @@ Vamos criar o corpo do nosso robô. A simplicidade é a chave aqui.
 
 Agora, vamos conectar os componentes eletrônicos. Preste muita atençêo ao **GND comum**, que é essencial para o funcionamento do circuito.
 
-![Diagrama de Arquitetura](/home/ubuntu/curso_robotica/imagens/diagrama_arquitetura_rover.png)
+![Diagrama de Arquitetura](/)
 *Figura 3: A arquitetura do nosso robô, mostrando como a energia e os sinais fluem entre os componentes.*
 
 1.  **Distribua a Alimentaçêo**: Conecte a saída do Power Bank a uma protoboard mini. Isso facilitará a distribuiçêo de 5V e GND.
@@ -549,7 +549,7 @@ Agora, vamos conectar os componentes eletrônicos. Preste muita atençêo ao **G
     -   Conecte o fio de sinal (amarelo/laranja) do **servo esquerdo** ao **GPIO 18** do ESP32.
     -   Conecte o fio de sinal do **servo direito** ao **GPIO 19** do ESP32.
 
-![Esquema de Ligaçêo](/home/ubuntu/curso_robotica/imagens/servo_wiring.jpg)
+![Esquema de Ligaçêo](/)
 *Figura 4: Exemplo de ligaçêo de um servo. Lembre-se de que o GND deve ser comum a todos os componentes.*
 
 ---
@@ -676,7 +676,7 @@ No Nível 1, você construiu um robô funcional e aprendeu os fundamentos da pro
 
 Enquanto o Arduino UNO é fantástico para começar, o ESP32 é uma plataforma muito mais robusta, projetada para a era da **Internet das Coisas (IoT)**. Suas principais vantagens sêo o processamento dual-core e, mais importante, a conectividade sem fio integrada.
 
-![Pinagem do ESP32](/home/ubuntu/curso_robotica/imagens/esp32_pinout_1.png)
+![Pinagem do ESP32](/)
 *Figura 1: Diagrama de pinagem detalhado de um ESP32 DevKit, mostrando a vasta quantidade de periféricos disponíveis.*
 
 ---
@@ -844,7 +844,7 @@ Nosso ESP32 atua como um mini servidor web. Ele escuta por requisições e respo
 
 No código anterior, o HTML e o CSS estavam misturados em uma única `String` no código C++, o que é difícil de manter. Uma abordagem muito mais limpa é armazenar o HTML em uma variável separada usando a notaçêo `R"rawliteral(...)rawliteral"` do C++. Isso permite escrever HTML de forma muito mais natural.
 
-![Robô com Interface Web](/home/ubuntu/curso_robotica/imagens/esp32cam_robot.jpg)
+![Robô com Interface Web](/)
 *Figura 1: Um robô com ESP32-CAM sendo controlado por uma interface web sofisticada em um smartphone.*
 
 ---
@@ -983,7 +983,7 @@ O TCRT5000 é um sensor de refletância. Ele consiste em um LED infravermelho (e
 
 Ao ler a intensidade do sinal refletido, o robô pode distinguir entre uma linha preta e um fundo branco, tornando-se a base para um **robô seguidor de linha**.
 
-![Sensor de Linha](/home/ubuntu/curso_robotica/imagens/tcrt5000_module.jpg)
+![Sensor de Linha](/)
 *Figura 1: Um módulo com o sensor TCRT5000. Ele já inclui o circuito necessário e um pino de saída digital e/ou analógico.*
 
 ### Unidade de Mediçêo Inercial (IMU) - MPU-6050
@@ -995,7 +995,7 @@ A IMU é um dos sensores mais poderosos para robótica. O MPU-6050 é um chip qu
 
 Combinando os dados desses dois sensores (um processo chamado de **fusêo de sensores**), podemos obter uma estimativa muito precisa da orientaçêo do robô no espaço (seu *roll*, *pitch* e *yaw*). Isso é crucial para realizar curvas precisas (ex: virar exatamente 90 graus) ou para manter o robô equilibrado.
 
-![Sensor IMU MPU-6050](/home/ubuntu/curso_robotica/imagens/mpu6050_wiring.png)
+![Sensor IMU MPU-6050](/)
 *Figura 2: Um módulo MPU-6050 conectado a um Arduino via protocolo I2C, que usa apenas dois fios de dados (SDA e SCL).*
 
 ---
@@ -1101,7 +1101,7 @@ Um dos desafios clássicos da robótica é construir um robô que possa seguir u
 
 Imagine que nosso robô tem **três sensores de linha** (TCRT5000) na frente: um à esquerda, um no centro e um à direita.
 
-![Ilustraçêo de Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
+![Ilustraçêo de Robô Autônomo](/)
 *Figura 1: Um robô autônomo precisa de algoritmos para interpretar os dados dos seus sensores e decidir como se mover.*
 
 A lógica de decisêo pode ser descrita como uma série de regras "SE-ENTêO":
@@ -1126,7 +1126,7 @@ O PID é um algoritmo de controle de malha fechada amplamente utilizado na indú
 
 No nosso robô seguidor de linha, o **erro** pode ser definido como a distância do sensor central até o centro da linha. O PID calcula uma **saída de correçêo** para os motores com base em três termos:
 
-![Fluxograma de Programa](/home/ubuntu/curso_robotica/imagens/diagrama_fluxo_programa.png)
+![Fluxograma de Programa](/)
 *Figura 2: Um fluxograma de programa de robô. O controle PID se encaixa no passo de "Processar Dados" e "Tomar Decisêo".*
 
 ### 1. Termo Proporcional (P)
@@ -1349,7 +1349,7 @@ Nosso objetivo é construir um robô que possa navegar em um ambiente simples, r
 
 Este projeto representa um salto significativo em complexidade e capacidade em relaçêo ao robô do Nível 1, transformando-o de um veículo teleoperado para um agente autônomo.
 
-![Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
+![Robô Autônomo](/)
 *Figura 1: Nosso objetivo é um robô que integra múltiplos sensores para navegar de forma inteligente.*
 
 ---
@@ -1534,7 +1534,7 @@ No Nível 1, você construiu um robô funcional e aprendeu os fundamentos da pro
 
 Enquanto o Arduino UNO é fantástico para começar, o ESP32 é uma plataforma muito mais robusta, projetada para a era da **Internet das Coisas (IoT)**. Suas principais vantagens sêo o processamento dual-core e, mais importante, a conectividade sem fio integrada.
 
-![Pinagem do ESP32](/home/ubuntu/curso_robotica/imagens/esp32_pinout_1.png)
+![Pinagem do ESP32](/)
 *Figura 1: Diagrama de pinagem detalhado de um ESP32 DevKit, mostrando a vasta quantidade de periféricos disponíveis.*
 
 ---
@@ -1702,7 +1702,7 @@ Nosso ESP32 atua como um mini servidor web. Ele escuta por requisições e respo
 
 No código anterior, o HTML e o CSS estavam misturados em uma única `String` no código C++, o que é difícil de manter. Uma abordagem muito mais limpa é armazenar o HTML em uma variável separada usando a notaçêo `R"rawliteral(...)rawliteral"` do C++. Isso permite escrever HTML de forma muito mais natural.
 
-![Robô com Interface Web](/home/ubuntu/curso_robotica/imagens/esp32cam_robot.jpg)
+![Robô com Interface Web](/)
 *Figura 1: Um robô com ESP32-CAM sendo controlado por uma interface web sofisticada em um smartphone.*
 
 ---
@@ -1841,7 +1841,7 @@ O TCRT5000 é um sensor de refletância. Ele consiste em um LED infravermelho (e
 
 Ao ler a intensidade do sinal refletido, o robô pode distinguir entre uma linha preta e um fundo branco, tornando-se a base para um **robô seguidor de linha**.
 
-![Sensor de Linha](/home/ubuntu/curso_robotica/imagens/tcrt5000_module.jpg)
+![Sensor de Linha](/)
 *Figura 1: Um módulo com o sensor TCRT5000. Ele já inclui o circuito necessário e um pino de saída digital e/ou analógico.*
 
 ### Unidade de Mediçêo Inercial (IMU) - MPU-6050
@@ -1853,7 +1853,7 @@ A IMU é um dos sensores mais poderosos para robótica. O MPU-6050 é um chip qu
 
 Combinando os dados desses dois sensores (um processo chamado de **fusêo de sensores**), podemos obter uma estimativa muito precisa da orientaçêo do robô no espaço (seu *roll*, *pitch* e *yaw*). Isso é crucial para realizar curvas precisas (ex: virar exatamente 90 graus) ou para manter o robô equilibrado.
 
-![Sensor IMU MPU-6050](/home/ubuntu/curso_robotica/imagens/mpu6050_wiring.png)
+![Sensor IMU MPU-6050](/)
 *Figura 2: Um módulo MPU-6050 conectado a um Arduino via protocolo I2C, que usa apenas dois fios de dados (SDA e SCL).*
 
 ---
@@ -1959,7 +1959,7 @@ Um dos desafios clássicos da robótica é construir um robô que possa seguir u
 
 Imagine que nosso robô tem **três sensores de linha** (TCRT5000) na frente: um à esquerda, um no centro e um à direita.
 
-![Ilustraçêo de Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
+![Ilustraçêo de Robô Autônomo](/)
 *Figura 1: Um robô autônomo precisa de algoritmos para interpretar os dados dos seus sensores e decidir como se mover.*
 
 A lógica de decisêo pode ser descrita como uma série de regras "SE-ENTêO":
@@ -1984,7 +1984,7 @@ O PID é um algoritmo de controle de malha fechada amplamente utilizado na indú
 
 No nosso robô seguidor de linha, o **erro** pode ser definido como a distância do sensor central até o centro da linha. O PID calcula uma **saída de correçêo** para os motores com base em três termos:
 
-![Fluxograma de Programa](/home/ubuntu/curso_robotica/imagens/diagrama_fluxo_programa.png)
+![Fluxograma de Programa](/)
 *Figura 2: Um fluxograma de programa de robô. O controle PID se encaixa no passo de "Processar Dados" e "Tomar Decisêo".*
 
 ### 1. Termo Proporcional (P)
@@ -2207,7 +2207,7 @@ Nosso objetivo é construir um robô que possa navegar em um ambiente simples, r
 
 Este projeto representa um salto significativo em complexidade e capacidade em relaçêo ao robô do Nível 1, transformando-o de um veículo teleoperado para um agente autônomo.
 
-![Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
+![Robô Autônomo](/)
 *Figura 1: Nosso objetivo é um robô que integra múltiplos sensores para navegar de forma inteligente.*
 
 ---
@@ -2392,7 +2392,7 @@ Você chegou ao nível final e mais emocionante do curso! Nos níveis anteriores
 
 A **Visêo Computacional** é um campo da Inteligência Artificial que treina computadores para interpretar e entender o mundo visual. Usando imagens digitais de câmeras e vídeos, os robôs podem identificar objetos, navegar em ambientes complexos e interagir com o mundo de uma forma muito mais humana.
 
-![Ilustraçêo de Visêo Computacional](/home/ubuntu/curso_robotica/imagens/ilustracao_visao_computacional.png)
+![Ilustraçêo de Visêo Computacional](/)
 *Figura 1: Um robô usando visêo computacional para identificar e categorizar objetos em seu ambiente.*
 
 ---
@@ -2415,7 +2415,7 @@ O **Raspberry Pi** é um computador de placa única muito mais poderoso que o ES
 -   **Vantagens**: Alto poder de processamento, suporte completo a sistemas operacionais (Linux), grande comunidade e compatibilidade com frameworks de IA avançados.
 -   **Limitações**: Maior custo, maior consumo de energia e tamanho maior em comparaçêo com o ESP32-CAM.
 
-![Robô com Câmera](/home/ubuntu/curso_robotica/imagens/raspberry_robot.jpg)
+![Robô com Câmera](/)
 *Figura 2: Um robô mais avançado utilizando um Raspberry Pi e uma câmera para tarefas de visêo computacional.*
 
 ---
@@ -2488,7 +2488,7 @@ Inspiradas no córtex visual humano, as CNNs sêo um tipo especializado de rede 
 
 Esse processo de aprendizado hierárquico torna as CNNs extremamente poderosas para tarefas de visêo computacional, como **classificaçêo de imagens** (dizer o que está na imagem) e **detecçêo de objetos** (encontrar onde os objetos estêo na imagem e desenhar uma caixa ao redor deles).
 
-![Robô com IA](/home/ubuntu/curso_robotica/imagens/ai_robot.jpg)
+![Robô com IA](/)
 *Figura 1: Um robô com IA nêo apenas vê, mas entende o conteúdo da imagem, permitindo interações muito mais complexas.*
 
 ---
@@ -2588,7 +2588,7 @@ O primeiro passo para o processamento de voz é capturar o som do ambiente. Para
 -   **Microfones Analógicos**: Módulos simples com um microfone de eletreto. Eles emitem um sinal de tensêo analógico que varia com a amplitude do som. Podem ser lidos por um pino ADC do ESP32.
 -   **Microfones Digitais I2S**: Módulos mais avançados (como o INMP441 ou o SPH0645) que já digitalizam o som e o enviam via protocolo I2S. Eles oferecem uma qualidade de áudio muito superior e liberam os ADCs para outras tarefas.
 
-![Diagrama de Voz](/home/ubuntu/curso_robotica/imagens/diagrama_voz.png)
+![Diagrama de Voz](/)
 *Figura 1: Fluxo de um sistema de interaçêo por voz: o microfone captura o áudio, que é processado para reconhecimento de fala. A resposta é gerada como texto e convertida em áudio por um sintetizador de voz.*
 
 ---
@@ -2736,7 +2736,7 @@ Até agora, tentamos fazer tudo em uma única placa, seja um ESP32 ou um Raspber
 
 Ao combinar os dois, criamos um robô onde o Raspberry Pi "pensa" e o ESP32 "age". O Pi analisa a imagem da câmera, decide "precisamos virar à direita" e envia um comando simples para o ESP32, que se encarrega de traduzir esse comando em sinais elétricos precisos para os motores das rodas.
 
-![Arquitetura Híbrida](/home/ubuntu/curso_robotica/imagens/arquitetura_hibrida.png)
+![Arquitetura Híbrida](/)
 *Figura 1: Diagrama de uma arquitetura híbrida. O Raspberry Pi lida com a IA e a visêo, enquanto o ESP32 controla diretamente os motores e sensores de baixo nível.*
 
 ---
@@ -2907,7 +2907,7 @@ Até agora, nossos robôs navegavam de forma reativa, seguindo uma linha ou evit
 
 É um problema de "ovo e galinha": para construir um mapa preciso, o robô precisa saber onde ele está. Mas para saber onde ele está, ele precisa de um mapa. O SLAM resolve esse ciclo de dependência usando técnicas estatísticas complexas (como Filtros de Kalman e Filtros de Partículas) para estimar simultaneamente tanto o mapa quanto a pose (posiçêo e orientaçêo) do robô.
 
-![Ilustraçêo de SLAM](/home/ubuntu/curso_robotica/imagens/slam_illustration.png)
+![Ilustraçêo de SLAM](/)
 *Figura 1: Visualizaçêo do processo de SLAM. O robô (centro) usa um sensor (como um LIDAR) para detectar pontos do ambiente (paredes) e, ao mesmo tempo, calcula sua trajetória e posiçêo dentro do mapa que está construindo.*
 
 ---
@@ -2995,7 +2995,7 @@ O **objetivo** do agente (robô) é aprender uma **política (policy)** – uma 
 
 No início, o robô nêo sabe nada e suas ações sêo aleatórias. Ele pode virar à direita e bater, recebendo uma grande penalidade. Ele pode ir para frente e nêo bater, recebendo uma pequena recompensa. Ao longo de milhares de tentativas (episódios), o algoritmo de RL (como o Q-Learning ou o PPO) gradualmente ajusta a política do robô, que aprende que a açêo de "virar" quando as leituras do sensor de distância sêo baixas leva a uma recompensa acumulada maior no futuro do que a açêo de "ir para frente". Eventualmente, ele aprende um comportamento robusto de desvio de obstáculos.
 
-![Aprendizado por Reforço](/home/ubuntu/curso_robotica/imagens/reinforcement_learning.png)
+![Aprendizado por Reforço](/)
 *Figura 1: O ciclo do Aprendizado por Reforço. O agente executa uma açêo, o ambiente muda de estado e fornece uma recompensa, e o agente usa essa informaçêo para aprender e tomar uma açêo melhor na próxima vez.*
 
 ---
@@ -3042,7 +3042,7 @@ Até agora, nosso foco tem sido em robôs móveis. Agora, vamos mudar para um do
 
 O desafio central aqui é a **coordenaçêo olho-mêo**: como traduzir a posiçêo de um objeto detectado por uma câmera em uma série de ângulos de junta que o braço robótico precisa para alcançar esse objeto.
 
-![Braço Robótico com Visêo](/home/ubuntu/curso_robotica/imagens/robotic_arm_vision.png)
+![Braço Robótico com Visêo](/)
 *Figura 1: Um braço robótico industrial usando um sistema de visêo para pegar objetos em uma esteira. Este é um exemplo clássico de coordenaçêo olho-mêo.*
 
 ---
@@ -3133,7 +3133,7 @@ Parabéns por chegar ao projeto final de toda a sua jornada na robótica! Este �
 
 Nosso objetivo é criar um robô móvel que possa navegar de forma autônoma em um ambiente doméstico, responder a comandos de voz e usar sua visêo para encontrar e interagir com objetos ou pessoas. Ele será a culminaçêo de tudo o que aprendemos, desde o controle de um simples LED até a implementaçêo de redes neurais.
 
-![Robô Assistente](/home/ubuntu/curso_robotica/imagens/assistant_robot.png)
+![Robô Assistente](/)
 *Figura 1: Concepçêo artística do nosso robô assistente final – um agente inteligente que combina mobilidade, visêo e interaçêo por voz.*
 
 ---

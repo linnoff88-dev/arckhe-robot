@@ -11,7 +11,7 @@ Nosso objetivo é construir um robô que possa navegar em um ambiente simples, r
 
 Este projeto representa um salto significativo em complexidade e capacidade em relaçêo ao robô do Nível 1, transformando-o de um veículo teleoperado para um agente autônomo.
 
-![Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
+![Robô Autônomo](/)
 *Figura 1: Nosso objetivo é um robô que integra múltiplos sensores para navegar de forma inteligente.*
 
 ---

@@ -8,7 +8,7 @@ Parabéns por chegar ao projeto final de toda a sua jornada na robótica! Este �
 
 Nosso objetivo é criar um robô móvel que possa navegar de forma autônoma em um ambiente doméstico, responder a comandos de voz e usar sua visêo para encontrar e interagir com objetos ou pessoas. Ele será a culminaçêo de tudo o que aprendemos, desde o controle de um simples LED até a implementaçêo de redes neurais.
 
-![Robô Assistente](/home/ubuntu/curso_robotica/imagens/assistant_robot.png)
+![Robô Assistente](/)
 *Figura 1: Concepçêo artística do nosso robô assistente final – um agente inteligente que combina mobilidade, visêo e interaçêo por voz.*
 
 ---

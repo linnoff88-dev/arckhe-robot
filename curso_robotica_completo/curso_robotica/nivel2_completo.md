@@ -6,7 +6,7 @@ No Nível 1, você construiu um robô funcional e aprendeu os fundamentos da pro
 
 Enquanto o Arduino UNO é fantástico para começar, o ESP32 é uma plataforma muito mais robusta, projetada para a era da **Internet das Coisas (IoT)**. Suas principais vantagens sêo o processamento dual-core e, mais importante, a conectividade sem fio integrada.
 
-![Pinagem do ESP32](/home/ubuntu/curso_robotica/imagens/esp32_pinout_1.png)
+![Pinagem do ESP32](/)
 *Figura 1: Diagrama de pinagem detalhado de um ESP32 DevKit, mostrando a vasta quantidade de periféricos disponíveis.*
 
 ---
@@ -174,7 +174,7 @@ Nosso ESP32 atua como um mini servidor web. Ele escuta por requisições e respo
 
 No código anterior, o HTML e o CSS estavam misturados em uma única `String` no código C++, o que é difícil de manter. Uma abordagem muito mais limpa é armazenar o HTML em uma variável separada usando a notaçêo `R"rawliteral(...)rawliteral"` do C++. Isso permite escrever HTML de forma muito mais natural.
 
-![Robô com Interface Web](/home/ubuntu/curso_robotica/imagens/esp32cam_robot.jpg)
+![Robô com Interface Web](/)
 *Figura 1: Um robô com ESP32-CAM sendo controlado por uma interface web sofisticada em um smartphone.*
 
 ---
@@ -313,7 +313,7 @@ O TCRT5000 é um sensor de refletância. Ele consiste em um LED infravermelho (e
 
 Ao ler a intensidade do sinal refletido, o robô pode distinguir entre uma linha preta e um fundo branco, tornando-se a base para um **robô seguidor de linha**.
 
-![Sensor de Linha](/home/ubuntu/curso_robotica/imagens/tcrt5000_module.jpg)
+![Sensor de Linha](/)
 *Figura 1: Um módulo com o sensor TCRT5000. Ele já inclui o circuito necessário e um pino de saída digital e/ou analógico.*
 
 ### Unidade de Mediçêo Inercial (IMU) - MPU-6050
@@ -325,7 +325,7 @@ A IMU é um dos sensores mais poderosos para robótica. O MPU-6050 é um chip qu
 
 Combinando os dados desses dois sensores (um processo chamado de **fusêo de sensores**), podemos obter uma estimativa muito precisa da orientaçêo do robô no espaço (seu *roll*, *pitch* e *yaw*). Isso é crucial para realizar curvas precisas (ex: virar exatamente 90 graus) ou para manter o robô equilibrado.
 
-![Sensor IMU MPU-6050](/home/ubuntu/curso_robotica/imagens/mpu6050_wiring.png)
+![Sensor IMU MPU-6050](/)
 *Figura 2: Um módulo MPU-6050 conectado a um Arduino via protocolo I2C, que usa apenas dois fios de dados (SDA e SCL).*
 
 ---
@@ -431,7 +431,7 @@ Um dos desafios clássicos da robótica é construir um robô que possa seguir u
 
 Imagine que nosso robô tem **três sensores de linha** (TCRT5000) na frente: um à esquerda, um no centro e um à direita.
 
-![Ilustraçêo de Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
+![Ilustraçêo de Robô Autônomo](/)
 *Figura 1: Um robô autônomo precisa de algoritmos para interpretar os dados dos seus sensores e decidir como se mover.*
 
 A lógica de decisêo pode ser descrita como uma série de regras "SE-ENTêO":
@@ -456,7 +456,7 @@ O PID é um algoritmo de controle de malha fechada amplamente utilizado na indú
 
 No nosso robô seguidor de linha, o **erro** pode ser definido como a distância do sensor central até o centro da linha. O PID calcula uma **saída de correçêo** para os motores com base em três termos:
 
-![Fluxograma de Programa](/home/ubuntu/curso_robotica/imagens/diagrama_fluxo_programa.png)
+![Fluxograma de Programa](/)
 *Figura 2: Um fluxograma de programa de robô. O controle PID se encaixa no passo de "Processar Dados" e "Tomar Decisêo".*
 
 ### 1. Termo Proporcional (P)
@@ -679,7 +679,7 @@ Nosso objetivo é construir um robô que possa navegar em um ambiente simples, r
 
 Este projeto representa um salto significativo em complexidade e capacidade em relaçêo ao robô do Nível 1, transformando-o de um veículo teleoperado para um agente autônomo.
 
-![Robô Autônomo](/home/ubuntu/curso_robotica/imagens/ilustracao_robo_autonomo.png)
+![Robô Autônomo](/)
 *Figura 1: Nosso objetivo é um robô que integra múltiplos sensores para navegar de forma inteligente.*
 
 ---

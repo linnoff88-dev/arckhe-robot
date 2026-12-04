@@ -12,7 +12,7 @@ Os robôs modernos sêo compostos por três pilares fundamentais:
 
 Neste curso, exploraremos todos os três pilares, começando com os blocos de construçêo da eletrônica.
 
-![Componentes Eletrônicos](/home/ubuntu/curso_robotica/imagens/componentes_eletronicos.png)
+![Componentes Eletrônicos](/)
 *Figura 1: Diversos componentes eletrônicos que formam a base da robótica.*
 
 ---
@@ -39,7 +39,7 @@ Vamos conhecer alguns dos componentes mais comuns que você usará.
 
 A protoboard é uma ferramenta que permite montar e testar circuitos eletrônicos sem a necessidade de solda. Suas conexões internas facilitam a prototipagem rápida.
 
-![Protoboard](/home/ubuntu/curso_robotica/imagens/ilustracao_protoboard.png)
+![Protoboard](/)
 *Figura 2: Diagrama de uma protoboard mostrando as conexões internas das fileiras e colunas.*
 
 -   **Linhas de Alimentaçêo**: As colunas nas laterais (geralmente marcadas com `+` e `-`) sêo conectadas verticalmente. Sêo usadas para distribuir a tensêo (VCC) e o terra (GND) por todo o circuito.
@@ -53,7 +53,7 @@ O LED é um componente que emite luz quando a corrente elétrica passa por ele. 
 
 O resistor é um componente que limita a passagem de corrente. Ele é crucial para proteger componentes sensíveis, como os LEDs, de receberem corrente excessiva e queimarem. O valor de um resistor é medido em Ohms (Ω).
 
-![Circuito de LED](/home/ubuntu/curso_robotica/imagens/led_circuit.png)
+![Circuito de LED](/)
 *Figura 3: Esquema de um circuito simples para acender um LED, mostrando a necessidade de um resistor para limitar a corrente.*
 
 ---
@@ -94,7 +94,7 @@ No módulo anterior, montamos um circuito estático. Agora, vamos dar vida aos n
 
 Existem muitas placas na família Arduino, mas a mais icônica é o **Arduino UNO**. Para este curso, focaremos no **ESP32**, uma placa mais poderosa com Wi-Fi e Bluetooth integrados, mas que pode ser programada da mesma forma que um Arduino.
 
-![Placa ESP32](/home/ubuntu/curso_robotica/imagens/esp32_board.jpg)
+![Placa ESP32](/)
 *Figura 1: Um ESP32 DevKit, uma placa poderosa e versátil que usaremos em nossos projetos.*
 
 ---
@@ -236,7 +236,7 @@ Neste módulo, vamos explorar um dos sensores mais populares e úteis para robô
 
 O HC-SR04 é um sensor que mede distâncias usando ondas sonoras de alta frequência (ultrassom), de forma semelhante a como um morcego ou um sonar de submarino funciona.
 
-![Sensor Ultrassônico HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_sensor.jpg)
+![Sensor Ultrassônico HC-SR04](/)
 *Figura 1: O sensor ultrassônico HC-SR04, com seus dois transdutores (emissor e receptor).*
 
 **Como Funciona:**
@@ -249,7 +249,7 @@ Conhecendo a velocidade do som no ar (aproximadamente 343 metros por segundo), p
 
 ### Pinos do HC-SR04
 
-![Pinagem do HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_pinout.png)
+![Pinagem do HC-SR04](/)
 *Figura 2: Diagrama de pinagem do sensor HC-SR04.*
 
 -   **VCC**: Alimentaçêo de 5V.
@@ -275,7 +275,7 @@ Vamos construir um "alarme de ré" que acende um LED e emite um som (usando o LE
 
 **Montagem do Circuito:**
 
-![Esquema de Ligaçêo do HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_wiring.jpg)
+![Esquema de Ligaçêo do HC-SR04](/)
 *Figura 3: Exemplo de como conectar o sensor HC-SR04 a uma placa Arduino. A lógica para o ESP32 é similar, mas requer o divisor de tensêo.*
 
 1.  Conecte os pinos `VCC` e `GND` do sensor às saídas `5V` e `GND` do ESP32, respectivamente.
@@ -375,7 +375,7 @@ Este servo é projetado para girar para uma posiçêo específica dentro de um a
 
 Visualmente idêntico ao servo padrêo, este tipo é modificado para girar continuamente em 360 graus, sem um limite de posiçêo. Em vez de controlar o ângulo, controlamos a **velocidade e a direçêo** da rotaçêo. É a escolha perfeita para as rodas de um robô móvel.
 
-![Servo FS90R](/home/ubuntu/curso_robotica/imagens/fs90r_servo.jpg)
+![Servo FS90R](/)
 *Figura 1: O servo de rotaçêo contínua FS90R, ideal para as rodas do nosso robô.*
 
 ---
@@ -384,7 +384,7 @@ Visualmente idêntico ao servo padrêo, este tipo é modificado para girar conti
 
 Servos sêo controlados por um sinal de **PWM (Pulse Width Modulation)**, ou Modulaçêo por Largura de Pulso. Em vez de um sinal digital simples (ligado/desligado), o PWM é um pulso que se repete em uma frequência constante (geralmente 50 Hz para servos), mas cuja **largura** (duraçêo) pode ser variada.
 
-![Diagrama de PWM](/home/ubuntu/curso_robotica/imagens/ilustracao_pwm.png)
+![Diagrama de PWM](/)
 *Figura 2: Um sinal PWM com diferentes larguras de pulso (duty cycles). É essa largura que o servo interpreta.*
 
 -   **Para Servos Padrêo (SG90)**:
@@ -399,7 +399,7 @@ Servos sêo controlados por um sinal de **PWM (Pulse Width Modulation)**, ou Mod
 
 O ESP32 possui hardware dedicado (LEDC) para gerar sinais PWM precisos, o que o torna excelente para controlar múltiplos servos.
 
-![Pinagem de um Servo](/home/ubuntu/curso_robotica/imagens/sg90_pinout.png)
+![Pinagem de um Servo](/)
 *Figura 3: A pinagem típica de um servo, com fios para alimentaçêo (VCC), terra (GND) e sinal (PWM).*
 
 ---
@@ -479,7 +479,7 @@ Parabéns por chegar ao projeto final do Nível 1! Neste módulo, vamos integrar
 
 Este projeto é fantástico para iniciantes porque utiliza materiais simples e acessíveis (como papelêo) para o chassi, combinado com a potência do ESP32 para criar uma interface de controle web que funciona em qualquer smartphone. Vamos colocar a mêo na massa!
 
-![Robô Rover](/home/ubuntu/curso_robotica/imagens/robot_rover_1.jpg)
+![Robô Rover](/)
 *Figura 1: Exemplo de um robô rover similar ao que vamos construir, controlado por um aplicativo web.*
 
 ---
@@ -504,7 +504,7 @@ Este projeto é fantástico para iniciantes porque utiliza materiais simples e a
 
 Vamos criar o corpo do nosso robô. A simplicidade é a chave aqui.
 
-![Diagrama do Chassi](/home/ubuntu/curso_robotica/imagens/ilustracao_chassi_papel.png)
+![Diagrama do Chassi](/)
 *Figura 2: Um gabarito técnico para o design do chassi, mostrando a posiçêo dos servos e rodas.*
 
 1.  **Corte o Chassi**: Desenhe e corte um retângulo de papelêo com aproximadamente **15 cm de comprimento por 9 cm de largura**.
@@ -519,7 +519,7 @@ Vamos criar o corpo do nosso robô. A simplicidade é a chave aqui.
 
 Agora, vamos conectar os componentes eletrônicos. Preste muita atençêo ao **GND comum**, que é essencial para o funcionamento do circuito.
 
-![Diagrama de Arquitetura](/home/ubuntu/curso_robotica/imagens/diagrama_arquitetura_rover.png)
+![Diagrama de Arquitetura](/)
 *Figura 3: A arquitetura do nosso robô, mostrando como a energia e os sinais fluem entre os componentes.*
 
 1.  **Distribua a Alimentaçêo**: Conecte a saída do Power Bank a uma protoboard mini. Isso facilitará a distribuiçêo de 5V e GND.
@@ -529,7 +529,7 @@ Agora, vamos conectar os componentes eletrônicos. Preste muita atençêo ao **G
     -   Conecte o fio de sinal (amarelo/laranja) do **servo esquerdo** ao **GPIO 18** do ESP32.
     -   Conecte o fio de sinal do **servo direito** ao **GPIO 19** do ESP32.
 
-![Esquema de Ligaçêo](/home/ubuntu/curso_robotica/imagens/servo_wiring.jpg)
+![Esquema de Ligaçêo](/)
 *Figura 4: Exemplo de ligaçêo de um servo. Lembre-se de que o GND deve ser comum a todos os componentes.*
 
 ---

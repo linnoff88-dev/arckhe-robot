@@ -29,7 +29,7 @@ Nosso ESP32 atua como um mini servidor web. Ele escuta por requisições e respo
 
 No código anterior, o HTML e o CSS estavam misturados em uma única `String` no código C++, o que é difícil de manter. Uma abordagem muito mais limpa é armazenar o HTML em uma variável separada usando a notaçêo `R"rawliteral(...)rawliteral"` do C++. Isso permite escrever HTML de forma muito mais natural.
 
-![Robô com Interface Web](/home/ubuntu/curso_robotica/imagens/esp32cam_robot.jpg)
+![Robô com Interface Web](/)
 *Figura 1: Um robô com ESP32-CAM sendo controlado por uma interface web sofisticada em um smartphone.*
 
 ---

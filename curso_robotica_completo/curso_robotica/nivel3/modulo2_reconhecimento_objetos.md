@@ -16,7 +16,7 @@ Inspiradas no córtex visual humano, as CNNs sêo um tipo especializado de rede 
 
 Esse processo de aprendizado hierárquico torna as CNNs extremamente poderosas para tarefas de visêo computacional, como **classificaçêo de imagens** (dizer o que está na imagem) e **detecçêo de objetos** (encontrar onde os objetos estêo na imagem e desenhar uma caixa ao redor deles).
 
-![Robô com IA](/home/ubuntu/curso_robotica/imagens/ai_robot.jpg)
+![Robô com IA](/)
 *Figura 1: Um robô com IA nêo apenas vê, mas entende o conteúdo da imagem, permitindo interações muito mais complexas.*
 
 ---

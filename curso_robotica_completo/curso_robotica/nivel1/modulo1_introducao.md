@@ -12,7 +12,7 @@ Os robôs modernos sêo compostos por três pilares fundamentais:
 
 Neste curso, exploraremos todos os três pilares, começando com os blocos de construçêo da eletrônica.
 
-![Componentes Eletrônicos](/home/ubuntu/curso_robotica/imagens/componentes_eletronicos.png)
+![Componentes Eletrônicos](/)
 *Figura 1: Diversos componentes eletrônicos que formam a base da robótica.*
 
 ---
@@ -39,7 +39,7 @@ Vamos conhecer alguns dos componentes mais comuns que você usará.
 
 A protoboard é uma ferramenta que permite montar e testar circuitos eletrônicos sem a necessidade de solda. Suas conexões internas facilitam a prototipagem rápida.
 
-![Protoboard](/home/ubuntu/curso_robotica/imagens/ilustracao_protoboard.png)
+![Protoboard](/)
 *Figura 2: Diagrama de uma protoboard mostrando as conexões internas das fileiras e colunas.*
 
 -   **Linhas de Alimentaçêo**: As colunas nas laterais (geralmente marcadas com `+` e `-`) sêo conectadas verticalmente. Sêo usadas para distribuir a tensêo (VCC) e o terra (GND) por todo o circuito.
@@ -53,7 +53,7 @@ O LED é um componente que emite luz quando a corrente elétrica passa por ele. 
 
 O resistor é um componente que limita a passagem de corrente. Ele é crucial para proteger componentes sensíveis, como os LEDs, de receberem corrente excessiva e queimarem. O valor de um resistor é medido em Ohms (Ω).
 
-![Circuito de LED](/home/ubuntu/curso_robotica/imagens/led_circuit.png)
+![Circuito de LED](/)
 *Figura 3: Esquema de um circuito simples para acender um LED, mostrando a necessidade de um resistor para limitar a corrente.*
 
 ---

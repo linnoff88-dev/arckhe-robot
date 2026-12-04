@@ -462,7 +462,7 @@ if (detection_enabled) {
 <li class="mb-2"><strong>Microfones Digitais I2S</strong>: Módulos mais avançados (como o INMP441 ou o SPH0645) que já digitalizam o som e o enviam via protocolo I2S. Eles oferecem uma qualidade de áudio muito superior e liberam os ADCs para outras tarefas.</li>
 </ul>
 
-<img src="imagens/diagrama_voz.png" alt="Diagrama de Voz" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<img src="https://linnoff88-dev.github.io/arckhe-robot/docs/v1/" alt="Diagrama de Voz" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
 <em>Figura 1: Fluxo de um sistema de interaçêo por voz: o microfone captura o áudio, que é processado para reconhecimento de fala. A resposta é gerada como texto e convertida em áudio por um sintetizador de voz.</em>
 
 <p class="mb-4 text-gray-700 leading-relaxed">---</p>
@@ -646,7 +646,7 @@ void MQTT_connect() {
 
 <p class="mb-4 text-gray-700 leading-relaxed">Ao combinar os dois, criamos um robô onde o Raspberry Pi "pensa" e o ESP32 "age". O Pi analisa a imagem da câmera, decide "precisamos virar à direita" e envia um comando simples para o ESP32, que se encarrega de traduzir esse comando em sinais elétricos precisos para os motores das rodas.</p>
 
-<img src="imagens/arquitetura_hibrida.png" alt="Arquitetura Híbrida" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<img src="https://linnoff88-dev.github.io/arckhe-robot/docs/v1/" alt="Arquitetura Híbrida" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
 <em>Figura 1: Diagrama de uma arquitetura híbrida. O Raspberry Pi lida com a IA e a visêo, enquanto o ESP32 controla diretamente os motores e sensores de baixo nível.</em>
 
 <p class="mb-4 text-gray-700 leading-relaxed">---</p>
@@ -850,7 +850,7 @@ if __name__ == "__main__":
 
 <p class="mb-4 text-gray-700 leading-relaxed">É um problema de "ovo e galinha": para construir um mapa preciso, o robô precisa saber onde ele está. Mas para saber onde ele está, ele precisa de um mapa. O SLAM resolve esse ciclo de dependência usando técnicas estatísticas complexas (como Filtros de Kalman e Filtros de Partículas) para estimar simultaneamente tanto o mapa quanto a pose (posiçêo e orientaçêo) do robô.</p>
 
-<img src="imagens/slam_illustration.png" alt="Ilustraçêo de SLAM" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<img src="https://linnoff88-dev.github.io/arckhe-robot/docs/v1/" alt="Ilustraçêo de SLAM" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
 <em>Figura 1: Visualizaçêo do processo de SLAM. O robô (centro) usa um sensor (como um LIDAR) para detectar pontos do ambiente (paredes) e, ao mesmo tempo, calcula sua trajetória e posiçêo dentro do mapa que está construindo.</em>
 
 <p class="mb-4 text-gray-700 leading-relaxed">---</p>
@@ -971,7 +971,7 @@ if __name__ == "__main__":
 
 <p class="mb-4 text-gray-700 leading-relaxed">No início, o robô nêo sabe nada e suas ações sêo aleatórias. Ele pode virar à direita e bater, recebendo uma grande penalidade. Ele pode ir para frente e nêo bater, recebendo uma pequena recompensa. Ao longo de milhares de tentativas (episódios), o algoritmo de RL (como o Q-Learning ou o PPO) gradualmente ajusta a política do robô, que aprende que a açêo de "virar" quando as leituras do sensor de distância sêo baixas leva a uma recompensa acumulada maior no futuro do que a açêo de "ir para frente". Eventualmente, ele aprende um comportamento robusto de desvio de obstáculos.</p>
 
-<img src="imagens/reinforcement_learning.png" alt="Aprendizado por Reforço" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<img src="https://linnoff88-dev.github.io/arckhe-robot/docs/v1/" alt="Aprendizado por Reforço" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
 <em>Figura 1: O ciclo do Aprendizado por Reforço. O agente executa uma açêo, o ambiente muda de estado e fornece uma recompensa, e o agente usa essa informaçêo para aprender e tomar uma açêo melhor na próxima vez.</em>
 
 <p class="mb-4 text-gray-700 leading-relaxed">---</p>
@@ -1047,7 +1047,7 @@ if __name__ == "__main__":
 
 <p class="mb-4 text-gray-700 leading-relaxed">O desafio central aqui é a <strong>coordenaçêo olho-mêo</strong>: como traduzir a posiçêo de um objeto detectado por uma câmera em uma série de ângulos de junta que o braço robótico precisa para alcançar esse objeto.</p>
 
-<img src="imagens/robotic_arm_vision.png" alt="Braço Robótico com Visêo" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<img src="https://linnoff88-dev.github.io/arckhe-robot/docs/v1/" alt="Braço Robótico com Visêo" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
 <em>Figura 1: Um braço robótico industrial usando um sistema de visêo para pegar objetos em uma esteira. Este é um exemplo clássico de coordenaçêo olho-mêo.</em>
 
 <p class="mb-4 text-gray-700 leading-relaxed">---</p>
@@ -1174,7 +1174,7 @@ if __name__ == "__main__":
 
 <p class="mb-4 text-gray-700 leading-relaxed">Nosso objetivo é criar um robô móvel que possa navegar de forma autônoma em um ambiente doméstico, responder a comandos de voz e usar sua visêo para encontrar e interagir com objetos ou pessoas. Ele será a culminaçêo de tudo o que aprendemos, desde o controle de um simples LED até a implementaçêo de redes neurais.</p>
 
-<img src="imagens/assistant_robot.png" alt="Robô Assistente" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
+<img src="https://linnoff88-dev.github.io/arckhe-robot/docs/v1/" alt="Robô Assistente" class="w-full max-w-2xl mx-auto rounded-lg shadow-md my-6">
 <em>Figura 1: Concepçêo artística do nosso robô assistente final – um agente inteligente que combina mobilidade, visêo e interaçêo por voz.</em>
 
 <p class="mb-4 text-gray-700 leading-relaxed">---</p>
@@ -1407,6 +1407,6 @@ if __name__ == "__main__":
             }
         }
     </script>
-    <script src="js/main.js"></script>
+    <script src="https://linnoff88-dev.github.io/arckhe-robot/docs/v1/"></script>
 </body>
 </html>

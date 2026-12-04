@@ -12,7 +12,7 @@ Neste módulo, vamos explorar um dos sensores mais populares e úteis para robô
 
 O HC-SR04 é um sensor que mede distâncias usando ondas sonoras de alta frequência (ultrassom), de forma semelhante a como um morcego ou um sonar de submarino funciona.
 
-![Sensor Ultrassônico HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_sensor.jpg)
+![Sensor Ultrassônico HC-SR04](/)
 *Figura 1: O sensor ultrassônico HC-SR04, com seus dois transdutores (emissor e receptor).*
 
 **Como Funciona:**
@@ -25,7 +25,7 @@ Conhecendo a velocidade do som no ar (aproximadamente 343 metros por segundo), p
 
 ### Pinos do HC-SR04
 
-![Pinagem do HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_pinout.png)
+![Pinagem do HC-SR04](/)
 *Figura 2: Diagrama de pinagem do sensor HC-SR04.*
 
 -   **VCC**: Alimentaçêo de 5V.
@@ -51,7 +51,7 @@ Vamos construir um "alarme de ré" que acende um LED e emite um som (usando o LE
 
 **Montagem do Circuito:**
 
-![Esquema de Ligaçêo do HC-SR04](/home/ubuntu/curso_robotica/imagens/hcsr04_wiring.jpg)
+![Esquema de Ligaçêo do HC-SR04](/)
 *Figura 3: Exemplo de como conectar o sensor HC-SR04 a uma placa Arduino. A lógica para o ESP32 é similar, mas requer o divisor de tensêo.*
 
 1.  Conecte os pinos `VCC` e `GND` do sensor às saídas `5V` e `GND` do ESP32, respectivamente.
